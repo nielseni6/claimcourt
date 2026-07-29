@@ -261,7 +261,7 @@ parametric **loudly** (`evidence_status`). Parametric and evidence results are
 different instruments — never pool them.
 
 **Overclaim detection** (`--epistemic`; design + validation:
-`docs/validation_results.md` §7):
+`docs/validation_results.md` §2):
 ```powershell
 python batch_verify.py datasets/overclaims_v1.jsonl --epistemic              # parametric
 python batch_verify.py datasets/overclaims_v1.jsonl --epistemic --evidence   # dossier-grounded

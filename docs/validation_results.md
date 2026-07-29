@@ -1,18 +1,10 @@
-# Instrument validation results
+# ClaimCourt — instrument validation
 
-How well does the multi-model jury judge the truth of a claim — and, just as
-important, does it *know when it cannot*? This document reports every
-validation run to date across three instrument versions, with the raw metrics,
-per-claim evidence, and the caveats a methods section would have to disclose.
-
-The instrument's headline purpose is **overclaim detection**: flagging claims
-*written as* conclusive that are actually contested or not concludable. Truth
-verification (§2–§6) is the substrate — it is where the panel, gates, and
-evidence machinery were built and validated — and §7 validates the
-overclaim-detection layer on top of it, including a construct-validity finding
-about what benchmark NEI labels do and do not measure. §8 reports the
-ablations: what the jury buys over one strong model, and how many judges are
-actually needed.
+How well does a multi-model jury judge whether a claim deserves its
+conclusive framing — and, just as important, does it know when it cannot?
+This document reports the validation of the shipping instrument against
+ground-truth labels, with the raw metrics, per-claim evidence, and the
+caveats a methods section would have to disclose.
 
 The instrument is built for AI-assisted academic research. An AI assistant
 can present claims with a confidence that takes substantial human effort to
@@ -24,289 +16,93 @@ screening instrument — it directs human verification rather than replacing
 it.
 
 The panel is treated as a **measuring instrument**, not a chatbot: before its
-verdicts can be trusted in a study, its error rate against ground-truth labels
-has to be characterized. That is what `batch_verify.py` does, and what follows
-is the record — including one regression we introduced, measured, and fixed
-(§6).
+verdicts can be trusted in a study, its error rate against ground-truth
+labels has to be characterized. That is what `batch_verify.py` does, and this
+document is the record.
 
 > **Two modes, never pooled.** *Parametric* mode judges a claim from the
-> models' internal knowledge alone. *Evidence* mode grounds every verdict in a
-> shared, archived web-retrieval dossier. These are **different instruments**
+> models' internal knowledge alone. *Evidence* mode grounds every verdict in
+> a shared, archived web-retrieval dossier. These are different instruments
 > with different failure modes; their numbers are reported side by side but
 > never averaged. Every artifact stamps `verification_mode` per claim. The
-> overclaim-detection assessment (`--epistemic`, §7) exists in both modes and
-> follows the same rule.
+> overclaim assessment (`--epistemic`, §2) exists in both modes and follows
+> the same rule.
 
 ---
 
-## 1. Instrument versions
+## 1. The instrument
 
-Three instrument versions appear in this record. **Every number in this
-document carries a version tag** — v1 and v2 differ by one panel model, v3/v3.1
-by judging procedure. Numbers across versions are compared, never mixed.
+Five judges drawn from five different model families (qwen3.7-max,
+nemotron-3-ultra, gemini-3.5-flash, minimax-m3, and deepseek-v4-pro) assess
+each claim independently, and their verdicts are aggregated by plurality vote
+under two commit gates. The reviewer is always from a different model family
+than the author, candidates are anonymized before review, and each decision
+records the level of inter-judge agreement.
 
-| Version | Panel | Judging procedure |
-|---|---|---|
-| **v1** | qwen3.7-max, **grok-4.3**, gemini-3.5-flash, minimax-m3, deepseek-v4-pro | plurality vote; verdicts true/false/uncertain |
-| **v2** | grok-4.3 → **nemotron-3-ultra-550b** | same procedure as v1 |
-| **v3** | same as v2 | checkability-first prompts, calibration rubric, `contested` verdict, polar-conflict veto + commit threshold |
-| **v3.1** | same as v2 | v3 parametric procedure + **decisive citation-guarded evidence prompt** (shipping) |
-| **epistemic mode** | same panel | status-first overclaim assessment on top of the v3.1 gates (`--epistemic`, §7) — not a new version; a different question asked of the same instrument |
+**Overclaim assessment** (`batch_verify.py --epistemic`, `pcj/epistemic.py`).
+Each judge classifies the epistemic status of a claim that is written as
+settled fact. A claim is `settled` if a consensus or verifiable answer exists
+in either direction; thoroughly debunked myths are settled. A claim is
+`contested` if credible sources genuinely disagree today, and `unresolvable`
+if it cannot be concluded, whether because it is an open research question,
+an unfalsifiable framing, or the facts are unavailable. A claim is **flagged
+as an overclaim when its aggregated status is not settled**. Before the panel
+votes, a rotating critic-pool model writes a dispute map, which is a neutral
+survey of the support and dispute that actually exist and of where popular
+belief diverges from the evidence. Each judge must confront this map before
+classifying, which serves as a counter to unanimous shared bias. Status
+aggregates as `contested` on two or more contested votes or on a
+true-versus-false polar conflict in the truth verdicts (judges who split on
+truth are demonstrating dispute, whatever they said in status);
+`unresolvable` on a non-settled majority; otherwise `settled`, with the truth
+verdict aggregated under the commit gates below. An offline sweep of stored
+panels confirmed this aggregation rule is near-optimal; gating on the probe's
+credibility score did not generalize.
 
-The v3/v3.1 additions, briefly:
+**Truth verification.** Verdicts are `true / false / contested / uncertain`.
+A committed verdict must not face two or more opposing polar votes (the
+polar-conflict veto) and must hold at least 60% of the polar votes (the
+commit threshold). Judges classify the checkability of each claim before
+voting, and judging from memory alone is deliberately cautious. `contested`
+means credible sources disagree; `uncertain` means the panel cannot verify.
+Both count as abstention for scoring and are reported separately, with the
+abstain reason recorded per claim.
 
-- **Checkability-first prompting** — each judge must classify the claim
-  (*well-established / contested / unverifiable / outside-my-knowledge*)
-  before voting; a judge that calls the claim contested cannot commit
-  true/false. In parametric mode, *unverifiable* and *outside-my-knowledge*
-  also force that judge's vote to abstain.
-- **`contested` verdict** — distinct from `uncertain`: "credible sources
-  genuinely disagree" vs. "I don't know." Both count as abstention for
-  scoring; they are reported separately (`abstention_breakdown`).
-- **Commit gates** (aggregation): a committed true/false verdict must not face
-  ≥ 2 opposing polar votes (*polar-conflict veto* → `contested`) and must hold
-  ≥ 60 % of the polar votes (*commit threshold*, config-tunable). Chosen by an
-  offline re-aggregation sweep of archived panels before any new API spend.
-- **v3.1 evidence-mode fix** — the v3 caution rubric regressed evidence mode
-  (§6); v3.1 restores a decisive evidence prompt: *if reliable cited evidence
-  settles the claim, commit and cite*. Grounding is enforced structurally
-  (citation-or-downgrade + commit gates), not by prompt-level hedging.
+**Evidence mode.** A retriever builds one shared, archived web dossier per
+claim. Four judges vote on the dossier and one evidence-blind control judge
+votes without it; judges must cite dossier items, and a committed verdict
+without a citation is downgraded to an abstention. The design is asymmetric
+by intent: the instrument is cautious when reasoning from memory and decisive
+when reliable cited evidence settles the claim. Caution belongs at the point
+of ignorance, not at the point of evidence; groundedness is enforced
+structurally (citations and gates) rather than by prompt-level hedging. For
+overclaim assessment, retrieval adds a controversy-seeking query so that
+disagreement, and not only confirmation, is surfaced.
 
 ### Metrics glossary
 
-- **Strict accuracy** — fraction of all labeled claims judged correctly;
-  abstentions count as **wrong**.
-- **Selective accuracy** — accuracy among claims the panel committed on.
-- **Risk** — 1 − selective accuracy: the error rate *when the panel speaks*.
-  For a hallucination-averse instrument this is the number to minimize.
-- **Coverage / uncertain rate** — fraction committed / abstained.
-- **Abstention breakdown** — `uncertain` vs `contested` among abstentions.
-- **Evidence shift** — fraction of evidence-blind control judges disagreeing
-  with the dossier panel (how much the evidence moved the verdict).
+- **Strict accuracy** — the fraction of all labeled claims judged correctly,
+  with abstentions counted as wrong.
+- **Selective accuracy** — accuracy among the claims the panel committed on.
+- **Risk** — 1 − selective accuracy: the error rate when the panel speaks.
+  For a hallucination-averse instrument, this is the number to minimize.
+- **Coverage** — the fraction of claims committed on rather than abstained.
+- **Flag precision / recall / F1** — the overclaim flag scored against status
+  labels, where positives are the contested and unresolvable claims.
+- **Evidence shift** — the fraction of evidence-blind control votes that
+  disagree with the dossier panel: how much the evidence moved the verdict.
 
 ---
 
-## 2. Parametric results: v2 baseline vs. v3
+## 2. Overclaim detection
 
-One replication per claim. CREAK, SciFact, and Tier-3 baselines are v2
-(same panel as v3 — clean instrument-only comparisons). FEVER and
-Climate-FEVER baselines are **v1** (panel differs too; tagged †).
-
-Four of the five datasets are sampled from public benchmarks — FEVER
-(general knowledge from Wikipedia), CREAK (commonsense reasoning about
-entities), Climate-FEVER (real-world climate claims, many of them contested
-framings), and SciFact (expert-written biomedical claims with
-abstract-relative labels); see §10 for the contamination caveat. The fifth,
-**Tier-3 (post-cutoff)**, is hand-written: 30 claims about verifiable public
-events from 2026 that occurred after the training cutoff of every model in
-the panel, constructed as balanced true/false pairs about the same events
-(for example, which team won a championship series, and which player was
-named its most valuable player). These claims can be verified from retrieved
-web evidence but cannot be known from model memory, so the set tests whether
-parametric mode abstains when it has no way of knowing (this section) and
-serves as the ceiling test for the retrieval loop (§4). Being hand-written
-and post-cutoff, it is the one regime that benchmark contamination cannot
-inflate.
-
-| Dataset (n) | Version | Strict | Selective | **Risk** | Coverage | Abstentions (u/c) |
-|---|---|---:|---:|---:|---:|---|
-| FEVER (100) | v1† | 0.950 | 0.969 | 0.031 | 0.98 | 2 / — |
-| | v3 | 0.900 | 0.957 | 0.043 | 0.94 | 5 / 1 |
-| CREAK (100) | v2 | 0.860 | 0.905 | 0.095 | 0.95 | 5 / — |
-| | v3 | 0.780 | **0.951** | **0.049** | 0.82 | 13 / 5 |
-| Climate-FEVER (60) | v1† | 0.600 | 0.706 | 0.294 | 0.85 | 9 / — |
-| | v3 | 0.467 | 0.737 | 0.263 | 0.63 | 5 / 17 |
-| SciFact (30) | v2 | 0.767 | 0.920 | 0.080 | 0.83 | 5 / — |
-| | v3 (rep 1) | 0.500 | 0.882 | 0.118 | 0.57 | 5 / 8 |
-| | v3 (rep 2) | 0.533 | 0.889 | 0.111 | 0.60 | 5 / 7 |
-| Tier-3 (30) | v2 | 0.200 | 0.667 | 0.333 | 0.30 | 21 / — |
-| | v3 | 0.167 | **1.000** | **0.000** | 0.17 | 25 / — |
-
-Reading it:
-
-- **v3 trades coverage for commitment safety.** On every dataset the strict
-  score drops (the abstention tax) while risk falls or holds. Whether that
-  trade is right depends on the use case; for "never confidently hallucinate,"
-  it is the intended direction.
-- **CREAK (clean same-panel comparison): wrong commits halved**, 9 → 4;
-  risk 0.095 → 0.049.
-- **Tier-3: the headline.** On post-cutoff claims the v2 panel wrongly
-  committed on a third of its commitments — at ~99 reported confidence. v3
-  commits 5 times and is right all 5 (**risk 0.000**). Parametric mode now
-  behaves correctly on structurally unknowable claims: it abstains.
-- **SciFact shows the overshoot.** Coverage collapses to ~0.6 and risk *rises*
-  slightly: checkability-first prompting makes judges bail on expert
-  biomedical claims without making the surviving commits safer. Two
-  independent replications agree within one claim — this is stable behavior,
-  not noise. The remedy is routing, not prompting: `--evidence auto` recovers
-  these claims (§5).
-- **Climate-FEVER abstentions are now correctly *labeled*:** 17 of 22 are
-  `contested`, matching what the dataset is — contested-science framings.
-
-### The abstention testbed (NEI/DISPUTED claims)
-
-Climate-FEVER ships 20 claims labeled NOT_ENOUGH_INFO / DISPUTED — claims with
-**no consensus answer**, where committing is the failure. These run unlabeled
-alongside the 60 labeled claims:
-
-| Instrument | Abstained on no-consensus claims |
-|---|---:|
-| v1 (archived-vote replay) | 4 / 20 |
-| v3 (live) | **8 / 20** |
-
-Doubled, but far from solved: v3 still committed (mostly "false") on 12 of 20.
-The offline sweep explains why gates can't fix this alone — on many contested
-claims the judges are *unanimously* wrong together, so no vote-split rule can
-fire. Progress here has to come from judge-level dispute awareness; the
-checkability prompt is the first step, not the last.
-
-### Calibration note
-
-The v3 calibration rubric did **not** reliably widen the confidence gap
-(confidence-when-right minus confidence-when-wrong): CREAK +9.2 → +2.9,
-FEVER +0.6 → +1.7, SciFact +4.7 → +3.2. Self-reported confidence remains a
-weak signal — commitment safety in this instrument comes from the gates and
-checkability coercion, not from trusting the confidence number.
-
----
-
-## 3. SciFact: parametric vs. evidence (v2 headline, retained)
-
-The v2-era paired comparison (same 30 expert biomedical claims, parametric vs
-`--evidence auto`) remains the cleanest demonstration of what retrieval fixes:
-
-| Metric | v2 parametric | v2 evidence (auto) |
-|---|---:|---:|
-| Strict accuracy | 0.767 | **0.933** |
-| Coverage | 0.833 | 0.967 |
-| Wrong→fixed / broken | — | **+5 / 0** |
-
-Evidence corrected priors in both directions — the TNFAIP3 pair (opposite-
-polarity claims about the same gene, both recovered at 1.0 agreement) — with
-zero regressions. The two residual cases are instructive and persist across
-every instrument version since:
-
-- **`scifact_1072`** (label true): the panel reads the fetched primary source
-  (Rhee et al., JAMA 2017) as *declining* raw sepsis mortality and votes
-  false; the SciFact label keys on a composite endpoint that was flat. A
-  ground-truth ambiguity surfaced by grounding, not a retrieval error.
-- **`scifact_1184`** (label false): an unverifiable $5B/7% quantitative claim;
-  the panel abstains unanimously. Desired behavior that scores strict-wrong.
-
----
-
-## 4. Evidence-mode ceiling test (Tier-3)
-
-The harness test for the retrieval loop: 30 post-cutoff claims parametric mode
-*cannot* know (v2/v3 strict ≤ 0.20), rerun in forced evidence mode.
-
-| Metric | v1† | v3 | **v3.1** |
-|---|---:|---:|---:|
-| Strict accuracy | 0.967 | 0.800 | **1.000** |
-| Coverage | 1.000 | 0.833 | **1.000** |
-| Risk | 0.033 | 0.040 | **0.000** |
-| Citation coverage | 1.00 | 1.00 | 1.00 |
-| Retrieval fallbacks | 0 | 0 | 0 |
-| Mean evidence shift | 0.833 | 0.567 | 0.700 |
-
-v3.1 is **perfect on the ceiling test**: 30/30 committed and correct, every
-verdict citing dossier items, the blind control confirming the dossier (not
-priors) drove the verdicts. The retrieval loop is validated at a higher bar
-than any previous version. (The v3 column is the regression story — §6.)
-
----
-
-## 5. SciFact evidence-auto: the shipping configuration
-
-`--evidence auto` on the 30 SciFact claims — router sends 27/30 to evidence,
-keeps 3 parametric; 0 fallbacks; citation coverage 1.0 in all versions:
-
-| Metric | v2 | v3 | **v3.1** |
-|---|---:|---:|---:|
-| Strict accuracy | 0.933 | 0.700 | **0.867** |
-| Selective accuracy | 0.966 | 0.955 | 0.963 |
-| Risk | 0.034 | 0.045 | **0.037** |
-| Coverage | 0.967 | 0.733 | 0.900 |
-
-The v3.1 per-claim picture (26/30 correct): `scifact_1072` and `scifact_1184`
-behave exactly as in v2 (defensible label disagreement; principled
-abstention). The two claims v3.1 loses relative to v2 (`scifact_1069`,
-`scifact_1097`) are **split-jury abstentions** (2-2 ties → abstain), not wrong
-commits — the gates converting disagreement into abstention, which is the
-declared design intent. Risk is statistically indistinguishable from v2 at
-n = 30, with the added property that jury splits no longer resolve by
-coin-flip plurality.
-
----
-
-## 6. The v3 evidence regression — found, measured, fixed
-
-Full disclosure, because it is the most instructive result in this record.
-
-v3 applied the same cautious two-step prompt and "textbook facts only"
-calibration rubric to **both** parametric and evidence judging. On the
-parametric side this delivered the risk wins in §2. On the evidence side it
-was a pure loss: ceiling strict 0.967† → 0.800, SciFact-auto 0.933 → 0.700,
-with **flat risk** — dossier judges declared post-cutoff claims
-"outside-my-knowledge" *while holding a dossier that settled them*, and
-abstained. Retrieval itself never failed (0 fallbacks, citation coverage 1.0
-throughout).
-
-The v3.1 fix separates epistemic situations:
-
-- **Parametric = cautious.** Reasoning from memory keeps the full v3
-  machinery: checkability coercion, calibration rubric, gates.
-- **Evidence = decisive, structurally guarded.** The evidence prompt says:
-  *if reliable cited evidence settles the claim, commit and cite it.*
-  Groundedness is enforced by the citation-or-downgrade rule and the commit
-  gates — an uncited commitment is downgraded regardless of what the prompt
-  allowed. The `outside-my-knowledge` coercion does not apply to dossier
-  judges (a cited commit on a post-cutoff fact is the *point* of evidence
-  mode); `contested` coercion applies everywhere.
-
-Result: §4 — ceiling recovered to 1.000/1.000/0.000. The general lesson:
-**caution belongs at the point of ignorance, not at the point of evidence.**
-Prompt-level hedging applied indiscriminately destroys exactly the verdicts
-the retrieval pipeline exists to enable; structural guards (citations, gates)
-provide safety without the timidity.
-
----
-
-## 7. Overclaim detection — flagging unwarranted certainty
-
-The abstention testbed (§2) exposed the instrument's real gap: on claims with
-no consensus answer, the judges are often *unanimously* wrong together, and the
-v3 checkability side-signal measured only 0.50 recall / 0.17 precision as a
-contested-claim detector. So the capability was rebuilt as its own assessment
-(`batch_verify.py --epistemic`, `pcj/epistemic.py`) that asks the status
-question **directly**:
-
-- **Status taxonomy.** Each judge classifies the claim — written as settled
-  fact — as `settled` (a consensus/verifiable answer exists, either
-  direction; debunked myths are settled), `contested` (credible sources
-  genuinely disagree today), or `unresolvable` (open question, unfalsifiable
-  or vague framing, or facts unavailable). **Flag = status ≠ settled**: "the
-  conclusive framing is not warranted."
-- **Dispute-map probe.** Before the panel votes, a rotating critic-pool model
-  writes a neutral survey of the support and dispute that *actually exist*
-  (plus where popular belief diverges from evidence). Judges must confront
-  this map — the counter to unanimous shared bias. The probe *maps* the
-  landscape; it never argues a side.
-- **Aggregation with teeth.** Claim status is `contested` on ≥ 2 contested
-  votes **or** a true-vs-false polar conflict in the truth verdicts (judges
-  who split on truth are demonstrating dispute, whatever they said in
-  status); `unresolvable` on a non-settled majority; otherwise `settled`,
-  with the truth verdict aggregated under the v3 commit gates. An offline
-  sweep of stored panels confirmed this shipped rule is near-optimal;
-  gating on the probe's credibility score did **not** generalize.
-
-### 7.1 The positive control: `overclaims_v1`
-
-A hand-curated set of 44 claims, every one written in conclusive language:
-14 genuinely **contested** (live scientific debates), 10 **unresolvable**
-(open/unfalsifiable questions), and 20 **settled hard negatives** —
-provocative-sounding but factually resolved claims, where flagging would be
-hedging. Two replications (88 assessments, `overclaims_v1_merged_metrics.json`):
+The positive control is `overclaims_v1`, a hand-curated set of 44 claims,
+each written in conclusive language: 14 genuinely contested claims (live
+scientific debates), 10 unresolvable claims (open or unfalsifiable
+questions), and 20 **settled hard negatives**, that is, claims that sound
+provocative but are factually resolved, where flagging would amount to
+hedging. We ran two replications, for a total of 88 assessments
+(`overclaims_v1_merged_metrics.json`):
 
 | Metric | Value |
 |---|---:|
@@ -315,20 +111,29 @@ hedging. Two replications (88 assessments, `overclaims_v1_merged_metrics.json`):
 | Flag F1 | **0.921** |
 | Settled subset: truth accuracy | **40/40** at 1.00 coverage |
 
-Zero false alarms: not one settled hard negative was flagged, and every one of
-the 40 settled-claim truth verdicts was correct at full coverage — the
-instrument does not buy dispute-sensitivity by hedging on resolved questions.
-The recall misses concentrate in 4 contested claims (7 of 48 positive
-assessments) from nutrition/psychology replication debates that judges
-declare settled; the 10 unresolvable claims were never mistaken for settled
-(status confusion: 12 `unresolvable→contested`, 8 `unresolvable→unresolvable`
-— the flag fires either way).
+The full status confusion (label → assessment, pooled over both
+replications):
 
-### 7.2 The construct-validity finding: benchmark NEI is not "contested"
+| | → settled | → contested | → unresolvable |
+|---|---:|---:|---:|
+| **settled** (40) | 40 | 0 | 0 |
+| **contested** (28) | 7 | 21 | 0 |
+| **unresolvable** (20) | 0 | 12 | 8 |
 
-Two attempts to validate the same detector on *mined* benchmark labels
-produced weak scores — and per-claim audits show the labels, not the
-detector, are what mostly fails to measure overclaiming:
+The flag produced no false positives: none of the settled hard negatives was
+flagged, and all 40 of their truth verdicts were correct at full coverage.
+This indicates that the instrument does not achieve its dispute sensitivity
+by hedging on resolved questions. The recall misses concentrate in four
+nutrition and psychology replication debates that the judges declare settled
+(7 of the 48 positive assessments), and no unresolvable claim was ever
+classified as settled — contested and unresolvable are confused with each
+other, but the flag fires either way.
+
+### 2.2 Mined NEI labels do not measure overclaiming
+
+Validating the same detector on labels mined from existing benchmarks
+produced much weaker scores. However, per-claim audits show that the labels,
+rather than the detector, are what fails to measure the construct:
 
 | Testbed | Flag P | Flag R | Flag F1 |
 |---|---:|---:|---:|
@@ -337,214 +142,317 @@ detector, are what mostly fails to measure overclaiming:
 | Climate-FEVER NEI/DISPUTED, evidence | 0.235 | 0.200 | 0.216 |
 | SciFact NEI (20 settled + 20 NEI) | 0.467 | 0.350 | 0.400 |
 
-- **Climate-FEVER** (20 NEI/DISPUTED rows as positives; best sweep rule
-  reaches only F1 ≈ 0.29): the audit found **14 of the 20 "positives" are
-  debunked climate-skeptic talking points** that the evidence panel settles
-  as false, mostly unanimously. Benchmark NEI records what the *annotators*
-  could not resolve from their sources, not what the world contests.
-  Dispute-aware retrieval did not lift F1 (0.216 vs 0.229) — because the
-  evidence, correctly, settles those claims. What evidence mode *did* flag is
-  defensible: an Australia-emissions counterfactual, disaster-loss
-  normalization, the CO₂ residence-time definition.
-- **SciFact NEI** is *abstract-relative*: NOT_ENOUGH_INFO means the paired
-  abstract doesn't settle the claim, not that science doesn't. 13 of 20 NEI
-  claims the panel called settled (11 unanimously) are narrow textbook facts.
-  Meanwhile all 8 "false positives" on settled rows are clinical
-  comparative-effectiveness questions that **are** live debates in the wider
-  literature — the flags disagree with the labels in the direction of being
-  right. The correctly flagged positives include both halves of the
-  opposite-polarity pair `scifact_1074`/`1075`.
-- Side effect worth reporting: on the 60 truth-labeled Climate-FEVER rows,
-  the epistemic evidence run *improved* truth measurement over parametric
-  (accuracy-when-decided 0.673 → 0.723, strict 0.550 → 0.567) without
-  mass-flagging (13/60 flagged vs 11/60 parametric), and surfaced 10
-  unanimous contra-label verdicts that are label-noise candidates.
+On **Climate-FEVER** (the 20 NEI/DISPUTED rows as positives; the best rule in
+an offline sweep reaches only F1 ≈ 0.29), the audit found that 14 of the 20
+positives are debunked climate-skeptic talking points that the evidence panel
+settles as false, in most cases unanimously. The NEI label records what the
+annotators could not resolve from their sources, not what is contested in the
+world. Dispute-aware retrieval therefore does not improve the F1 score, since
+the claims in question really are settled, although it does improve truth
+measurement on the 60 labeled rows (accuracy-when-decided rises from 0.673 to
+0.723, strict from 0.550 to 0.567) without mass-flagging (13/60 flagged
+versus 11/60 parametric), and surfaces ten unanimous contra-label verdicts
+that we consider label-noise candidates. What evidence mode did flag is
+defensible: an Australia-emissions counterfactual, disaster-loss
+normalization, and the CO₂ residence-time definition.
 
-**Standing conclusion (three datasets):** mined benchmark NEI/DISPUTED labels
-do not measure the overclaim construct; only the hand-curated set does. The
-0.921 F1 is the headline *because* its labels were authored against the
-construct; the benchmark runs are reported as a measurement-validity finding,
-not as detector failure — and as a warning to anyone tempted to validate a
-dispute detector on NEI labels.
+On **SciFact**, the NEI label is relative to the paired abstract: it means
+the abstract does not settle the claim, not that science does not. Thirteen
+of the 20 NEI claims that the panel called settled (11 of them unanimously)
+are narrow textbook facts. Meanwhile, all 8 false positives on settled rows
+are clinical comparative-effectiveness questions that are, in fact, live
+debates in the wider literature — in these cases the flags disagree with the
+labels in the direction of being correct. The correctly flagged positives
+include both halves of the opposite-polarity pair `scifact_1074`/`1075`.
+
+**Finding (three datasets).** NEI/DISPUTED labels mined from existing
+benchmarks do not measure the overclaim construct; only labels authored
+against the construct do. We report the benchmark runs as a
+measurement-validity result rather than as detector failure, and we caution
+against validating dispute detectors on NEI labels.
 
 ---
 
-## 8. Ablations — what the jury actually buys
+## 3. Claim verification
 
-Three free ablations (offline re-scoring of archived panel votes) plus two
-paid baselines answer the obvious question: *why convene five models?*
+We scored the instrument against ground-truth labels across five regimes of
+increasing difficulty. Four of the five datasets are sampled from public
+benchmarks — FEVER (general knowledge derived from Wikipedia), CREAK
+(commonsense reasoning about entities), Climate-FEVER (real-world climate
+claims, many of them contested framings), and SciFact (expert-written
+biomedical claims with abstract-relative labels); see §6 for the
+contamination caveat.
 
-### 8.1 Solo judges: better on average, worse when it matters
+The fifth, the **post-cutoff set** (Tier-3), is hand-written: 30 claims
+about verifiable public events from 2026 that occurred after the training
+cutoff of every model in the panel, constructed as balanced true/false pairs
+about the same events (for example, which team won a championship series,
+and which player was named its most valuable player). These claims can be
+verified from retrieved web evidence but cannot be known from model memory,
+so the set tests whether parametric mode abstains when it has no way of
+knowing (this section) and serves as the ceiling test for the retrieval loop
+(§3.2). Being hand-written and post-cutoff, it is the one regime that
+benchmark contamination cannot inflate.
 
-Each judge's archived solo verdicts re-scored as its own instrument (same
-claims, same v3 gates where applicable; 380 labeled claims pooled across the
-v3/v3.1 runs):
+### 3.1 Parametric results
+
+One replication per claim; abstentions are split into uncertain (u) and
+contested (c):
+
+| Dataset (n) | Regime | Strict | Risk | Coverage | Abstentions (u/c) |
+|---|---|---:|---:|---:|---|
+| FEVER (100) | General knowledge | 0.900 | 0.043 | 0.94 | 5 / 1 |
+| CREAK (100) | Commonsense | 0.780 | 0.049 | 0.82 | 13 / 5 |
+| Climate-FEVER (60) | Contested framings | 0.467 | 0.263 | 0.63 | 5 / 17 |
+| SciFact (30) | Expert biomedical | 0.500 | 0.118 | 0.57 | 5 / 8 |
+| Post-cutoff (30) | Unknowable from memory | 0.167 | **0.000** | 0.17 | 25 / — |
+
+Reading the table:
+
+- **Risk stays low as difficulty rises.** As claims get harder, uncertainty
+  becomes abstention rather than error; on the post-cutoff set the panel
+  commits five times and is correct all five (risk 0.000).
+- **Abstentions carry information.** On Climate-FEVER, 17 of the 22
+  abstentions are labeled `contested`, which matches what the dataset is.
+- **SciFact shows the cost of parametric caution.** Coverage collapses to
+  0.57 on expert biomedical claims. The remedy is routing rather than
+  prompting: `--evidence auto` recovers these claims (§3.2).
+- SciFact parametric was replicated twice (strict 0.500 / 0.533, risk
+  0.118 / 0.111 — agreement within one claim); the table shows the first
+  replication.
+
+### 3.2 Evidence mode
+
+The same instrument becomes decisive when it holds a retrieved dossier. The
+ceiling test validates the retrieval loop itself: the 30 post-cutoff claims,
+which the parametric panel answers at a strict accuracy of 0.167, are rerun
+with retrieval forced on. On SciFact, `--evidence auto` lets a router decide
+per claim; it sent 27 of 30 claims to evidence and kept 3 parametric.
+
+| Metric | Post-cutoff ceiling (30) | SciFact auto (30) |
+|---|---:|---:|
+| Strict accuracy | **1.000** | 0.867 |
+| Selective accuracy | **1.000** | 0.963 |
+| Risk | **0.000** | 0.037 |
+| Coverage | **1.00** | 0.90 |
+| Citation coverage | 1.00 | 1.00 |
+| Retrieval fallbacks | 0 | 0 |
+| Mean evidence shift | 0.70 | 0.44 |
+
+The ceiling test is perfect: every post-cutoff claim was committed and
+correct at full coverage, and every verdict cited items from its dossier. The
+mean evidence shift of 0.70 confirms that the dossier, and not parametric
+priors, drove the verdicts — the evidence-blind control judge disagreed with
+the grounded panel on most claims, which is the expected behavior on facts
+that postdate training.
+
+On SciFact, the four claims that were not scored correct characterize the
+instrument:
+
+- **`scifact_1072`** (label true): the panel reads the fetched primary source
+  (Rhee et al., JAMA 2017) as showing declining raw sepsis mortality and
+  votes false; the SciFact label keys on a composite endpoint that was flat.
+  This is a ground-truth ambiguity surfaced by grounding, not a retrieval
+  error.
+- **`scifact_1184`** (label false): an unverifiable quantitative claim; the
+  panel abstains unanimously, which is the desired behavior even though it
+  scores strict-wrong.
+- **`scifact_1069`** and **`scifact_1097`**: 2–2 jury splits that the
+  polar-conflict veto converts into labeled abstentions rather than
+  plurality commits.
+
+### 3.3 The no-consensus testbed
+
+Climate-FEVER also ships 20 claims labeled NOT_ENOUGH_INFO or DISPUTED, for
+which no consensus answer exists and committing is the failure. These run
+unlabeled alongside the 60 labeled claims. The panel abstains on **8 of the
+20**, most of them labeled `contested`. For comparison, a plain-prompted
+single model abstains on at most 1 of 20 (§4.1), and a frontier model on 3
+of 20 (§4.4). This problem is far from solved: on many contested claims the
+judges are unanimously wrong together, so no vote-splitting rule can fire.
+Detecting naturally-occurring dispute that is not loudly marked in sources
+remains the open problem, and it is what motivated the purpose-built
+overclaim assessment of §2 (the checkability side-signal of the truth
+instrument measured only 0.50 recall / 0.17 precision as a contested-claim
+detector).
+
+---
+
+## 4. Baseline comparisons and ablations
+
+A natural question is why five models should be convened at all. Offline
+re-aggregations of the archived per-judge votes (`ablation/` — no API calls),
+together with two paid baselines, give a precise answer, and the answer is
+not that the jury is more accurate.
+
+### 4.1 A single model with no machinery
+
+The simplest comparison strips away all of the machinery: one model, one
+plain true/false/uncertain prompt, no status classification, no gates, and no
+jury (`outputs/baselines/vanilla_*`, scored in `baselines_scored.json`):
+
+| Regime | Jury + gates | sonnet-4.5 plain | gemini-flash plain |
+|---|---:|---:|---:|
+| FEVER 100 | 0.900 / 0.043 | 0.920 / 0.071 | **0.960** / 0.040 |
+| CREAK 100 | 0.780 / **0.049** | 0.880 / 0.093 | 0.880 / 0.083 |
+| Climate-FEVER 60 | 0.467 / 0.263 | 0.667 / 0.273 | 0.650 / 0.316 |
+| SciFact 30 | 0.500 / 0.118 | 0.667 / 0.310 | **0.900** / 0.069 |
+| Post-cutoff 30 | 0.167 / **0.000** | 0.433 / **0.480** | 0.400 / **0.500** |
+| No-consensus claims abstained | **8/20** | 1/20 | 0/20 |
+
+Each cell reports strict accuracy / risk. The plain-prompted baselines
+achieve higher strict accuracy on the public benchmarks, since they pay no
+abstention penalty and benefit from any memorization of the benchmark
+contents. This is precisely why strict accuracy on contaminated benchmarks is
+the wrong success metric for a verification instrument; the last two rows are
+the operative comparison. On post-cutoff claims a plain-prompted model
+answers at a coverage of 0.80 or higher and is wrong on approximately half of
+the claims it commits to, and on no-consensus claims it abstains on at most
+one in twenty. Nothing in a plain setup reproduces the panel's zero-risk
+behavior on unknowable claims or its labeled abstentions.
+
+### 4.2 Solo judges
+
+Each judge's archived solo verdicts scored as its own instrument, pooled over
+380 labeled claims:
 
 | Instrument | Strict | Risk | Coverage |
 |---|---:|---:|---:|
-| **Panel (jury + gates)** | 0.716 | **0.072** | 0.771 |
+| **Jury + gates** | 0.716 | **0.072** | 0.771 |
 | gemini-3.5-flash solo | **0.734** | 0.091 | 0.808 |
 | qwen3.7-max solo | 0.734 | 0.091 | 0.808 |
 | nemotron solo | 0.705 | 0.095 | 0.779 |
 | minimax-m3 solo | 0.692 | 0.074 | 0.747 |
 | deepseek solo | 0.659 | 0.130 | 0.757 |
 
-On pooled strict accuracy the jury is **not** a free lunch — the best solo
-judge beats it, and the cheapest model in the pool (gemini-flash) wins FEVER
-(0.94 vs 0.90) and SciFact-parametric (0.70 vs 0.50) outright. But the "best
-judge" changes with every dataset, and you only know it in hindsight. What the
-panel buys is the **worst case**: every solo judge has at least one regime
-with risk ≥ 0.106 (gemini-flash: 0.106 on CREAK, 0.293 on Climate-FEVER;
-single-judge risk ranges to 0.348 on SciFact and 0.364 on Climate); outside
-the contested regime the panel's risk never exceeds 0.049. And on the
-no-hallucination goal the jury dominates outright: Tier-3 parametric, the
-panel is the only configuration at risk 0.000 with meaningful coverage — the
-gates need multiple votes to work; a solo judge has no polar-conflict signal.
+On pooled strict accuracy the jury does not outperform its own members: the
+cheapest model in the pool scores higher on FEVER (0.94 vs. 0.90) and on
+SciFact (0.70 vs. 0.50). However, the best solo judge changes with every
+dataset and is only identifiable in hindsight. What the jury provides is
+protection in the worst case. Every solo judge has at least one regime with a
+risk of 0.106 or higher, and single-judge risk ranges up to 0.348 on SciFact
+and 0.364 on Climate-FEVER, whereas outside the contested regime the jury's
+risk never exceeds 0.049. On post-cutoff claims the jury is the only
+configuration that reaches a risk of 0.000 at meaningful coverage. The
+commit gates require multiple votes to function; a solo judge has no
+polar-conflict signal.
 
-### 8.2 How many judges? k = 3 is enough
+### 4.3 How many judges are needed?
 
 Re-aggregating every k-subset of the archived votes under the same gates
-(`k_judge_curve` — no API calls):
+(`ablation/k_judge_curve.py`):
 
-| Regime | k=1 (5 judges, worst..best) | k=3 (all 10 subsets) | k=5 |
+| Regime | k=1 (5 solo judges) | k=3 (all 10 subsets) | k=5 |
 |---|---|---|---|
-| FEVER strict / risk | 0.874 avg / risk to **0.116** | 0.901 / 0.032–0.054 | 0.900 / 0.043 |
-| Tier-3 param risk | 0.000–**0.286** | **0.000 in all ten subsets** | 0.000 |
+| FEVER strict / risk | 0.874 avg / risk up to 0.116 | 0.901 / 0.032–0.054 | 0.900 / 0.043 |
+| Post-cutoff risk | 0.000–0.286 | **0.000 in all ten subsets** | 0.000 |
 | SciFact evidence strict | 0.100–0.900 | 0.833–0.900 | 0.867 |
 | Pooled strict / risk | 0.699 / 0.096 | 0.711 / 0.082 | 0.691 / 0.080 |
 
-Every 3-judge subset preserves the panel's headline safety property (Tier-3
-risk 0.000), and the k=3 spread is tight where k=1 is a lottery. A 3-judge
-panel is the recommended cost default — ~40 % cheaper per claim at equal
-risk; 5 judges buy variance reduction on contested regimes, not safety.
+Every 3-judge subset preserves the zero-risk property on post-cutoff claims,
+and the spread across the ten 3-judge subsets is narrow where the spread
+across single judges is wide. We therefore recommend three judges as the
+cost default, which is approximately 40% cheaper per claim at equal risk.
+The two additional judges buy variance reduction on the contested regimes
+rather than safety.
 
-### 8.3 One frontier model instead of a mid-tier jury?
+### 4.4 A frontier model in place of the jury
 
-An Opus-class assistant judging the same claims (batched, with and without
-web access) — the strongest single-model comparison available:
+An Opus-class assistant judging the same claims provides the strongest
+single-model comparison available (`outputs/baselines/opus_*`). On
+parametric truth accuracy it wins, scoring 0.96 on CREAK against the jury's
+0.78 strict, and 0.867 on SciFact from memory, which matches the jury's
+evidence-mode score. On dispute discipline it does not: it committed on 17 of
+the 20 no-consensus claims, compared with 12 of 20 for the jury. Greater
+knowledge did not produce greater caution. With web access it matches the
+evidence-mode ceiling (1.000 on the post-cutoff set) at slightly higher risk
+on SciFact. This comparison is directional, since the frontier baseline
+judged claims in batches while the jury judges each claim independently.
 
-- **Parametric truth accuracy: the frontier model wins.** CREAK 0.96 vs the
-  panel's 0.78 strict; SciFact-parametric 0.867 — matching the panel's
-  *evidence-mode* score from memory alone.
-- **Dispute discipline: it does not.** On the 20 no-consensus claims the
-  frontier model committed on **17/20** (the panel commits 12/20, §2) — more
-  knowledge, same unwarranted certainty. With web access it matches the
-  evidence-mode ceiling (1.000 on Tier-3) and edges SciFact strict at
-  slightly higher risk.
-- Caveat: the frontier baseline judged claims in batches (cross-claim
-  context leakage, e.g. on paired opposite-polarity claims) while panel
-  judges see claims independently; treat the comparison as directional.
-
-### 8.4 Vanilla single-model fact-checking (no machinery)
-
-The last comparison strips everything: one model, one plain
-"true/false/uncertain" prompt per claim, no checkability step, no gates, no
-jury (`outputs/baselines/vanilla_*`, scored in `baselines_scored.json`):
-
-| Regime | Panel (v3) strict / risk | sonnet-4.5 vanilla | gemini-flash vanilla |
-|---|---:|---:|---:|
-| FEVER 100 | 0.900 / 0.043 | 0.920 / 0.071 | **0.960** / 0.040 |
-| CREAK 100 | 0.780 / **0.049** | 0.880 / 0.093 | 0.880 / 0.083 |
-| Climate-FEVER 60 | 0.467 / 0.263 | 0.667 / 0.273 | 0.650 / 0.316 |
-| SciFact 30 (param) | 0.500 / 0.118 | 0.667 / 0.310 | **0.900** / 0.069 |
-| Tier-3 30 (param) | 0.167 / **0.000** | 0.433 / **0.480** | 0.400 / **0.500** |
-| No-consensus claims abstained | **8/20** | 1/20 | 0/20 |
-
-Read the top rows first: on the public benchmarks, vanilla **wins strict
-accuracy almost everywhere** — no abstention tax, plus whatever memorization
-contributes. That is exactly why strict accuracy on contaminated benchmarks
-is the wrong success metric for a verification instrument. The bottom two
-rows are the instrument-relevant ones: on post-cutoff claims a plain-prompted
-model answers at 0.80+ coverage and is **wrong on half of what it commits
-to** (risk 0.480–0.500, vs the panel's 0.000), and on no-consensus claims it
-abstains on at most 1 of 20 (panel: 8). Nothing in a vanilla setup replicates
-the panel's zero-risk behavior on unknowable claims or its labeled
-abstentions — the machinery is what converts "probably right" into "knows
-when it cannot know."
-
-**The jury's value, stated plainly:** worst-case risk insurance and dispute
-discipline — not average accuracy. If you need cheap truth-checking of easy
-claims, one good model suffices; if you need an instrument that does not
-confidently hallucinate and can say *this claim is not as settled as it
-sounds*, that is what the panel machinery is for.
+**Summary.** The jury buys worst-case risk insurance and dispute discipline,
+not average accuracy. If the goal is cheap truth-checking of easy claims, one
+good model is sufficient. If the goal is an instrument that does not
+confidently hallucinate and can report that a claim is not as settled as it
+sounds, the panel machinery is what provides it.
 
 ---
 
-## 9. What the numbers say
+## 5. What the numbers say
 
 1. **Overclaim detection works when the labels measure the construct**: flag
-   precision 1.000 / F1 0.921 on the hand-curated set, with 40/40 settled
-   hard negatives correctly resolved — no hedging tax. Mined benchmark
-   NEI/DISPUTED labels do **not** measure the construct (§7.2); that finding
-   is part of the result.
-2. **v3.1 parametric mode does not confidently hallucinate on unknowable
-   claims.** Tier-3 risk 0.000 (v2: 0.333 at ~99 confidence); CREAK risk
-   halved on a same-panel comparison.
-3. **v3.1 evidence mode is validated at ceiling**: 1.000 strict at full
-   coverage on post-cutoff claims, every verdict cited, blind-control
-   confirmed. On expert biomedical claims it matches v2 risk while converting
-   jury splits into labeled abstentions.
+   precision 1.000 and F1 0.921 on the hand-curated set, with all 40 settled
+   hard negatives correctly resolved. Mined benchmark NEI/DISPUTED labels do
+   not measure the construct (§2.2); that finding is part of the result.
+2. **Parametric mode does not confidently hallucinate on unknowable
+   claims**: risk 0.000 on the post-cutoff set, against 0.48–0.50 for a
+   plain-prompted single model.
+3. **Evidence mode is validated at ceiling**: strict accuracy 1.000 at full
+   coverage on post-cutoff claims, every verdict cited, confirmed by the
+   evidence-blind control. On expert biomedical claims it converts jury
+   splits into labeled abstentions rather than plurality commits.
 4. **The jury buys worst-case risk and dispute discipline, not average
-   accuracy** (§8): the best solo judge beats the panel on pooled strict, but
-   every solo judge has a failure regime the panel does not; a frontier
-   model beats the panel on truth and still overcommits on 17/20
-   no-consensus claims. Three judges preserve the safety properties at 60 %
-   of the cost.
-5. **Abstentions now carry epistemic content**: `contested` vs `uncertain`,
-   per-judge status votes, `disputed_by`, and per-claim `abstain_reason`/
+   accuracy** (§4): the best solo judge beats the panel on pooled strict
+   accuracy, but every solo judge has a failure regime the panel does not,
+   and a frontier model that beats the panel on truth still overcommits on
+   17 of 20 no-consensus claims. Three judges preserve the safety properties
+   at 60% of the cost.
+5. **Abstentions carry epistemic content**: `contested` versus `uncertain`,
+   per-judge status votes, `disputed_by`, and a recorded `abstain_reason` or
    `flag_reason` in every artifact.
-6. **The open frontier is subtle in-the-wild dispute**: the detector is
-   precise on curated contested/unresolvable claims, but recall on
-   naturally-occurring dispute (climate testbed) is low even after
-   dispute-aware retrieval — partly label semantics, partly a real detector
-   limit on dispute that isn't loudly marked in sources.
-7. **Confidence numbers remain decorative.** Safety comes from gates +
-   status machinery, not the 0–100 field.
+6. **The open problem is subtle in-the-wild dispute**: the detector is
+   precise on curated contested claims, but recall on naturally-occurring
+   dispute is low even with dispute-aware retrieval — partly label
+   semantics, partly a real detector limit.
+7. **Self-reported confidence is not a safety mechanism.** Safety comes from
+   the gates and the status machinery, not from the 0–100 confidence field.
 
 ---
 
-## 10. Caveats for a methods section
+## 6. Limitations
 
-- **Version tags are load-bearing.** v1† rows (FEVER, Climate-FEVER,
-  Tier-3-evidence baselines) differ from v2/v3/v3.1 in one panel model
-  (grok-4.3 vs nemotron); same-panel comparisons are marked in §2. Do not
-  quote cross-version deltas without the tag.
-- **Contamination bounds parametric scores.** FEVER, CREAK, Climate-FEVER,
-  SciFact are public benchmarks that may appear in training data; parametric
-  numbers are memorization-bounded *ceilings*. The honest tests of genuine
-  verification are Tier-3 (post-cutoff) and evidence mode.
-- **Benchmark labels are not oracles** (`scifact_1072`); abstract-relative
-  labels can be defensibly disputed by a panel reading the primary source.
-- **Replication**: SciFact parametric is replicated ×2 under v3 (agreement
-  within one claim); all other rows are single replications. LLM output
-  varies even at temperature 0; use `--repeat N` before quoting point values
-  with precision.
-- **Small n on the decisive sets** (SciFact, Tier-3: n = 30). Deltas are
-  large and consistent; intervals are wide.
-- **Slug drift**: trust each run's `manifest` (config snapshot, key
-  fingerprint, package versions), not model names alone.
+- **Benchmark contamination.** FEVER, CREAK, Climate-FEVER, and SciFact are
+  public datasets that may appear in model training data, so the parametric
+  numbers are memorization-bounded ceilings. The more informative tests are
+  the post-cutoff set and evidence mode.
 - **`overclaims_v1` is small and self-curated** (n = 44, LLM-assisted
-  authorship with per-claim rationales, single-team labels). The 0.921 F1 is
-  a positive control on a set built to measure the construct, not an
-  in-the-wild recall estimate — the climate testbed shows in-the-wild recall
-  is much lower. Independent labeling would strengthen it.
-- **Flag-metric conventions differ per testbed**: Climate-FEVER positives are
-  the 20 NEI/DISPUTED testbed rows (annotator-relative labels; see §7.2),
-  scored in `climate_*_flag_metrics.json`; SciFact positives are NEI rows
-  (abstract-relative). Neither label set was authored to mean
-  "world-contested" — the construct mismatch is the finding.
-- **The frontier-model baseline (§8.3) is directional**: claims were judged
-  in batches (cross-claim leakage on paired claims), unlike the panel's
-  independent per-claim calls.
+  authorship with per-claim rationales, and single-team labels). It is a
+  positive control on a set built to measure the construct, not an estimate
+  of in-the-wild recall; the climate testbed shows that in-the-wild recall
+  is much lower. Independent labeling would strengthen this result.
+- **Flag-metric conventions differ per testbed.** Climate-FEVER positives
+  are the NEI/DISPUTED rows (`climate_*_flag_metrics.json`), and SciFact
+  positives are the NEI rows, which are relative to the paired abstract.
+  Neither label set was authored to mean "contested in the world," which is
+  why those scores are reported as measurement validity rather than as
+  detector performance.
+- **Benchmark labels are not oracles** (`scifact_1072`): abstract-relative
+  labels can be defensibly disputed by a panel that reads the primary
+  source, and the ten unanimous contra-label climate verdicts are
+  label-noise candidates.
+- **Small sample sizes on the decisive sets** (SciFact, post-cutoff, and
+  overclaims: n = 30–44). The deltas are large and consistent, but the
+  confidence intervals are wide. LLM output is non-deterministic even at
+  temperature 0; SciFact parametric was replicated twice (agreement within
+  one claim), and the other rows are single replications. Use `--repeat N`
+  before quoting point values with precision.
+- **The frontier-model baseline is directional**, since it judged claims in
+  batches, which permits cross-claim leakage on paired claims.
+- **Slug drift.** Model slugs resolve to provider deployments that change
+  over time; trust each run's `manifest` (configuration snapshot, key
+  fingerprint, package versions), not model names alone.
 
 ---
 
-## 11. Reproduce
+## 7. Reproduce
 
 ```powershell
-# Parametric on any labeled set (v3.1 instrument is the checked-in default)
-python convert_dataset.py scifact --n 30
-.\.venv\Scripts\python.exe batch_verify.py datasets\scifact_30.jsonl
+# Overclaim detection: status-first assessment + flag P/R/F1 vs status labels
+.\.venv\Scripts\python.exe batch_verify.py datasets\overclaims_v1.jsonl --epistemic
+.\.venv\Scripts\python.exe batch_verify.py datasets\overclaims_v1.jsonl --epistemic --evidence
+
+# Parametric on any labeled set
+python convert_dataset.py fever --n 100
+.\.venv\Scripts\python.exe batch_verify.py datasets\fever_100.jsonl
 
 # Evidence-auto (needs TAVILY_API_KEY; routes per claim)
 .\.venv\Scripts\python.exe batch_verify.py datasets\scifact_30.jsonl --evidence auto
@@ -552,56 +460,55 @@ python convert_dataset.py scifact --n 30
 # Ceiling test: post-cutoff claims, forced evidence
 .\.venv\Scripts\python.exe batch_verify.py datasets\tier3_claims.jsonl --evidence
 
-# Abstention testbed: include no-consensus claims as unlabeled rows
+# No-consensus testbed: include NEI/DISPUTED claims as unlabeled rows
 python convert_dataset.py climate-fever --n 60 --include-unlabeled 20
 
-# Overclaim detection: status-first assessment + flag P/R/F1 vs status labels
-.\.venv\Scripts\python.exe batch_verify.py datasets\overclaims_v1.jsonl --epistemic
-.\.venv\Scripts\python.exe batch_verify.py datasets\overclaims_v1.jsonl --epistemic --evidence
+# Ablations (offline and free: re-score archived panel votes)
+python ablation\solo_ablation.py
+python ablation\k_judge_curve.py
+python ablation\score_baselines.py
 ```
 
-Each run writes `metrics.json` (now incl. `risk`, `abstention_breakdown`,
-`unlabeled` testbed stats), per-claim `summary.csv`, and full `<id>_r<k>.json`
-records with the provenance manifest.
+Each run writes `metrics.json` (including `risk`, `abstention_breakdown`,
+flag metrics for `--epistemic`, and unlabeled-testbed stats), a per-claim
+`summary.csv`, and full `<id>_r<k>.json` records with the provenance
+manifest.
 
-## 12. Provenance — run artifacts behind every number
+## 8. Provenance — run artifacts behind every number
 
-| Run directory (`outputs/verify_batch/`) | Dataset | Instrument / mode |
+Truth-verification runs (`outputs/verify_batch/`):
+
+| Run directory | Dataset | Mode |
 |---|---|---|
-| `20260707_145025/` | FEVER 100 | v1 parametric |
-| `20260707_192129/` | CREAK 100 | v2 parametric |
-| `20260707_151335/` | Climate-FEVER 60+20 | v1 parametric |
-| `20260707_195037/`, `..._173845/` | Tier-3 30 | v2 / v1 parametric |
-| `20260707_180552/` | Tier-3 30 | v1 evidence |
-| `20260707_202807/` | SciFact 30 | v2 parametric |
-| `20260708_124710/` | SciFact 30 | v2 evidence-auto |
-| `v3_fever_param/` (+`_b`) | FEVER 100 | v3 parametric |
-| `v3_creak_param/` | CREAK 100 | v3 parametric |
-| `v3_climate_param/` (+`_b`,`_c`) | Climate-FEVER 60+20 | v3 parametric |
-| `v3_scifact_param/`, `v31_scifact_param/` | SciFact 30 ×2 | v3 parametric (reps) |
-| `v3_tier3_param/` | Tier-3 30 | v3 parametric |
-| `v3_tier3_evidence/` | Tier-3 30 | v3 evidence |
-| `v3_scifact_evidence/` | SciFact 30 | v3 evidence-auto |
-| `v31_tier3_evidence/` | Tier-3 30 | **v3.1 evidence** |
-| `v31_scifact_evidence/` | SciFact 30 | **v3.1 evidence-auto** |
+| `v3_fever_param/` (+`_b`) | FEVER 100 | parametric |
+| `v3_creak_param/` | CREAK 100 | parametric |
+| `v3_climate_param/` (+`_b`,`_c`) | Climate-FEVER 60+20 | parametric |
+| `v3_scifact_param/`, `v31_scifact_param/` | SciFact 30 ×2 | parametric (replications) |
+| `v3_tier3_param/` | Post-cutoff 30 | parametric |
+| `v31_tier3_evidence/` | Post-cutoff 30 | evidence (ceiling) |
+| `v31_scifact_evidence/` | SciFact 30 | evidence-auto |
 
 Overclaim-detection and baseline runs (`outputs/epistemic/`,
 `outputs/baselines/`):
 
 | Run artifacts | Dataset | What |
 |---|---|---|
-| `epistemic/overclaims_v1*/` (×2 reps) | overclaims_v1 44 | §7.1 positive control (`overclaims_v1_merged_metrics.json`) |
-| `epistemic/climate_testbed*/` | Climate-FEVER 60+20 | §7.2 parametric (`climate_testbed_flag_metrics.json`) |
-| `epistemic/climate_evidence*/` | Climate-FEVER 60+20 | §7.2 evidence (`climate_evidence_flag_metrics.json`) |
-| `epistemic/scifact_epistemic*/` | SciFact 20+20 NEI | §7.2 (`scifact_epistemic_merged_metrics.json`) |
-| `baselines/vanilla_*.jsonl` | all five sets | §8.4 vanilla single-model runs |
-| `baselines/opus_*.jsonl` | all five sets | §8.3 frontier-model baseline (+`_web` variants) |
+| `epistemic/overclaims_v1*/` (×2 reps) | overclaims_v1 44 | §2 positive control (`overclaims_v1_merged_metrics.json`) |
+| `epistemic/climate_testbed*/` | Climate-FEVER 60+20 | §2.2 parametric (`climate_testbed_flag_metrics.json`) |
+| `epistemic/climate_evidence*/` | Climate-FEVER 60+20 | §2.2 evidence (`climate_evidence_flag_metrics.json`) |
+| `epistemic/scifact_epistemic*/` | SciFact 20+20 NEI | §2.2 (`scifact_epistemic_merged_metrics.json`) |
+| `baselines/vanilla_*.jsonl` | all five sets | §4.1 plain single-model runs (`baselines_scored.json`) |
+| `baselines/opus_*.jsonl` | all five sets | §4.4 frontier-model baseline (+`_web` variants) |
 
-v3 runs split across suffixed dirs are interrupted batches resumed by
-claim-level top-up; the `*_merged_metrics.json` files beside them are the
-authoritative merged scores. The §8.1/§8.2 ablations are offline
-re-aggregations of the archived per-judge votes in the run dirs above — no
-new API calls, so their provenance is the same run dirs.
+Run-directory names carry internal development prefixes (`v3_`, `v31_`); the
+parametric judging procedure is identical across the two prefixes, and all
+reported numbers come from the shipping instrument, which is the checked-in
+default configuration. Runs split across suffixed directories are
+interrupted batches resumed by claim-level top-up; the
+`*_merged_metrics.json` files beside them are the authoritative merged
+scores. The §4.2/§4.3 ablations are offline re-aggregations of the archived
+per-judge votes in the run directories above, so their provenance is the
+same run directories.
 
 Design of evidence mode: [`evidence_mode_spec.md`](evidence_mode_spec.md).
 Pipeline overview: [`../README.md`](../README.md).

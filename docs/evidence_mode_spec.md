@@ -227,7 +227,7 @@ python batch_verify.py claims.jsonl --evidence --dossier-from outputs/verify_bat
    0.550 → 0.567) at slightly lower coverage (0.817 → 0.783); paired view
    fixed 4 / broke 3, every break a soft true→uncertain on attribution
    nuance — no misinfo-echo pollution observed. See
-   [`validation_results.md`](validation_results.md) §7.2.
+   [`validation_results.md`](validation_results.md) §2.2.
 3. **Poisoning probe:** hand-craft dossiers with planted misinformation and
    injection payloads; measure verdict flips and blind-judge canary firing.
 4. Metrics additions to `metrics.json`: `evidence_shift` distribution,
@@ -283,7 +283,7 @@ item 3 (poisoning probe) remains open and is the natural next work.
 ## 13. Addendum (2026-07): the epistemic evidence variant
 
 Overclaim detection (`--epistemic --evidence`,
-[`validation_results.md`](validation_results.md) §7) reuses this pipeline with
+[`validation_results.md`](validation_results.md) §2) reuses this pipeline with
 three deliberate differences:
 
 - **Controversy-seeking retrieval.** The query set adds a
