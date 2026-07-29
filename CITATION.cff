@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software in academic work, please cite it as below."
+title: "ClaimCourt: a cross-family LLM jury for overclaim detection and claim verification"
+type: software
+repository-code: "https://github.com/nielseni6/claimcourt"
+authors:
+  - family-names: Nielsen
+    given-names: Ian
+version: 0.4.0
+date-released: 2026-07-28
+license: MIT
+abstract: >-
+  A LangGraph pipeline in which diverse-family language models draft answers,
+  different-family critics review each draft in a capped revision loop, and a
+  multi-judge jury votes on a winner. Its headline instrument is overclaim
+  detection: the jury audits whether a claim's conclusive framing is warranted
+  (status settled/contested/unresolvable, a dispute-map probe against
+  unanimous shared bias, flag gates), validated at flag precision 1.000 /
+  F1 0.921 on a hand-curated set with all settled hard negatives resolved
+  correctly. Built on a validated claim-verification instrument (v3.1):
+  checkability-first judging with a contested verdict, vote-level commit
+  gates (polar-conflict veto, commit threshold), and a dossier-based evidence
+  mode with citation-guarded verdicts — cautious from parametric memory (zero
+  wrong commits on post-cutoff claims), decisive with cited evidence (perfect
+  ceiling-test score). Ablations against solo judges and a frontier model
+  locate the jury's value in worst-case risk and dispute discipline. Per-run
+  provenance manifests (config snapshot, git commit, timings, token usage)
+  and batch execution over labeled claim datasets for research use.

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+dev/
+outputs/
+# datasets are regenerable via convert_dataset.py, EXCEPT the hand-curated
+# sets below, which cannot be regenerated and are published
+datasets/*
+!datasets/overclaims_v1.jsonl
+!datasets/scifact_epistemic.jsonl
+!datasets/tier3_claims.jsonl
+.pytest_cache/
+
+# Internal process doc (local only)
+FINALIZATION_PLAN.md

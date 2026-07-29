@@ -1,0 +1,83 @@
+# Model roles for the proposer -> critic -> judge graph.
+# All calls go through OpenRouter (one key). Slugs must match OpenRouter's
+# current catalog — run `python list_models.py <substring>` to verify/update.
+
+openrouter:
+  base_url: "https://openrouter.ai/api/v1"
+  # OPENROUTER_API_KEY sources: process env var, this project's .env, and the
+  # first existing fallback file below (reuses a local Hermes Agent key).
+  # Set key_env_fallback to [] to disable the file fallback.
+  key_env_fallback:
+    - "~/AppData/Local/hermes/.env"   # Hermes Agent on Windows
+    - "~/.hermes/.env"                # Hermes Agent on Linux/macOS
+  # true = .env FILES beat an inherited env var (default false = env var wins).
+  # Enabled here: this machine exports an unrelated project's key user-wide,
+  # which would otherwise silently win and bill the wrong account. The run
+  # manifest records api_key.source + fingerprint either way.
+  key_file_wins: true
+
+# Best-of-N proposers. Deliberately DIFFERENT families for diversity.
+proposers:
+  - { model: "z-ai/glm-5.2",                 family: "glm" }
+  - { model: "anthropic/claude-sonnet-4.5",  family: "anthropic" }
+  - { model: "google/gemini-2.5-pro",        family: "google" }
+
+# Critic pool. Each candidate is reviewed by a critic of a DIFFERENT family
+# than its author — same-family review drifts together and rubber-stamps.
+critics:
+  - { model: "qwen/qwen3.7-max",               family: "qwen" }
+  - { model: "nvidia/nemotron-3-ultra-550b-a55b", family: "nvidia" }  # BSB v2 rank 33; replaces grok-4.3 (Tier-3 overcommitter); fully independent family
+  - { model: "google/gemini-3.5-flash",        family: "google" }   # flash tier: fast JSON verdicts; pro/thinking models are the slow voice
+  - { model: "minimax/minimax-m3",             family: "minimax" }
+  - { model: "deepseek/deepseek-v4-pro",       family: "deepseek" }
+
+# Jury: each judge reads every candidate + its critique and votes for a winner.
+# Use DIVERSE families (ideally including one not among the proposers) — a panel
+# of diverse judges shows less shared bias than one big judge (LLM-as-a-jury).
+judges:
+  - { model: "qwen/qwen3.7-max",               family: "qwen" }
+  - { model: "nvidia/nemotron-3-ultra-550b-a55b", family: "nvidia" }  # BSB v2 rank 33; replaces grok-4.3; fully independent family
+  - { model: "google/gemini-3.5-flash",        family: "google" }   # flash tier: fast JSON verdicts
+  - { model: "minimax/minimax-m3",             family: "minimax" }
+  - { model: "deepseek/deepseek-v4-pro",       family: "deepseek" }
+
+# Evidence mode (docs/evidence_mode_spec.md). Mode comes from the CLI
+# (--evidence / --evidence auto); these are the knobs behind it.
+evidence:
+  backend: "tavily"                 # tavily | brave | searxng (TAVILY_API_KEY / BRAVE_API_KEY via env/.env)
+  retriever: { model: "z-ai/glm-5.2", family: "glm" }             # query generation
+  router: { model: "google/gemini-3.5-flash", family: "google" }  # stage-2 auto routing
+  results_per_query: 3
+  max_source_tokens: 1500
+  max_dossier_tokens: 6000
+  blind_judges: 1                   # evidence-blind controls, taken from the END of the judges list
+  count_blind_votes: false
+  cutoff_year: 2025                 # stage-1: explicit years >= this route to evidence
+  escalation_agreement: 0.8         # stage-3: parametric agreement below this escalates
+
+settings:
+  enable_revision: true             # run the critique -> revise loop
+  max_revisions: 1                  # cap on revise passes; loop also stops early once no reject/revise verdicts remain
+  temperature: 0.7                  # proposer/revise sampling
+  critic_temperature: 0.2           # critics evaluate — keep them near-deterministic
+  judge_temperature: 0.0            # judges should be deterministic
+  json_retries: 1                   # re-ask a critic/judge once if it returns non-JSON (e.g. thinking models)
+  max_concurrency: 8                # parallel model calls — keep >= jury size so voting runs in one wave
+  request_timeout: 120              # seconds per call
+  max_tokens: 4096                  # cap per-call output; null = unbounded (slower, pricier)
+  provider_sort: "throughput"       # OpenRouter backend routing: throughput | latency | price | null
+  panel_aggregation: "majority_vote"  # majority_vote (tie-break by mean score) | mean_score
+  # Claim-verification commit gates (instrument v3, 2026-07-20). Chosen by an
+  # offline sweep of archived panels: the veto cuts wrong commits (CREAK 9->6,
+  # Climate-FEVER 15->13) at 2-6 pts coverage; polar-share threshold 0.6 is
+  # a no-op on full 5-judge panels but blocks degenerate small-panel commits.
+  commit_threshold: 0.6               # winner's share of polar (true+false) votes required to commit
+  polar_veto_min: 2                   # true AND false each >= this -> abstain as 'contested' (0 disables)
+  # Overclaim detection (batch_verify --epistemic; pcj/epistemic.py). Flags
+  # claims written as conclusive that are contested / not concludable.
+  # Validated 2026-07-24: flag precision 1.000 / recall 0.854 on overclaims_v1.
+  epistemic_contested_min: 2          # judges voting contested to flag the claim contested
+  epistemic_probe: true               # dispute-map probe before the panel (+1 call/claim)
+  seed: null                        # sampling seed (honored by some providers; recorded in manifest)
+  trace: false                      # archive exact prompts + raw responses per call (or use --trace)
+  exclude_conflicted_judges: false  # drop judges sharing a family with any candidate (bias experiment knob)

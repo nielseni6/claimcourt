@@ -1,0 +1,91 @@
+---
+name: claimcourt
+description: Convene a local multi-model jury (diverse proposers, cross-family critics, 5-judge panel over OpenRouter) for high-stakes, contested, or correctness-critical questions, when uncertain about an answer, or to fact-check a statement claim-by-claim. Triggers - "convene the jury", "verify across models", "second opinion from the panel", "fact-check this".
+when_to_use: Use for questions where a single model's answer deserves independent cross-model verification, for claim-level fact-checking, or whenever genuinely uncertain rather than guessing. Do NOT use for trivial lookups or casual chat - runs cost real OpenRouter credit.
+---
+
+# ClaimCourt — cross-model verification pipeline
+
+Local LangGraph pipeline: diverse-family models draft answers, different-family
+critics review each draft (anonymized, order-shuffled), authors revise in a
+capped loop, and a 5-judge jury votes. Claim-verification mode has the judge
+panel assess factual claims true/false/uncertain. All calls go through
+OpenRouter using the key resolved from the pipeline's own config (Hermes .env;
+`key_file_wins` protects against stray env vars).
+
+## Spend policy (IMPORTANT)
+
+- **Cheap run** (`--no-revision`, ~11 calls, cents) and **claim verification**
+  (~5 calls/claim): run without asking when the trigger conditions are met.
+- **Full run** (revise loop, ~15–26 calls, can exceed $1): ASK the user first,
+  stating approximate cost. Only run after an explicit yes.
+
+## Compose a self-contained brief (IMPORTANT)
+
+The jury is context-blind: it sees only the text passed to it. Never forward a
+bare question — compose a brief containing the precise question, necessary
+background from the conversation (constraints, definitions, prior findings),
+and what a good answer must cover. Short briefs go inline; long ones to a
+UTF-8 file passed with `--file "PATH"`.
+
+## Commands
+
+PowerShell tool (this machine's primary shell):
+
+```powershell
+# cheap jury run (auto-allowed)
+{{CHEAP_CMD_PS}}
+
+# claim verification (auto-allowed)
+{{VERIFY_CMD_PS}}
+```
+
+Fact-check mode selection (three states): default to `--evidence auto` (the
+pipeline routes each claim to web-evidence or model-knowledge verification);
+the user can force either with "parametric only" (drop the flag) or "use
+evidence" (`--evidence`). If the run errors mentioning `TAVILY_API_KEY` /
+`BRAVE_API_KEY`, no search backend is configured — rerun WITHOUT the evidence
+flag and tell the user evidence mode needs a search API key.
+
+Bash tool (Git Bash) equivalents — drop the leading `& `:
+
+```bash
+{{CHEAP_CMD_BASH}}
+```
+
+Full run: same as the cheap run **without** `--no-revision` (ask first).
+Runs take 1–5 minutes; do not kill early. Exit 0 = success (individual model
+failures are tolerated internally).
+
+## Read and report results
+
+Jury runs save to:
+```
+{{OUT_JSON}}
+{{OUT_MD}}
+```
+Read `last_run.json` — key fields: `final` (winning answer),
+`decision.winner_id` / `votes` / `mean_scores` / `agreement` / `panel_size`,
+`decision.panel[]` (per-judge rationale), `critiques[]` (severity-tagged
+issues), `manifest` (provenance: models, timings, tokens, api_key source).
+
+Claim verification prints per-claim verdicts and saves
+`outputs/verify_<timestamp>.json`.
+
+Report to the user:
+- **Verdict:** the final answer (summarize faithfully if long; point to `last_answer.md`).
+- **Vote:** e.g. "4–1 for candidate 0, mean scores 8.3 / 7.9 / 7.1, agreement 0.8".
+- **Dissent:** one line on any judge that voted differently.
+- **Caveats:** critical/major critique issues that survived revision.
+- For claims: each claim's verdict, agreement, and mean confidence; flag
+  anything false or uncertain.
+
+Never present the jury's output as your own reasoning — attribute it, and note
+disagreement when the vote was split.
+
+## Pitfalls
+
+- Use the exact absolute paths above — the project venv python is required.
+- If a model 404s: `{{LM_CMD}}` and fix the pipeline's `config.yaml`.
+- Console output may garble non-ASCII on Windows; trust the files in `outputs\`.
+- Offline sanity check (free): `{{SELFTEST_CMD}}` → `ALL CHECKS PASSED`.

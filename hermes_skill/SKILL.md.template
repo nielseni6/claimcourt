@@ -1,0 +1,131 @@
+---
+name: claimcourt
+description: Convene a multi-model jury (diverse proposers, cross-family critics, judge panel) for high-stakes or contested questions, or when uncertain about your own answer, via a local LangGraph pipeline over OpenRouter
+version: 1.0.0
+author: Ian Nielsen
+license: MIT
+platforms: [windows, macos, linux]
+metadata:
+  hermes:
+    tags: [Verification, Research, MultiModel, Jury]
+    requires_toolsets: [terminal]
+---
+
+# ClaimCourt — cross-model verification pipeline
+
+Runs a local proposer → critic → judge pipeline: several diverse-family models
+draft answers, different-family critics review each draft, authors revise in a
+capped loop, and a multi-judge jury votes on the winner. All calls go through
+OpenRouter using the key from the Hermes `.env` — no extra setup needed.
+
+## When to Use
+
+- The user asks a **high-stakes, contested, or correctness-critical** question
+  (design decisions, factual disputes, safety-relevant claims, anything where a
+  single model's answer deserves independent verification).
+- You are **genuinely uncertain about your own answer** — conflicting sources,
+  several plausible competing designs, a factual claim you cannot verify, or
+  low confidence you would otherwise have to hedge. Prefer convening the jury
+  (cheap run) over guessing or hedging.
+- The user explicitly asks to "convene the jury", "get a second opinion from
+  the panel", or "verify this across models".
+
+Do NOT use for trivial lookups, casual chat, or questions you can answer
+confidently yourself — each run costs real OpenRouter credit.
+
+## Spend policy (IMPORTANT)
+
+- **Cheap run** (`--no-revision`, ~11 model calls, cents): you may run this
+  **without asking** when the trigger conditions above are met.
+- **Full run** (revise loop, ~15–26 calls, can exceed $1 on long tasks): you
+  MUST ask the user for confirmation before running, stating the approximate
+  cost. Only run after an explicit yes.
+
+## Compose a self-contained brief (IMPORTANT)
+
+The jury is **context-blind**: it sees only the text you pass. Never forward
+the user's bare question. Compose a self-contained brief that includes:
+- the actual question, precisely stated;
+- necessary background from the conversation (definitions, constraints,
+  requirements, prior findings, relevant file contents);
+- what a good answer must cover.
+
+Pass short briefs as the quoted argument; write longer briefs to a UTF-8 file
+and pass `--file "PATH"` instead.
+
+## Quick Reference
+
+Cheap run (auto-allowed):
+
+```
+{{CHEAP_CMD}}
+```
+
+Full run (ask the user first): same command **without** `--no-revision`.
+
+Claim verification (auto-allowed, cheaper — no drafting, judges assess each
+factual claim as true/false/uncertain). Use when the user wants a statement
+fact-checked rather than a question answered:
+
+```
+{{VERIFY_CMD}}
+```
+
+Fact-check mode selection (three states): default to `--evidence auto` (the
+pipeline routes each claim to web-evidence or model-knowledge verification);
+the user can force either with "parametric only" (drop the flag) or "use
+evidence" (`--evidence`). If the run errors mentioning `TAVILY_API_KEY` /
+`BRAVE_API_KEY`, no search backend is configured — rerun WITHOUT the evidence
+flag and tell the user evidence mode needs a search API key.
+
+Results are always saved to:
+
+```
+{{OUT_JSON}}
+{{OUT_MD}}
+```
+
+## Procedure
+
+1. Compose the self-contained brief (above). Decide the mode: claim
+   verification for fact-checking a statement; otherwise cheap run by
+   default, full run only when the question is genuinely hard AND the user
+   has confirmed the spend.
+2. Run the command. Expect 1–5 minutes; do not kill it early. Exit code 0 =
+   success (individual model failures are tolerated internally).
+3. Read the results JSON. Key fields:
+   - `final` — winning answer text
+   - `decision.winner_id`, `decision.votes`, `decision.mean_scores` — the vote
+   - `decision.panel[]` — each judge's pick + rationale
+   - `critiques[]` — issues found per candidate, with severity
+4. Report back to the user in this shape:
+   - **Verdict:** the final answer (or a faithful summary if long, pointing to
+     the saved answer file).
+   - **Vote:** e.g. "3–2 for candidate 0, mean scores 8.3 / 7.9 / 7.1".
+   - **Dissent:** if any judge voted differently, one line on why.
+   - **Caveats:** any `critical`/`major` critique issues that survived revision.
+5. Claim-verification mode instead prints per-claim verdicts (also saved to
+   `outputs/verify_<timestamp>.json`): report each claim's verdict, agreement,
+   and mean confidence; flag any claim the panel found false or uncertain.
+6. Never present the jury's answer as your own reasoning — attribute it, and
+   note disagreement when the vote was split.
+
+## Pitfalls
+
+- Use the exact command above; the project venv python must be used (system
+  python lacks the dependencies). The absolute `--config` path makes the
+  command location-independent.
+- The OpenRouter key is auto-read from `{{ENV_FILE}}` (the same key Hermes
+  uses). If runs fail with "OPENROUTER_API_KEY is not set", that file is
+  missing the key.
+- Model slugs drift on OpenRouter. If a model 404s, run:
+  `{{LM_CMD}}` and fix the pipeline's `config.yaml`.
+- Console output can garble non-ASCII on Windows; trust the saved files, not
+  the console rendering.
+
+## Verification
+
+- Command exited 0 and printed `(saved: outputs\run_...)`.
+- The results JSON timestamp is fresh and `final` is non-empty.
+- Offline machinery check (free, no API cost): `{{SELFTEST_CMD}}`
+  → `ALL CHECKS PASSED`.
