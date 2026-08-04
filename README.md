@@ -4,14 +4,15 @@
 [![Results](https://img.shields.io/badge/results-live%20report-2ea44f.svg)](https://nielseni6.github.io/claimcourt/)
 [![Tests](https://img.shields.io/badge/tests-offline%2C%20no%20key-informational.svg)](tests/)
 
-> A cross-family LLM jury that flags **overclaims** — claims written as settled
-> fact that are actually contested or not concludable — and verifies the ones
-> that can be settled. With a measured account of how often it is right.
+> AI assistants can present a claim as settled fact when it is not, and
+> checking every claim by hand takes substantial effort. ClaimCourt is a
+> jury of LLMs from five model families that flags those **overclaims** and
+> verifies the claims that can be settled.
 
-A small, runnable multi-model pipeline: several **diverse** LLMs each draft an
-answer, a **different-family** model critiques each draft, each author **revises**
-in a capped critique→revise loop, and a **jury of diverse judges** votes to pick
-the winner. All calls go through **one OpenRouter key**.
+A small, runnable multi-model pipeline: several diverse LLMs each draft an
+answer, a different-family model critiques each draft, each author revises
+in a capped critique→revise loop, and a jury of diverse judges votes to pick
+the winner. All calls go through one OpenRouter key.
 
 **Why this exists.** AI assistants used in academic research can present
 claims with a confidence that takes substantial human effort to check, and a
@@ -21,7 +22,8 @@ conclusive framing is not warranted is flagged and reported to the
 researcher, who verifies it with their own judgment. It directs human
 verification; it does not replace it.
 
-The design point is cross-model checking done *right*:
+Cross-model review fails in predictable ways, so the pipeline is built
+against each of them:
 
 - the checker is always a **different model family** than the author —
   same-family review drifts together and rubber-stamps;
@@ -30,43 +32,46 @@ The design point is cross-model checking done *right*:
 - each judge sees candidates in its **own shuffled order** (seeded by judge
   name, so runs stay reproducible) — position bias is real;
 - every decision records **inter-judge agreement** and intended-vs-actual
-  **panel size**, so downstream analysis knows exactly what voted.
+  panel size, so downstream analysis knows exactly what voted.
 
-## Results — validated, not just designed
+## Results Validation
 
-Scored against ground-truth labels (instrument **v3.1** + the overclaim
-assessment layer). The design goal is asymmetric: **cautious from memory,
+Scored against ground-truth labels, in two modes reported separately:
+parametric (internal knowledge only) and evidence (grounded in retrieved
+sources); auto mode lets a router choose between the two per claim. The
+design goal is asymmetric: **cautious from memory,
 decisive with cited evidence** — the panel should abstain rather than
 confidently hallucinate, commit when it can ground the verdict, and say so
 when a claim is *not as settled as it sounds*.
-Interactive report: **[results site](https://nielseni6.github.io/claimcourt/)**
+Interactive report: [results site](https://nielseni6.github.io/claimcourt/)
 · write-up: [`docs/validation_results.md`](docs/validation_results.md).
 
 | Test | Result |
 |---|---|
-| **Overclaim detection** — hand-curated contested/unresolvable claims + settled hard negatives, n=44 ×2 reps | flag precision **1.000**, recall 0.854, **F1 0.921**; all 40 settled hard-negative assessments resolved correctly — no hedging tax |
-| Post-cutoff claims, parametric (unknowable from memory) — Tier-3, n=30 | risk **0.333 → 0.000**: zero wrong commits (prior instrument: wrong on 1/3 of commits at ~99 confidence) |
-| Post-cutoff claims, forced evidence (ceiling test) — Tier-3, n=30 | **1.000 strict at 1.00 coverage**, every verdict cited, 0 retrieval fallbacks |
-| Expert biomedical, `--evidence auto` — SciFact, n=30 | **0.87** strict, risk 0.037; jury splits become labeled abstentions, not coin-flip commits |
-| Commonsense — CREAK, n=100 (same-panel comparison) | wrong commits halved (9 → 4); risk 0.095 → **0.049** |
+| Overclaim detection — hand-curated contested/unresolvable claims + settled hard negatives, n=44 ×2 reps | flag precision **1.000**, recall 0.854, **F1 0.921**; all 40 settled hard-negative assessments resolved correctly |
+| Post-cutoff claims, parametric mode (unknowable from memory) — Tier-3, n=30 | risk **0.000**: the panel abstains on 25/30 and every commit it does make is correct |
+| Post-cutoff claims, forced evidence mode (ceiling test) — Tier-3, n=30 | **1.000 strict at 1.00 coverage**, every verdict cited, 0 retrieval fallbacks |
+| Expert biomedical, evidence mode, auto-routed (`--evidence auto`) — SciFact, n=30 | **0.87** strict, risk 0.037; jury splits become labeled abstentions, not coin-flip commits |
+| Commonsense — CREAK, n=100 | 0.78 strict, risk **0.049** — 4 wrong commits across 82 committed verdicts |
 | General knowledge — FEVER, n=100 | 0.90 strict, risk 0.043 |
 | Benchmark NEI/DISPUTED as overclaim labels (Climate-FEVER, SciFact) | weak by construction (F1 0.22–0.40) — audits show mined NEI labels don't measure "world-contested"; reported as a **construct-validity finding** |
 
 The overclaim assessment (`--epistemic`) asks the panel whether a claim's
 **conclusive framing is warranted** — status `settled / contested /
-unresolvable`, with a rotating **dispute-map probe** (a neutral survey of the
+unresolvable`, with a rotating dispute-map probe (a neutral survey of the
 support and dispute that actually exist) as the counter to unanimous shared
 bias. Truth verdicts are `true / false / contested / uncertain`: judges
 classify each claim's *checkability* before voting, and committed verdicts
 must survive a polar-conflict veto and a commit threshold. Two modes are
-reported as **separate instruments, never pooled**: *parametric* (internal
+reported as separate instruments, never pooled: *parametric* (internal
 knowledge only) and *evidence* (verdicts grounded in a shared, archived web
-dossier). Ablations against solo judges and a frontier model show what the
-jury actually buys: **worst-case risk insurance and dispute discipline, not
-average accuracy** — and that 3 judges preserve the safety properties at 60 %
-of the cost. The report states its caveats plainly — benchmark contamination,
-small n on the hard sets, LLM non-determinism — and documents a regression we
-introduced, measured, and fixed along the way.
+dossier). The ablations compare the jury to solo judges and to a single
+frontier model. The jury does not win on average accuracy. What it buys is
+protection at the worst case: **fewer wrong commitments, and abstention
+instead of guessing when the judges split**. Three judges keep those
+properties at 60 % of the cost of five. The write-up lists its caveats
+(benchmark contamination, small n on the hard sets, LLM non-determinism) and
+documents a regression we introduced, measured, and fixed.
 
 ## Flow
 
@@ -138,7 +143,7 @@ Any model call that fails (bad slug, rate limit, timeout) is logged and its
 candidate is dropped; the run continues as long as at least one proposer works.
 Critics/judges that return non-JSON (thinking models sometimes emit empty
 content) are re-asked once with a strict nudge (`json_retries`) before their
-voice is dropped. Critics rotate per candidate **and per revise pass**, so each
+voice is dropped. Critics rotate per candidate and per revise pass, so each
 round brings a fresh reviewer — never one from the author's own family.
 
 Verify the machinery offline anytime (free, no key): `python selftest.py`.
@@ -168,7 +173,10 @@ pcj/
   state.py        LangGraph state
   util.py         tolerant JSON extraction
   nodes.py        propose / critique / revise / jury (+ _aggregate)
+  verify.py       claim verification engine (behind verify.py / batch_verify.py)
   epistemic.py    overclaim detection: status panel, dispute-map probe, flag gates
+  evidence.py     evidence mode: retrieval, dossier build, per-claim routing
+  manifest.py     provenance manifest (config snapshot, versions, token usage)
   graph.py        StateGraph wiring
 ```
 
@@ -209,7 +217,7 @@ Built to be usable as a research instrument, not just a tool:
 - **Agreement metric** — each decision records the fraction of the jury that
   voted for the winner.
 - **Instrument validation** — `batch_verify.py` scores the panel against
-  labeled claims: strict/selective accuracy, **risk** (error rate when
+  labeled claims: strict/selective accuracy, risk (error rate when
   committing), coverage, abstention breakdown (uncertain vs contested), a
   confusion table, confidence-when-right vs -when-wrong, and — with unlabeled
   NEI/DISPUTED rows — the abstention rate on no-consensus claims.
@@ -240,7 +248,7 @@ asking before full runs, then reporting verdict, vote tally, and dissent.
 python hermes_skill/install_hermes_skill.py
 ```
 
-The same integration exists for **Claude Code** (personal-scope skill,
+The same integration exists for Claude Code (personal-scope skill,
 available in every project):
 
 ```bash

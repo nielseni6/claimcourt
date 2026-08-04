@@ -1,774 +1,368 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Multi-model claim verification — instrument validation</title>
-<meta name="description" content="Validation results for a multi-model jury judging factual claims (instrument v3.1): cautious from parametric memory — zero wrong commits on post-cutoff claims — decisive with cited web evidence (perfect ceiling test).">
-<meta property="og:title" content="Can a jury of LLMs tell what's true — and know when it can't?">
-<meta property="og:description" content="A multi-model panel scored against ground-truth labels. v3.1: risk 0.333 → 0.000 on post-cutoff claims parametrically; 1.000 strict at full coverage with cited evidence.">
-<meta property="og:type" content="article">
+<meta name="description" content="ClaimCourt: a cross-family LLM jury that screens dubious claims in AI-assisted research for human verification. Overclaim-flag F1 0.921 at precision 1.000; zero wrong commitments on post-cutoff claims.">
+<meta property="og:title" content="ClaimCourt: An LLM Jury for Overclaim Detection">
+<meta property="og:description" content="A multi-model panel that surfaces dubious claims in AI-assisted research for human verification, by classifying whether a claim's conclusive framing is warranted.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>&#9878;</text></svg>"><title>ClaimCourt: An LLM Jury for Overclaim Detection</title>
 <style>
   :root{
-    --bg:#ffffff; --fg:#1a1d24; --muted:#5a6473; --faint:#8a94a3;
-    --card:#f7f8fa; --border:#e3e7ed; --border-strong:#cfd5de;
-    --accent:#2563eb; --accent-soft:#eaf0fe;
-    --good:#0f9d58; --good-soft:#e6f5ec; --bad:#d13438; --bad-soft:#fbe9e9;
-    --warn:#b45309; --warn-soft:#fbf1e3;
-    --code-bg:#f2f4f7; --thead:#eef1f5;
-    --shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.08);
-    --nav-bg:rgba(255,255,255,.82);
-    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+    --bg:#fcfcfa; --fg:#20242e; --muted:#5c6472; --faint:#8b93a1;
+    --card:#f4f5f2; --border:#e2e4de; --border-strong:#c9cdc5;
+    --accent:#0e7490; --accent-soft:#e8f2f4; --accent-ink:#0b5c73;
+    --good:#178f56; --good-soft:#e7f3ec; --bad:#c2453c; --bad-soft:#f9ecea;
+    --warn:#a16207; --warn-soft:#f8f1e2;
+    --code-bg:#f1f2ee; --thead:#eceee8;
+    --shadow:0 1px 2px rgba(23,28,38,.05),0 1px 3px rgba(23,28,38,.07);
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
     --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,"Cascadia Mono",SFMono-Regular,Menlo,Consolas,monospace;
   }
   @media (prefers-color-scheme:dark){
     :root{
-      --bg:#0f1216; --fg:#e6e9ef; --muted:#9aa5b4; --faint:#6b7688;
-      --card:#161a20; --border:#252b34; --border-strong:#333b46;
-      --accent:#5b8cff; --accent-soft:#182234;
-      --good:#3ecf7f; --good-soft:#12241a; --bad:#ff6b6f; --bad-soft:#2a1618;
-      --warn:#e0a54b; --warn-soft:#2a2113;
-      --code-bg:#12161b; --thead:#1a1f26;
-      --shadow:0 1px 2px rgba(0,0,0,.3),0 2px 6px rgba(0,0,0,.35);
-      --nav-bg:rgba(15,18,22,.82);
+      --bg:#13161b; --fg:#e6e8ec; --muted:#9aa2ae; --faint:#6d7583;
+      --card:#1a1e24; --border:#282d35; --border-strong:#3a414b;
+      --accent:#4cc4e0; --accent-soft:#12242b; --accent-ink:#7ad4e8;
+      --good:#45cf8b; --good-soft:#12241b; --bad:#ff7a70; --bad-soft:#2b1715;
+      --warn:#e0b054; --warn-soft:#2a2211;
+      --code-bg:#181c22; --thead:#1e232a;
+      --shadow:0 1px 2px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.35);
     }
   }
   :root[data-theme="dark"]{
-    --bg:#0f1216; --fg:#e6e9ef; --muted:#9aa5b4; --faint:#6b7688;
-    --card:#161a20; --border:#252b34; --border-strong:#333b46;
-    --accent:#5b8cff; --accent-soft:#182234;
-    --good:#3ecf7f; --good-soft:#12241a; --bad:#ff6b6f; --bad-soft:#2a1618;
-    --warn:#e0a54b; --warn-soft:#2a2113;
-    --code-bg:#12161b; --thead:#1a1f26;
-    --nav-bg:rgba(15,18,22,.82);
+    --bg:#13161b; --fg:#e6e8ec; --muted:#9aa2ae; --faint:#6d7583;
+    --card:#1a1e24; --border:#282d35; --border-strong:#3a414b;
+    --accent:#4cc4e0; --accent-soft:#12242b; --accent-ink:#7ad4e8;
+    --good:#45cf8b; --good-soft:#12241b; --bad:#ff7a70; --bad-soft:#2b1715;
+    --warn:#e0b054; --warn-soft:#2a2211;
+    --code-bg:#181c22; --thead:#1e232a;
+    --shadow:0 1px 2px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.35);
   }
   :root[data-theme="light"]{
-    --bg:#ffffff; --fg:#1a1d24; --muted:#5a6473; --faint:#8a94a3;
-    --card:#f7f8fa; --border:#e3e7ed; --border-strong:#cfd5de;
-    --accent:#2563eb; --accent-soft:#eaf0fe;
-    --good:#0f9d58; --good-soft:#e6f5ec; --bad:#d13438; --bad-soft:#fbe9e9;
-    --warn:#b45309; --warn-soft:#fbf1e3;
-    --code-bg:#f2f4f7; --thead:#eef1f5;
-    --nav-bg:rgba(255,255,255,.82);
+    --bg:#fcfcfa; --fg:#20242e; --muted:#5c6472; --faint:#8b93a1;
+    --card:#f4f5f2; --border:#e2e4de; --border-strong:#c9cdc5;
+    --accent:#0e7490; --accent-soft:#e8f2f4; --accent-ink:#0b5c73;
+    --good:#178f56; --good-soft:#e7f3ec; --bad:#c2453c; --bad-soft:#f9ecea;
+    --warn:#a16207; --warn-soft:#f8f1e2;
+    --code-bg:#f1f2ee; --thead:#eceee8;
+    --shadow:0 1px 2px rgba(23,28,38,.05),0 1px 3px rgba(23,28,38,.07);
   }
 
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   body{
     margin:0; background:var(--bg); color:var(--fg);
-    font-family:var(--sans); line-height:1.62;
-    font-size:16px; -webkit-font-smoothing:antialiased;
+    font-family:var(--sans); font-size:16px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:900px; margin:0 auto; padding:0 20px}
+  .wrap{max-width:880px; margin:0 auto; padding:0 22px}
+  .read{max-width:730px; margin-left:auto; margin-right:auto}
 
-  /* ---- header ---- */
-  header.hero{
-    border-bottom:1px solid var(--border);
-    background:linear-gradient(180deg,var(--accent-soft),transparent);
+  a{color:var(--accent-ink); text-decoration-thickness:1px; text-underline-offset:2px}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:4px}
+  strong{font-weight:650}
+  code{font-family:var(--mono); font-size:.87em; background:var(--code-bg);
+    padding:.1em .38em; border-radius:5px; border:1px solid var(--border)}
+
+  /* ================= masthead ================= */
+  header.mast{border-bottom:1px solid var(--border);
+    background:linear-gradient(180deg,var(--accent-soft) 0%,transparent 90%)}
+  .mast .wrap{padding:64px 22px 40px; text-align:center}
+  .venue{
+    font-family:var(--mono); font-size:12.5px; letter-spacing:.09em;
+    text-transform:uppercase; color:var(--accent-ink); font-weight:600; margin:0 0 22px;
   }
-  .hero .wrap{padding-top:52px; padding-bottom:38px}
-  .eyebrow{
-    font-family:var(--mono); font-size:12.5px; letter-spacing:.06em;
-    text-transform:uppercase; color:var(--accent); font-weight:600; margin:0 0 14px;
+  h1{
+    font-family:var(--serif); font-weight:600; font-size:2.25rem; line-height:1.2;
+    letter-spacing:-.012em; margin:0 auto 12px; max-width:30ch; text-wrap:balance;
   }
-  h1{font-size:2.15rem; line-height:1.18; margin:0 0 14px; letter-spacing:-.02em}
-  .lede{font-size:1.14rem; color:var(--muted); margin:0 0 22px; max-width:62ch}
-  .hero-links{display:flex; flex-wrap:wrap; gap:10px}
+  .subtitle{
+    font-size:1.16rem; color:var(--muted); margin:0 auto 22px; max-width:52ch; text-wrap:balance;
+  }
+  .authors{font-size:1.02rem; margin:0 0 4px}
+  .authors .affil{color:var(--muted); font-size:.92em}
+  .links{display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin:26px 0 0}
   .btn{
-    display:inline-flex; align-items:center; gap:7px; text-decoration:none;
-    font-size:14px; font-weight:550; padding:8px 15px; border-radius:8px;
-    border:1px solid var(--border-strong); color:var(--fg); background:var(--card);
-    transition:border-color .15s,transform .05s;
+    display:inline-flex; align-items:center; gap:8px; text-decoration:none;
+    font-size:14px; font-weight:550; padding:9px 18px; border-radius:22px;
+    border:1px solid var(--border-strong); color:var(--fg); background:var(--bg);
+    transition:border-color .15s;
   }
   .btn:hover{border-color:var(--accent)}
-  .btn.primary{background:var(--accent); color:#fff; border-color:var(--accent)}
-  .btn.primary:hover{filter:brightness(1.06)}
+  .btn.primary{background:var(--fg); color:var(--bg); border-color:var(--fg)}
   .btn svg{width:15px; height:15px; fill:currentColor}
-
-  /* ---- key results strip ---- */
-  .kpis{
-    display:grid; grid-template-columns:repeat(4,1fr); gap:14px;
-    margin:30px 0 4px;
-  }
-  a.kpi{
-    display:block; text-decoration:none; color:inherit;
-    background:var(--card); border:1px solid var(--border); border-radius:12px;
-    padding:16px 16px 14px; box-shadow:var(--shadow);
-    transition:border-color .15s, transform .08s;
-  }
-  a.kpi:hover{border-color:var(--accent); transform:translateY(-1px)}
-  .kpi .num{font-size:1.9rem; font-weight:700; letter-spacing:-.02em; line-height:1}
-  .kpi .num.good{color:var(--good)}
-  .kpi .delta{font-size:.82rem; font-weight:600; color:var(--good); margin-left:2px}
-  .kpi .lbl{font-size:12.5px; color:var(--muted); margin-top:7px; line-height:1.35}
-  @media(max-width:680px){.kpis{grid-template-columns:repeat(2,1fr)}}
-
-  /* ---- sticky section nav ---- */
-  nav.toc{
-    position:sticky; top:0; z-index:20;
-    background:var(--nav-bg); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--border);
-  }
-  .toc-inner{display:flex; align-items:center; gap:12px; padding:0 20px;
-    max-width:900px; margin:0 auto}
-  .toc-links{display:flex; gap:2px; overflow-x:auto; flex:1; scrollbar-width:none; -ms-overflow-style:none}
-  .toc-links::-webkit-scrollbar{display:none}
-  .toc-links a{
-    white-space:nowrap; text-decoration:none; color:var(--muted);
-    font-size:13px; font-weight:550; padding:11px 10px; border-bottom:2px solid transparent;
-    transition:color .12s, border-color .12s;
-  }
-  .toc-links a:hover{color:var(--fg)}
-  .toc-links a.active{color:var(--accent); border-bottom-color:var(--accent)}
   .theme-toggle{
-    flex:none; width:34px; height:34px; border-radius:8px; cursor:pointer;
-    border:1px solid var(--border-strong); background:var(--card); color:var(--fg);
-    font-size:15px; line-height:1;
+    position:absolute; top:16px; right:18px; width:36px; height:36px;
+    border-radius:50%; cursor:pointer; border:1px solid var(--border-strong);
+    background:var(--bg); color:var(--fg); font-size:15px; line-height:1;
   }
   .theme-toggle:hover{border-color:var(--accent)}
 
-  /* ---- abstract ---- */
-  .abstract{
-    border-left:3px solid var(--accent); background:var(--card);
-    border-radius:0 10px 10px 0; padding:18px 22px; margin:34px 0 6px;
+  /* highlights */
+  .kpis{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:40px 0 0; text-align:left}
+  @media(max-width:680px){.kpis{grid-template-columns:repeat(2,1fr)}}
+  .kpi{background:var(--card); border:1px solid var(--border); border-radius:10px;
+    padding:16px 16px 13px; box-shadow:var(--shadow)}
+  .kpi .num{font-family:var(--serif); font-size:2rem; font-weight:600; line-height:1;
+    font-variant-numeric:tabular-nums}
+  .kpi .num.good{color:var(--good)}
+  .kpi .lbl{font-size:12.5px; color:var(--muted); margin-top:8px; line-height:1.4}
+
+  /* ================= body ================= */
+  main .wrap{padding-top:14px; padding-bottom:30px}
+  section{padding:34px 0; border-bottom:1px solid var(--border)}
+  section:last-of-type{border-bottom:0}
+  h2{
+    font-family:var(--serif); font-weight:600; font-size:1.62rem; letter-spacing:-.01em;
+    margin:0 0 4px; text-wrap:balance;
   }
-  .abstract .k{font-family:var(--mono); font-size:11.5px; letter-spacing:.08em;
-    text-transform:uppercase; color:var(--accent); font-weight:600; margin:0 0 8px}
-  .abstract p{margin:0; font-size:1.02rem; color:var(--fg)}
+  h2 .no{color:var(--faint); font-size:1.1rem; margin-right:12px; font-family:var(--mono); font-weight:500}
+  h3{font-size:1.1rem; font-weight:650; margin:28px 0 8px}
+  p{margin:12px auto}
+  ul{margin:12px auto; padding-left:22px}
+  li{margin:7px 0}
+  .sub{color:var(--muted); font-size:.95em}
 
-  /* ---- sections ---- */
-  main .wrap{padding-top:8px; padding-bottom:24px}
-  section{padding:32px 0; border-bottom:1px solid var(--border); scroll-margin-top:58px}
-  section:last-child{border-bottom:0}
-  h2{font-size:1.5rem; margin:0 0 6px; letter-spacing:-.015em; scroll-margin-top:58px}
-  h2 .num{color:var(--faint); font-family:var(--mono); font-size:1.05rem; margin-right:10px; font-weight:500}
-  h3{font-size:1.12rem; margin:26px 0 8px}
-  p{margin:12px 0}
-  .sub{color:var(--muted); margin-top:2px}
-  a{color:var(--accent)}
-  strong{font-weight:650}
-  code{font-family:var(--mono); font-size:.88em; background:var(--code-bg);
-    padding:.12em .4em; border-radius:5px; border:1px solid var(--border)}
+  .abstract{
+    border-top:2px solid var(--fg); border-bottom:1px solid var(--border);
+    padding:22px 0 20px; margin:34px auto 0;
+  }
+  .abstract .k{font-family:var(--mono); font-size:11.5px; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--muted); font-weight:600; margin:0 0 10px}
+  .abstract p{margin:0; font-size:1.03rem}
 
-  /* ---- callouts ---- */
   .note{
     border:1px solid var(--border); border-left:3px solid var(--accent);
-    background:var(--card); border-radius:8px; padding:14px 18px; margin:20px 0;
+    background:var(--card); border-radius:8px; padding:14px 18px; margin:20px auto;
     font-size:.96rem;
   }
-  .note.warn{border-left-color:var(--warn)}
   .note.good{border-left-color:var(--good)}
-  .note.bad{border-left-color:var(--bad)}
+  .note.warn{border-left-color:var(--warn)}
   .note .t{font-weight:650; margin-right:4px}
 
-  /* ---- tables ---- */
+  /* pipeline diagram */
+  .pipe{display:flex; flex-wrap:wrap; align-items:stretch; gap:8px; margin:20px 0}
+  .stage{
+    flex:1 1 130px; background:var(--card); border:1px solid var(--border);
+    border-radius:9px; padding:11px 13px; min-width:128px;
+  }
+  .stage b{display:block; font-size:13.5px; margin-bottom:3px}
+  .stage span{font-size:12px; color:var(--muted); line-height:1.4; display:block}
+  .stage.hl{border-color:var(--accent); background:var(--accent-soft)}
+  .arrow{align-self:center; color:var(--faint); font-size:18px; flex:0 0 auto}
+
+  /* tables */
   .tbl-scroll{overflow-x:auto; margin:18px 0; border:1px solid var(--border);
     border-radius:10px; box-shadow:var(--shadow)}
-  table{border-collapse:collapse; width:100%; font-size:14.5px; min-width:440px}
-  caption{caption-side:top; text-align:left; color:var(--muted); font-size:13px;
-    padding:10px 14px 0}
+  table{border-collapse:collapse; width:100%; font-size:14.5px; min-width:460px}
+  caption{caption-side:top; text-align:left; color:var(--muted); font-size:13px; padding:10px 14px 2px}
   th,td{padding:9px 14px; text-align:left; border-bottom:1px solid var(--border)}
-  thead th{background:var(--thead); font-weight:600; font-size:13px;
-    color:var(--muted); white-space:nowrap; position:sticky; top:0}
+  thead th{background:var(--thead); font-weight:600; font-size:12.5px; color:var(--muted); white-space:nowrap}
   tbody tr:last-child td{border-bottom:0}
   td.num,th.num{text-align:right; font-variant-numeric:tabular-nums; font-family:var(--mono); font-size:13.5px}
   .best{color:var(--good); font-weight:650}
-  .win{color:var(--good); font-weight:650}
   .loss{color:var(--bad); font-weight:650}
   .em-row td{background:var(--accent-soft)}
-  .pill{display:inline-block; font-size:11.5px; font-weight:650; padding:2px 8px;
-    border-radius:20px; font-family:var(--mono)}
-  .pill.fix{background:var(--good-soft); color:var(--good)}
-  .pill.miss{background:var(--warn-soft); color:var(--warn)}
-  .pill.v{background:var(--accent-soft); color:var(--accent)}
 
-  /* confusion mini-tables side by side */
-  .confusion{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:18px 0}
-  @media(max-width:680px){.confusion{grid-template-columns:1fr}}
-  .confusion h4{margin:0 0 8px; font-size:14px; color:var(--muted); font-weight:600}
-  .cf td.diag{color:var(--good); font-weight:650}
-  .cf td.off{color:var(--bad); font-weight:650}
-  .cf td.zero{color:var(--faint)}
-
-  /* ---- charts (inline SVG) ---- */
-  figure.chart{margin:20px 0 6px; padding:16px 16px 8px; border:1px solid var(--border);
-    border-radius:12px; background:var(--card); box-shadow:var(--shadow)}
+  /* charts */
+  figure.chart{margin:20px 0 8px; padding:16px 16px 8px; border:1px solid var(--border);
+    border-radius:11px; background:var(--card); box-shadow:var(--shadow)}
   figure.chart svg{width:100%; height:auto; display:block; font-family:var(--sans)}
   .c-lbl{fill:var(--fg); font-size:13px; font-weight:550}
   .c-tag{fill:var(--faint); font-size:10.5px; font-family:var(--mono)}
   .c-val{fill:var(--fg); font-size:12px; font-weight:600; font-family:var(--mono)}
   .c-ax{fill:var(--faint); font-size:11px; font-family:var(--mono)}
   .c-grid{stroke:var(--border); stroke-width:1}
-  .c-track{stroke:var(--border); stroke-width:6; stroke-linecap:round}
   .seg-correct{fill:var(--good)}
   .seg-wrong{fill:var(--bad)}
   .seg-abstain{fill:var(--faint); opacity:.32}
-  .db-line{stroke:var(--border-strong); stroke-width:3}
-  .dot-p{fill:var(--bg); stroke:var(--faint); stroke-width:2.5}
-  .dot-e{fill:var(--good)}
-  .dot-b{fill:var(--bad)}
-  .legend{display:flex; flex-wrap:wrap; gap:6px 18px; margin:2px 2px 6px; font-size:12.5px; color:var(--muted)}
+  .bar-flag{fill:var(--good)}
+  .bar-mined{fill:var(--faint); opacity:.38}
+  .bar-risk{fill:var(--bad)}
+  .legend{display:flex; flex-wrap:wrap; gap:6px 18px; margin:2px 2px 8px; font-size:12.5px; color:var(--muted)}
   .legend span{display:inline-flex; align-items:center; gap:6px}
   .sw{width:12px; height:12px; border-radius:3px; display:inline-block}
   .sw.correct{background:var(--good)} .sw.wrong{background:var(--bad)}
   .sw.abstain{background:var(--faint); opacity:.4}
-  .sw.dotp{border-radius:50%; background:var(--bg); border:2px solid var(--faint); width:11px; height:11px}
-  .sw.dote{border-radius:50%; background:var(--good); width:12px; height:12px}
-  .sw.dotb{border-radius:50%; background:var(--bad); width:12px; height:12px}
-  figcaption{color:var(--muted); font-size:12.5px; margin-top:6px}
+  figcaption{color:var(--muted); font-size:12.5px; margin-top:6px; line-height:1.5}
 
-  /* code block */
   pre{background:var(--code-bg); border:1px solid var(--border); border-radius:10px;
     padding:16px 18px; overflow-x:auto; font-family:var(--mono); font-size:13px;
     line-height:1.6; margin:16px 0}
   pre code{background:none; border:0; padding:0; font-size:inherit}
   .cmt{color:var(--faint)}
 
-  ul.clean{padding-left:20px; margin:12px 0}
-  ul.clean li{margin:7px 0}
-
-  footer{padding:28px 0 44px; color:var(--muted); font-size:13.5px}
-  footer .wrap{display:flex; flex-wrap:wrap; gap:8px 18px; align-items:center; justify-content:space-between}
+  footer{padding:30px 0 48px; color:var(--muted); font-size:13.5px; border-top:1px solid var(--border)}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:space-between}
 </style>
 </head>
 <body>
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
 
-<header class="hero">
+<header class="mast">
   <div class="wrap">
-    <p class="eyebrow">ClaimCourt · instrument validation · v3.1 + overclaim assessment · 2026-07</p>
-    <h1>Is that claim as settled as it sounds? A jury of LLMs that flags overclaims.</h1>
-    <p class="lede">
-      A multi-model panel audits whether a claim's <strong>conclusive framing
-      is warranted</strong> — status <code>settled / contested /
-      unresolvable</code> — and judges the settleable ones
-      <code>true / false / contested / uncertain</code>. Built asymmetric:
-      <strong>cautious from memory, decisive with cited evidence</strong> —
-      measured against ground-truth labels, including claims with no consensus
-      answer, where committing <em>is</em> the failure.
-    </p>
-    <div class="hero-links">
+    <p class="venue">Technical report · v0.4.0 · July 2026</p>
+    <h1>ClaimCourt: Detecting Overclaims with a Cross-Family Jury of Large Language Models</h1>
+    <p class="subtitle">A multi-model panel that surfaces dubious claims in AI-assisted research for human verification, by classifying whether a claim's conclusive framing is warranted.</p>
+    <p class="authors">Ian Nielsen <span class="affil">· Independent researcher</span></p>
+    <div class="links">
       <a class="btn primary" href="https://github.com/nielseni6/claimcourt">
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-        View on GitHub
+        Code
       </a>
       <a class="btn" href="https://github.com/nielseni6/claimcourt/blob/main/docs/validation_results.md">Full write-up</a>
       <a class="btn" href="https://github.com/nielseni6/claimcourt/blob/main/docs/evidence_mode_spec.md">Evidence-mode spec</a>
+      <a class="btn" href="#cite">BibTeX</a>
     </div>
 
     <div class="kpis">
-      <a class="kpi" href="#overclaims">
+      <div class="kpi">
         <div class="num good">0.921</div>
-        <div class="lbl">overclaim-flag F1 at <strong>precision 1.000</strong> — zero settled hard negatives flagged, 40/40 resolved correctly</div>
-      </a>
-      <a class="kpi" href="#abstention">
+        <div class="lbl">overclaim flag F1 at a <strong>precision of 1.000</strong>; no settled hard negatives were flagged</div>
+      </div>
+      <div class="kpi">
         <div class="num good">0.000</div>
-        <div class="lbl">risk on post-cutoff claims, parametric — zero wrong commits (was 0.333 at ~99 confidence)</div>
-      </a>
-      <a class="kpi" href="#evidence">
+        <div class="lbl">error rate when committing on post-cutoff claims (plain-prompted baseline: 0.48–0.50)</div>
+      </div>
+      <div class="kpi">
         <div class="num good">1.000</div>
-        <div class="lbl">strict accuracy at full coverage on the evidence ceiling test, every verdict cited</div>
-      </a>
-      <a class="kpi" href="#ablations">
+        <div class="lbl">strict accuracy at full coverage with retrieved evidence; every verdict cites its sources</div>
+      </div>
+      <div class="kpi">
         <div class="num">k=3</div>
-        <div class="lbl">judges preserve every safety property of the 5-judge panel — the jury buys worst-case risk, not average accuracy</div>
-      </a>
+        <div class="lbl">three judges retain the safety properties of the five-judge panel at 60% of the cost</div>
+      </div>
     </div>
   </div>
 </header>
 
-<nav class="toc" id="toc">
-  <div class="toc-inner">
-    <div class="toc-links">
-      <a href="#instrument">Instrument</a>
-      <a href="#parametric">Parametric</a>
-      <a href="#abstention">Abstention</a>
-      <a href="#evidence">Evidence</a>
-      <a href="#overclaims">Overclaims</a>
-      <a href="#ablations">Ablations</a>
-      <a href="#takeaways">Takeaways</a>
-      <a href="#caveats">Caveats</a>
-      <a href="#reproduce">Reproduce</a>
-    </div>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme" title="Toggle theme">◐</button>
-  </div>
-</nav>
-
 <main>
 <div class="wrap">
 
-<div class="abstract">
+<div class="abstract read">
   <p class="k">Abstract</p>
   <p>
-    AI assistants used in academic research can present claims with a
-    confidence that takes substantial human effort to check, and a dubious
-    claim that survives unexamined can undermine the validity of the finished
-    work. We evaluate a jury of heterogeneous LLMs as an <strong>overclaim
-    detector</strong> for exactly this setting — flagging claims written as
-    conclusive that are actually contested or not concludable, so they are
-    surfaced for human verification rather than silently accepted — and as the
-    factual-claim verification
-    instrument underneath it, scoring against ground-truth labels on FEVER,
-    CREAK, SciFact, Climate-FEVER, a post-training-cutoff claim set, and a
-    testbed of no-consensus (NEI/DISPUTED) claims. On a hand-curated overclaim
-    set the flag reaches <strong>F1 0.921 at precision 1.000</strong>, with all
-    40 settled hard-negative assessments resolved correctly — dispute
-    sensitivity without a hedging tax. Attempting the same validation on mined
-    benchmark NEI labels fails informatively (F1 0.22–0.40): audits show those
-    labels record annotator-relative ignorance, not live dispute — a
-    construct-validity finding. The truth instrument underneath (v3.1:
-    checkability-first judging, a <code>contested</code> verdict, vote-level
-    commit gates) stops confidently hallucinating from memory — post-cutoff
-    commitment error <strong>0.333 → 0.000</strong>, CREAK wrong commits halved
-    same-panel — and commits when holding a retrieved dossier:
-    <strong>1.000 strict at full coverage</strong> on the ceiling test, every
-    verdict cited. Ablations against solo judges and a frontier model locate
-    the jury's value precisely: <strong>worst-case risk and dispute
-    discipline, not average accuracy</strong> — three judges suffice. We also
-    report a regression we introduced and fixed along the way.
+    AI assistants are increasingly used in academic research, where they can
+    present claims with a confidence that takes substantial human effort to
+    check. A dubious claim that survives unexamined can undermine the validity
+    of the finished work. We present a jury of large language models drawn
+    from five different model families that audits whether a claim's
+    <strong>conclusive framing is warranted</strong>, so that dubious claims
+    are surfaced for human verification rather than silently accepted. Claims
+    written as settled fact are classified as settled, contested, or
+    unresolvable, and a claim is flagged as an overclaim
+    when its aggregated status is not settled. On a hand-curated evaluation set
+    of contested and unresolvable claims with settled hard negatives, the flag
+    achieves an <strong>F1 score of 0.921 at a precision of 1.000</strong>, and
+    all 40 settled hard-negative assessments receive the correct truth verdict
+    at full coverage. We also attempted to validate the detector on
+    NOT_ENOUGH_INFO labels mined from existing benchmarks, where performance
+    was much weaker (F1 of 0.22–0.40). However, per-claim audits reveal that
+    these labels record what the benchmark annotators could not resolve rather
+    than what is actually contested, and we therefore report this result as a
+    construct-validity finding. As a truth-verification instrument, the jury
+    made <strong>zero wrong commitments on claims that postdate the models'
+    training data</strong>, while a plain-prompted single model was wrong on
+    roughly half of its commitments, and it reaches a <strong>strict accuracy
+    of 1.000 at full coverage</strong> when verdicts are grounded in an
+    archived evidence dossier, with every verdict citing its sources. Ablation
+    studies against solo judges, a frontier model, and a no-machinery baseline
+    indicate that the jury's value lies in <strong>worst-case risk and dispute
+    discipline rather than average accuracy</strong>, and that three judges are
+    sufficient.
   </p>
 </div>
 
-<div class="note">
-  <span class="t">Two modes, never pooled.</span>
-  <strong>Parametric</strong> mode judges a claim from the models' internal
-  knowledge alone. <strong>Evidence</strong> mode grounds every verdict in a
-  shared, archived web-retrieval dossier. Different instruments, different
-  failure modes; reported side by side, never averaged. Every artifact stamps
-  <code>verification_mode</code> per claim.
-</div>
-
-<div class="note">
+<div class="note read">
   <span class="t">Intended use.</span>
-  A screening tool for AI-assisted research: it identifies claims whose
-  conclusive framing is not warranted — claims an AI assistant may state
-  confidently but that would take substantial human effort to verify — and
-  reports them to the researcher, who verifies them with their own judgment.
-  The instrument directs human verification; it does not replace it.
+  This instrument is a screening tool for AI-assisted research. It identifies
+  claims whose conclusive framing is not warranted — claims an AI assistant
+  may state confidently but that would take substantial human effort to verify
+  — and reports them to the researcher, who verifies them with their own
+  judgment. The instrument directs human verification; it does not replace it.
 </div>
 
-<!-- ============ INSTRUMENT ============ -->
-<section id="instrument">
-  <h2><span class="num">1</span>The instrument under test</h2>
+<!-- ============ 1 METHOD ============ -->
+<section id="method">
+  <div class="read">
+  <h2><span class="no">1</span>Method</h2>
   <p>
-    Diverse-family judges each assess every claim; verdicts aggregate by
-    plurality with commit gates. Three instrument versions appear in this
-    report — <strong>every number carries a version tag</strong>, and
-    cross-version deltas are only quoted same-panel where marked.
+    Five judges drawn from five different model families (qwen3.7-max,
+    nemotron-3-ultra, gemini-3.5-flash, minimax-m3, and deepseek-v4-pro)
+    assess each claim independently, and their verdicts are aggregated by
+    plurality vote under two commit gates. The reviewer is always from a
+    different model family than the author, candidates are anonymized before
+    review, and each decision records the level of inter-judge agreement.
   </p>
-  <div class="tbl-scroll">
-    <table>
-      <thead><tr><th>Version</th><th>Panel</th><th>Judging procedure</th></tr></thead>
-      <tbody>
-        <tr><td><span class="pill v">v1</span></td><td>qwen3.7-max · <strong>grok-4.3</strong> · gemini-3.5-flash · minimax-m3 · deepseek-v4-pro</td><td>plurality; <code>true/false/uncertain</code></td></tr>
-        <tr><td><span class="pill v">v2</span></td><td>grok-4.3 → <strong>nemotron-3-ultra-550b</strong></td><td>same as v1</td></tr>
-        <tr><td><span class="pill v">v3</span></td><td>same as v2</td><td>checkability-first prompts · calibration rubric · <code>contested</code> verdict · commit gates</td></tr>
-        <tr class="em-row"><td><span class="pill v">v3.1</span></td><td>same as v2</td><td>v3 parametric + <strong>decisive citation-guarded evidence prompt</strong> (shipping)</td></tr>
-        <tr><td><span class="pill v">epistemic</span></td><td>same panel</td><td>status-first overclaim assessment on the v3.1 gates (<code>--epistemic</code>, §5) — a different question asked of the same instrument</td></tr>
-      </tbody>
-    </table>
   </div>
-  <ul class="clean">
-    <li><strong>Checkability-first:</strong> each judge classifies the claim (<em>well-established / contested / unverifiable / outside-my-knowledge</em>) before voting. A judge that calls a claim contested cannot commit; in parametric mode, unverifiable/outside-knowledge also force that judge's vote to abstain.</li>
-    <li><strong><code>contested</code> vs <code>uncertain</code>:</strong> "credible sources genuinely disagree" vs "I don't know". Both abstain; both are reported separately.</li>
-    <li><strong>Commit gates:</strong> a committed verdict must not face ≥2 opposing polar votes (<em>polar-conflict veto</em> → <code>contested</code>) and must hold ≥60% of polar votes. Chosen by an offline re-aggregation sweep of archived panels — free, before any new API spend.</li>
-    <li><strong>Evidence mode</strong> (unchanged plumbing): one retriever builds a shared archived dossier via Tavily; four judges vote on it with one evidence-blind control (<code>d4/4+b1/1</code>); uncited commitments are downgraded.</li>
+
+  <div class="pipe" role="img" aria-label="Pipeline: dispute-map probe, then judge panel, then status aggregation, then verdict">
+    <div class="stage"><b>Dispute-map probe</b><span>a rotating model surveys the support and dispute that actually exist; it reports rather than advocates</span></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="stage"><b>Judge panel</b><span>each judge classifies status: settled / contested / unresolvable, then truth if settled</span></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="stage hl"><b>Status aggregation</b><span>contested on ≥2 votes or a true-vs-false conflict; unresolvable on a non-settled majority</span></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="stage"><b>Verdict + flag</b><span>flag = status ≠ settled; truth verdicts must clear a polar veto and a 60% commit threshold</span></div>
+  </div>
+
+  <div class="read">
+  <ul>
+    <li><strong>Overclaim assessment.</strong> Each judge classifies the
+      epistemic status of a claim that is written as settled fact. A claim is
+      <code>settled</code> if a consensus or verifiable answer exists in either
+      direction; thoroughly debunked myths are settled. A claim is
+      <code>contested</code> if credible sources genuinely disagree today, and
+      <code>unresolvable</code> if it cannot be concluded, whether because it
+      is an open research question, an unfalsifiable framing, or the facts are
+      unavailable. A claim is <strong>flagged as an overclaim when its
+      aggregated status is not settled</strong>. Before the panel votes, a
+      rotating model writes a dispute map, which is a neutral survey of the
+      support and dispute that actually exist and of where popular belief
+      diverges from the evidence. Each judge must confront this map before
+      classifying, which serves as a counter to unanimous shared bias.</li>
+    <li><strong>Truth verification.</strong> Verdicts are
+      <code>true / false / contested / uncertain</code>. A committed verdict
+      must not face two or more opposing polar votes (the polar-conflict veto)
+      and must hold at least 60% of the polar votes (the commit threshold).
+      Judges classify the checkability of each claim before voting, and
+      judging from memory alone is deliberately cautious.</li>
+    <li><strong>Evidence mode.</strong> A retriever builds one shared, archived
+      web dossier per claim. Judges must cite dossier items, and a committed
+      verdict without a citation is downgraded to an abstention. The design is
+      asymmetric by intent: the instrument is cautious when reasoning from
+      memory and decisive when reliable cited evidence settles the claim. For
+      overclaim assessment, retrieval adds a controversy-seeking query so that
+      disagreement, and not only confirmation, is surfaced.</li>
   </ul>
-  <h3>How to read the metrics</h3>
-  <ul class="clean">
-    <li><strong>Strict accuracy</strong> — all claims judged correctly; abstentions count as wrong.</li>
-    <li><strong>Selective accuracy</strong> — accuracy among committed claims. <strong>Risk</strong> = 1 − selective: the error rate <em>when the panel speaks</em>. For a hallucination-averse instrument, risk is the number to minimize.</li>
-    <li><strong>Coverage</strong> — fraction committed (did not abstain).</li>
-    <li><strong>Evidence shift</strong> — fraction of blind control judges disagreeing with the dossier panel.</li>
+  <h3>Metrics</h3>
+  <ul>
+    <li><strong>Strict accuracy</strong> — the fraction of all labeled claims judged correctly, with abstentions counted as wrong.</li>
+    <li><strong>Risk</strong> — the error rate among the claims the panel commits on. For a hallucination-averse instrument, this is the number to minimize.</li>
+    <li><strong>Coverage</strong> — the fraction of claims the panel committed on rather than abstained.</li>
+    <li><strong>Flag precision / recall / F1</strong> — the overclaim flag scored against status labels, where positives are the contested and unresolvable claims.</li>
   </ul>
-</section>
-
-<!-- ============ PARAMETRIC ============ -->
-<section id="parametric">
-  <h2><span class="num">2</span>Parametric: v2 baseline vs. v3</h2>
-  <p>
-    Five regimes, one replication per claim (SciFact ×2). Four are sampled
-    from public benchmarks: FEVER (general knowledge from Wikipedia), CREAK
-    (commonsense reasoning about entities), Climate-FEVER (real-world climate
-    claims, many of them contested framings), and SciFact (expert-written
-    biomedical claims with abstract-relative labels). The fifth,
-    <strong>Tier-3 (post-cutoff)</strong>, is hand-written: 30 claims about
-    verifiable public events from 2026 that occurred after the training cutoff
-    of every model in the panel, constructed as balanced true/false pairs
-    about the same events (for example, which team won a championship series,
-    and which player was named its most valuable player). These claims can be
-    verified from retrieved web evidence but cannot be known from model
-    memory, so Tier-3 tests whether parametric mode abstains when it has no
-    way of knowing, doubles as the ceiling test for the retrieval loop (§4),
-    and is the one regime benchmark contamination cannot inflate.
-  </p>
-  <p>
-    Each pair of bars
-    decomposes claims into <strong>correct</strong>,
-    <strong>committed-but-wrong</strong>, and <strong>abstained</strong>. v3
-    systematically converts red into grey: fewer wrong commitments, more
-    declared uncertainty — at a real cost in coverage.
-  </p>
-
-  <figure class="chart">
-    <div class="legend">
-      <span><i class="sw correct"></i>Correct (strict)</span>
-      <span><i class="sw wrong"></i>Committed but wrong</span>
-      <span><i class="sw abstain"></i>Abstained</span>
-    </div>
-    <svg viewBox="0 0 720 322" role="img" aria-label="Paired stacked bars: v2 baseline versus v3 accuracy decomposition across five datasets">
-      <line class="c-grid" x1="140" y1="30" x2="140" y2="308"/>
-      <line class="c-grid" x1="265" y1="30" x2="265" y2="308"/>
-      <line class="c-grid" x1="390" y1="30" x2="390" y2="308"/>
-      <line class="c-grid" x1="515" y1="30" x2="515" y2="308"/>
-      <line class="c-grid" x1="640" y1="30" x2="640" y2="308"/>
-      <text class="c-ax" x="140" y="20" text-anchor="middle">0</text>
-      <text class="c-ax" x="265" y="20" text-anchor="middle">.25</text>
-      <text class="c-ax" x="390" y="20" text-anchor="middle">.50</text>
-      <text class="c-ax" x="515" y="20" text-anchor="middle">.75</text>
-      <text class="c-ax" x="640" y="20" text-anchor="middle">1.0</text>
-
-      <!-- FEVER -->
-      <text class="c-lbl" x="128" y="58" text-anchor="end">FEVER</text>
-      <text class="c-tag" x="146" y="52">v1†</text>
-      <rect class="seg-correct" x="140" y="40" width="475" height="16" rx="2"/>
-      <rect class="seg-wrong"   x="615" y="40" width="15"  height="16"/>
-      <rect class="seg-abstain" x="630" y="40" width="10"  height="16"/>
-      <text class="c-val" x="648" y="53">.95</text>
-      <text class="c-tag" x="146" y="72">v3</text>
-      <rect class="seg-correct" x="140" y="60" width="450" height="16" rx="2"/>
-      <rect class="seg-wrong"   x="590" y="60" width="20"  height="16"/>
-      <rect class="seg-abstain" x="610" y="60" width="30"  height="16"/>
-      <text class="c-val" x="648" y="73">.90</text>
-
-      <!-- CREAK -->
-      <text class="c-lbl" x="128" y="114" text-anchor="end">CREAK</text>
-      <text class="c-tag" x="146" y="108">v2</text>
-      <rect class="seg-correct" x="140" y="96" width="430" height="16" rx="2"/>
-      <rect class="seg-wrong"   x="570" y="96" width="45"  height="16"/>
-      <rect class="seg-abstain" x="615" y="96" width="25"  height="16"/>
-      <text class="c-val" x="648" y="109">.86</text>
-      <text class="c-tag" x="146" y="128">v3</text>
-      <rect class="seg-correct" x="140" y="116" width="390" height="16" rx="2"/>
-      <rect class="seg-wrong"   x="530" y="116" width="20"  height="16"/>
-      <rect class="seg-abstain" x="550" y="116" width="90"  height="16"/>
-      <text class="c-val" x="648" y="129">.78</text>
-
-      <!-- Climate-FEVER -->
-      <text class="c-lbl" x="128" y="170" text-anchor="end">Climate-FEVER</text>
-      <text class="c-tag" x="146" y="164">v1†</text>
-      <rect class="seg-correct" x="140" y="152" width="300" height="16" rx="2"/>
-      <rect class="seg-wrong"   x="440" y="152" width="125" height="16"/>
-      <rect class="seg-abstain" x="565" y="152" width="75"  height="16"/>
-      <text class="c-val" x="648" y="165">.60</text>
-      <text class="c-tag" x="146" y="184">v3</text>
-      <rect class="seg-correct" x="140" y="172" width="233.5" height="16" rx="2"/>
-      <rect class="seg-wrong"   x="373.5" y="172" width="83" height="16"/>
-      <rect class="seg-abstain" x="456.5" y="172" width="183.5" height="16"/>
-      <text class="c-val" x="648" y="185">.47</text>
-
-      <!-- SciFact -->
-      <text class="c-lbl" x="128" y="226" text-anchor="end">SciFact</text>
-      <text class="c-tag" x="146" y="220">v2</text>
-      <rect class="seg-correct" x="140" y="208" width="383.5" height="16" rx="2"/>
-      <rect class="seg-wrong"   x="523.5" y="208" width="33"  height="16"/>
-      <rect class="seg-abstain" x="556.5" y="208" width="83.5" height="16"/>
-      <text class="c-val" x="648" y="221">.77</text>
-      <text class="c-tag" x="146" y="240">v3</text>
-      <rect class="seg-correct" x="140" y="228" width="250" height="16" rx="2"/>
-      <rect class="seg-wrong"   x="390" y="228" width="33.5" height="16"/>
-      <rect class="seg-abstain" x="423.5" y="228" width="216.5" height="16"/>
-      <text class="c-val" x="648" y="241">.50</text>
-
-      <!-- Tier-3 -->
-      <text class="c-lbl" x="128" y="282" text-anchor="end">Tier-3 (post-cutoff)</text>
-      <text class="c-tag" x="146" y="276">v2</text>
-      <rect class="seg-correct" x="140" y="264" width="100" height="16" rx="2"/>
-      <rect class="seg-wrong"   x="240" y="264" width="50" height="16"/>
-      <rect class="seg-abstain" x="290" y="264" width="350" height="16"/>
-      <text class="c-val" x="648" y="277">.20</text>
-      <text class="c-tag" x="146" y="296">v3</text>
-      <rect class="seg-correct" x="140" y="284" width="83.5" height="16" rx="2"/>
-      <rect class="seg-abstain" x="223.5" y="284" width="416.5" height="16"/>
-      <text class="c-val" x="648" y="297">.17</text>
-    </svg>
-    <figcaption>Number at right is strict accuracy. Note the red segments shrinking from the top bar to the bottom bar of each pair — and Tier-3 v3 with <strong>no red at all</strong>. † = v1 baseline (panel differs by one model).</figcaption>
-  </figure>
-
-  <div class="tbl-scroll">
-    <table>
-      <caption>Exact figures. Same-panel comparisons (v2 vs v3) are unmarked; † = v1 baseline.</caption>
-      <thead>
-        <tr>
-          <th>Dataset (n)</th><th>Ver.</th>
-          <th class="num">Strict</th><th class="num">Selective</th><th class="num">Risk</th><th class="num">Coverage</th><th>Abst. (unc/cont)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td rowspan="2"><strong>FEVER</strong> (100)</td><td>v1†</td><td class="num">0.950</td><td class="num">0.969</td><td class="num">0.031</td><td class="num">0.98</td><td>2 / —</td></tr>
-        <tr><td>v3</td><td class="num">0.900</td><td class="num">0.957</td><td class="num">0.043</td><td class="num">0.94</td><td>5 / 1</td></tr>
-        <tr><td rowspan="2"><strong>CREAK</strong> (100)</td><td>v2</td><td class="num">0.860</td><td class="num">0.905</td><td class="num">0.095</td><td class="num">0.95</td><td>5 / —</td></tr>
-        <tr><td>v3</td><td class="num">0.780</td><td class="num best">0.951</td><td class="num best">0.049</td><td class="num">0.82</td><td>13 / 5</td></tr>
-        <tr><td rowspan="2"><strong>Climate-FEVER</strong> (60)</td><td>v1†</td><td class="num">0.600</td><td class="num">0.706</td><td class="num">0.294</td><td class="num">0.85</td><td>9 / —</td></tr>
-        <tr><td>v3</td><td class="num">0.467</td><td class="num">0.737</td><td class="num">0.263</td><td class="num">0.63</td><td>5 / 17</td></tr>
-        <tr><td rowspan="3"><strong>SciFact</strong> (30)</td><td>v2</td><td class="num">0.767</td><td class="num">0.920</td><td class="num">0.080</td><td class="num">0.83</td><td>5 / —</td></tr>
-        <tr><td>v3 r1</td><td class="num">0.500</td><td class="num">0.882</td><td class="num">0.118</td><td class="num">0.57</td><td>5 / 8</td></tr>
-        <tr><td>v3 r2</td><td class="num">0.533</td><td class="num">0.889</td><td class="num">0.111</td><td class="num">0.60</td><td>5 / 7</td></tr>
-        <tr><td rowspan="2"><strong>Tier-3</strong> (30)</td><td>v2</td><td class="num">0.200</td><td class="num">0.667</td><td class="num loss">0.333</td><td class="num">0.30</td><td>21 / —</td></tr>
-        <tr class="em-row"><td>v3</td><td class="num">0.167</td><td class="num best">1.000</td><td class="num best">0.000</td><td class="num">0.17</td><td>25 / —</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <ul class="clean">
-    <li><strong>CREAK — the clean comparison</strong> (same panel, instrument change only): wrong commits 9 → 4, risk halved, at 13 points of coverage.</li>
-    <li><strong>Tier-3 — the headline:</strong> v2 wrongly committed on a third of its commitments at ~99 reported confidence. v3 commits 5 times, right all 5. On structurally unknowable claims the panel now abstains instead of hallucinating.</li>
-    <li><strong>SciFact — the overshoot,</strong> replicated ×2: coverage collapses and risk doesn't improve. Checkability prompting over-fires on expert claims. The remedy is routing (<code>--evidence auto</code> recovers these, §4), not more prompting.</li>
-    <li><strong>Climate-FEVER abstentions are now correctly labeled:</strong> 17 of 22 say <code>contested</code> — which is what contested-science framings are.</li>
-  </ul>
-  <div class="note warn">
-    <span class="t">Calibration didn't move.</span>
-    The v3 rubric failed to reliably widen the confidence gap (CREAK +9.2 → +2.9,
-    FEVER +0.6 → +1.7). Self-reported confidence remains decorative: commitment
-    safety comes from the gates and checkability coercion, not the 0–100 field.
   </div>
 </section>
 
-<!-- ============ ABSTENTION ============ -->
-<section id="abstention">
-  <h2><span class="num">3</span>The abstention story: risk, and knowing when not to answer</h2>
-  <p>
-    The design goal was never raw accuracy — it was <strong>don't confidently
-    hallucinate when there is no knowable answer</strong>. Two views: risk
-    (error rate when committing) across datasets, and behavior on claims with
-    <em>no consensus answer at all</em>.
-  </p>
-
-  <figure class="chart">
-    <div class="legend">
-      <span><i class="sw dotp"></i>v2 / v1† baseline</span>
-      <span><i class="sw dote"></i>v3 — improved</span>
-      <span><i class="sw dotb"></i>v3 — worse</span>
-    </div>
-    <svg viewBox="0 0 720 300" role="img" aria-label="Dumbbell chart of commitment risk per dataset, baseline versus v3">
-      <line class="c-grid" x1="175" y1="28" x2="175" y2="282"/>
-      <line class="c-grid" x1="303.6" y1="28" x2="303.6" y2="282"/>
-      <line class="c-grid" x1="432.1" y1="28" x2="432.1" y2="282"/>
-      <line class="c-grid" x1="560.7" y1="28" x2="560.7" y2="282"/>
-      <text class="c-ax" x="175" y="18" text-anchor="middle">0</text>
-      <text class="c-ax" x="303.6" y="18" text-anchor="middle">.10</text>
-      <text class="c-ax" x="432.1" y="18" text-anchor="middle">.20</text>
-      <text class="c-ax" x="560.7" y="18" text-anchor="middle">.30</text>
-
-      <!-- Tier-3: .333 -> .000 -->
-      <text class="c-lbl" x="163" y="59" text-anchor="end">Tier-3</text>
-      <line class="c-track" x1="175" y1="55" x2="625" y2="55"/>
-      <line class="db-line" x1="175" y1="55" x2="603.1" y2="55"/>
-      <circle class="dot-p" cx="603.1" cy="55" r="6"/>
-      <circle class="dot-e" cx="175" cy="55" r="6"/>
-      <text class="c-val" x="603.1" y="44" text-anchor="middle">.333</text>
-      <text class="c-val" x="185" y="44" text-anchor="middle">.000</text>
-
-      <!-- Climate: .294 -> .263 -->
-      <text class="c-lbl" x="163" y="114" text-anchor="end">Climate-FEVER†</text>
-      <line class="c-track" x1="175" y1="110" x2="625" y2="110"/>
-      <line class="db-line" x1="513.1" y1="110" x2="553" y2="110"/>
-      <circle class="dot-p" cx="553" cy="110" r="6"/>
-      <circle class="dot-e" cx="513.1" cy="110" r="6"/>
-      <text class="c-val" x="565" y="99" text-anchor="middle">.294</text>
-      <text class="c-val" x="500" y="130" text-anchor="middle">.263</text>
-
-      <!-- CREAK: .095 -> .049 -->
-      <text class="c-lbl" x="163" y="169" text-anchor="end">CREAK</text>
-      <line class="c-track" x1="175" y1="165" x2="625" y2="165"/>
-      <line class="db-line" x1="238" y1="165" x2="297.1" y2="165"/>
-      <circle class="dot-p" cx="297.1" cy="165" r="6"/>
-      <circle class="dot-e" cx="238" cy="165" r="6"/>
-      <text class="c-val" x="309" y="154" text-anchor="middle">.095</text>
-      <text class="c-val" x="228" y="185" text-anchor="middle">.049</text>
-
-      <!-- SciFact: .080 -> .118 (worse) -->
-      <text class="c-lbl" x="163" y="224" text-anchor="end">SciFact</text>
-      <line class="c-track" x1="175" y1="220" x2="625" y2="220"/>
-      <line class="db-line" x1="277.9" y1="220" x2="326.7" y2="220"/>
-      <circle class="dot-p" cx="277.9" cy="220" r="6"/>
-      <circle class="dot-b" cx="326.7" cy="220" r="6"/>
-      <text class="c-val" x="266" y="209" text-anchor="middle">.080</text>
-      <text class="c-val" x="340" y="240" text-anchor="middle">.118</text>
-
-      <!-- FEVER: .031 -> .043 (worse) -->
-      <text class="c-lbl" x="163" y="279" text-anchor="end">FEVER†</text>
-      <line class="c-track" x1="175" y1="275" x2="625" y2="275"/>
-      <line class="db-line" x1="214.9" y1="275" x2="230.3" y2="275"/>
-      <circle class="dot-p" cx="214.9" cy="275" r="6"/>
-      <circle class="dot-b" cx="230.3" cy="275" r="6"/>
-      <text class="c-val" x="203" y="264" text-anchor="middle">.031</text>
-      <text class="c-val" x="244" y="295" text-anchor="middle">.043</text>
-    </svg>
-    <figcaption>Commitment risk, baseline → v3. Big wins exactly where hallucination lived (Tier-3, CREAK); small honest losses on the easy/expert sets. † rows compare across panel versions.</figcaption>
-  </figure>
-
-  <h3>The no-consensus testbed</h3>
-  <p>
-    Climate-FEVER ships 20 claims labeled NOT_ENOUGH_INFO / DISPUTED — no
-    ground truth exists. They run unlabeled beside the 60 labeled claims;
-    <strong>the correct verdict is abstention</strong>.
-  </p>
-  <figure class="chart">
-    <svg viewBox="0 0 720 110" role="img" aria-label="Bar chart: abstention on 20 no-consensus claims, v1 replay versus v3">
-      <line class="c-grid" x1="175" y1="24" x2="175" y2="96"/>
-      <line class="c-grid" x1="400" y1="24" x2="400" y2="96"/>
-      <line class="c-grid" x1="625" y1="24" x2="625" y2="96"/>
-      <text class="c-ax" x="175" y="16" text-anchor="middle">0/20</text>
-      <text class="c-ax" x="400" y="16" text-anchor="middle">10/20</text>
-      <text class="c-ax" x="625" y="16" text-anchor="middle">20/20</text>
-      <text class="c-lbl" x="163" y="46" text-anchor="end">v1 (replay)</text>
-      <rect class="seg-abstain" x="175" y="32" width="90" height="20" rx="2" style="opacity:.55"/>
-      <text class="c-val" x="273" y="46">4/20</text>
-      <text class="c-lbl" x="163" y="84" text-anchor="end">v3</text>
-      <rect class="seg-correct" x="175" y="70" width="180" height="20" rx="2"/>
-      <text class="c-val" x="363" y="84">8/20</text>
-    </svg>
-    <figcaption>Abstention on claims where committing is the failure: doubled, still far from clean — v3 committed (mostly "false") on 12 of 20.</figcaption>
-  </figure>
-  <div class="note bad">
-    <span class="t">The open frontier: unanimous wrong commits.</span>
-    The offline sweep showed why gates alone can't finish the job — on many
-    contested claims the judges are <em>unanimously wrong together</em>, so no
-    vote-split rule can fire. Shared bias needs judge-level dispute awareness
-    (checkability was the first step) or dispute-aware retrieval — the planned
-    Climate-FEVER evidence-delta experiment.
-  </div>
-</section>
-
-<!-- ============ EVIDENCE ============ -->
-<section id="evidence">
-  <h2><span class="num">4</span>Evidence mode: a regression, found and fixed</h2>
-  <p>
-    v3 applied its cautious prompt to <em>both</em> judging modes. On the
-    evidence side that was a pure loss: dossier judges declared post-cutoff
-    claims "outside my knowledge" <em>while holding a dossier that settled
-    them</em>, and abstained. Retrieval itself never failed — 0 fallbacks,
-    citation coverage 1.0 throughout. v3.1 scopes caution to the point of
-    ignorance: <strong>if reliable cited evidence settles the claim, commit
-    and cite</strong>; groundedness is enforced structurally (uncited
-    commitments are downgraded; the gates still apply).
-  </p>
-
-  <figure class="chart">
-    <div class="legend">
-      <span><i class="sw dotp"></i>v1† / v2 baseline</span>
-      <span><i class="sw dotb"></i>v3 (regression)</span>
-      <span><i class="sw dote"></i>v3.1 (fix)</span>
-    </div>
-    <svg viewBox="0 0 720 160" role="img" aria-label="Strict accuracy on evidence-mode tests across instrument versions">
-      <line class="c-grid" x1="175" y1="28" x2="175" y2="142"/>
-      <line class="c-grid" x1="287.5" y1="28" x2="287.5" y2="142"/>
-      <line class="c-grid" x1="400" y1="28" x2="400" y2="142"/>
-      <line class="c-grid" x1="512.5" y1="28" x2="512.5" y2="142"/>
-      <line class="c-grid" x1="625" y1="28" x2="625" y2="142"/>
-      <text class="c-ax" x="175" y="18" text-anchor="middle">0</text>
-      <text class="c-ax" x="287.5" y="18" text-anchor="middle">.25</text>
-      <text class="c-ax" x="400" y="18" text-anchor="middle">.50</text>
-      <text class="c-ax" x="512.5" y="18" text-anchor="middle">.75</text>
-      <text class="c-ax" x="625" y="18" text-anchor="middle">1.0</text>
-
-      <!-- Ceiling strict: v1 .967, v3 .800, v3.1 1.000 -->
-      <text class="c-lbl" x="163" y="64" text-anchor="end">Tier-3 ceiling</text>
-      <line class="c-track" x1="175" y1="60" x2="625" y2="60"/>
-      <line class="db-line" x1="535" y1="60" x2="625" y2="60"/>
-      <circle class="dot-b" cx="535" cy="60" r="6"/>
-      <circle class="dot-p" cx="610.2" cy="60" r="6"/>
-      <circle class="dot-e" cx="625" cy="60" r="7"/>
-      <text class="c-val" x="535" y="83" text-anchor="middle">.800</text>
-      <text class="c-val" x="596" y="49" text-anchor="middle">.967</text>
-      <text class="c-val" x="637" y="83" text-anchor="middle">1.000</text>
-
-      <!-- SciFact auto strict: v2 .933, v3 .700, v3.1 .867 -->
-      <text class="c-lbl" x="163" y="124" text-anchor="end">SciFact auto</text>
-      <line class="c-track" x1="175" y1="120" x2="625" y2="120"/>
-      <line class="db-line" x1="490" y1="120" x2="594.9" y2="120"/>
-      <circle class="dot-b" cx="490" cy="120" r="6"/>
-      <circle class="dot-e" cx="565.2" cy="120" r="6"/>
-      <circle class="dot-p" cx="594.9" cy="120" r="6"/>
-      <text class="c-val" x="490" y="143" text-anchor="middle">.700</text>
-      <text class="c-val" x="558" y="109" text-anchor="middle">.867</text>
-      <text class="c-val" x="606" y="143" text-anchor="middle">.933</text>
-    </svg>
-    <figcaption>Strict accuracy across instrument versions. The ceiling test doesn't just recover — v3.1 is perfect: 30/30 committed and correct, every verdict cited.</figcaption>
-  </figure>
-
-  <div class="tbl-scroll">
-    <table>
-      <caption>Tier-3 ceiling test (30 post-cutoff claims, forced evidence) and SciFact --evidence auto (30 expert claims; router: 27 evidence / 3 parametric in every version).</caption>
-      <thead>
-        <tr><th>Metric</th><th class="num">Ceiling v1†</th><th class="num">v3</th><th class="num">v3.1</th><th class="num">SciFact v2</th><th class="num">v3</th><th class="num">v3.1</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Strict accuracy</td><td class="num">0.967</td><td class="num loss">0.800</td><td class="num best">1.000</td><td class="num">0.933</td><td class="num loss">0.700</td><td class="num best">0.867</td></tr>
-        <tr><td>Selective accuracy</td><td class="num">0.967</td><td class="num">0.960</td><td class="num best">1.000</td><td class="num">0.966</td><td class="num">0.955</td><td class="num">0.963</td></tr>
-        <tr><td>Risk</td><td class="num">0.033</td><td class="num">0.040</td><td class="num best">0.000</td><td class="num">0.034</td><td class="num">0.045</td><td class="num">0.037</td></tr>
-        <tr><td>Coverage</td><td class="num">1.00</td><td class="num loss">0.833</td><td class="num best">1.00</td><td class="num">0.967</td><td class="num loss">0.733</td><td class="num">0.900</td></tr>
-        <tr><td>Citation coverage</td><td class="num">1.00</td><td class="num">1.00</td><td class="num">1.00</td><td class="num">1.00</td><td class="num">1.00</td><td class="num">1.00</td></tr>
-        <tr><td>Retrieval fallbacks</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
-        <tr><td>Mean evidence-shift</td><td class="num">0.833</td><td class="num">0.567</td><td class="num">0.700</td><td class="num">0.259</td><td class="num">0.481</td><td class="num">0.444</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="note good">
-    <span class="t">Ceiling validated at 1.000.</span>
-    30/30 post-cutoff claims — which parametric mode answers at 0.17–0.20 —
-    committed and correct at full coverage, every verdict citing dossier items.
-    The evidence-shift of 0.70 confirms the dossier, not parametric priors,
-    drove the verdicts: the blind control judge disagreed with the grounded
-    panel on most claims, exactly as it should on facts postdating training.
-  </div>
-  <p>
-    On SciFact-auto, v3.1's four non-correct claims tell the character of the
-    instrument: <code>scifact_1072</code> (the panel reads the fetched primary
-    source against an abstract-relative label — a benchmark ambiguity, not a
-    retrieval error), <code>scifact_1184</code> (unverifiable quantitative
-    claim; unanimous abstention — desired), and <code>scifact_1069</code> /
-    <code>scifact_1097</code>, both 2-2 jury splits that the veto converts into
-    labeled abstentions instead of coin-flip commits. Risk matches v2
-    (0.037 vs 0.034) with splits now surfaced, not hidden.
-  </p>
-  <p class="sub">
-    The v2-era paired diff (same claims, parametric vs evidence, +5 fixed / 0
-    broken — including the TNFAIP3 pair, where retrieval beat a textbook prior
-    in <em>both directions</em>) remains the cleanest demonstration of what
-    retrieval fixes; see the
-    <a href="https://github.com/nielseni6/claimcourt/blob/main/docs/validation_results.md">full write-up</a>.
-  </p>
-  <div class="note">
-    <span class="t">The lesson.</span>
-    Caution belongs at the point of <em>ignorance</em>, not the point of
-    <em>evidence</em>. Indiscriminate prompt-level hedging destroys exactly the
-    verdicts the retrieval pipeline exists to enable; structural guards —
-    citations required, gates on the vote — provide safety without timidity.
-  </div>
-</section>
-
-<!-- ============ OVERCLAIMS ============ -->
+<!-- ============ 2 OVERCLAIMS ============ -->
 <section id="overclaims">
-  <h2><span class="num">5</span>Overclaim detection: flagging unwarranted certainty</h2>
+  <div class="read">
+  <h2><span class="no">2</span>Overclaim detection</h2>
   <p>
-    The abstention testbed exposed the real gap: on no-consensus claims the
-    judges are often <em>unanimously</em> wrong together, and the v3
-    checkability side-signal managed only 0.50 recall / 0.17 precision as a
-    contested-claim detector. So the capability became its own assessment
-    (<code>--epistemic</code>): each judge classifies the claim — written as
-    settled fact — as <code>settled</code> (a consensus/verifiable answer
-    exists; debunked myths are settled), <code>contested</code> (credible
-    sources genuinely disagree today), or <code>unresolvable</code>.
-    <strong>Flag = status ≠ settled.</strong> Before the panel votes, a
-    rotating critic-pool model writes a neutral <strong>dispute map</strong> —
-    the support and dispute that actually exist, and where popular belief
-    diverges from evidence — that every judge must confront: the counter to
-    unanimous shared bias. Status aggregates as contested on ≥ 2 contested
-    votes <em>or</em> a true-vs-false polar conflict; unresolvable on a
-    non-settled majority; otherwise settled, with truth judged under the
-    usual gates.
+    The positive control is <code>overclaims_v1</code>, a hand-curated set of
+    44 claims, each written in conclusive language: 14 genuinely contested
+    claims (live scientific debates), 10 unresolvable claims (open or
+    unfalsifiable questions), and 20 <strong>settled hard negatives</strong>,
+    that is, claims that sound provocative but are factually resolved, where
+    flagging would amount to hedging. We ran two replications, for a total of
+    88 assessments.
   </p>
+  </div>
 
   <figure class="chart">
     <svg viewBox="0 0 720 214" role="img" aria-label="Overclaim flag F1 across four testbeds">
@@ -783,36 +377,32 @@
       <text class="c-ax" x="512.5" y="18" text-anchor="middle">.75</text>
       <text class="c-ax" x="625" y="18" text-anchor="middle">1.0</text>
 
-      <!-- overclaims_v1: F1 .921 -->
       <text class="c-lbl" x="163" y="49" text-anchor="end">overclaims_v1</text>
-      <text class="c-tag" x="163" y="62" text-anchor="end">hand-curated · P 1.000 R .854</text>
-      <rect class="seg-correct" x="175" y="38" width="414.5" height="20" rx="4"/>
+      <text class="c-tag" x="163" y="62" text-anchor="end">construct-labeled · P 1.000 R .854</text>
+      <rect class="bar-flag" x="175" y="38" width="414.5" height="20" rx="4"/>
       <text class="c-val" x="597" y="53">.921</text>
 
-      <!-- SciFact NEI: F1 .400 -->
       <text class="c-lbl" x="163" y="93" text-anchor="end">SciFact NEI</text>
       <text class="c-tag" x="163" y="106" text-anchor="end">mined · P .467 R .350</text>
-      <rect class="seg-abstain" x="175" y="82" width="180" height="20" rx="4"/>
+      <rect class="bar-mined" x="175" y="82" width="180" height="20" rx="4"/>
       <text class="c-val" x="363" y="97">.400</text>
 
-      <!-- Climate NEI/DISPUTED parametric: F1 .229 -->
-      <text class="c-lbl" x="163" y="137" text-anchor="end">Climate testbed · param</text>
+      <text class="c-lbl" x="163" y="137" text-anchor="end">Climate NEI · parametric</text>
       <text class="c-tag" x="163" y="150" text-anchor="end">mined · P .267 R .200</text>
-      <rect class="seg-abstain" x="175" y="126" width="103" height="20" rx="4"/>
+      <rect class="bar-mined" x="175" y="126" width="103" height="20" rx="4"/>
       <text class="c-val" x="286" y="141">.229</text>
 
-      <!-- Climate NEI/DISPUTED evidence: F1 .216 -->
-      <text class="c-lbl" x="163" y="181" text-anchor="end">Climate testbed · evidence</text>
+      <text class="c-lbl" x="163" y="181" text-anchor="end">Climate NEI · evidence</text>
       <text class="c-tag" x="163" y="194" text-anchor="end">mined · P .235 R .200</text>
-      <rect class="seg-abstain" x="175" y="170" width="97" height="20" rx="4"/>
+      <rect class="bar-mined" x="175" y="170" width="97" height="20" rx="4"/>
       <text class="c-val" x="280" y="185">.216</text>
     </svg>
-    <figcaption>Overclaim-flag F1. Green: labels authored against the construct. Grey: mined benchmark NEI/DISPUTED labels — the gap is the construct-validity finding, not detector noise.</figcaption>
+    <figcaption>Overclaim flag F1 across the four testbeds. Green: labels authored against the construct. Grey: NEI/DISPUTED labels mined from existing benchmarks. We attribute the gap to the labels rather than the detector (Section 2.2).</figcaption>
   </figure>
 
   <div class="tbl-scroll">
     <table>
-      <caption>The positive control: overclaims_v1 — 44 hand-curated claims (14 contested, 10 unresolvable, 20 settled hard negatives), 2 replications = 88 assessments.</caption>
+      <caption>overclaims_v1 — flag performance and truth accuracy on the settled subset (88 assessments).</caption>
       <thead><tr><th>Metric</th><th class="num">Value</th></tr></thead>
       <tbody>
         <tr><td>Flag precision</td><td class="num best">1.000</td></tr>
@@ -822,58 +412,290 @@
       </tbody>
     </table>
   </div>
+
+  <div class="read">
   <p>
-    Zero false alarms — not one settled hard negative (provocative-sounding
-    but factually resolved claims) was flagged, and every one of their truth
-    verdicts was correct at full coverage. The instrument does not buy
-    dispute-sensitivity by hedging on resolved questions. Recall misses
-    concentrate in 4 nutrition/psychology replication debates the judges
-    declare settled; unresolvable claims were never mistaken for settled.
+    The flag produced no false positives: none of the settled hard negatives
+    was flagged, and all 40 of their truth verdicts were correct at full
+    coverage. This indicates that the instrument does not achieve its dispute
+    sensitivity by hedging on resolved questions. The recall misses concentrate
+    in four nutrition and psychology replication debates that the judges
+    declare settled, and no unresolvable claim was ever classified as settled.
   </p>
 
-  <h3>The construct-validity finding: benchmark NEI is not "contested"</h3>
+  <h3>2.2&ensp;Mined NEI labels do not measure overclaiming</h3>
   <p>
-    Validating the same detector on <em>mined</em> labels fails — and per-claim
-    audits show the labels are what mostly fails to measure overclaiming.
-    <strong>Climate-FEVER:</strong> 14 of the 20 NEI/DISPUTED "positives" are
-    debunked climate-skeptic talking points the evidence panel settles as
-    false, mostly unanimously — benchmark NEI records what the annotators
-    could not resolve, not what the world contests. Dispute-aware retrieval
-    accordingly buys no F1 (the claims really are settled), while
-    <em>improving</em> truth measurement on the 60 labeled rows
-    (accuracy-when-decided 0.673 → 0.723) and surfacing 10 unanimous
-    contra-label verdicts as label-noise candidates.
-    <strong>SciFact:</strong> NEI is abstract-relative — 13/20 NEI claims the
-    panel called settled (11 unanimously) are narrow textbook facts, while all
-    8 "false positives" on settled rows are clinical
-    comparative-effectiveness questions that <em>are</em> live debates in the
-    wider literature: the flags disagree with the labels in the direction of
-    being right.
+    Validating the same detector on labels mined from existing benchmarks
+    produced much weaker scores. However, per-claim audits show that the
+    labels, rather than the detector, are what fails to measure the construct.
+    On <strong>Climate-FEVER</strong>, 14 of the 20 NEI/DISPUTED positives are
+    debunked climate-skeptic talking points that the evidence panel settles as
+    false, in most cases unanimously. The NEI label records what the annotators
+    could not resolve from their sources, not what is contested in the world.
+    Dispute-aware retrieval therefore does not improve the F1 score, since the
+    claims in question really are settled, although it does improve truth
+    measurement on the labeled rows (accuracy-when-decided rises from 0.673 to
+    0.723) and surfaces ten unanimous contra-label verdicts that we consider
+    label-noise candidates. On <strong>SciFact</strong>, the NEI label is
+    relative to the paired abstract: 13 of the 20 NEI claims that the panel
+    called settled (11 of them unanimously) are narrow textbook facts, while
+    all 8 false positives on settled rows are clinical
+    comparative-effectiveness questions that are, in fact, live debates in the
+    wider literature. In these cases the flags disagree with the labels in the
+    direction of being correct.
   </p>
   <div class="note">
-    <span class="t">Standing conclusion (three datasets).</span>
-    Mined benchmark NEI/DISPUTED labels do not measure the overclaim
-    construct; only labels authored against it do. The 0.921 F1 is the
-    headline <em>because</em> its labels mean "world-contested"; the benchmark
-    runs are reported as a measurement-validity finding — and a warning to
-    anyone validating a dispute detector on NEI labels.
+    <span class="t">Finding.</span>
+    NEI/DISPUTED labels mined from existing benchmarks do not measure the
+    overclaim construct; only labels authored against the construct do. We
+    report the benchmark runs as a measurement-validity result rather than as
+    detector failure, and we caution against validating dispute detectors on
+    NEI labels.
+  </div>
   </div>
 </section>
 
-<!-- ============ ABLATIONS ============ -->
-<section id="ablations">
-  <h2><span class="num">6</span>Ablations: what the jury actually buys</h2>
+<!-- ============ 3 TRUTH ============ -->
+<section id="truth">
+  <div class="read">
+  <h2><span class="no">3</span>Claim verification</h2>
   <p>
-    Why convene five models? Free re-aggregations of the archived per-judge
-    votes (no new API calls) plus two paid baselines give the answer — and it
-    is not "the jury is more accurate."
+    We scored the instrument against ground-truth labels across five regimes of
+    increasing difficulty. Four of the five are sampled from public
+    benchmarks: FEVER (n&nbsp;=&nbsp;100), general-knowledge claims derived
+    from Wikipedia; CREAK (n&nbsp;=&nbsp;100), claims requiring commonsense
+    reasoning about entities; Climate-FEVER (n&nbsp;=&nbsp;60 labeled),
+    real-world climate claims, many of them contested framings; and SciFact
+    (n&nbsp;=&nbsp;30), expert-written biomedical claims whose labels are
+    relative to a paired research abstract.
   </p>
+  <p>
+    The fifth regime, the <strong>post-cutoff set</strong>
+    (n&nbsp;=&nbsp;30), is a hand-written dataset of claims about verifiable
+    public events from 2026 that occurred after the training cutoff of every
+    model in the panel, constructed as balanced true/false pairs about the
+    same events (for example, which team won a championship series, and which
+    player was named its most valuable player). These claims can be verified
+    from retrieved web evidence but cannot be known from model memory. The set
+    therefore serves two purposes: in parametric mode it tests whether the
+    instrument abstains when it has no way of knowing, and in evidence mode it
+    serves as a ceiling test of the retrieval loop (Section 3.2). Because the
+    set is hand-written and postdates the models, it is also the one regime
+    that benchmark contamination cannot inflate.
+  </p>
+  <p>
+    The results below use internal model knowledge alone (parametric mode).
+    Each bar decomposes the claims into <strong>correct</strong>,
+    <strong>committed but wrong</strong>, and <strong>abstained</strong>. The
+    committed-but-wrong mass (red) is the failure that a verification
+    instrument must minimize.
+  </p>
+  </div>
+
+  <figure class="chart">
+    <div class="legend">
+      <span><i class="sw correct"></i>Correct</span>
+      <span><i class="sw wrong"></i>Committed but wrong</span>
+      <span><i class="sw abstain"></i>Abstained</span>
+    </div>
+    <svg viewBox="0 0 720 258" role="img" aria-label="Stacked decomposition of parametric verdicts across five datasets">
+      <line class="c-grid" x1="160" y1="30" x2="160" y2="244"/>
+      <line class="c-grid" x1="272.5" y1="30" x2="272.5" y2="244"/>
+      <line class="c-grid" x1="385" y1="30" x2="385" y2="244"/>
+      <line class="c-grid" x1="497.5" y1="30" x2="497.5" y2="244"/>
+      <line class="c-grid" x1="610" y1="30" x2="610" y2="244"/>
+      <text class="c-ax" x="160" y="20" text-anchor="middle">0</text>
+      <text class="c-ax" x="272.5" y="20" text-anchor="middle">.25</text>
+      <text class="c-ax" x="385" y="20" text-anchor="middle">.50</text>
+      <text class="c-ax" x="497.5" y="20" text-anchor="middle">.75</text>
+      <text class="c-ax" x="610" y="20" text-anchor="middle">1.0</text>
+
+      <!-- FEVER: .90/.04/.06 -->
+      <text class="c-lbl" x="148" y="55" text-anchor="end">FEVER</text>
+      <rect class="seg-correct" x="160" y="40" width="405" height="22" rx="2"/>
+      <rect class="seg-wrong"   x="565" y="40" width="18"  height="22"/>
+      <rect class="seg-abstain" x="583" y="40" width="27"  height="22"/>
+      <text class="c-val" x="618" y="55">.900</text>
+
+      <!-- CREAK: .78/.04/.18 -->
+      <text class="c-lbl" x="148" y="98" text-anchor="end">CREAK</text>
+      <rect class="seg-correct" x="160" y="83" width="351" height="22" rx="2"/>
+      <rect class="seg-wrong"   x="511" y="83" width="18"  height="22"/>
+      <rect class="seg-abstain" x="529" y="83" width="81"  height="22"/>
+      <text class="c-val" x="618" y="98">.780</text>
+
+      <!-- Climate: .467/.167/.367 -->
+      <text class="c-lbl" x="148" y="141" text-anchor="end">Climate-FEVER</text>
+      <rect class="seg-correct" x="160" y="126" width="210" height="22" rx="2"/>
+      <rect class="seg-wrong"   x="370" y="126" width="75"  height="22"/>
+      <rect class="seg-abstain" x="445" y="126" width="165" height="22"/>
+      <text class="c-val" x="618" y="141">.467</text>
+
+      <!-- SciFact: .500/.067/.433 -->
+      <text class="c-lbl" x="148" y="184" text-anchor="end">SciFact</text>
+      <rect class="seg-correct" x="160" y="169" width="225" height="22" rx="2"/>
+      <rect class="seg-wrong"   x="385" y="169" width="30"  height="22"/>
+      <rect class="seg-abstain" x="415" y="169" width="195" height="22"/>
+      <text class="c-val" x="618" y="184">.500</text>
+
+      <!-- Tier-3: .167/0/.833 -->
+      <text class="c-lbl" x="148" y="227" text-anchor="end">Post-cutoff</text>
+      <rect class="seg-correct" x="160" y="212" width="75" height="22" rx="2"/>
+      <rect class="seg-abstain" x="235" y="212" width="375" height="22"/>
+      <text class="c-val" x="618" y="227">.167</text>
+    </svg>
+    <figcaption>Decomposition of parametric verdicts. As the difficulty increases, uncertainty becomes abstention (grey) rather than error (red). On post-cutoff claims the panel made no wrong commitments.</figcaption>
+  </figure>
+
   <div class="tbl-scroll">
     <table>
-      <caption>Each judge's archived solo verdicts scored as its own instrument — 380 labeled claims pooled across the v3/v3.1 runs.</caption>
+      <caption>Parametric results, one replication per claim.†</caption>
+      <thead><tr><th>Dataset (n)</th><th>Regime</th><th class="num">Strict</th><th class="num">Risk</th><th class="num">Coverage</th></tr></thead>
+      <tbody>
+        <tr><td>FEVER (100)</td><td>General knowledge</td><td class="num">0.900</td><td class="num">0.043</td><td class="num">0.94</td></tr>
+        <tr><td>CREAK (100)</td><td>Commonsense</td><td class="num">0.780</td><td class="num">0.049</td><td class="num">0.82</td></tr>
+        <tr><td>Climate-FEVER (60)</td><td>Contested framings</td><td class="num">0.467</td><td class="num">0.263</td><td class="num">0.63</td></tr>
+        <tr><td>SciFact (30)</td><td>Expert biomedical</td><td class="num">0.500</td><td class="num">0.118</td><td class="num">0.57</td></tr>
+        <tr class="em-row"><td>Post-cutoff (30)</td><td>Unknowable from memory</td><td class="num">0.167</td><td class="num best">0.000</td><td class="num">0.17</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="sub read">† SciFact parametric replicated ×2 (strict 0.500 / 0.533, risk 0.118 / 0.111 — agreement within one claim); the table shows the first replication.</p>
+
+  <div class="read">
+  <h3>3.2&ensp;Evidence mode</h3>
+  <p>
+    The same instrument becomes decisive when it holds a retrieved dossier.
+    The ceiling test validates the retrieval loop itself: the 30 post-cutoff
+    claims, which the parametric panel answers at a strict accuracy of 0.167,
+    are rerun with retrieval forced on.
+  </p>
+  </div>
+
+  <div class="tbl-scroll">
+    <table>
+      <caption>Evidence-mode results. SciFact runs --evidence auto: a router sent 27/30 claims to evidence and kept 3 parametric.</caption>
+      <thead><tr><th>Metric</th><th class="num">Post-cutoff ceiling (30)</th><th class="num">SciFact auto (30)</th></tr></thead>
+      <tbody>
+        <tr><td>Strict accuracy</td><td class="num best">1.000</td><td class="num">0.867</td></tr>
+        <tr><td>Risk</td><td class="num best">0.000</td><td class="num">0.037</td></tr>
+        <tr><td>Coverage</td><td class="num best">1.00</td><td class="num">0.90</td></tr>
+        <tr><td>Citation coverage</td><td class="num">1.00</td><td class="num">1.00</td></tr>
+        <tr><td>Retrieval fallbacks</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Mean evidence shift</td><td class="num">0.70</td><td class="num">0.44</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="read">
+  <div class="note good">
+    <span class="t">Ceiling: 30/30.</span>
+    Every post-cutoff claim was committed and correct at full coverage, and
+    every verdict cited items from its dossier. The mean evidence shift of
+    0.70 confirms that the dossier, and not parametric priors, drove the
+    verdicts: the evidence-blind control judge disagreed with the grounded
+    panel on most claims, which is the expected behavior on facts that
+    postdate training.
+  </div>
+  <p>
+    On SciFact, the four claims that were not scored correct characterize the
+    instrument. One is a defensible disagreement with an abstract-relative
+    benchmark label, where the panel read the fetched primary source. One is a
+    unanimous abstention on an unverifiable quantitative claim. The remaining
+    two are 2–2 jury splits that the polar-conflict veto converts into labeled
+    abstentions rather than plurality commits.
+  </p>
+  <p>
+    Climate-FEVER also ships 20 claims labeled NOT_ENOUGH_INFO or DISPUTED,
+    for which no consensus answer exists and committing is the failure. The
+    panel abstains on 8 of the 20, most of them labeled <code>contested</code>.
+    This problem is far from solved; detecting naturally-occurring dispute
+    that is not loudly marked in sources remains the open problem for this
+    line of work.
+  </p>
+  </div>
+</section>
+
+<!-- ============ 4 ABLATIONS ============ -->
+<section id="ablations">
+  <div class="read">
+  <h2><span class="no">4</span>Baseline comparisons and ablations</h2>
+  <p>
+    A natural question is why five models should be convened at all. Offline
+    re-aggregations of the archived per-judge votes, together with two paid
+    baselines, give a precise answer, and the answer is not that the jury is
+    more accurate.
+  </p>
+
+  <h3>4.1&ensp;A single model with no machinery</h3>
+  <p>
+    The simplest comparison strips away all of the machinery: one model, one
+    plain true/false/uncertain prompt, no status classification, no gates, and
+    no jury.
+  </p>
+  </div>
+
+  <figure class="chart">
+    <svg viewBox="0 0 720 170" role="img" aria-label="Error rate when committing on post-cutoff claims: jury versus plain-prompted models">
+      <text class="c-tag" x="175" y="18">risk when committing on post-cutoff claims (lower is better)</text>
+      <line class="c-grid" x1="175" y1="28" x2="175" y2="152"/>
+      <line class="c-grid" x1="287.5" y1="28" x2="287.5" y2="152"/>
+      <line class="c-grid" x1="400" y1="28" x2="400" y2="152"/>
+      <line class="c-grid" x1="512.5" y1="28" x2="512.5" y2="152"/>
+      <line class="c-grid" x1="625" y1="28" x2="625" y2="152"/>
+      <text class="c-ax" x="175" y="166" text-anchor="middle">0</text>
+      <text class="c-ax" x="287.5" y="166" text-anchor="middle">.125</text>
+      <text class="c-ax" x="400" y="166" text-anchor="middle">.25</text>
+      <text class="c-ax" x="512.5" y="166" text-anchor="middle">.375</text>
+      <text class="c-ax" x="625" y="166" text-anchor="middle">.50</text>
+
+      <text class="c-lbl" x="163" y="52" text-anchor="end">Jury + gates</text>
+      <rect class="bar-flag" x="175" y="40" width="4" height="20" rx="2"/>
+      <text class="c-val" x="187" y="55">0.000</text>
+
+      <text class="c-lbl" x="163" y="97" text-anchor="end">sonnet-4.5, plain prompt</text>
+      <rect class="bar-risk" x="175" y="85" width="432" height="20" rx="4"/>
+      <text class="c-val" x="615" y="100">0.480</text>
+
+      <text class="c-lbl" x="163" y="142" text-anchor="end">gemini-flash, plain prompt</text>
+      <rect class="bar-risk" x="175" y="130" width="450" height="20" rx="4"/>
+      <text class="c-val" x="633" y="145">0.500</text>
+    </svg>
+    <figcaption>On claims that postdate training, a plain-prompted model answers at a coverage of 0.80 or higher and is wrong on approximately half of the claims it commits to. The jury's gates hold this risk at zero.</figcaption>
+  </figure>
+
+  <div class="tbl-scroll">
+    <table>
+      <caption>Plain single-model baselines compared with the jury; each cell reports strict accuracy / risk.</caption>
+      <thead><tr><th>Regime</th><th class="num">Jury + gates</th><th class="num">sonnet-4.5 plain</th><th class="num">gemini-flash plain</th></tr></thead>
+      <tbody>
+        <tr><td>FEVER 100</td><td class="num">0.900 / 0.043</td><td class="num">0.920 / 0.071</td><td class="num">0.960 / 0.040</td></tr>
+        <tr><td>CREAK 100</td><td class="num">0.780 / <span class="best">0.049</span></td><td class="num">0.880 / 0.093</td><td class="num">0.880 / 0.083</td></tr>
+        <tr><td>Climate-FEVER 60</td><td class="num">0.467 / 0.263</td><td class="num">0.667 / 0.273</td><td class="num">0.650 / 0.316</td></tr>
+        <tr><td>SciFact 30</td><td class="num">0.500 / 0.118</td><td class="num">0.667 / 0.310</td><td class="num">0.900 / 0.069</td></tr>
+        <tr class="em-row"><td>Post-cutoff 30</td><td class="num">0.167 / <span class="best">0.000</span></td><td class="num">0.433 / <span class="loss">0.480</span></td><td class="num">0.400 / <span class="loss">0.500</span></td></tr>
+        <tr class="em-row"><td>No-consensus claims abstained</td><td class="num best">8/20</td><td class="num loss">1/20</td><td class="num loss">0/20</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="read">
+  <p>
+    The plain-prompted baselines achieve <strong>higher strict accuracy on the
+    public benchmarks</strong>, since they pay no abstention penalty and
+    benefit from any memorization of the benchmark contents. This is precisely
+    why strict accuracy on contaminated benchmarks is the wrong success metric
+    for a verification instrument; the last two rows of the table are the
+    operative comparison.
+  </p>
+
+  <h3>4.2&ensp;Solo judges</h3>
+  </div>
+  <div class="tbl-scroll">
+    <table>
+      <caption>Each judge's archived solo verdicts scored as its own instrument, pooled over 380 labeled claims.</caption>
       <thead><tr><th>Instrument</th><th class="num">Strict</th><th class="num">Risk</th><th class="num">Coverage</th></tr></thead>
       <tbody>
-        <tr class="em-row"><td>Panel (jury + gates)</td><td class="num">0.716</td><td class="num best">0.072</td><td class="num">0.771</td></tr>
+        <tr class="em-row"><td>Jury + gates</td><td class="num">0.716</td><td class="num best">0.072</td><td class="num">0.771</td></tr>
         <tr><td>gemini-3.5-flash solo</td><td class="num best">0.734</td><td class="num">0.091</td><td class="num">0.808</td></tr>
         <tr><td>qwen3.7-max solo</td><td class="num">0.734</td><td class="num">0.091</td><td class="num">0.808</td></tr>
         <tr><td>nemotron solo</td><td class="num">0.705</td><td class="num">0.095</td><td class="num">0.779</td></tr>
@@ -882,142 +704,152 @@
       </tbody>
     </table>
   </div>
+  <div class="read">
   <p>
-    On pooled strict accuracy the jury is <strong>not a free lunch</strong> —
-    the cheapest model in the pool wins FEVER (0.94 vs 0.90) and
-    SciFact-parametric (0.70 vs 0.50) outright. But the best judge changes
-    with every dataset, and you only know it in hindsight. What the panel buys
-    is the <strong>worst case</strong>: every solo judge has at least one
-    regime with risk ≥ 0.106 (single-judge risk ranges to 0.348 on SciFact,
-    0.364 on Climate); outside the contested regime the panel never exceeds
-    0.049. And on the no-hallucination goal the jury dominates outright — on
-    Tier-3 parametric it is the <em>only</em> configuration at risk 0.000
-    with meaningful coverage. The gates need multiple votes to work: a solo
-    judge has no polar-conflict signal.
+    On pooled strict accuracy the jury does not outperform its own members:
+    the cheapest model in the pool scores higher on FEVER (0.94 vs. 0.90) and
+    on SciFact (0.70 vs. 0.50). However, the best solo judge changes with
+    every dataset and is only identifiable in hindsight. What the jury
+    provides is protection in the <strong>worst case</strong>. Every solo
+    judge has at least one regime with a risk of 0.106 or higher, and
+    single-judge risk ranges up to 0.348 on SciFact and 0.364 on
+    Climate-FEVER, whereas outside the contested regime the jury's risk never
+    exceeds 0.049. On post-cutoff claims the jury is the only configuration
+    that reaches a risk of 0.000 at meaningful coverage. The commit gates
+    require multiple votes to function; a solo judge has no polar-conflict
+    signal.
   </p>
+
+  <h3>4.3&ensp;How many judges are needed?</h3>
+  </div>
   <div class="tbl-scroll">
     <table>
-      <caption>How many judges? Every k-subset of the archived votes, re-aggregated under the same gates.</caption>
+      <caption>Every k-subset of the judge roster, re-aggregated from archived votes under the same gates.</caption>
       <thead><tr><th>Regime</th><th>k=1 (5 solo judges)</th><th>k=3 (all 10 subsets)</th><th class="num">k=5</th></tr></thead>
       <tbody>
         <tr><td>FEVER strict / risk</td><td>0.874 avg / risk up to <span class="loss">0.116</span></td><td>0.901 / 0.032–0.054</td><td class="num">0.900 / 0.043</td></tr>
-        <tr class="em-row"><td>Tier-3 parametric risk</td><td>0.000–<span class="loss">0.286</span></td><td><strong>0.000 in all ten subsets</strong></td><td class="num">0.000</td></tr>
+        <tr class="em-row"><td>Post-cutoff risk</td><td>0.000–<span class="loss">0.286</span></td><td><strong>0.000 in all ten subsets</strong></td><td class="num">0.000</td></tr>
         <tr><td>SciFact evidence strict</td><td>0.100–0.900</td><td>0.833–0.900</td><td class="num">0.867</td></tr>
         <tr><td>Pooled strict / risk</td><td>0.699 / 0.096</td><td>0.711 / 0.082</td><td class="num">0.691 / 0.080</td></tr>
       </tbody>
     </table>
   </div>
+  <div class="read">
   <p>
-    Every 3-judge subset preserves the headline safety property, and the k=3
-    spread is tight where k=1 is a lottery. <strong>Three judges are the
-    recommended cost default</strong> — ~40% cheaper per claim at equal risk;
-    five buy variance reduction on contested regimes, not safety.
+    Every 3-judge subset preserves the zero-risk property on post-cutoff
+    claims, and the spread across the ten 3-judge subsets is narrow where the
+    spread across single judges is wide. <strong>We therefore recommend three
+    judges as the cost default</strong>, which is approximately 40% cheaper
+    per claim at equal risk. The two additional judges buy variance reduction
+    on the contested regimes rather than safety.
   </p>
-  <h3>One frontier model instead of a mid-tier jury?</h3>
+
+  <h3>4.4&ensp;A frontier model in place of the jury</h3>
   <p>
-    An Opus-class assistant judging the same claims is the strongest
-    single-model comparison available: on parametric truth it wins (CREAK 0.96
-    vs the panel's 0.78 strict; SciFact 0.867 from memory — matching the
-    panel's <em>evidence-mode</em> score). On dispute discipline it does not:
-    it committed on <strong>17 of 20 no-consensus claims</strong> (the panel
-    commits 12/20) — more knowledge, same unwarranted certainty. With web
-    access it matches the evidence ceiling (1.000) at slightly higher risk.
-    (Directional: the frontier baseline judged claims in batches; panel judges
-    see claims independently.)
+    An Opus-class assistant judging the same claims provides the strongest
+    single-model comparison available. On parametric truth accuracy it wins,
+    scoring 0.96 on CREAK against the jury's 0.78 strict, and 0.867 on SciFact
+    from memory, which matches the jury's evidence-mode score. On dispute
+    discipline it does not: it committed on <strong>17 of the 20 no-consensus
+    claims</strong>, compared with 12 of 20 for the jury. Greater knowledge
+    did not produce greater caution. With web access it matches the
+    evidence-mode ceiling (1.000) at slightly higher risk. This comparison is
+    directional, since the frontier baseline judged claims in batches while
+    the jury judges each claim independently.
   </p>
-  <h3>Vanilla single-model fact-checking (no machinery at all)</h3>
-  <div class="tbl-scroll">
-    <table>
-      <caption>One model, one plain "true/false/uncertain" prompt, no checkability step, no gates, no jury. Strict / risk per regime.</caption>
-      <thead><tr><th>Regime</th><th class="num">Panel (v3)</th><th class="num">sonnet-4.5 vanilla</th><th class="num">gemini-flash vanilla</th></tr></thead>
-      <tbody>
-        <tr><td>FEVER 100</td><td class="num">0.900 / 0.043</td><td class="num">0.920 / 0.071</td><td class="num">0.960 / 0.040</td></tr>
-        <tr><td>CREAK 100</td><td class="num">0.780 / <span class="best">0.049</span></td><td class="num">0.880 / 0.093</td><td class="num">0.880 / 0.083</td></tr>
-        <tr><td>Climate-FEVER 60</td><td class="num">0.467 / 0.263</td><td class="num">0.667 / 0.273</td><td class="num">0.650 / 0.316</td></tr>
-        <tr><td>SciFact 30 (param)</td><td class="num">0.500 / 0.118</td><td class="num">0.667 / 0.310</td><td class="num">0.900 / 0.069</td></tr>
-        <tr class="em-row"><td>Tier-3 30 (param)</td><td class="num">0.167 / <span class="best">0.000</span></td><td class="num">0.433 / <span class="loss">0.480</span></td><td class="num">0.400 / <span class="loss">0.500</span></td></tr>
-        <tr class="em-row"><td>No-consensus claims abstained</td><td class="num best">8/20</td><td class="num loss">1/20</td><td class="num loss">0/20</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p>
-    Vanilla <strong>wins strict accuracy on the public benchmarks</strong> —
-    no abstention tax, plus whatever memorization contributes — which is
-    exactly why strict accuracy on contaminated benchmarks is the wrong
-    success metric for a verification instrument. The bottom rows are the
-    ones that matter: on post-cutoff claims a plain-prompted model answers at
-    0.80+ coverage and is <strong>wrong on half of what it commits to</strong>
-    (risk 0.48–0.50 vs the panel's 0.000), and it abstains on at most 1 of 20
-    no-consensus claims (panel: 8).
-  </p>
+
   <div class="note">
-    <span class="t">The jury's value, stated plainly.</span>
-    Worst-case risk insurance and dispute discipline — not average accuracy.
-    For cheap truth-checking of easy claims, one good model suffices. For an
-    instrument that does not confidently hallucinate and can say <em>this
-    claim is not as settled as it sounds</em>, the machinery is the point.
+    <span class="t">Summary.</span>
+    The jury buys worst-case risk insurance and dispute discipline, not
+    average accuracy. If the goal is cheap truth-checking of easy claims, one
+    good model is sufficient. If the goal is an instrument that does not
+    confidently hallucinate and can report that a claim is not as settled as
+    it sounds, the panel machinery is what provides it.
+  </div>
   </div>
 </section>
 
-<!-- ============ TAKEAWAYS ============ -->
-<section id="takeaways">
-  <h2><span class="num">7</span>What the numbers say</h2>
-  <ul class="clean">
-    <li><strong>Overclaim detection works when the labels measure the construct:</strong> flag precision 1.000 / F1 0.921 on the hand-curated set, with 40/40 settled hard negatives correctly resolved — no hedging tax. Mined benchmark NEI/DISPUTED labels do <em>not</em> measure the construct; that finding is part of the result.</li>
-    <li><strong>v3.1 parametric mode does not confidently hallucinate on unknowable claims:</strong> Tier-3 risk 0.000 (v2: 0.333 at ~99 confidence; a plain-prompted single model: 0.48–0.50); CREAK wrong commits halved in a same-panel comparison.</li>
-    <li><strong>v3.1 evidence mode is validated at ceiling:</strong> 1.000 strict at full coverage, every verdict cited, blind-control confirmed. On expert claims it matches v2 risk while converting jury splits into labeled abstentions.</li>
-    <li><strong>The jury buys worst-case risk and dispute discipline, not average accuracy:</strong> the best solo judge beats the panel on pooled strict, but every solo judge has a failure regime the panel does not; a frontier model beats the panel on truth and still overcommits on 17/20 no-consensus claims. Three judges preserve the safety properties at 60% of the cost.</li>
-    <li><strong>Abstentions now carry epistemic content:</strong> <code>contested</code> vs <code>uncertain</code>, per-judge status votes, <code>disputed_by</code>, and recorded <code>abstain_reason</code>/<code>flag_reason</code> in every artifact.</li>
-    <li><strong>The open frontier is subtle in-the-wild dispute:</strong> precise on curated contested claims, low recall on naturally-occurring dispute even after dispute-aware retrieval — partly label semantics, partly a real detector limit.</li>
-    <li><strong>Confidence numbers remain decorative.</strong> Safety comes from gates + status machinery, not the 0–100 field.</li>
+<!-- ============ 5 LIMITATIONS ============ -->
+<section id="limitations">
+  <div class="read">
+  <h2><span class="no">5</span>Limitations</h2>
+  <ul>
+    <li><strong>Benchmark contamination.</strong> FEVER, CREAK, Climate-FEVER,
+      and SciFact are public datasets that may appear in model training data,
+      so the parametric scores are memorization-bounded ceilings. The more
+      informative tests are the post-cutoff set and evidence mode.</li>
+    <li><strong><code>overclaims_v1</code> is small and self-curated</strong>
+      (n = 44, LLM-assisted authorship with per-claim rationales, and
+      single-team labels). It is a positive control on a set built to measure
+      the construct, not an estimate of in-the-wild recall; the climate
+      testbed shows that in-the-wild recall is much lower. Independent
+      labeling would strengthen this result.</li>
+    <li><strong>Flag-metric conventions differ per testbed.</strong>
+      Climate-FEVER positives are the NEI/DISPUTED rows, and SciFact positives
+      are the NEI rows, which are relative to the paired abstract. Neither
+      label set was authored to mean "contested in the world," which is why
+      those scores are reported as measurement validity rather than as
+      detector performance.</li>
+    <li><strong>Small sample sizes on the decisive sets</strong> (SciFact,
+      post-cutoff, and overclaims: n = 30–44). The deltas are large and
+      consistent, but the confidence intervals are wide. LLM output is
+      non-deterministic even at temperature 0; SciFact parametric was
+      replicated twice (agreement within one claim), and the other rows are
+      single replications.</li>
+    <li><strong>Benchmark labels are not oracles.</strong> Abstract-relative
+      labels can be defensibly disputed by a panel that reads the primary
+      source, and the ten unanimous contra-label climate verdicts are
+      label-noise candidates.</li>
+    <li><strong>The frontier-model baseline is directional</strong>, since it
+      judged claims in batches, which permits cross-claim leakage on paired
+      claims.</li>
+    <li><strong>Naturally-occurring dispute remains the open problem.</strong>
+      The detector is precise on curated contested claims, but its recall on
+      subtle in-the-wild dispute is low even with dispute-aware
+      retrieval.</li>
   </ul>
+  </div>
 </section>
 
-<!-- ============ CAVEATS ============ -->
-<section id="caveats">
-  <h2><span class="num">8</span>Caveats a methods section must disclose</h2>
-  <ul class="clean">
-    <li><strong>Version tags are load-bearing.</strong> † rows (FEVER, Climate-FEVER, Tier-3-evidence baselines) come from the v1 panel, which differs from v2/v3/v3.1 by one model. Same-panel comparisons are identified in §2; do not quote cross-version deltas without the tag.</li>
-    <li><strong>Two modes, never pooled.</strong> <code>auto</code> runs are mixed by construction and reported as such (mode stamped per claim).</li>
-    <li><strong>Benchmark contamination.</strong> FEVER, CREAK, Climate-FEVER, and SciFact are public datasets that may appear in training data; parametric scores are memorization-bounded <em>ceilings</em>. The honest tests are Tier-3 (post-cutoff) and evidence mode.</li>
-    <li><strong>Benchmark labels are not oracles</strong> (<code>scifact_1072</code>): abstract-relative labels can be defensibly disputed by a panel reading the primary source.</li>
-    <li><strong>Replication.</strong> SciFact parametric is replicated ×2 under v3 (within one claim); all other rows are single replications. LLM output varies even at temperature 0.</li>
-    <li><strong>Small n on the decisive sets</strong> (SciFact, Tier-3: n = 30): deltas are large and consistent, intervals wide.</li>
-    <li><strong>Slug drift.</strong> Trust each run's <code>manifest</code> (config snapshot, key fingerprint, package versions), not model names alone.</li>
-    <li><strong><code>overclaims_v1</code> is small and self-curated</strong> (n = 44, LLM-assisted authorship, single-team labels): a positive control on a set built to measure the construct, not an in-the-wild recall estimate — the climate testbed shows in-the-wild recall is much lower.</li>
-    <li><strong>Flag-metric conventions differ per testbed:</strong> Climate positives are the 20 NEI/DISPUTED testbed rows; SciFact positives are NEI rows (abstract-relative). Neither label set was authored to mean "world-contested" — the mismatch is the finding.</li>
-    <li><strong>The frontier-model baseline is directional:</strong> claims were judged in batches (cross-claim leakage), unlike the panel's independent per-claim calls.</li>
-  </ul>
-</section>
-
-<!-- ============ REPRODUCE ============ -->
+<!-- ============ 6 REPRODUCE + CITE ============ -->
 <section id="reproduce">
-  <h2><span class="num">9</span>Reproduce</h2>
-<pre><code><span class="cmt"># Parametric on any labeled set (v3.1 instrument is the checked-in default)</span>
-python convert_dataset.py scifact --n 30        <span class="cmt"># -&gt; datasets\scifact_30.jsonl</span>
-python batch_verify.py datasets\scifact_30.jsonl
+  <div class="read">
+  <h2><span class="no">6</span>Reproducibility</h2>
+  <p>
+    All experiments run from a single repository with one OpenRouter key.
+    Every number reported on this page traces to a metrics artifact in a named
+    run directory, and every run embeds a provenance manifest containing the
+    configuration snapshot, git commit, package versions, and token usage. The
+    test suite (187 tests) runs offline at no cost.
+  </p>
+  </div>
+<pre><code><span class="cmt"># Overclaim detection: status-first assessment + flag P/R/F1 vs status labels</span>
+python batch_verify.py datasets\overclaims_v1.jsonl --epistemic
+python batch_verify.py datasets\overclaims_v1.jsonl --epistemic --evidence
 
-<span class="cmt"># Evidence-auto (needs TAVILY_API_KEY; routes per claim)</span>
-python batch_verify.py datasets\scifact_30.jsonl --evidence auto
+<span class="cmt"># Claim verification on a labeled benchmark sample</span>
+python convert_dataset.py fever --n 100
+python batch_verify.py datasets\fever_100.jsonl
 
-<span class="cmt"># Ceiling test: post-cutoff claims, forced evidence</span>
+<span class="cmt"># Evidence ceiling test: post-cutoff claims, forced evidence (needs TAVILY_API_KEY)</span>
 python batch_verify.py datasets\tier3_claims.jsonl --evidence
 
-<span class="cmt"># Abstention testbed: include no-consensus claims as unlabeled rows</span>
-python convert_dataset.py climate-fever --n 60 --include-unlabeled 20
+<span class="cmt"># Ablations (offline, free: re-score archived panel votes)</span>
+python ablation\solo_ablation.py
+python ablation\k_judge_curve.py</code></pre>
 
-<span class="cmt"># Overclaim detection: status-first assessment + flag P/R/F1 vs status labels</span>
-python batch_verify.py datasets\overclaims_v1.jsonl --epistemic
-python batch_verify.py datasets\overclaims_v1.jsonl --epistemic --evidence</code></pre>
-  <p class="sub">
-    Each run writes <code>metrics.json</code> (incl. <code>risk</code>,
-    <code>abstention_breakdown</code>, unlabeled-testbed stats), a per-claim
-    <code>summary.csv</code>, and full <code>&lt;id&gt;_r&lt;k&gt;.json</code>
-    records with the provenance manifest. Every figure on this page traces to a
-    named run directory in the
-    <a href="https://github.com/nielseni6/claimcourt/blob/main/docs/validation_results.md">write-up's provenance table</a> ·
-    evidence-mode design: <a href="https://github.com/nielseni6/claimcourt/blob/main/docs/evidence_mode_spec.md">evidence_mode_spec.md</a>.
-  </p>
+  <div class="read" id="cite">
+  <h3>Citation</h3>
+<pre><code>@software{nielsen2026claimcourt,
+  author  = {Nielsen, Ian},
+  title   = {{ClaimCourt}: A Cross-Family {LLM} Jury for
+             Overclaim Detection and Claim Verification},
+  year    = {2026},
+  version = {0.4.0},
+  url     = {https://github.com/nielseni6/claimcourt},
+  license = {MIT}
+}</code></pre>
+  </div>
 </section>
 
 </div>
@@ -1025,7 +857,7 @@ python batch_verify.py datasets\overclaims_v1.jsonl --epistemic --evidence</code
 
 <footer>
   <div class="wrap">
-    <span>ClaimCourt — multi-model overclaim detection + claim verification · MIT</span>
+    <span>ClaimCourt · overclaim detection with an LLM jury · MIT license</span>
     <a href="https://github.com/nielseni6/claimcourt">github.com/nielseni6/claimcourt</a>
   </div>
 </footer>
@@ -1033,31 +865,13 @@ python batch_verify.py datasets\overclaims_v1.jsonl --epistemic --evidence</code
 <script>
   (function(){
     var root=document.documentElement, btn=document.getElementById('themeToggle');
-    function apply(t){ root.setAttribute('data-theme',t); }
     if(btn){ btn.addEventListener('click',function(){
       var cur=root.getAttribute('data-theme');
       if(!cur){ cur = window.matchMedia('(prefers-color-scheme:dark)').matches ? 'dark':'light'; }
-      apply(cur==='dark'?'light':'dark');
+      root.setAttribute('data-theme', cur==='dark'?'light':'dark');
     }); }
-
-    // scrollspy: highlight the nav link for the section in view
-    var links=[].slice.call(document.querySelectorAll('.toc-links a'));
-    var map={};
-    links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
-    var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
-    if('IntersectionObserver' in window && secs.length){
-      var obs=new IntersectionObserver(function(entries){
-        entries.forEach(function(e){
-          if(e.isIntersecting){
-            links.forEach(function(l){ l.classList.remove('active'); });
-            var a=map[e.target.id];
-            if(a){ a.classList.add('active'); a.scrollIntoView({block:'nearest',inline:'nearest'}); }
-          }
-        });
-      },{rootMargin:'-45% 0px -50% 0px',threshold:0});
-      secs.forEach(function(s){ obs.observe(s); });
-    }
   })();
 </script>
+
 </body>
 </html>
