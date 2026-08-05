@@ -1,10 +1,10 @@
 # ClaimCourt — instrument validation
 
 How well does a multi-model jury judge whether a claim deserves its
-conclusive framing — and, just as important, does it know when it cannot?
-This document reports the validation of the shipping instrument against
-ground-truth labels, with the raw metrics, per-claim evidence, and the
-caveats a methods section would have to disclose.
+conclusive framing? Just as important, does it know when it cannot? This
+document reports the validation of the instrument against ground-truth
+labels, with the raw metrics, per-claim evidence, and the caveats a methods
+section would have to disclose.
 
 The instrument is built for AI-assisted academic research. An AI assistant
 can present claims with a confidence that takes substantial human effort to
@@ -12,7 +12,7 @@ check, and a dubious claim that survives unexamined can undermine the
 validity of the finished work. The panel's job is to identify those claims
 early: any claim whose conclusive framing is not warranted is flagged and
 reported to the researcher, who verifies it with their own judgment. It is a
-screening instrument — it directs human verification rather than replacing
+screening instrument that directs human verification rather than replacing
 it.
 
 The panel is treated as a **measuring instrument**, not a chatbot: before its
@@ -20,13 +20,12 @@ verdicts can be trusted in a study, its error rate against ground-truth
 labels has to be characterized. That is what `batch_verify.py` does, and this
 document is the record.
 
-> **Two modes, never pooled.** *Parametric* mode judges a claim from the
-> models' internal knowledge alone. *Evidence* mode grounds every verdict in
-> a shared, archived web-retrieval dossier. These are different instruments
-> with different failure modes; their numbers are reported side by side but
-> never averaged. Every artifact stamps `verification_mode` per claim. The
-> overclaim assessment (`--epistemic`, §2) exists in both modes and follows
-> the same rule.
+> **Two modes.** *Parametric* mode judges a claim from the models' internal
+> knowledge alone. *Evidence* mode grounds every verdict in a shared,
+> archived web-retrieval dossier. The two have different failure modes, so
+> their results are presented side by side, and every artifact stamps
+> `verification_mode` per claim. The overclaim assessment (`--epistemic`,
+> §2) exists in both modes.
 
 ---
 
@@ -71,8 +70,8 @@ abstain reason recorded per claim.
 **Evidence mode.** A retriever builds one shared, archived web dossier per
 claim. Four judges vote on the dossier and one evidence-blind control judge
 votes without it; judges must cite dossier items, and a committed verdict
-without a citation is downgraded to an abstention. The design is asymmetric
-by intent: the instrument is cautious when reasoning from memory and decisive
+without a citation is downgraded to an abstention. The method is asymmetric
+by design, being cautious when reasoning from memory and decisive
 when reliable cited evidence settles the claim. Caution belongs at the point
 of ignorance, not at the point of evidence; groundedness is enforced
 structurally (citations and gates) rather than by prompt-level hedging. For
@@ -89,6 +88,12 @@ disagreement, and not only confirmation, is surfaced.
 - **Coverage** — the fraction of claims committed on rather than abstained.
 - **Flag precision / recall / F1** — the overclaim flag scored against status
   labels, where positives are the contested and unresolvable claims.
+  Precision is the fraction of flagged claims that really are contested or
+  unresolvable: high precision means few false alarms, so a flag can be
+  trusted when it fires. Recall is the fraction of the genuinely contested
+  or unresolvable claims that get flagged: high recall means few overclaims
+  slip through unflagged. F1 is the harmonic mean of precision and recall,
+  and is high only when both are.
 - **Evidence shift** — the fraction of evidence-blind control votes that
   disagree with the dossier panel: how much the evidence moved the verdict.
 
@@ -111,8 +116,12 @@ hedging. We ran two replications, for a total of 88 assessments
 | Flag F1 | **0.921** |
 | Settled subset: truth accuracy | **40/40** at 1.00 coverage |
 
-The full status confusion (label → assessment, pooled over both
-replications):
+The full status confusion, pooled over both replications. Each row is a
+ground-truth status label, each column is the status the panel assigned, and
+each cell counts assessments (88 in total; row totals in parentheses). The
+diagonal is agreement. Anything off the diagonal in the settled row is a
+false alarm, and anything in the settled column below the first row is a
+missed overclaim:
 
 | | → settled | → contested | → unresolvable |
 |---|---:|---:|---:|
@@ -126,8 +135,9 @@ This indicates that the instrument does not achieve its dispute sensitivity
 by hedging on resolved questions. The recall misses concentrate in four
 nutrition and psychology replication debates that the judges declare settled
 (7 of the 48 positive assessments), and no unresolvable claim was ever
-classified as settled — contested and unresolvable are confused with each
-other, but the flag fires either way.
+classified as settled. The panel does confuse contested and unresolvable
+with each other (the 12 in the bottom row), but that distinction does not
+affect the flag, which fires on either status.
 
 ### 2.2 Mined NEI labels do not measure overclaiming
 
@@ -165,7 +175,7 @@ debates in the wider literature — in these cases the flags disagree with the
 labels in the direction of being correct. The correctly flagged positives
 include both halves of the opposite-polarity pair `scifact_1074`/`1075`.
 
-**Finding (three datasets).** NEI/DISPUTED labels mined from existing
+**Finding (three testbeds).** NEI/DISPUTED labels mined from existing
 benchmarks do not measure the overclaim construct; only labels authored
 against the construct do. We report the benchmark runs as a
 measurement-validity result rather than as detector failure, and we caution
@@ -331,8 +341,10 @@ SciFact (0.70 vs. 0.50). However, the best solo judge changes with every
 dataset and is only identifiable in hindsight. What the jury provides is
 protection in the worst case. Every solo judge has at least one regime with a
 risk of 0.106 or higher, and single-judge risk ranges up to 0.348 on SciFact
-and 0.364 on Climate-FEVER, whereas outside the contested regime the jury's
-risk never exceeds 0.049. On post-cutoff claims the jury is the only
+and 0.364 on Climate-FEVER, whereas outside the contested and
+expert-biomedical regimes the jury's risk never exceeds 0.049 (SciFact
+parametric is 0.118, recovered to 0.037 by evidence routing, §3.2). On
+post-cutoff claims the jury is the only
 configuration that reaches a risk of 0.000 at meaningful coverage. The
 commit gates require multiple votes to function; a solo judge has no
 polar-conflict signal.
@@ -369,8 +381,9 @@ evidence-mode ceiling (1.000 on the post-cutoff set) at slightly higher risk
 on SciFact. This comparison is directional, since the frontier baseline
 judged claims in batches while the jury judges each claim independently.
 
-**Summary.** The jury buys worst-case risk insurance and dispute discipline,
-not average accuracy. If the goal is cheap truth-checking of easy claims, one
+**Summary.** The jury does not buy average accuracy. It buys fewer wrong
+commitments, and abstention instead of guessing when the judges split. If
+the goal is cheap truth-checking of easy claims, one
 good model is sufficient. If the goal is an instrument that does not
 confidently hallucinate and can report that a claim is not as settled as it
 sounds, the panel machinery is what provides it.
@@ -390,12 +403,12 @@ sounds, the panel machinery is what provides it.
    coverage on post-cutoff claims, every verdict cited, confirmed by the
    evidence-blind control. On expert biomedical claims it converts jury
    splits into labeled abstentions rather than plurality commits.
-4. **The jury buys worst-case risk and dispute discipline, not average
-   accuracy** (§4): the best solo judge beats the panel on pooled strict
-   accuracy, but every solo judge has a failure regime the panel does not,
-   and a frontier model that beats the panel on truth still overcommits on
-   17 of 20 no-consensus claims. Three judges preserve the safety properties
-   at 60% of the cost.
+4. **The jury does not buy average accuracy; it buys fewer wrong
+   commitments and disciplined abstention on disputed claims** (§4): the
+   best solo judge beats the panel on pooled strict accuracy, but every
+   solo judge has a failure regime the panel does not, and a frontier model
+   that beats the panel on truth still overcommits on 17 of 20 no-consensus
+   claims. Three judges keep those properties at 60% of the cost.
 5. **Abstentions carry epistemic content**: `contested` versus `uncertain`,
    per-judge status votes, `disputed_by`, and a recorded `abstain_reason` or
    `flag_reason` in every artifact.
@@ -502,8 +515,7 @@ Overclaim-detection and baseline runs (`outputs/epistemic/`,
 
 Run-directory names carry internal development prefixes (`v3_`, `v31_`); the
 parametric judging procedure is identical across the two prefixes, and all
-reported numbers come from the shipping instrument, which is the checked-in
-default configuration. Runs split across suffixed directories are
+reported numbers come from the checked-in default configuration. Runs split across suffixed directories are
 interrupted batches resumed by claim-level top-up; the
 `*_merged_metrics.json` files beside them are the authoritative merged
 scores. The §4.2/§4.3 ablations are offline re-aggregations of the archived

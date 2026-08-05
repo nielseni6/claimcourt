@@ -62,10 +62,9 @@ unresolvable`, with a rotating dispute-map probe (a neutral survey of the
 support and dispute that actually exist) as the counter to unanimous shared
 bias. Truth verdicts are `true / false / contested / uncertain`: judges
 classify each claim's *checkability* before voting, and committed verdicts
-must survive a polar-conflict veto and a commit threshold. Two modes are
-reported as separate instruments, never pooled: *parametric* (internal
-knowledge only) and *evidence* (verdicts grounded in a shared, archived web
-dossier). The ablations compare the jury to solo judges and to a single
+must survive a polar-conflict veto and a commit threshold. Results for the
+two modes are reported side by side: *parametric* (internal knowledge only)
+and *evidence* (verdicts grounded in a shared, archived web dossier). The ablations compare the jury to solo judges and to a single
 frontier model. The jury does not win on average accuracy. What it buys is
 protection at the worst case: **fewer wrong commitments, and abstention
 instead of guessing when the judges split**. Three judges keep those

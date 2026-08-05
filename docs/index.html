@@ -234,7 +234,7 @@
       </div>
       <div class="kpi">
         <div class="num">k=3</div>
-        <div class="lbl">three judges retain the safety properties of the five-judge panel at 60% of the cost</div>
+        <div class="lbl">three judges keep the five-judge panel's protection at 60% of the cost</div>
       </div>
     </div>
   </div>
@@ -271,19 +271,19 @@
     of 1.000 at full coverage</strong> when verdicts are grounded in an
     archived evidence dossier, with every verdict citing its sources. Ablation
     studies against solo judges, a frontier model, and a no-machinery baseline
-    indicate that the jury's value lies in <strong>worst-case risk and dispute
-    discipline rather than average accuracy</strong>, and that three judges are
-    sufficient.
+    indicate that the jury's value is <strong>fewer wrong commitments and
+    disciplined abstention on disputed claims, rather than higher average
+    accuracy</strong>, and that three judges are sufficient.
   </p>
 </div>
 
 <div class="note read">
   <span class="t">Intended use.</span>
-  This instrument is a screening tool for AI-assisted research. It identifies
-  claims whose conclusive framing is not warranted — claims an AI assistant
-  may state confidently but that would take substantial human effort to verify
-  — and reports them to the researcher, who verifies them with their own
-  judgment. The instrument directs human verification; it does not replace it.
+  This instrument is a screening tool for AI-assisted research. AI assistants
+  can state a claim confidently even when verifying it would take substantial
+  human effort. The instrument identifies claims whose conclusive framing is
+  not warranted and reports them to the researcher, who checks them with their
+  own judgment. It directs human verification; it does not replace it.
 </div>
 
 <!-- ============ 1 METHOD ============ -->
@@ -344,7 +344,15 @@
     <li><strong>Strict accuracy</strong> — the fraction of all labeled claims judged correctly, with abstentions counted as wrong.</li>
     <li><strong>Risk</strong> — the error rate among the claims the panel commits on. For a hallucination-averse instrument, this is the number to minimize.</li>
     <li><strong>Coverage</strong> — the fraction of claims the panel committed on rather than abstained.</li>
-    <li><strong>Flag precision / recall / F1</strong> — the overclaim flag scored against status labels, where positives are the contested and unresolvable claims.</li>
+    <li><strong>Flag precision / recall / F1</strong> — the overclaim flag
+      scored against status labels, where positives are the contested and
+      unresolvable claims. Precision is the fraction of flagged claims that
+      really are contested or unresolvable: high precision means few false
+      alarms, so a flag can be trusted when it fires. Recall is the fraction
+      of the genuinely contested or unresolvable claims that get flagged:
+      high recall means few overclaims slip through unflagged. F1 is the
+      harmonic mean of precision and recall, and is high only when both
+      are.</li>
   </ul>
   </div>
 </section>
@@ -378,7 +386,7 @@
       <text class="c-ax" x="625" y="18" text-anchor="middle">1.0</text>
 
       <text class="c-lbl" x="163" y="49" text-anchor="end">overclaims_v1</text>
-      <text class="c-tag" x="163" y="62" text-anchor="end">construct-labeled · P 1.000 R .854</text>
+      <text class="c-tag" x="163" y="62" text-anchor="end">authored · P 1.000 R .854</text>
       <rect class="bar-flag" x="175" y="38" width="414.5" height="20" rx="4"/>
       <text class="c-val" x="597" y="53">.921</text>
 
@@ -713,8 +721,10 @@
     provides is protection in the <strong>worst case</strong>. Every solo
     judge has at least one regime with a risk of 0.106 or higher, and
     single-judge risk ranges up to 0.348 on SciFact and 0.364 on
-    Climate-FEVER, whereas outside the contested regime the jury's risk never
-    exceeds 0.049. On post-cutoff claims the jury is the only configuration
+    Climate-FEVER, whereas outside the contested and expert-biomedical
+    regimes the jury's risk never exceeds 0.049 (SciFact parametric is 0.118,
+    recovered to 0.037 by evidence routing, Section 3.2). On post-cutoff
+    claims the jury is the only configuration
     that reaches a risk of 0.000 at meaningful coverage. The commit gates
     require multiple votes to function; a solo judge has no polar-conflict
     signal.
@@ -760,8 +770,9 @@
 
   <div class="note">
     <span class="t">Summary.</span>
-    The jury buys worst-case risk insurance and dispute discipline, not
-    average accuracy. If the goal is cheap truth-checking of easy claims, one
+    The jury does not buy average accuracy. It buys fewer wrong commitments,
+    and abstention instead of guessing when the judges split.
+    If the goal is cheap truth-checking of easy claims, one
     good model is sufficient. If the goal is an instrument that does not
     confidently hallucinate and can report that a claim is not as settled as
     it sounds, the panel machinery is what provides it.
