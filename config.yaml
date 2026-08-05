@@ -11,10 +11,10 @@ openrouter:
     - "~/AppData/Local/hermes/.env"   # Hermes Agent on Windows
     - "~/.hermes/.env"                # Hermes Agent on Linux/macOS
   # true = .env FILES beat an inherited env var (default false = env var wins).
-  # Enabled here: this machine exports an unrelated project's key user-wide,
-  # which would otherwise silently win and bill the wrong account. The run
+  # Set true if your machine exports an unrelated OPENROUTER_API_KEY user-wide
+  # that would otherwise silently win and bill the wrong account. The run
   # manifest records api_key.source + fingerprint either way.
-  key_file_wins: true
+  key_file_wins: false
 
 # Best-of-N proposers. Deliberately DIFFERENT families for diversity.
 proposers:

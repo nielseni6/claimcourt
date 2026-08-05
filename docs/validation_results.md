@@ -484,10 +484,9 @@ python ablation\score_baselines.py
 
 Each run writes `metrics.json` (including `risk`, `abstention_breakdown`,
 flag metrics for `--epistemic`, and unlabeled-testbed stats), a per-claim
-`summary.csv`, and full `<id>_r<k>.json` records with the provenance
-manifest.
+`summary.csv`, and full `<id>_r<k>.json` records with the run manifest.
 
-## 8. Provenance — run artifacts behind every number
+## 8. The run artifacts behind every number
 
 Truth-verification runs (`outputs/verify_batch/`):
 
@@ -519,7 +518,7 @@ reported numbers come from the checked-in default configuration. Runs split acro
 interrupted batches resumed by claim-level top-up; the
 `*_merged_metrics.json` files beside them are the authoritative merged
 scores. The §4.2/§4.3 ablations are offline re-aggregations of the archived
-per-judge votes in the run directories above, so their provenance is the
+per-judge votes in the run directories above, so they trace back to the
 same run directories.
 
 Design of evidence mode: [`evidence_mode_spec.md`](evidence_mode_spec.md).

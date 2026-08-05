@@ -69,8 +69,7 @@ frontier model. The jury does not win on average accuracy. What it buys is
 protection at the worst case: **fewer wrong commitments, and abstention
 instead of guessing when the judges split**. Three judges keep those
 properties at 60 % of the cost of five. The write-up lists its caveats
-(benchmark contamination, small n on the hard sets, LLM non-determinism) and
-documents a regression we introduced, measured, and fixed.
+(benchmark contamination, small n on the hard sets, LLM non-determinism).
 
 ## Flow
 
@@ -175,7 +174,7 @@ pcj/
   verify.py       claim verification engine (behind verify.py / batch_verify.py)
   epistemic.py    overclaim detection: status panel, dispute-map probe, flag gates
   evidence.py     evidence mode: retrieval, dossier build, per-claim routing
-  manifest.py     provenance manifest (config snapshot, versions, token usage)
+  manifest.py     run manifest (config snapshot, versions, token usage)
   graph.py        StateGraph wiring
 ```
 
@@ -192,7 +191,7 @@ pcj/
 
 Built to be usable as a research instrument, not just a tool:
 
-- **Provenance manifest** — every run's JSON embeds a `manifest`: full config
+- **Run manifest** — every run's JSON embeds a `manifest`: full config
   snapshot (models, settings), pipeline git commit, package versions, UTC
   timestamp, per-phase timings, and per-model/role token usage.
 - **Claim verification mode** — `python verify.py "statement"` decomposes a
@@ -226,7 +225,8 @@ Built to be usable as a research instrument, not just a tool:
   any candidate (a self-family-bias experiment knob).
 - **Tests** — `pytest` runs an offline suite (stubbed model calls, no key, no
   cost) covering aggregation, loop control, critic rotation, failure handling,
-  and provenance. `python selftest.py` is the dependency-light smoke variant.
+  and the run manifest. `python selftest.py` is the dependency-light smoke
+  variant.
 - **Citation** — see `CITATION.cff`.
 
 Reproducibility caveats to report in a methods section: LLM output is

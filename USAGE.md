@@ -21,7 +21,7 @@ Requires Python 3.10+.
 ## 2. API key
 
 You need an OpenRouter key (https://openrouter.ai/keys) with some credit.
-The pipeline finds it in this order — pick whichever fits:
+The pipeline finds it in this order; pick whichever fits:
 
 1. **Environment variable** — `OPENROUTER_API_KEY` already set in your shell.
 2. **Project `.env`** — `Copy-Item .env.example .env` (`cp` on Unix), then
@@ -31,16 +31,16 @@ The pipeline finds it in this order — pick whichever fits:
    (`%LOCALAPPDATA%\hermes\.env` on Windows, `~/.hermes/.env` on Linux/macOS).
    One key, both tools. Paths configurable via `key_env_fallback` in `config.yaml`.
 
-Default priority is env var → project `.env` → Hermes `.env`. If your machine
+Priority is env var → project `.env` → Hermes `.env`. If your machine
 exports an *unrelated* `OPENROUTER_API_KEY` user-wide (another project's key),
-set `key_file_wins: true` under `openrouter:` so the `.env` files outrank it —
-otherwise the env var silently wins and bills the wrong account. Every run's
+set `key_file_wins: true` under `openrouter:` so the `.env` files outrank it.
+Otherwise the env var silently wins and bills the wrong account. Every run's
 manifest records `api_key.source` and a key fingerprint (`sha256_10`), so you
 can always audit which key actually ran.
 
-## 3. Pre-flight checks (free — no API cost)
+## 3. Pre-flight checks (free, no API cost)
 
-**Offline self-test** (stubbed model calls — verifies graph wiring, the revise
+**Offline self-test** (stubbed model calls; verifies graph wiring, the revise
 loop, critic rotation, JSON-retry, and jury aggregation):
 ```powershell
 python selftest.py
@@ -48,7 +48,7 @@ python selftest.py
 Expect `ALL CHECKS PASSED`.
 
 **Full test suite** (same coverage plus failure injection, config back-compat,
-and provenance; requires `pip install -r requirements-dev.txt`):
+and the run manifest; requires `pip install -r requirements-dev.txt`):
 ```powershell
 pytest
 ```
@@ -58,7 +58,8 @@ pytest
 python -c "from pcj.config import load_config; import os; load_config('config.yaml'); print('key found:', bool(os.environ.get('OPENROUTER_API_KEY')))"
 ```
 
-**Model slugs** (OpenRouter renames/retires models — verify before first run):
+**Model slugs** (OpenRouter renames and retires models, so verify before the
+first run):
 ```powershell
 python list_models.py glm         # filter by substring; no arg = full catalog
 ```
@@ -113,7 +114,7 @@ Everything lives in `config.yaml`:
   than its author, rotated per candidate *and* per revise pass.
 - **`judges`** — the jury. All vote; majority wins, ties broken by mean score.
   Odd counts avoid ties.
-- Keep each entry's `family:` accurate — the different-family rule depends on it.
+- Keep each entry's `family:` accurate; the different-family rule depends on it.
 
 | Setting | Default | Meaning |
 |---------|---------|---------|
@@ -138,21 +139,22 @@ Everything lives in `config.yaml`:
 
 Roughly output tokens × number of model calls. With 3 proposers + 5 checkers:
 - `--no-revision`: ≈ **11 calls**.
-- Full (up to 3 revise passes): ≈ **15–26 calls** depending on convergence.
+- Full (shipped `max_revisions: 1`): ≈ **14–17 calls** when the loop
+  triggers; raising `max_revisions` to 3 allows up to ≈ 26.
 
-To economize: `--no-revision`, lower `max_revisions`, or shrink the pools.
+To economize: `--no-revision` or shrink the pools.
 
 ### Speed
 
-A full run is up to 9 *sequential* rounds (propose → critique → 3×[revise →
-critique] → jury), and every round waits for its slowest model. Each phase
-prints `[timing] <phase>: N.Ns` so you can see where time goes. Levers, in
-order of impact:
+A full run at the shipped `max_revisions: 1` is up to 5 *sequential* rounds
+(propose → critique → revise → critique → jury), and every round waits for
+its slowest model. Each phase prints `[timing] <phase>: N.Ns` so you can see
+where time goes. Levers, in order of impact:
 
-1. **`--no-revision`** — collapses 9 rounds to 3. The single biggest win; this
+1. **`--no-revision`** — collapses 5 rounds to 3. The single biggest win; this
    is also what the Hermes skill auto-runs.
-2. **`max_revisions: 1`** — one improvement pass instead of three (critics
-   often keep saying "revise"; extra passes have diminishing returns).
+2. **Keep `max_revisions` at 1** — each extra pass adds two rounds, and the
+   returns diminish fast (critics often keep saying "revise").
 3. **Swap thinking-heavy checkers for fast variants** — reasoning models
    (e.g. `google/gemini-2.5-pro`, `deepseek/deepseek-v4-pro`) are the slowest
    voices in critique and jury rounds; flash/lite variants (e.g.
@@ -164,7 +166,7 @@ order of impact:
 6. **`max_concurrency` ≥ jury size** (default 8) — otherwise the jury votes in
    two waves.
 
-## 9. Research use: batch runs, provenance, replication
+## 9. Research use: batch runs, records, replication
 
 **Batch a dataset.** Write tasks as JSONL (`id` optional; line number used if
 absent):
@@ -183,7 +185,7 @@ output_tokens, out_file`. The summary flushes per row, so an interrupted batch
 keeps everything completed so far. Runs are sequential by design (each run is
 already concurrent internally; serial keeps rate limits and cost predictable).
 
-**Provenance.** Every run JSON (single or batch) embeds a `manifest`:
+**Run records.** Every run JSON (single or batch) embeds a `manifest`:
 task, UTC timestamp, pipeline git commit, config path, full model roster
 (with per-model reasoning effort), all settings, Python/package versions,
 revise passes, per-phase timings, and token usage totaled by model and role.
@@ -191,7 +193,7 @@ Archive the JSON and your methods section writes itself.
 
 **Replication guidance.** LLM output is non-deterministic even at
 temperature 0 (provider-side batching/hardware). Report jury behavior across
-`--repeat N` runs — vote distributions and the `agreement` column — rather
+`--repeat N` runs (vote distributions and the `agreement` column) rather
 than a single sample. Model slugs resolve to provider deployments that drift
 over time; the manifest records what actually ran.
 
@@ -211,7 +213,7 @@ polar side → the jury is split → `contested`) and a `commit_threshold` on th
 winner's share of polar votes. `contested` means "credible sources disagree",
 `uncertain` means "cannot verify"; both are abstentions, reported separately,
 with the `abstain_reason` recorded per claim. Results print as a table and
-save to `outputs\verify_<stamp>.json` with the same provenance manifest.
+save to `outputs\verify_<stamp>.json` with the same run manifest.
 
 **Validate the instrument.** Before relying on panel verdicts in a study,
 measure its error rate on claims with known ground truth:
@@ -222,28 +224,28 @@ python batch_verify.py datasets/creak_100.jsonl --repeat 3
 `convert_dataset.py` samples balanced true/false claims from public
 benchmarks via the Hugging Face datasets-server — no extra dependencies:
 CREAK and FEVER gold-evidence (general knowledge), Climate-FEVER (real-world
-climate claims), SciFact (expert-written biomedical findings — the hardest
+climate claims), SciFact (expert-written biomedical findings, the hardest
 set), and BIG-bench misconceptions (common false beliefs). Deterministic with
 `--seed`; `--include-unlabeled N` adds NEI/DISPUTED claims (climate-fever) for
 probing the panel's `uncertain` behavior. **Contamination caveat:** these benchmarks
 predate the pool models' training cutoffs, so accuracy on them is an upper
-bound — complement with hand-written post-cutoff claims for an honest number.
-Input lines: `{"id": "c1", "claim": "...", "label": "true"}` (label optional —
+bound. Complement with hand-written post-cutoff claims for an honest number.
+Input lines: `{"id": "c1", "claim": "...", "label": "true"}` (label optional;
 unlabeled claims are assessed but excluded from metrics). Produces
 `summary.csv` (one row per claim×rep with verdict, correct, agreement,
 confidence) and `metrics.json`: **strict accuracy** (abstentions count wrong),
 **selective accuracy** (accuracy when the panel commits), **risk**
-(1 − selective: the error rate when committing — the number a
+(1 − selective: the error rate when committing, the number a
 hallucination-averse instrument minimizes), **coverage**, an
 **abstention breakdown** (`uncertain` vs `contested`), a confusion table,
-mean confidence on correct vs incorrect decisions, and — when unlabeled
-NEI/DISPUTED rows are present — their **abstention rate** (the panel should
+mean confidence on correct vs incorrect decisions, and, when unlabeled
+NEI/DISPUTED rows are present, their **abstention rate** (the panel should
 abstain on no-consensus claims; committing there is the failure mode).
 
 **Audit trail.** Add `--trace` to `run.py` / `verify.py` / `batch_verify.py`
 (or set `trace: true`) to embed every call's exact system prompt, user prompt,
-and raw response in the saved JSON. Large but complete — what a reviewer asks
-for.
+and raw response in the saved JSON. Large but complete: exactly what a
+reviewer asks for.
 
 **Evidence mode** (dossier-based retrieval; design: `docs/evidence_mode_spec.md`):
 ```powershell
@@ -251,14 +253,14 @@ python verify.py --evidence "recent claim"          # force evidence mode
 python batch_verify.py claims.jsonl --evidence auto # route per claim (stage 1 regex / stage 2 router / stage 3 escalation)
 python batch_verify.py claims.jsonl --evidence --dossier-from outputs\verify_batch\<run>  # replay archived dossiers
 ```
-Requires a search backend key (`TAVILY_API_KEY` or `BRAVE_API_KEY` via the
-same env/.env resolution — including sibling vars auto-loaded from the Hermes
-`.env` fallback file; or a self-hosted SearXNG). One shared dossier per
-claim (archived in the run JSON for replay), evidence-blind control judges
-(`evidence_shift` measures how much the evidence moved the panel), uncited
-verdicts downgrade to `uncertain`, and retrieval failures fall back to
-parametric **loudly** (`evidence_status`). Parametric and evidence results are
-different instruments — never pool them.
+Requires a search key: `TAVILY_API_KEY` or `BRAVE_API_KEY`, resolved the same
+way as the OpenRouter key (including the Hermes `.env` fallback), or a
+self-hosted SearXNG. One shared dossier per claim (archived in the run JSON
+for replay), evidence-blind control judges (`evidence_shift` measures how
+much the evidence moved the panel), uncited verdicts downgrade to
+`uncertain`, and retrieval failures fall back to parametric and are marked
+as such (`evidence_status`). Parametric and evidence results
+are different instruments; report them side by side.
 
 **Overclaim detection** (`--epistemic`; design + validation:
 `docs/validation_results.md` §2):
@@ -267,14 +269,14 @@ python batch_verify.py datasets/overclaims_v1.jsonl --epistemic              # p
 python batch_verify.py datasets/overclaims_v1.jsonl --epistemic --evidence   # dossier-grounded
 ```
 Instead of judging truth, the panel audits whether a claim's **conclusive
-framing is warranted**. Each judge classifies the claim's status —
+framing is warranted**. Each judge classifies the claim's status as
 `settled` (a consensus/verifiable answer exists; debunked myths are settled),
 `contested` (credible sources genuinely disagree today), or `unresolvable`
-(open question / unfalsifiable framing / facts unavailable) — and the claim is
+(open question, unfalsifiable framing, or facts unavailable), and the claim is
 **flagged as an overclaim when its aggregated status ≠ settled**. Before the
 panel votes, a rotating critic-pool model writes a neutral **dispute map**
 (what support and dispute actually exist, and where popular belief diverges
-from evidence) that every judge must confront — the counter to unanimous
+from evidence) that every judge must confront, which counters unanimous
 shared bias. Aggregation: `contested` on ≥ `epistemic_contested_min`
 contested votes or a true-vs-false polar conflict; `unresolvable` on a
 non-settled majority; otherwise `settled` with the truth verdict under the
@@ -287,7 +289,7 @@ Config knobs: `epistemic_contested_min`, `epistemic_probe`.
 **Validity design notes** (worth citing in methods): candidates are
 anonymized for critics and judges (no model names; critic identities
 stripped); each judge sees candidates in its own shuffled order (seeded by
-judge name — deterministic across runs); decisions record `agreement` and
+judge name, deterministic across runs); decisions record `agreement` and
 `panel_size` (intended vs actual) so dropped voices are visible in analysis.
 
 **Citing.** `CITATION.cff` at the repo root.
@@ -301,11 +303,11 @@ project on this machine:
 python claude_skill/install_claude_skill.py
 ```
 
-Installs to `~/.claude/skills/jury-verdict/SKILL.md` (project scope instead:
+Installs to `~/.claude/skills/claimcourt/SKILL.md` (project scope instead:
 `--skills-dir <repo>/.claude/skills`). Same behavior contract as the Hermes
 skill: self-contained briefs, auto-run for cheap/verify modes, ask before full
 runs, verdict + vote + dissent reporting. Invoke explicitly with
-`/jury-verdict` or by asking Claude to "convene the jury"; Claude also
+`/claimcourt` or by asking Claude to "convene the jury"; Claude also
 auto-invokes it for high-stakes questions. Re-run the installer if the repo
 moves.
 
@@ -320,8 +322,8 @@ python hermes_skill/install_hermes_skill.py
 
 The installer fills in your machine's absolute paths and copies the skill to
 Hermes' skills directory (auto-detected per OS; override with `--skills-dir`).
-Re-run it if you move this repo. Verify with `hermes skills list` — look for
-`jury-verdict`, source `local`.
+Re-run it if you move this repo. Verify with `hermes skills list`: look for
+`claimcourt`, source `local`.
 
 What the skill teaches Hermes:
 - **Triggers:** high-stakes/contested/correctness-critical questions, genuine
@@ -342,8 +344,8 @@ What the skill teaches Hermes:
 | `All proposers failed` | Key missing/invalid, or every proposer slug is wrong. |
 | Timeouts / rate limits | Raise `request_timeout`, lower `max_concurrency`. |
 | Console text looks garbled | Cosmetic — read the files in `outputs\`. |
-| Hermes doesn't see the skill | Re-run the installer; check `hermes skills list`; confirm the skills dir with `--skills-dir`. |
-| Wrong account being billed | Check `manifest.api_key` (source + fingerprint) in any run JSON. A user-wide env var from another project wins by default — set `key_file_wins: true` under `openrouter:`. |
+| Hermes doesn't see the skill | Re-run the installer; check `hermes skills list` for `claimcourt`; confirm the skills dir with `--skills-dir`. |
+| Wrong account being billed | Check `manifest.api_key` (source + fingerprint) in any run JSON. A user-wide env var from another project wins by default; set `key_file_wins: true` under `openrouter:`. |
 | `evidence backend 'tavily' needs TAVILY_API_KEY` | Evidence mode needs a search key: get one (tavily.com / brave.com/search/api), put it in the Hermes `.env` or project `.env`, or switch `evidence.backend`. Parametric mode is unaffected. |
 
 ## 13. Quick reference

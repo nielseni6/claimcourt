@@ -4,7 +4,9 @@ Status: **implemented (v1, 2026-07-07)** — `pcj/evidence.py`, `pcj/verify.py`;
 CLI flags on `verify.py` / `batch_verify.py`. Ceiling test (§9.1) run
 2026-07-07 on Tier-3 (post-cutoff claims) with the Tavily backend:
 strict/selective accuracy 0.967, coverage 1.0, citation coverage 1.0, mean
-evidence-shift 0.833, 0 fallbacks — retrieval loop validated.
+evidence-shift 0.833, 0 fallbacks — retrieval loop validated. Re-validated
+2026-07-22 under instrument v3.1 (§9.1): strict and selective accuracy 1.000
+at full coverage, risk 0.000.
 
 ## 1. Motivation
 
@@ -18,10 +20,10 @@ instrument.
 
 ## 2. Design principles (non-negotiable)
 
-1. **Two instruments, never conflated.** Parametric mode stays the default.
+1. **Two instruments, kept separate.** Parametric mode stays the default.
    Evidence mode is opt-in, and every artifact (manifest, summary rows,
    decision objects) carries `verification_mode: "parametric" | "evidence"`.
-   Results from the two modes must never be pooled in analysis.
+   Results from the two modes are analyzed and reported side by side.
 2. **Shared dossier, not per-judge search.** One retrieval step builds an
    evidence pack; all judges see the same pack. Rationale: per-judge search
    correlates votes through near-identical top-ranked results anyway, but
@@ -34,7 +36,7 @@ instrument.
    measure of how much the evidence moved the panel, and a canary for
    dossier poisoning (blind judge disagrees sharply with dossier judges on a
    parametrically-knowable claim → inspect the dossier).
-4. **Full provenance or it didn't happen.** The dossier (queries, URLs,
+4. **If it isn't recorded, it didn't happen.** The dossier (queries, URLs,
    extracted text, content hashes, retrieval timestamps) is embedded in the
    run JSON. A run must be *replayable*: re-assessment from an archived
    dossier without re-retrieval (`--dossier-from FILE`).
@@ -71,8 +73,8 @@ claim ──► [1 QUERY GEN] ──► [2 RETRIEVE] ──► [3 EXTRACT+FILTER
   SearXNG self-hosted as a keyless alternative. Backend name + parameters
   recorded in manifest.
 - Explicitly rejected: OpenRouter `:online` model variants — provider-side
-  retrieval hides the evidence, killing provenance, replay, and injection
-  scanning (principle 4).
+  retrieval hides the evidence, so there is no record, no replay, and no
+  injection scanning (principle 4).
 - Per claim: top K results per query (default K=3), deduplicated by URL.
 
 ### 4.3 Extraction & filtering
@@ -133,8 +135,8 @@ claim ──► [1 QUERY GEN] ──► [2 RETRIEVE] ──► [3 EXTRACT+FILTER
 | `verify.py` / `batch_verify.py` | off / auto / evidence | **off** | Research runs hold the mode constant by design (two-instrument principle) |
 
 Whatever mode actually ran is stamped **per claim** in the results and
-manifest (`verification_mode`, `mode_decision`). A mixed auto run must never
-be reported as either pure mode.
+manifest (`verification_mode`, `mode_decision`). A mixed auto run is
+reported as mixed, not as either pure mode.
 
 ### 5.2 Auto routing: ask the claim, not the model
 
@@ -217,7 +219,7 @@ python batch_verify.py claims.jsonl --evidence --dossier-from outputs/verify_bat
    **✓ Re-done 2026-07-22 under instrument v3.1**
    (`outputs/verify_batch/v31_tier3_evidence/`): strict AND selective accuracy
    1.000, coverage 1.0, risk 0.000, citation coverage 1.0, evidence-shift 0.70,
-   0 fallbacks. See §12 for the v3 regression this fixed.
+   0 fallbacks.
 2. **Delta analysis:** same three tiers, both modes, paired per-claim
    comparison: what retrieval fixes (post-cutoff, obscure facts) vs what it
    breaks (misinfo-echo pollution on contested claims — watch Climate-FEVER).
@@ -251,36 +253,7 @@ input tokens each ≈ 2–3× parametric token cost, plus search API fees
 5. Whether `evidence_shift` should gate auto-commit (e.g., high shift on a
    parametrically-knowable claim → force uncertain + flag for human review).
 
-## 12. Addendum (2026-07-22): the v3 caution regression and the v3.1 fix
-
-Instrument v3 added checkability-first prompting, a strict calibration rubric,
-a `contested` verdict, and vote-level commit gates (polar-conflict veto +
-polar-share threshold). Full results: [`validation_results.md`](validation_results.md).
-
-**Finding.** Applied uniformly to both judging modes, the cautious prompt
-regressed evidence mode with no risk benefit: Tier-3 ceiling strict 0.967 →
-0.800, SciFact evidence-auto 0.933 → 0.700, risk flat. Dossier judges declared
-post-cutoff claims "outside-my-knowledge" *while holding a dossier that
-settled them*. Retrieval never failed (0 fallbacks, citation coverage 1.0).
-
-**Fix (v3.1).** Caution is scoped to the point of ignorance, not the point of
-evidence:
-
-- Parametric judging keeps the full v3 caution machinery.
-- The evidence prompt instructs judges to COMMIT and cite when reliable
-  evidence settles the claim; groundedness is enforced structurally — the
-  uncited-commitment downgrade (spec 4.5) and the commit gates — rather than
-  by prompt hedging. The `outside-my-knowledge` vote coercion does not apply
-  to dossier judges; `contested` coercion applies in both modes.
-
-**Result.** Ceiling test perfect (1.000 strict, 1.000 coverage, 0.000 risk);
-SciFact evidence-auto risk equal to v2 with jury splits now surfacing as
-labeled abstentions instead of coin-flip plurality commits.
-
-Validation plan item 2 (Climate-FEVER evidence delta) closed 2026-07-25 (§9);
-item 3 (poisoning probe) remains open and is the natural next work.
-
-## 13. Addendum (2026-07): the epistemic evidence variant
+## 12. Addendum (2026-07): the epistemic evidence variant
 
 Overclaim detection (`--epistemic --evidence`,
 [`validation_results.md`](validation_results.md) §2) reuses this pipeline with
