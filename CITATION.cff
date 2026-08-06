@@ -10,19 +10,22 @@ version: 0.4.0
 date-released: 2026-07-28
 license: MIT
 abstract: >-
-  A LangGraph pipeline in which diverse-family language models draft answers,
-  different-family critics review each draft in a capped revision loop, and a
-  multi-judge jury votes on a winner. Its headline instrument is overclaim
-  detection: the jury audits whether a claim's conclusive framing is warranted
-  (status settled/contested/unresolvable, a dispute-map probe against
-  unanimous shared bias, flag gates), validated at flag precision 1.000 /
-  F1 0.921 on a hand-curated set with all settled hard negatives resolved
-  correctly. Built on a validated claim-verification instrument (v3.1):
-  checkability-first judging with a contested verdict, vote-level commit
-  gates (polar-conflict veto, commit threshold), and a dossier-based evidence
-  mode with citation-guarded verdicts — cautious from parametric memory (zero
-  wrong commits on post-cutoff claims), decisive with cited evidence (perfect
-  ceiling-test score). Ablations against solo judges and a frontier model
-  locate the jury's value in worst-case risk and dispute discipline. Per-run
-  run manifests (config snapshot, git commit, timings, token usage)
-  and batch execution over labeled claim datasets for research use.
+  ClaimCourt is a jury of large language models drawn from five model
+  families, built to screen claims in AI-assisted research. Its main
+  instrument is overclaim detection: the panel judges whether a claim
+  written as settled fact deserves that framing, classifies it as settled,
+  contested, or unresolvable, and flags it when it is not settled. On a
+  hand-curated evaluation set the flag reached precision 1.000 and F1 0.921,
+  and every settled hard negative received the correct truth verdict. The
+  panel also verifies claims that can be settled: judges weigh how checkable
+  a claim is before voting, committed verdicts must clear a polar-conflict
+  veto and a commit threshold, and an evidence mode grounds verdicts in an
+  archived web dossier where every commitment cites its sources. Judging
+  from memory alone, the panel made zero wrong commitments on claims that
+  postdate its training data; with retrieved evidence it verified the same
+  claims perfectly at full coverage. Ablations against solo judges and a
+  frontier model show that the jury's value is fewer wrong commitments and
+  disciplined abstention on disputed claims, not higher average accuracy.
+  Every run records a manifest (configuration, git commit, timings, token
+  usage), and a batch runner scores the panel against labeled claim
+  datasets for research use.
