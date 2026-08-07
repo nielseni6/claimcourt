@@ -1,7 +1,7 @@
 ---
 name: claimcourt
 description: Convene a multi-model jury (diverse proposers, cross-family critics, judge panel) for high-stakes or contested questions, or when uncertain about your own answer, via a local LangGraph pipeline over OpenRouter
-version: 1.0.0
+version: 0.4.0
 author: Ian Nielsen
 license: MIT
 platforms: [windows, macos, linux]
@@ -16,7 +16,9 @@ metadata:
 Runs a local proposer → critic → judge pipeline: several diverse-family models
 draft answers, different-family critics review each draft, authors revise in a
 capped loop, and a multi-judge jury votes on the winner. All calls go through
-OpenRouter using the key from the Hermes `.env` — no extra setup needed.
+OpenRouter using the key from the Hermes `.env`, so no extra setup is needed
+unless an `OPENROUTER_API_KEY` is already exported or set in the pipeline's
+own `.env`; either of those takes precedence.
 
 ## When to Use
 
@@ -37,9 +39,10 @@ confidently yourself — each run costs real OpenRouter credit.
 
 - **Cheap run** (`--no-revision`, ~11 model calls, cents): you may run this
   **without asking** when the trigger conditions above are met.
-- **Full run** (revise loop, ~15–26 calls, can exceed $1 on long tasks): you
-  MUST ask the user for confirmation before running, stating the approximate
-  cost. Only run after an explicit yes.
+- **Full run** (revise loop, ~14–17 calls at the shipped `max_revisions: 1`,
+  more if it is raised; can exceed $1 on long tasks): you MUST ask the user
+  for confirmation before running, stating the approximate cost. Only run
+  after an explicit yes.
 
 ## Compose a self-contained brief (IMPORTANT)
 
@@ -117,7 +120,9 @@ Results are always saved to:
   command location-independent.
 - The OpenRouter key is auto-read from `{{ENV_FILE}}` (the same key Hermes
   uses). If runs fail with "OPENROUTER_API_KEY is not set", that file is
-  missing the key.
+  missing the key. If runs bill an unexpected account, an exported
+  `OPENROUTER_API_KEY` is winning instead; set `key_file_wins: true` under
+  `openrouter:` in the pipeline's `config.yaml`.
 - Model slugs drift on OpenRouter. If a model 404s, run:
   `{{LM_CMD}}` and fix the pipeline's `config.yaml`.
 - Console output can garble non-ASCII on Windows; trust the saved files, not

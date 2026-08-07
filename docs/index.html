@@ -446,10 +446,11 @@
     0.723) and surfaces ten unanimous contra-label verdicts that we consider
     label-noise candidates. On <strong>SciFact</strong>, the NEI label is
     relative to the paired abstract: 13 of the 20 NEI claims that the panel
-    called settled (11 of them unanimously) are narrow textbook facts, while
-    all 8 false positives on settled rows are clinical
-    comparative-effectiveness questions that are, in fact, live debates in the
-    wider literature. In these cases the flags disagree with the labels in the
+    called settled are narrow textbook facts (11 of them unanimously on both
+    status and truth). Of the 8 false positives on settled rows, 7 are
+    defensible disputes rather than detector errors, and 5 of those are
+    clinical comparative-effectiveness questions that are live debates in the
+    wider literature. In those cases the flags disagree with the labels in the
     direction of being correct.
   </p>
   <div class="note">
@@ -481,9 +482,10 @@
     The fifth regime, the <strong>post-cutoff set</strong>
     (n&nbsp;=&nbsp;30), is a hand-written dataset of claims about verifiable
     public events from 2026 that occurred after the training cutoff of every
-    model in the panel, constructed as balanced true/false pairs about the
-    same events (for example, which team won a championship series, and which
-    player was named its most valuable player). These claims can be verified
+    model in the panel, constructed as balanced true/false claims, most of
+    them opposite-polarity pairs about the same event (for example, which
+    team won a championship series, and which player was named its most
+    valuable player). These claims can be verified
     from retrieved web evidence but cannot be known from model memory. The set
     therefore serves two purposes: in parametric mode it tests whether the
     instrument abstains when it has no way of knowing, and in evidence mode it
@@ -794,19 +796,40 @@
       single-team labels). It is a positive control on a set built to measure
       the construct, not an estimate of in-the-wild recall; the climate
       testbed shows that in-the-wild recall is much lower. Independent
-      labeling would strengthen this result.</li>
+      labeling would strengthen this result. The borderline label is
+      <code>oc_st07</code> (water fluoridation, settled/true): caries
+      reduction at recommended levels remains the consensus reading, but the
+      2024 Cochrane update reports smaller effects in contemporary studies,
+      so it is the settled row most open to argument.</li>
     <li><strong>Flag-metric conventions differ per testbed.</strong>
       Climate-FEVER positives are the NEI/DISPUTED rows, and SciFact positives
       are the NEI rows, which are relative to the paired abstract. Neither
       label set was authored to mean "contested in the world," which is why
       those scores are reported as measurement validity rather than as
       detector performance.</li>
+    <li><strong><code>scifact_epistemic</code> status labels are assigned by
+      construction.</strong> Its 20 settled rows are the truth-labeled rows
+      carried over from the SciFact sample, so "carries a truth label" is
+      what makes a row settled; no independent check was made that each is
+      settled in the wider literature. That is exactly the assumption
+      Section 2.2 tests, and the 8 flags on those rows are the evidence that
+      it does not always hold.</li>
+    <li><strong>Claims within a testbed are not fully independent.</strong>
+      <code>scifact_epistemic</code> contains 7 opposite-polarity pairs, so
+      its 40 rows cover roughly 33 distinct propositions, and both halves of
+      <code>scifact_1074</code>/<code>1075</code> count separately toward
+      only 7 flag true positives. Precision and recall denominators on that
+      set should be read with the pairing in mind.</li>
     <li><strong>Small sample sizes on the decisive sets</strong> (SciFact,
       post-cutoff, and overclaims: n = 30–44). The deltas are large and
       consistent, but the confidence intervals are wide. LLM output is
       non-deterministic even at temperature 0; SciFact parametric was
       replicated twice (agreement within one claim), and the other rows are
       single replications.</li>
+    <li><strong>Benchmark claim texts are reproduced verbatim</strong>,
+      including any typos in the source, so run artifacts can be diffed
+      against the published datasets. Sampling applies no rewriting beyond
+      whitespace stripping.</li>
     <li><strong>Benchmark labels are not oracles.</strong> Abstract-relative
       labels can be defensibly disputed by a panel that reads the primary
       source, and the ten unanimous contra-label climate verdicts are

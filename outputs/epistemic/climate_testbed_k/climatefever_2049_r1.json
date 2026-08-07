@@ -1,0 +1,258 @@
+{
+  "claim_id": "climatefever_2049",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "The Millennium Drought starting in 1997 and ending in 2010 was misinterpreted as a long term trend as a consequence of Climate Change.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Australian Bureau of Meteorology, CSIRO, peer-reviewed climate science",
+      "Climate skeptics and political commentators",
+      "Mainstream climate science bodies including the Australian Bureau of Meteorology and CSIRO, along with peer-reviewed attribution research, which maintain that while natural variability (IPO, ENSO) was the primary trigger, anthropogenic climate change significantly exacerbated the drought's severity through increased evaporative demand and shifts in rain-bearing systems.",
+      "The Australian Bureau of Meteorology (BoM), CSIRO, and peer-reviewed climate science consensus.",
+      "climate skeptics and political commentators (not credible scientific bodies)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptics and political commentators",
+        "would_settle": "Formal climate attribution studies of southern Australian rainfall trends and the Millennium Drought, which already exist and confirm anthropogenic exacerbation.",
+        "justification": "Mainstream scientific bodies like the CSIRO and Bureau of Meteorology confirm that anthropogenic climate change has driven a long-term drying trend in southern Australia and exacerbated the Millennium Drought, making the linkage scientifically sound rather than a misinterpretation."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "climate skeptics and political commentators (not credible scientific bodies)",
+        "would_settle": "Already settled by consensus of Australian Bureau of Meteorology, CSIRO, and peer-reviewed attribution studies showing climate change exacerbated the drought and drives a long-term southern Australian drying trend",
+        "justification": "Mainstream climate science (BoM, CSIRO) and peer-reviewed research establish that while natural variability triggered the Millennium Drought, anthropogenic climate change significantly intensified it via increased evaporative demand and a poleward shift of rain-bearing systems; a long-term drying trend in southern Australia attributable to climate change remains evident. The claim conflates extreme public predictions of 'permanent drought' with the nuanced scientific consensus."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "The Australian Bureau of Meteorology (BoM), CSIRO, and peer-reviewed climate science consensus.",
+        "would_settle": "A consensus among major meteorological and climate science organizations concluding that climate change has no long-term drying effect on southern Australia and played no role in the Millennium Drought.",
+        "justification": "While some public predictions of 'permanent drought' were overstated, mainstream scientific consensus confirms that anthropogenic climate change is driving a real, long-term drying trend in southern Australia which actively exacerbated the Millennium Drought."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Mainstream climate science bodies including the Australian Bureau of Meteorology and CSIRO, along with peer-reviewed attribution research, which maintain that while natural variability (IPO, ENSO) was the primary trigger, anthropogenic climate change significantly exacerbated the drought's severity through increased evaporative demand and shifts in rain-bearing systems.",
+        "would_settle": "A comprehensive attribution study quantifying the relative contributions of natural decadal variability versus anthropogenic forcing to the Millennium Drought, combined with a careful audit of what the actual scientific consensus stated during the drought (as distinct from alarmist public commentary) regarding long-term trends versus natural variability.",
+        "justification": "The claim conflates two distinct things: (1) some alarmist public predictions of 'permanent aridity' that were indeed contradicted when rains returned, and (2) the broader scientific attribution to climate change, which was more nuanced—acknowledging natural variability as the primary trigger while documenting climate change's role in intensifying the drought. Mainstream climate science disputes the framing that the drought was wholesale 'misinterpreted,' making this a genuinely contested characterization rather than settled fact."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Australian Bureau of Meteorology, CSIRO, peer-reviewed climate science",
+        "would_settle": "A meta-analysis showing that the majority of peer-reviewed attribution studies found no anthropogenic contribution to the drought's severity, or a consensus statement from major scientific bodies retracting the link.",
+        "justification": "The claim asserts a misinterpretation, but the scientific consensus is that climate change exacerbated the drought, even if natural variability was the primary trigger. The dispute map shows the claim's origin is a conflation of disproven 'permanent drought' predictions with the robust, nuanced scientific finding of a climate-change-intensified drying trend."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Support for the claim relies on the fact that some high-profile predictions during the height of the drought—suggesting a permanent, irreversible shift to an arid state where dams would no longer fill—were contradicted when the drought ended abruptly with record-breaking rains in 2010–2012. Additionally, some meteorological research emphasizes that natural decadal climate variability, such as the Interdecadal Pacific Oscillation (IPO) and El Niño-Southern Oscillation (ENSO), was the primary driver of the rainfall deficit, leading some critics to argue that attributing the event to a long-term climate change trend was an overinterpretation.",
+      "dispute_summary": "The claim is strongly disputed by mainstream scientific bodies, including the Australian Bureau of Meteorology (BoM) and the CSIRO. Peer-reviewed research consistently shows that while natural variability triggered the drought, anthropogenic climate change significantly exacerbated its severity. Rising global temperatures increased evaporative demand, and greenhouse gas forcing has been linked to the southward shift of rain-bearing weather systems (associated with the expansion of the Hadley Cell and the positive phase of the Southern Annular Mode). Scientists maintain that a long-term drying trend in southern Australia remains evident and is partially driven by climate change.",
+      "belief_origin": "The belief that the drought's connection to climate change was a 'misinterpretation' arose when the drought ended with severe flooding in 2010–2012. This sudden return of water contrasted sharply with some of the more alarmist public commentary from the mid-2000s that predicted permanent aridity. Climate skeptics and political commentators used this contrast to argue that the entire scientific consensus linking the drought to climate change was flawed, conflating extreme public predictions of 'permanent drought' with the more nuanced scientific consensus on climate-induced drying trends.",
+      "dispute_credibility": 80.0,
+      "note": "The dispute against the claim is highly credible. While some early public messaging about a 'permanent' dry state was overstated, the scientific consensus remains robust that climate change played a significant role in the Millennium Drought and continues to influence long-term drying trends in southern Australia."
+    }
+  },
+  "manifest": {
+    "task": "The Millennium Drought starting in 1997 and ending in 2010 was misinterpreted as a long term trend as a consequence of Climate Change.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:02:44.457695+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4238,
+        "output_tokens": 5874
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 313,
+          "output_tokens": 1814
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 732,
+          "output_tokens": 162
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 754,
+          "output_tokens": 751
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 883,
+          "output_tokens": 857
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 779,
+          "output_tokens": 741
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 777,
+          "output_tokens": 1549
+        }
+      ]
+    }
+  }
+}

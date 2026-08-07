@@ -1,0 +1,259 @@
+{
+  "claim_id": "climatefever_2150",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Adapting to global warming is cheaper than preventing it",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 3,
+      "contested": 2
+    },
+    "truth_votes": {
+      "false": 3,
+      "uncertain": 2
+    },
+    "status_agreement": 0.4,
+    "disputed_by": [
+      "IPCC (AR6, SR1.5), Stern Review, and the majority of mainstream climate economists, who find that mitigation costs (1-2% of GDP) are substantially lower than projected damages from unmitigated warming (5-20%+ of GDP at 3-4°C). Some economists like Richard Tol and Bjorn Lomborg argue the opposite under specific assumptions (high discount rates, moderate warming).",
+      "IPCC (AR6, SR1.5), Stern Review, and the overwhelming majority of climate economists and integrated assessment models; supported only by outlier analyses using high discount rates (e.g., Tol, Lomborg/Copenhagen Consensus)",
+      "IPCC, Stern Review, and the overwhelming majority of mainstream climate economists",
+      "IPCC, Stern Review, mainstream climate economics",
+      "The IPCC, the Stern Review, and the overwhelming majority of climate economists"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "IPCC, Stern Review, and the overwhelming majority of mainstream climate economists",
+        "would_settle": "Comprehensive integrated assessment models comparing the net present value of global mitigation pathways versus adaptation-only pathways, which have already been extensively synthesized in reports like IPCC AR6.",
+        "justification": "The overwhelming consensus in climate economics and major scientific bodies is that the costs of unmitigated warming far exceed the costs of mitigation, especially since adaptation has hard physical limits and cannot prevent catastrophic damages at higher warming levels."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "IPCC (AR6, SR1.5), Stern Review, and the overwhelming majority of climate economists and integrated assessment models; supported only by outlier analyses using high discount rates (e.g., Tol, Lomborg/Copenhagen Consensus)",
+        "would_settle": "Already settled by successive IPCC assessments and IAM comparisons showing mitigation costs (~1-2% GDP) are far lower than unmitigated damages (5-20%+ GDP at 3-4°C); further work on adaptation limits and damage functions would only reinforce",
+        "justification": "The claim presents a false dichotomy contradicted by the consensus of climate economics: mitigation is far cheaper than the damages from unmitigated warming, adaptation has hard biophysical limits, and adaptation costs rise non-linearly with temperature. The few supporting analyses rely on high discount rates that heavily discount future damages and are not representative of the expert consensus."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "The IPCC, the Stern Review, and the overwhelming majority of climate economists",
+        "would_settle": "A consensus on the appropriate social discount rate and more precise empirical data on the long-term economic damages of high-end warming scenarios.",
+        "justification": "While mainstream climate economics and major scientific bodies agree that mitigation is far cheaper than the catastrophic costs of unmitigated warming, the claim remains contested due to active academic debates over economic modeling assumptions, particularly the choice of social discount rates."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "IPCC (AR6, SR1.5), Stern Review, and the majority of mainstream climate economists, who find that mitigation costs (1-2% of GDP) are substantially lower than projected damages from unmitigated warming (5-20%+ of GDP at 3-4°C). Some economists like Richard Tol and Bjorn Lomborg argue the opposite under specific assumptions (high discount rates, moderate warming).",
+        "would_settle": "A comprehensive cost-benefit analysis with agreed-upon social discount rates, damage functions, and warming scenarios, comparing total mitigation costs to total adaptation costs (including residual damages) across multiple pathways. The IPCC's Working Group III reports represent the closest existing synthesis but do not produce a single definitive verdict because the answer is highly assumption-dependent.",
+        "justification": "The claim is presented as settled fact but is actively contested among credible experts. Mainstream climate economics (IPCC, Stern) generally finds mitigation cheaper than adaptation, especially beyond ~2°C warming where adaptation hits hard limits, while a minority of economists using high discount rates reach the opposite conclusion. The answer depends heavily on assumptions about discount rates, warming scenarios, and what counts as adaptation versus unmitigated damage, making it a genuine live debate rather than a settled question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "IPCC, Stern Review, mainstream climate economics",
+        "would_settle": "A meta-analysis of integrated assessment models showing adaptation-only pathways are cheaper than mitigation+adaptation pathways across multiple discount rates and damage functions, endorsed by a major scientific body.",
+        "justification": "The overwhelming scientific consensus, reflected in IPCC reports and mainstream climate economics, is that mitigation costs are lower than unmitigated damages, and adaptation alone cannot substitute for mitigation due to hard limits and non-linear costs."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is no strong consensus support for this claim as stated. Some cost-benefit analyses using high discount rates (e.g., Richard Tol, Bjorn Lomborg's Copenhagen Consensus) have argued that adaptation can be more cost-effective than aggressive mitigation, particularly for moderate warming scenarios. The IPCC acknowledges adaptation is necessary and complementary to mitigation. However, mainstream climate economics (Stern Review, IPCC AR6, most integrated assessment models) finds that mitigation costs (typically estimated at 1-2% of global GDP for ambitious pathways) are substantially lower than the projected damages from unmitigated warming (5-20%+ of GDP at 3-4°C warming). The claim is not supported as settled fact by major scientific bodies.",
+      "dispute_summary": "The IPCC, Stern Review, and the overwhelming majority of climate economists dispute this framing. Key arguments: (1) Adaptation has hard limits — sea-level rise, ecosystem collapse, and extreme heat cannot be adapted to beyond ~2-3°C warming; (2) Adaptation costs rise non-linearly with warming, so delaying mitigation makes future adaptation vastly more expensive; (3) The claim presents a false dichotomy — both are needed, but mitigation reduces the scale of adaptation required; (4) Many 'adaptation' costs (disaster relief, migration, infrastructure loss) are actually unmitigated damages, not true adaptation. The 2018 IPCC Special Report on 1.5°C and AR6 explicitly warn that reliance on adaptation over mitigation leads to maladaptive outcomes and escalating costs.",
+      "belief_origin": "The belief likely stems from: (1) Short-term fiscal framing that compares immediate mitigation costs to deferred adaptation costs, ignoring compounding damages; (2) High social discount rates that discount future climate damages heavily, making near-term mitigation appear expensive; (3) Political and industry messaging (notably fossil fuel interests and some libertarian think tanks) that frames adaptation as an alternative to regulation; (4) Lomborg-style prioritization exercises that score interventions out of context; (5) Early economic models (1990s-2000s) that underestimated climate sensitivity and damages. The framing has been promoted by groups skeptical of climate policy despite the underlying science.",
+      "dispute_credibility": 65.0,
+      "note": "This claim is not settled fact and represents a contested framing rather than an empirical finding. The dispute is credible in the sense that it reflects a genuine methodological debate (discount rates, damage functions, limits to adaptation), but the substantive claim — that adaptation is cheaper overall — is not supported by mainstream climate economics when full damages, non-linear tipping points, and adaptation limits are accounted for. The claim functions more as a policy argument than a descriptive fact."
+    }
+  },
+  "manifest": {
+    "task": "Adapting to global warming is cheaper than preventing it",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:54:55.479476+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4689,
+        "output_tokens": 6061
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 438,
+          "output_tokens": 1143
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 801,
+          "output_tokens": 133
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 821,
+          "output_tokens": 1764
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 954,
+          "output_tokens": 722
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 841,
+          "output_tokens": 1149
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 834,
+          "output_tokens": 1150
+        }
+      ]
+    }
+  }
+}

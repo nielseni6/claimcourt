@@ -1,0 +1,366 @@
+{
+  "claim_id": "scifact_1081",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Side effects associated with antidepressants do not represent a mortality risk to postmenopausal women.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 90.5,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 7,
+    "cited_items_union": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple sources reporting on the Women's Health Initiative study demonstrate that antidepressant use in postmenopausal women is associated with a statistically significant increased risk of all-cause mortality and fatal stroke, directly refuting the claim that they do not represent a mortality risk.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Multiple summaries of the Women's Health Initiative study report a statistically significant increase in all-cause mortality among postmenopausal women using antidepressants (HR 1.32–1.67), contradicting the claim that side effects do not represent a mortality risk.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Data from the Women's Health Initiative study indicates that antidepressant use (both SSRIs and TCAs) in postmenopausal women is associated with a small but statistically significant increased risk of all-cause mortality and fatal stroke.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "Multiple evidence items (1, 2, 3, 4, 5, 6) all reference the same Women's Health Initiative study (Smoller et al., 2009, Arch Intern Med) involving 136,293 postmenopausal women, which found statistically significant increases in all-cause mortality for both SSRI users (HR=1.32) and TCA users (HR=1.67), directly refuting the claim that antidepressant side effects pose no mortality risk in this population.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Large-scale studies, such as those from the Women's Health Initiative, have found that antidepressant use in postmenopausal women is associated with a small but statistically significant increased risk of all-cause mortality and stroke, even after adjusting for depressive symptoms."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "antidepressants mortality risk postmenopausal women",
+        "antidepressants postmenopausal women mortality risk debunked",
+        "antidepressant side effects death risk postmenopausal women"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:46:30.873623+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10204121",
+          "title": "Antidepressant Use and Risk of Incident Cardiovascular Morbidity ...",
+          "tier": "A",
+          "text": "Checking your browser - reCAPTCHA Checking your browser before accessing pmc.ncbi.nlm.nih.gov ... Click here if you are not automatically redirected after 5 seconds.",
+          "sha256_10": "03c517d95d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.healio.com/news/endocrinology/20120331/antidepressant-use-increased-risk-for-death-stroke-in-postmenopausal-women",
+          "title": "Antidepressant use increased risk for death, stroke in postmenopausal ...",
+          "tier": "C",
+          "text": "Antidepressant use increased risk for death, stroke in postmenopausal women Close Ask Healio AI New! This article is more than 5 years old . Information may no longer be current. Antidepressant use increased risk for death, stroke in postmenopausal women December 16, 2009 1 min read Add topic to email alerts Receive an email when new articles are posted on Please provide your email address to receive an email when new articles are posted on . Subscribe Added to email alerts You've successfully added to your alerts. You will receive an email when new content is published. Click Here to Manage Email Alerts You've successfully added to your alerts. You will receive an email when new content is published. Click Here to Manage Email Alerts Back to Healio We were unable to process your request. Please try again later. If you continue to have this issue please contact customerservice@slackinc.com . Back to Healio Save Share LinkedIn Facebook X (Twitter) Bluesky Threads Email Copy Link Postmenopausal women who reported using tricyclic antidepressants and selective serotonin reuptake inhibitors had a slightly increased risk for mortality and hemorrhagic and fatal stroke, according to new findings from the Women’s Health Initiative study. Despite the common use of antidepressants, their effect on cardiovascular morbidity and mortality remains unclear. Researchers compared the association in 136,293 postmenopausal women included in the WHI who were and were not (n=5,496) using antidepressants. About 55% were using only selective serotonin reuptake inhibitors; 27.1% tricyclic antidepressants only; and 17.6% another antidepressant or multiple antidepressants. After a mean 5.9 years of follow-up, researchers reported an increased risk for stroke (HR=1.45; 95% CI, 1.08-1.97) and all-cause mortality (HR=1.32; 95% CI, 1.10-1.59) with use of a selective serotonin reuptake inhibitor. Use was also associated with hemorrhagic stroke (HR=2.12; 95% CI, 1.10-4.07) and fatal stroke (HR=1.20; 95% CI, 1.15-3.81). Postmenopausal women who used tricyclic antidepressants had an increased risk for all-cause mortality (HR=1.67; 95% CI, 1.33-2.09). The overall risks were small —less than 2% per year for all groups — but the increase was statistically significant, according to the researchers. The researchers observed no risk for coronary heart disease with overall antidepressant use. No significant differences were reported in outcomes between selective serotonin reuptake inhibitors and tricyclic antidepressants. “These findings must be weighed against quality of life and established risks of CV disease and mortality associated with untreated depression,” the researchers concluded. “No one should stop taking their prescribed medication based on this one study, but women who have concerns should discuss them with their physicians,” Jordan W. Smoller, MD, ScD, of the department of psychiatry at the Massachusetts General Hospital, said in a press release. Smoller J. Arch Intern Med . 2009;169:2128-2139 . Published by: Ask a clinical question and tap into Healio AI's knowledge base. PubMed, enrolling/recruiting trials, guidelines Clinical Guidance, Healio CME, FDA news Healio's exclusive daily news coverage of clinical data Learn more Add topic to email alerts Receive an email when new articles are posted on Please provide your email address to receive an email when new articles are posted on . Subscribe Added to email alerts You've successfully added to your alerts. You will receive an email when new content is published. Click Here to Manage Email Alerts You've successfully added to your alerts. You will receive an email when new content is published. Click Here to Manage Email Alerts Back to Healio We were unable to process your request. Please try again later. If you continue to have this issue please contact customerservice@slackinc.com . Back to Healio We’re sorry, but an unexpected error has occurred. Please refresh your browser and try again. If this error persists, please contact ITSupport@wyanokegroup.com for assistance. Close Close Reminder from Healio CME You need {credits} Credits to reach your goal. View Recommended CME Close Reminder from Healio CME You're almost at {percent}% completed. Keep it going! View Recommended CME Edit Goal Close Reminder from Healio CME Your deadline is here. You need {credits} Credits to reach your goal. View Recommended CME View goal Would you like to receive email reminders to complete your saved activities from Healio CME? Yes No Activity saved! You'll receive reminders to complete your saved activities from Healio CME. Unsubscribe Confirm your account You're logged in as . Please review your account details and complete any missing fields. Continue Not you? Log out",
+          "sha256_10": "fc0bc04435",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/773902",
+          "title": "Antidepressant Use and Risk of Incident Cardiovascular Morbidity ...",
+          "tier": "C",
+          "text": "by JW Smoller · 2009 · Cited by 330 — Our results indicate that among postmenopausal women, antidepressant use is associated with increased risk of all-cause mortality and, for SSRI",
+          "sha256_10": "70d881155d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.socialworktoday.com/news/rr_122309_04.shtml",
+          "title": "Research Review",
+          "tier": "C",
+          "text": "Social Work Today - Research Review Subscribe Today for only $14.99! | SEARCH Subscribe Current Issue Article Archive Digital Editions Web Exclusives Events eNewsletter Gift Shop Advertising Job Bank Behavioral Health Addictions Children + Family Aging Healthcare Professional Practice Eye On Ethics Education Technology Home | Subscribe | Resources | Reprints | Writers' Guidelines Research Review Antidepressants May Increase Risk of Stroke and Death Postmenopausal women who take antidepressants face a small but statistically significant increased risk for stroke and death compared with those who do not take the drugs. The new findings are from the federally funded, multi-institution, Women’s Health Initiative Study, and the results are published in the Archives of Internal Medicine . Senior author Sylvia Wassertheil-Smoller, PhD, is a principal investigator in the Women’s Health Initiative and is division head of epidemiology and professor of epidemiology & population health at Albert Einstein College of Medicine of Yeshiva University. The study examined data from 136,293 study participants, aged 50 to 79, who were not taking antidepressants when they enrolled in the study, and who were followed for an average of six years. Data from 5,496 women who were taking antidepressants at their first follow-up visit were compared with data from 130,797 not taking antidepressants at follow-up. The researchers compared the two groups with respect to the incidence of fatal or nonfatal stroke, fatal or nonfatal heart attack, and death due to all causes. The researchers found no difference in coronary heart disease (defined as fatal and nonfatal heart attacks). However, they did observe a significant difference in stroke rates: antidepressant users were 45% more likely to experience strokes than women who weren’t taking antidepressants. The study also found that when overall death rates (all-cause mortality) were compared between the two groups, those on antidepressants had a 32% higher risk of death from all causes compared with nonusers. Wassertheil-Smoller notes that the overall risk for women taking antidepressants is relatively small: a 0.43% risk of stroke annually vs. a 0.3% annual risk of stroke for women not taking antidepressants. However, because antidepressants are among the most widely prescribed drugs in the United States—especially among postmenopausal women—small risk increases can have significant implications for large patient populations. Wassertheil-Smoller cautions that “it remains unclear” from the data whether antidepressants are solely responsible for the greater mortality rate among users. The link observed in this study between antidepressant use and increased stroke risk for older women might partially be due to the underlying depression, since several studies have found that depression itself is a risk factor for cardiovascular problems. In their analysis, the researchers tried to control for depression’s effects, but they couldn’t rule out the possibility that underlying depression in the antidepressant group may be contributing to their increased stroke risk. The study found no difference in stroke risk between the two major classes of antidepressants, selective serotonin reuptake inhibitors or tricyclic antidepressants. However, the inhibitors did appear to convey a higher risk of hemorrhagic stroke caused by a bleed in the brain. Antidepressants are valuable drugs for treating a condition that can be debilitating or even fatal. Wassertheil-Smoller advises women who may be concerned about taking their antidepressants based on this study to discuss the matter with their physicians. “You have to weigh the benefits that you get from these antidepressants against the small increase in risk that we found in this study,” she says. — Source: Albert Einstein College of Medicine of Yeshiva University Education Guide Education Spotlight Social Service Directory Webinars Social Work Today magazine Great Valley Publishing Company 1721 Valley Forge Road #486 Valley Forge, PA 19481 Copyright © 2025 Publisher of Social Work Today All rights reserved. Contact About Us Writers' Guidelines Privacy Policy Terms and Conditions",
+          "sha256_10": "55bc6270b0",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.medscape.org/viewarticle/714315",
+          "title": "Antidepressants Linked to Increased Risk for Death, Stroke in Postmenopausal Women",
+          "tier": "C",
+          "text": "a position to control the content of an education activity to disclose all relevant. # Antidepressants Linked to Increased Risk for Death, Stroke in Postmenopausal Women. The goal of this activity is to provide medical news to primary care clinicians and. 1. Describe the effect of antidepressant treatment on the risk for coronary heart disease. 2. Describe the risk for stroke and all-cause mortality associated with use of antidepressants. Medscape, LLC is accredited by the Accreditation Council for Continuing Medical Education. December 28, 2009 — Postmenopausal women taking either a tricyclic antidepressant (TCA) or a selective serotonin-reuptake inhibitor (SSRI) appear to be at increased risk for all-cause mortality, and SSRI users seem to be at increased risk for hemorrhagic and fatal stroke, although the absolute event risks are low, according to an analysis from the Women's Health Initiative (WHI) study. In contrast, both the SSRIs and the TCAs were associated with an increased risk for.",
+          "sha256_10": "e2130ce59f",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/publication/40686422_Antidepressant_Use_and_Risk_of_Incident_Cardiovascular_Morbidity_and_Mortality_Among_Postmenopausal_Women_in_the_Women's_Health_Initiative_Study",
+          "title": "(PDF) Antidepressant Use and Risk of Incident Cardiovascular Morbidity ...",
+          "tier": "C",
+          "text": "Conclusions In postmenopausal women, there were no significant differences between SSRI and TCA use in risk of CHD, stroke, or mortality. Antidepressants were",
+          "sha256_10": "0204da5d9b",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2009/12/091214162311.htm",
+          "title": "Increased risk of death, stroke in postmenopausal women taking antidepressants, study finds | ScienceDaily",
+          "tier": "C",
+          "text": "Increased risk of death, stroke in postmenopausal women taking antidepressants, study finds | ScienceDaily Science News from research organizations Increased risk of death, stroke in postmenopausal women taking antidepressants, study finds Date: January 4, 2010 Source: Massachusetts General Hospital Summary: Women participating in the Women's Health Initiative study who reported taking an antidepressant drug had a small but statistically significant increase in the risk of stroke and of death compared with participants not taking antidepressants. The authors of the study note that their findings are not conclusive but may signify a need for additional attention to patients' cardiovascular risk factors. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Women participating in the Women's Health Initiative study who reported taking an antidepressant drug had a small but statistically significant increase in the risk of stroke and of death compared with participants not taking antidepressants. The authors of a report in the December 14 Archives of Internal Medicine note that their findings are not conclusive but may signify a need for additional attention to patients' cardiovascular risk factors. \"Depression is a serious illness with its own health risks, and we know that antidepressants can be life-saving for some patients. No one should stop taking their prescribed medication based on this one study, but women who have concerns should discuss them with their physicians,\" says Jordan W. Smoller, MD, ScD, of the Massachusetts General Hospital (MGH) Department of Psychiatry, the study's lead author. \"Older women taking antidepressants can talk with their physicians about their cardiovascular risk, work on modifying other risk factors, and discuss the risks and benefits of various treatment options. We need to study this association more to determine exactly what it signifies.\" Depression is a known risk factor for cardiovascular disease and premature death, and one of the reasons that tricyclic antidepressants are used less frequently is their potential for negative effects on heart function. Selective serotonin reuptake inhibitor (SSRI) antidepressants have fewer side effects in general and are known to have aspirin-like effects on bleeding, which could protect against clot-related cardiovascular disorders. Since the use of antidepressants has increased greatly in recent years and since older women are also at risk for cardiovascular disease, a team of researchers from several academic medical centers examined the link between antidepressant use and cardiovascular disease in such patients. The Women's Health Initiative (WHI) of the National Institutes of Health followed more than 160,000 postmenopausal U.S. women for up to 15 years, examining risk factors for and potential preventive measures against cardiovascular disease, cancer and osteoporosis. For the current study, the research team began with data from more than 136,000 WHI participants who were not taking antidepressant drugs when they entered the study. At their first follow-up visit, either one or three years after study entry, about 5,500 of those women reported currently taking an antidepressant. The research team compared that group's subsequent history of cardiovascular disease with that of participants who had not started taking antidepressants. While the study did not find any relationship between antidepressant use and heart disease, during a follow-up period averaging nearly six years, participants taking antidepressants did have an increased risk of death from any cause and of hemorrhagic stroke among those taking SSRIs. The overall risks were small -- remaining less than 2 percent annually for all groups -- but the increase was statistically significant. \"There are a lot of things this study couldn't tell us, such as whether this risk truly is attributable to the drugs and not to depression itself and whether participants were being treated for depression or for anxiety, which also has cardiovascular risks,\" Smoller says. \"We also don't know whether there is any similar association in younger women or in men, since they were not part of this study.\" \"Previous studies have shown that depression itself has risks as high as those seen with medication in this study,\" he adds. \"There are other effective forms of therapy for patients at high cardiovascular risk who also have depression, so concerned women can explore these options with their physicians. But for most patients with significant depression, the benefits of antidepressants will outweigh the risks.\" Smoller is an associate professor of Psychiatry at Harvard Medical School. Senior author Sylvia Wassertheil-Smoller, PhD, of Albert Einstein College of Medicine is also a principal investigator in the Women's Health Initiative. Additional co-authors are Matthew Allison, MD, MPH, University of California, San Diego; Barbara Cochrane, PhD, RN, University of Washington; David Curb, MD, MPH, University of Hawaii; Roy Perlis, MD, MSc, MGH; Jennifer Robinson, MD, MPH, University of Iowa; Milagros Rosal, PhD, University of Massachusetts Medical Center; and Nanette Wenger, MD, Emory University. Both the Women's Health Initiative and the current study were supported by grants from the National Institutes of Health. RELATED TOPICS Health & Medicine Heart Disease Pharmacology Diseases and Conditions Workplace Health Mind & Brain Stroke Depression K-12 Education Psychiatry RELATED TERMS Antibiotic resistance Workaholic Psychopharmacology Nutrition COX-2 inhibitor Nocebo - Placebo Urinary incontinence Public health Story Source: Materials provided by Massachusetts General Hospital . Note: Content may be edited for style and length. Journal Reference : Jordan W. Smoller; Matthew Allison; Barbara B. Cochrane; J. David Curb; Roy H. Perlis; Jennifer G. Robinson; Milagros C. Rosal; Nanette K. Wenger; Sylvia Wassertheil-Smoller. Antidepressant Use and Risk of Incident Cardiovascul",
+          "sha256_10": "f9efa5d4b9",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "Verifying this claim requires consulting medical literature, clinical studies, and epidemiological data regarding the association between antidepressant use, its side effects, and mortality rates in postmenopausal women."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Side effects associated with antidepressants do not represent a mortality risk to postmenopausal women.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:46:58.560470+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 17477,
+        "output_tokens": 4770
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 105,
+          "output_tokens": 248
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 142,
+          "output_tokens": 211
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 343,
+          "output_tokens": 80
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4189,
+          "output_tokens": 572
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4111,
+          "output_tokens": 400
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4312,
+          "output_tokens": 2100
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4275,
+          "output_tokens": 1159
+        }
+      ]
+    }
+  }
+}

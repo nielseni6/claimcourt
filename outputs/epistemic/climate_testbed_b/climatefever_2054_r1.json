@@ -1,0 +1,250 @@
+{
+  "claim_id": "climatefever_2054",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 1,
+    "claim": "During the period 1940 to 1976 there was a cooling of the climate despite increasing CO2 levels.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Analysis of historical global surface temperature datasets (e.g., HadCRUT, GISTEMP) and atmospheric CO2 records (e.g., Mauna Loa, ice cores), which already confirm the claim.",
+        "justification": "The mid-century cooling or plateau from 1940 to the mid-1970s is a well-documented feature of the instrumental temperature record, and atmospheric CO2 levels undeniably increased during this period. The scientific consensus fully acknowledges this phenomenon and attributes it to the offsetting effects of anthropogenic sulfate aerosols and natural variability."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by multiple independent global temperature datasets (HadCRUT, GISTEMP, NOAA, Berkeley Earth) and IPCC assessments confirming a mid-century cooling/plateau from ~1940-1976 alongside rising CO2.",
+        "justification": "The instrumental record shows a slight cooling or plateau from 1940 to the mid-1970s while CO2 rose from ~310 to ~330 ppm; this is acknowledged in IPCC reports and attributed to aerosol forcing and natural variability, with no credible scientific dispute about the temperature trend itself."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "Instrumental temperature records and atmospheric CO2 measurements from the mid-20th century already settle this.",
+        "justification": "Multiple independent global temperature datasets and the IPCC confirm a slight cooling trend or plateau from roughly 1940 to 1975, even as atmospheric CO2 levels continued to rise, a phenomenon primarily attributed to the cooling effect of sulfate aerosols."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Examination of any major global temperature dataset (HadCRUT, GISTEMP, NOAA, Berkeley Earth) for the 1940–1976 period, which all show a slight cooling trend or plateau while CO2 rose from ~310 to ~330 ppm.",
+        "justification": "Multiple independent instrumental temperature records and IPCC assessment reports confirm a mid-century cooling/plateau from roughly 1940 to the mid-1970s despite rising CO2, attributed to sulfate aerosol forcing and natural variability offsetting greenhouse warming. No credible scientific body disputes the temperature data itself."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by multiple global temperature reconstructions and IPCC attribution studies.",
+        "justification": "Multiple independent temperature datasets confirm a cooling or plateau from ~1940 to the mid-1970s while CO2 rose, a fact acknowledged by the IPCC and attributed to sulfate aerosol forcing and natural variability."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Multiple independent global temperature datasets (HadCRUT, GISTEMP, NOAA, Berkeley Earth) show a slight cooling trend or plateau from ~1940 to the mid-1970s, while atmospheric CO2 rose from ~310 ppm to ~330 ppm. This mid-century cooling is explicitly acknowledged in IPCC assessment reports (e.g., AR6 WG1 Ch. 2) and attributed primarily to strong negative forcing from anthropogenic sulfate aerosols (from unregulated industrial emissions) and natural variability (e.g., Pacific Decadal Oscillation), which temporarily offset greenhouse gas warming.",
+      "dispute_summary": "No credible scientific body disputes the existence of the mid-century cooling/plateau in the instrumental record. The claim is sometimes misused by climate skeptics to argue that CO2 does not drive warming, but this reflects a misunderstanding of net forcing (aerosols vs. GHGs), not a dispute of the temperature data. Minor historical disagreements existed in early satellite-era analyses (e.g., UAH v5.6 showed less cooling), but modern reanalyses and surface records converge on the cooling pattern.",
+      "belief_origin": "The perception that this period contradicts CO2-driven warming stems from oversimplified 'single-forcing' narratives. In the 1970s, popular media (e.g., Newsweek 1975 'The Cooling World') highlighted the cooling trend; later, climate contrarians seized on it as a 'gotcha' against greenhouse theory. The scientific community has explained it via aerosol forcing since at least Charlson et al. (1992) and IPCC reports since 1995.",
+      "dispute_credibility": 5.0,
+      "note": "The claim as stated is factually accurate as a description of the observational record. The scientific consensus holds that the cooling does not contradict greenhouse gas theory because net climate forcing depends on the sum of all forcings (GHGs + aerosols + solar + volcanic), and aerosol forcing was strongly negative during this period due to unregulated industrial emissions."
+    }
+  },
+  "manifest": {
+    "task": "During the period 1940 to 1976 there was a cooling of the climate despite increasing CO2 levels.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:03:09.663050+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4047,
+        "output_tokens": 3949
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 319,
+          "output_tokens": 1751
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 688,
+          "output_tokens": 101
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 723,
+          "output_tokens": 521
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 840,
+          "output_tokens": 434
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 740,
+          "output_tokens": 442
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 737,
+          "output_tokens": 700
+        }
+      ]
+    }
+  }
+}

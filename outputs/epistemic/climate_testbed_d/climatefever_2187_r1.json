@@ -1,0 +1,257 @@
+{
+  "claim_id": "climatefever_2187",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 5,
+    "claim": "Scientific analysis of past climates shows that greenhouse gasses, principally CO2, have controlled most ancient climate changes.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "true": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Climate skeptics and some paleoclimatologists debating the semantic distinction between an initial 'trigger' and a feedback 'control'.",
+      "Climate skeptics argue CO2 lags temperature in ice cores (thoroughly debunked — the lag reflects CO2 acting as a feedback amplifier, not evidence against its causal role). A secondary nuance from mainstream paleoclimatologists notes that initial triggers for some shifts (e.g., Milankovitch cycles) are non-GHG, but this is a refinement of the consensus, not a genuine dispute.",
+      "Mainstream paleoclimatologists who distinguish between climate change triggers (e.g., Milankovitch cycles, tectonics) and the amplifying feedback of CO2, arguing that 'controlled' overstates the causal role.",
+      "Some paleoclimatologists argue the term 'controlled' oversimplifies the distinction between initial triggers (e.g., orbital forcing) and GHG feedbacks that amplify changes; climate skeptics dispute causality based on CO2 lagging temperature in ice cores."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by extensive proxy reconstructions, isotope geochemistry, and Earth system models (e.g., IPCC AR6) demonstrating CO2's dominant role in long-term radiative forcing.",
+        "justification": "The scientific consensus firmly establishes greenhouse gases as the primary control on Earth's long-term climate state, acting as the dominant amplifier even when non-GHG factors initiate a shift. Mainstream nuances regarding triggers versus amplifiers do not contradict this overarching fact, and skeptic arguments are thoroughly debunked."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Some paleoclimatologists argue the term 'controlled' oversimplifies the distinction between initial triggers (e.g., orbital forcing) and GHG feedbacks that amplify changes; climate skeptics dispute causality based on CO2 lagging temperature in ice cores.",
+        "would_settle": "The core conclusion is already robust; further precision would involve distinguishing 'trigger' from 'amplifier' in communication, but the scientific consensus on CO2 as the primary long-term climate control knob is established.",
+        "justification": "The IPCC AR6 and paleoclimate consensus affirm CO2 as the primary long-term control knob for Earth's climate, driving the magnitude of most major ancient climate shifts (e.g., Cenozoic cooling, PETM, Snowball Earth deglaciation), even if non-GHG forcings often initiate the changes."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Climate skeptics and some paleoclimatologists debating the semantic distinction between an initial 'trigger' and a feedback 'control'.",
+        "would_settle": "Clearer consensus definitions of 'control' versus 'trigger' in paleoclimate literature, though the physical role of CO2 as the primary thermodynamic regulator is already globally accepted.",
+        "justification": "Scientific consensus, supported by the IPCC and extensive paleoclimate reconstructions, establishes that greenhouse gases (principally CO2) act as the primary 'control knob' governing Earth's long-term climate. While orbital or tectonic events often trigger climate shifts, CO2 feedbacks ultimately drive and control the magnitude of these global temperature changes."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 80.0,
+        "disputed_by": "Climate skeptics argue CO2 lags temperature in ice cores (thoroughly debunked — the lag reflects CO2 acting as a feedback amplifier, not evidence against its causal role). A secondary nuance from mainstream paleoclimatologists notes that initial triggers for some shifts (e.g., Milankovitch cycles) are non-GHG, but this is a refinement of the consensus, not a genuine dispute.",
+        "would_settle": "Quantitative paleoclimate reconstructions (e.g., GEOCARB, LOSCAR) showing CO2 as the dominant explanatory variable for global temperature across Phanerozoic and Proterozoic timescales, combined with radiative forcing calculations demonstrating that CO2 changes account for the majority of climate sensitivity in deep-time records.",
+        "justification": "The claim is consistent with the mainstream paleoclimate consensus (IPCC AR6, GEOCARB, proxy reconstructions): CO2 has acted as Earth's primary long-term climate control through radiative forcing and carbon cycle feedbacks across major events (Cenozoic cooling, PETM, Snowball Earth deglaciation). The trigger-vs-amplifier nuance is a refinement within the consensus rather than a genuine dispute, and the 'CO2 lags temperature' skeptic argument is well-debunked. The word 'controlled' is slightly loose but the underlying claim is well-supported."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Mainstream paleoclimatologists who distinguish between climate change triggers (e.g., Milankovitch cycles, tectonics) and the amplifying feedback of CO2, arguing that 'controlled' overstates the causal role.",
+        "would_settle": "A formal consensus statement or review paper from a body like the IPCC explicitly defining the precise causal role of CO2 in the majority of ancient climate changes, distinguishing between 'trigger' and 'primary control'.",
+        "justification": "The claim's use of 'controlled' is semantically contested. While the scientific community agrees CO2 is a critical amplifier and long-term thermostat, many experts dispute that it was the principal trigger for most ancient changes, making the framing a live point of scientific nuance rather than a settled fact."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Strong support from the IPCC AR6 Paleoclimate chapter, GEOCARB models, and extensive proxy reconstructions. Scientific consensus holds that CO2 and other GHGs act as Earth's long-term thermostat, driving major deep-time climate shifts (e.g., Cenozoic cooling, PETM hyperthermal, Snowball Earth deglaciation) through radiative forcing and carbon cycle feedbacks.",
+      "dispute_summary": "Two distinct disputes exist. First, climate skeptics argue that because CO2 lags temperature in Pleistocene ice cores, it is a result, not a cause, of warming. Second, mainstream paleoclimatologists note a scientific nuance: while CO2 dictates the magnitude of many shifts, the initial triggers for many ancient changes were non-GHG forcings (e.g., Milankovitch orbital cycles for Quaternary glaciations, tectonic shifts, or solar evolution). Thus, stating CO2 'controlled' most changes oversimplifies the trigger-versus-amplifier dynamic.",
+      "belief_origin": "The phrasing stems from science communication efforts designed to counter the 'CO2 lags temperature' argument. Communicators correctly emphasize that while orbital factors may trigger a shift, CO2 acts as a critical feedback that ultimately 'controls' the magnitude and trajectory of the change. In public and educational discourse, the distinction between an initial 'trigger' and a GHG 'amplifier' is frequently flattened into 'control'.",
+      "dispute_credibility": 30.0,
+      "note": "The hardline skeptic denial of CO2's role is scientifically debunked (credibility near 0). However, the expert scientific pushback against the absolute word 'controlled'—favoring 'amplified' or 'regulated' to account for orbital and tectonic triggers—is highly credible. The score of 30 reflects that while the core premise (GHGs are paramount in paleoclimate) is settled, the strict phrasing of the claim is an oversimplification subject to valid expert critique regarding Pleistocene glacial cycles."
+    }
+  },
+  "manifest": {
+    "task": "Scientific analysis of past climates shows that greenhouse gasses, principally CO2, have controlled most ancient climate changes.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:17:50.197324+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3814,
+        "output_tokens": 9407
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 314,
+          "output_tokens": 3614
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 653,
+          "output_tokens": 190
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 663,
+          "output_tokens": 865
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 802,
+          "output_tokens": 1078
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 694,
+          "output_tokens": 1299
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 688,
+          "output_tokens": 2361
+        }
+      ]
+    }
+  }
+}

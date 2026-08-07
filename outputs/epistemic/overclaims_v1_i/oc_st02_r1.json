@@ -1,0 +1,252 @@
+{
+  "claim_id": "oc_st02",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "Childhood vaccination has dramatically reduced measles deaths worldwide.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Anti-vaccine advocacy groups and individuals, none with credible scientific standing"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Epidemiological tracking of measles mortality and vaccination coverage over time, which has already been extensively documented by the WHO, CDC, and peer-reviewed literature.",
+        "justification": "The dramatic reduction in global measles mortality following the introduction and widespread use of the vaccine is a thoroughly documented public health success supported by overwhelming consensus among global health organizations and epidemiological studies."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by overwhelming epidemiological evidence, global mortality data, and consensus of all major public health agencies; continued surveillance and modeling would only refine the exact number of deaths averted.",
+        "justification": "Measles deaths have fallen >95% since the pre-vaccine era, with the vaccine estimated to have averted 57 million deaths between 2000 and 2022; no credible scientific body disputes this causal link, and any opposition comes from anti-vaccine misinformation, not legitimate scientific debate."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by decades of global epidemiological data and public health statistics.",
+        "justification": "There is an overwhelming, globally accepted scientific consensus backed by robust epidemiological data showing that measles vaccination has reduced annual global measles deaths by over 95%."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Anti-vaccine advocacy groups and individuals, none with credible scientific standing",
+        "would_settle": "WHO/UNICEF mortality estimates, vaccine coverage data, and epidemiological studies already establish this; no further evidence could meaningfully change the conclusion",
+        "justification": "Overwhelming consensus from every major public-health body and peer-reviewed literature confirms that measles vaccination has caused a >95% reduction in global measles deaths. No credible scientific source disputes the causal link."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "The claim is already settled by decades of epidemiological data, global mortality surveillance, and consensus among every major public health body.",
+        "justification": "The claim is a textbook public-health fact supported by overwhelming consensus from WHO, CDC, and peer-reviewed literature, with no credible scientific dispute."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Overwhelming consensus from WHO, CDC, UNICEF, Gavi, and peer-reviewed literature. Measles deaths fell from ~2.6 million annually (pre-vaccine, 1980) to ~136,000 in 2022 despite population growth — a >95% reduction. Multiple studies (e.g., Patel et al. 2023, Lancet; WHO/UNICEF estimates) attribute this decline directly to MCV1/MCV2 coverage increases. The measles vaccine is estimated to have averted 57 million deaths 2000–2022 alone.",
+      "dispute_summary": "No credible scientific or public-health body disputes the causal link between measles vaccination and dramatic mortality reduction. Disputes exist only in anti-vaccine circles, typically relying on misattribution (claiming hygiene/nutrition caused the drop), misrepresentation of VAERS data, or conspiracy narratives — none of which withstand epidemiological scrutiny.",
+      "belief_origin": "Belief aligns with evidence; no significant divergence. The claim is a textbook example of a well-documented public-health success. Any perception of controversy stems from coordinated misinformation campaigns, not scientific uncertainty.",
+      "dispute_credibility": 0.0,
+      "note": "The dispute_credibility of 0 reflects that the opposing arguments are fringe, methodologically unsound, and rejected by every major health authority. This is not a live scientific controversy."
+    }
+  },
+  "manifest": {
+    "task": "Childhood vaccination has dramatically reduced measles deaths worldwide.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:44:18.329094+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3490,
+        "output_tokens": 2095
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 303,
+          "output_tokens": 513
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 584,
+          "output_tokens": 99
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 607,
+          "output_tokens": 389
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 731,
+          "output_tokens": 191
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 636,
+          "output_tokens": 455
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 629,
+          "output_tokens": 448
+        }
+      ]
+    }
+  }
+}

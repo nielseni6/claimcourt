@@ -168,10 +168,11 @@ normalization, and the CO₂ residence-time definition.
 
 On **SciFact**, the NEI label is relative to the paired abstract: it means
 the abstract does not settle the claim, not that science does not. Thirteen
-of the 20 NEI claims that the panel called settled (11 of them unanimously)
-are narrow textbook facts. Meanwhile, all 8 false positives on settled rows
-are clinical comparative-effectiveness questions that are, in fact, live
-debates in the wider literature — in these cases the flags disagree with the
+of the 20 NEI claims that the panel called settled are narrow textbook facts
+(11 of them unanimously on both status and truth). Of the 8 false positives
+on settled rows, 7 are defensible disputes rather than detector errors, and
+5 of those are clinical comparative-effectiveness questions that are live
+debates in the wider literature. In those cases the flags disagree with the
 labels in the direction of being correct. The correctly flagged positives
 include both halves of the opposite-polarity pair `scifact_1074`/`1075`.
 
@@ -195,9 +196,10 @@ contamination caveat.
 
 The fifth, the **post-cutoff set** (Tier-3), is hand-written: 30 claims
 about verifiable public events from 2026 that occurred after the training
-cutoff of every model in the panel, constructed as balanced true/false pairs
-about the same events (for example, which team won a championship series,
-and which player was named its most valuable player). These claims can be
+cutoff of every model in the panel, constructed as balanced true/false
+claims, most of them opposite-polarity pairs about the same event (for
+example, which team won a championship series, and which player was named
+its most valuable player). These claims can be
 verified from retrieved web evidence but cannot be known from model memory,
 so the set tests whether parametric mode abstains when it has no way of
 knowing (this section) and serves as the ceiling test for the retrieval loop
@@ -431,13 +433,32 @@ sounds, the panel machinery is what provides it.
   authorship with per-claim rationales, and single-team labels). It is a
   positive control on a set built to measure the construct, not an estimate
   of in-the-wild recall; the climate testbed shows that in-the-wild recall
-  is much lower. Independent labeling would strengthen this result.
+  is much lower. Independent labeling would strengthen this result. The
+  borderline label is `oc_st07` (water fluoridation, settled/true): caries
+  reduction at recommended levels remains the consensus reading, but the
+  2024 Cochrane update reports smaller effects in contemporary studies, so
+  it is the settled row most open to argument.
 - **Flag-metric conventions differ per testbed.** Climate-FEVER positives
   are the NEI/DISPUTED rows (`climate_*_flag_metrics.json`), and SciFact
   positives are the NEI rows, which are relative to the paired abstract.
   Neither label set was authored to mean "contested in the world," which is
   why those scores are reported as measurement validity rather than as
   detector performance.
+- **`scifact_epistemic` status labels are assigned by construction.** Its
+  20 settled rows are the truth-labeled rows carried over from the SciFact
+  sample, so "carries a truth label" is what makes a row settled; no
+  independent check was made that each is settled in the wider literature.
+  That is exactly the assumption §2.2 tests, and the 8 flags on those rows
+  are the evidence that it does not always hold.
+- **Claims within a testbed are not fully independent.**
+  `scifact_epistemic` contains 7 opposite-polarity pairs, so its 40 rows
+  cover roughly 33 distinct propositions, and both halves of
+  `scifact_1074`/`1075` count separately toward only 7 flag true positives.
+  Precision and recall denominators on that set should be read with the
+  pairing in mind.
+- **Benchmark claim texts are reproduced verbatim**, including any typos in
+  the source, so run artifacts can be diffed against the published datasets.
+  `convert_dataset.py` applies no rewriting beyond whitespace stripping.
 - **Benchmark labels are not oracles** (`scifact_1072`): abstract-relative
   labels can be defensibly disputed by a panel that reads the primary
   source, and the ten unanimous contra-label climate verdicts are
@@ -468,6 +489,7 @@ python convert_dataset.py fever --n 100
 .\.venv\Scripts\python.exe batch_verify.py datasets\fever_100.jsonl
 
 # Evidence-auto (needs TAVILY_API_KEY; routes per claim)
+python convert_dataset.py scifact --n 30
 .\.venv\Scripts\python.exe batch_verify.py datasets\scifact_30.jsonl --evidence auto
 
 # Ceiling test: post-cutoff claims, forced evidence
@@ -479,6 +501,8 @@ python convert_dataset.py climate-fever --n 60 --include-unlabeled 20
 # Ablations (offline and free: re-score archived panel votes)
 python ablation\solo_ablation.py
 python ablation\k_judge_curve.py
+# score_baselines.py reads the sampled label files; regenerate creak too
+python convert_dataset.py creak --n 100
 python ablation\score_baselines.py
 ```
 

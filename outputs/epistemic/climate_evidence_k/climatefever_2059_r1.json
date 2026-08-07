@@ -1,0 +1,404 @@
+{
+  "claim_id": "climatefever_2059",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 1,
+    "claim": "Heat Waves are increasing at an alarming rate and heat kills.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Minor semantic debates about the subjective term 'alarming rate'; some researchers note age-standardized heat mortality has declined in certain high-income countries due to adaptation (AC, warning systems), though absolute burdens rise with aging populations. A small number of contrarian commentators dispute anthropogenic attribution, but no credible scientific body disputes the core claims.",
+      "Minor semantic dispute over 'alarming rate' (value judgment); some contrarian commentators dispute attribution, but no credible scientific body disputes the core claims of increasing heatwave frequency/intensity or heat-related mortality.",
+      "No credible scientific body disputes the core claims; minor semantic debates exist around 'alarming rate' as a value judgment.",
+      "no credible scientific bodies; only minor contrarian commentators"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "no credible scientific bodies; only minor contrarian commentators",
+        "would_settle": "comprehensive global climate and health assessments (e.g., IPCC AR6, WHO reports)",
+        "justification": "Extensive scientific consensus and multiple reliable sources confirm that heatwaves are increasing in frequency, duration, and intensity due to climate change, and that extreme heat significantly increases mortality risk.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Minor semantic debates about the subjective term 'alarming rate'; some researchers note age-standardized heat mortality has declined in certain high-income countries due to adaptation (AC, warning systems), though absolute burdens rise with aging populations. A small number of contrarian commentators dispute anthropogenic attribution, but no credible scientific body disputes the core claims.",
+        "would_settle": "Direct access to the Perkins-Kirkpatrick & Lewis (2020) Nature Communications paper (evidence [2]) and IPCC AR6/WMO/NOAA observational records cited in the dispute map would provide primary trend data.",
+        "justification": "Tier A evidence (US multi-city study [0], UK official statistics [1]) demonstrates heat waves significantly increase mortality. Tier B/C sources (WHO [3], Nature Communications citation [4]) confirm heat waves are increasing in frequency, intensity, and duration due to climate change. The scientific consensus robustly supports both components of the claim.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Climatological and public health data from major institutions confirm that heatwaves are rapidly increasing in frequency, duration, and intensity, and that extreme heat is a leading cause of weather-related mortality globally.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 92.0,
+        "disputed_by": "Minor semantic dispute over 'alarming rate' (value judgment); some contrarian commentators dispute attribution, but no credible scientific body disputes the core claims of increasing heatwave frequency/intensity or heat-related mortality.",
+        "would_settle": "IPCC AR6 assessment or a comprehensive WMO/NOAA heatwave trend report would fully settle any remaining dispute.",
+        "justification": "Multiple tier-A and tier-B sources confirm both components of the claim: heatwaves are increasing in frequency, duration, and intensity globally (Perkins-Kirkpatrick & Lewis 2020 in Nature Communications; WHO fact sheet; Anderson & Bell 2011 referencing projections), and heat kills (Anderson & Bell 2011 documenting 3.74% mortality increase during heat waves; UKHSA 2024 reporting 1,311 heat-associated deaths in England; WHO citing ~489,000 heat-related deaths annually and specific events like the 2003 European heatwave killing ~70,000).",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "No credible scientific body disputes the core claims; minor semantic debates exist around 'alarming rate' as a value judgment.",
+        "would_settle": "A comprehensive meta-analysis or IPCC report directly quantifying the global trend in heatwave frequency and attributable mortality over the last decade.",
+        "justification": "The claim is robustly supported by evidence: item 0 shows a 3.74% mortality increase during heat waves in the US, item 1 documents 1,311 heat-associated deaths in England in 2024, and item 3 states heatwaves are increasing in frequency and intensity due to climate change, with heat-related mortality rising 85% for those over 65.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The claim is robustly supported by multiple independent lines of evidence. The IPCC AR6 (2021) states it is virtually certain that hot extremes (including heatwaves) have become more frequent and more intense across most land regions since the 1950s, with human-induced climate change the main driver. WMO, NOAA, and NASA observational records show consistent increases in heatwave frequency, duration, and intensity globally. Attribution studies (e.g., World Weather Attribution) quantify the increased likelihood of recent extreme heat events due to anthropogenic forcing. On mortality: the WHO, CDC, and Lancet Countdown document heat as a leading weather-related cause of death. Epidemiological studies (e.g., Gasparrini et al., 2015; Vicedo-Cabrera et al., 2021) estimate hundreds of thousands of excess deaths annually attributable to heat, with the 2003 European (~70,000 deaths) and 2010 Russian (~55,000 deaths) heatwaves as prominent examples.",
+      "dispute_summary": "No credible scientific body disputes the core claims. Minor semantic debates exist around the term \"alarming rate\" (a value judgment, not a metric), and some researchers note that age-standardized heat-related mortality rates have declined in some high-income countries due to adaptation (air conditioning, heat-health warning systems, urban planning). However, these adaptations are uneven globally, and absolute mortality burdens are rising with population aging and urbanization. A small number of contrarian commentators (often affiliated with fossil-fuel-funded think tanks) dispute the anthropogenic attribution or the severity of projected increases, but their arguments do not withstand peer review and are not reflected in any major assessment report.",
+      "belief_origin": "The belief aligns closely with the evidence; there is no significant divergence between scientific consensus and public/expert belief on this claim. The perception of an \"alarming\" increase is reinforced by the accelerating trend in record-breaking heat events (e.g., 2021 Pacific Northwest, 2022 UK/Europe, 2023 global record) and extensive media coverage of deadly heatwaves, which accurately reflects the scientific literature.",
+      "dispute_credibility": 5.0,
+      "note": "While the claim is settled science, two nuances are worth noting: (1) \"alarming rate\" is a qualitative descriptor; quantitatively, the rate of increase in heatwave metrics varies by region and metric (frequency vs. intensity vs. duration). (2) Heat mortality is highly dependent on adaptation capacity; the claim \"heat kills\" is unequivocally true, but the magnitude of future mortality depends critically on socioeconomic development and adaptation investments, not just climate trajectories."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "heat waves increasing frequency intensity statistics",
+        "heat wave mortality rates",
+        "heat waves increasing debunked",
+        "heat deaths exaggerated fact check",
+        "Heat Waves are increasing at an alarming rate and heat kills. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:07:03.168956+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3040608",
+          "title": "Heat Waves in the United States: Mortality Risk during Heat Waves and Effect Modification by Heat Wave Characteristics in 43 U.S. Communities",
+          "tier": "A",
+          "text": "Heat Waves in the United States: Mortality Risk during Heat Waves and Effect Modification by Heat Wave Characteristics in 43 U.S. Communities - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Environ Health Perspect . 2010 Nov 18;119(2):210–218. doi: 10.1289/ehp.1002313 Heat Waves in the United States: Mortality Risk during Heat Waves and Effect Modification by Heat Wave Characteristics in 43 U.S. Communities G Brooke Anderson G Brooke Anderson 1 Environmental Engineering Program and Find articles by G Brooke Anderson 1 , Michelle L Bell Michelle L Bell 2 School of Forestry and Environmental Studies, Yale University, New Haven, Connecticut, USA Find articles by Michelle L Bell 2, ✉ Author information Article notes Copyright and License information 1 Environmental Engineering Program and 2 School of Forestry and Environmental Studies, Yale University, New Haven, Connecticut, USA ✉ Address correspondence to M.L. Bell, 195 Prospect St., New Haven, CT 06511. Telephone: (203) 432-9869. Fax: (203) 436-9158. E-mail: michelle.bell@yale.edu The authors declare they have no actual or potential competing financial interests. Received 2010 Apr 19; Accepted 2010 Oct 7; Issue date 2011 Feb. Publication of EHP lies in the public domain and is therefore without copyright. All text from EHP may be reprinted freely. Use of materials published in EHP should be acknowledged (for example, ?Reproduced with permission from Environmental Health Perspectives?); pertinent reference information should be provided for the article from which the material was reproduced. Articles from EHP, especially the News section, may contain photographs or illustrations copyrighted by other commercial organizations or individuals that may not be used without obtaining prior approval from the holder of the copyright. PMC Copyright notice PMCID: PMC3040608 PMID: 21084239 Abstract Background Devastating health effects from recent heat waves, and projected increases in frequency, duration, and severity of heat waves from climate change, highlight the importance of understanding health consequences of heat waves. Objectives We analyzed mortality risk for heat waves in 43 U.S. cities (1987–2005) and investigated how effects relate to heat waves’ intensity, duration, or timing in season. Methods Heat waves were defined as ≥ 2 days with temperature ≥ 95th percentile for the community for 1 May through 30 September. Heat waves were characterized by their intensity, duration, and timing in season. Within each community, we estimated mortality risk during each heat wave compared with non-heat wave days, controlling for potential confounders. We combined individual heat wave effect estimates using Bayesian hierarchical modeling to generate overall effects at the community, regional, and national levels. We estimated how heat wave mortality effects were modified by heat wave characteristics (intensity, duration, timing in season). Results Nationally, mortality increased 3.74% [95% posterior interval (PI), 2.29–5.22%] during heat waves compared with non-heat wave days. Heat wave mortality risk increased 2.49% for every 1°F increase in heat wave intensity and 0.38% for every 1-day increase in heat wave duration. Mortality increased 5.04% (95% PI, 3.06–7.06%) during the first heat wave of the summer versus 2.65% (95% PI, 1.14–4.18%) during later heat waves, compared with non-heat wave days. Heat wave mortality impacts and effect modification by heat wave characteristics were more pronounced in the Northeast and Midwest compared with the South. Conclusions We found higher mortality risk from heat waves that were more intense or longer, or those occurring earlier in summer. These findings have implications for decision makers and researchers estimating health effects from climate change. Keywords: climate change, extreme temperature events, heat waves, human health, mortality, temperature-mortality relationships Heat waves can have large impacts on human health; mortality occasionally more than doubles during heat waves (e.g., Oechsli and Buechley 1970 ; Whitman et al. 1997 ). Interest in related health effects increased after major heat waves (i.e., Chicago, IL, 1995; Europe, 2003) ( Le Tertre et al. 2006 ; Semenza et al. 1996 ) and with projections that climate change may increase the frequency, duration, and intensity of heat waves ( Meehl and Tebaldi 2004 ). Understanding how heat waves affect health is key to preparing communities for heat waves and to estimating the health impacts of climate change. Most studies of mortality and heat estimated health effects during specific heat waves (e.g., Kaiser et al. 2007 ; Weisskopf et al. 2002 ) or applied time-series or case-crossover methods to estimate the effects of single days of heat. Few studies combined approaches to consider the effects of both heat waves and single days of high temperature ( Anderson and Bell 2009 ; Hajat et al. 2006 ); they showed additional health effects from prolonged heat beyond the sum of anticipated effects associated with single hot days. These studies, however, did not distinguish between effects of individual heat waves, but rather estimated health responses assuming that all heat waves of a specified definition have the same impact on health. The study of heat waves faces several challenges. Heat waves are usually defined as extended periods of extreme heat, although no consistent definiti",
+          "sha256_10": "df4d8d064a",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.gov.uk/government/statistics/heat-mortality-monitoring-report-england-2024/heat-mortality-monitoring-report-england-2024",
+          "title": "Heat mortality monitoring report, England: 2024 - GOV.UK",
+          "tier": "A",
+          "text": "Heat mortality monitoring report, England: 2024 - GOV.UK Cookies on GOV.UK We use some essential cookies to make this website work. We’d like to set additional cookies to understand how you use GOV.UK, remember your settings and improve government services. We also use cookies set by other sites to help us deliver content from their services. You have accepted additional cookies. You can change your cookie settings at any time. You have rejected additional cookies. You can change your cookie settings at any time. Accept additional cookies Reject additional cookies View cookies Hide cookie message Skip to main content UK Health Security Agency Applies to England Print this page © Crown copyright 2026 This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit nationalarchives.gov.uk/doc/open-government-licence/version/3 or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email: psi@nationalarchives.gov.uk . Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned. This publication is available at https://www.gov.uk/government/statistics/heat-mortality-monitoring-report-england-2024/heat-mortality-monitoring-report-england-2024 The annual heat mortality monitoring reports have been published as official statistics for the first time, demonstrating that they are produced in line with the standards of trustworthiness, quality and value in the Code of Practice for Statistics. These statistics include, for the first time, observed deaths broken down by place of death, cause of death and local resilience forum ( LRF ). Previous reports for 2016 to 2023 were published by the UK Health Security Agency ( UKHSA ) and Public Health England. Main points there were 1,311 (95% confidence interval [ CI ]: 929 to 1,692) heat-associated deaths during the 4 heat episodes in the summer of 2024 there were 282 more heat-associated deaths than predicted, based on the observed temperatures in summer 2024 and the historic temperature-mortality relationship in England the highest heat-associated mortality rates were seen in those aged 85 years and over (521 per million population), and those aged 75 to 84 years (111 per million population); there were 2,844 and 4,087 heat-associated years of life lost, respectively, in these age groups higher heat-associated deaths were seen in the heat episodes earlier in the summer than those later on in the season significant heat-associated deaths were seen in 3 out of the 4 heat episodes of the summer, despite only yellow heat-health alerts ( HHAs ) being issued User feedback We are carrying out a user survey to gather your views and shape the future of our publication. Send us your feedback Heat episodes A heat episode is defined as an amber HHA in at least one region, or when the mean Central England Temperature ( CET ) is at least 20 degrees Celsius (°C). One day either side is also included. Note that in the case of the first episode in 2024, an additional day was included at the start of the episode. See data sources and methodology for more information. There were 4 heat episodes which met this definition in 2024, comprising a total of 14 days. This is the fourth lowest number of heat episode days since UKHSA statistics began in 2016. These will be labelled episode 1 ( E1 ) to episode 4 ( E4 ) for the remainder of this report. Episode 1 ( E1 ) The first heat episode lasted 4 days (24 June to 27 June 2024), during which no amber HHAs were issued. However, a yellow HHA was issued for the North West, Yorkshire and The Humber, East Midlands, West Midlands, East of England, London, South East and South West, lasting from 24 June to 27 June. Mean CET reached 20°C. Episode 2 ( E2 ) The second heat episode lasted 3 days (18 July to 20 July 2024), during which no amber HHAs were issued. However, a yellow HHA was issued for the East Midlands, West Midlands, East of England, London, South East and South West, lasting from 18 July to 20 July. Mean CET reached 20°C. Episode 3 ( E3 ) The third heat episode lasted 4 days (30 July to 2 August 2024), during which no amber HHAs were issued. However, a yellow HHA was issued for Yorkshire and The Humber, East Midlands, West Midlands, East of England, London, South East and South West, lasting from 29 July to 1 August. The yellow HHA was extended to 2 August in East Midlands, East of England, London and South East. Mean CET reached 20°C. Episode 4 ( E4 ) The fourth heat episode lasted 3 days (11 August to 13 August 2024), during which no amber HHAs were issued. However, a yellow HHA was issued for the North West, Yorkshire and The Humber, East Midlands, West Midlands, East of England, London, South East and South West, lasting from 11 August to 13 August. Mean CET reached 20°C. Observed heat-associated mortality Overall findings There were an estimated 1,311 (95% CI : 929 to 1,692) deaths associated with the 4 heat episodes during summer 2024. See our data sources and methodology section for information on how this number is calculated. Figure 1 shows daily deaths and daily mean CET across the summer period, with grey shading indicating the 4 heat episodes. Increases in deaths above the baseline (shown by the turquoise line) can be observed for each heat episode. There is additional variation within the daily deaths series that is not associated with heat episodes. There is also a general trend of higher mortality at the beginning and the end of the season than in the middle of the summer. Figure 1. Daily deaths and daily mean temperature, England, summer 2024 E1 had the second highest mortality of 394 (95% CI : 184 to 603) heat-associated deaths, with on average 98 (95% CI : 46 to 151) heat-associated deaths per heat episode day. There was significant mortality in those aged 85 years and over and those aged 75 to 84 years; in females and in males; ",
+          "sha256_10": "a833596c1f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nature.com/articles/s41467-020-16970-7",
+          "title": "Increasing trends in regional heatwaves | Nature Communications",
+          "tier": "B",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
+          "title": "Heat and health",
+          "tier": "C",
+          "text": "Heat and health Skip to main content Unsplash-dikaseva © Credits Heat and health 13 July 2026 Reading time: Key facts Heat is an important environmental and occupational health hazard. Heat stress is a leading cause of weather-related deaths and can exacerbate underlying illnesses including cardiovascular disease, diabetes, mental health, asthma, and can increase the risk of accidents and transmission of some infectious diseases. Heatstroke is a medical emergency with a high-case fatality rate. The number of people exposed to extreme heat is growing exponentially due to climate change in all world regions. Heat-related mortality for people over 65 years of age increased by approximately 85% between 2000–2004 and 2017–2021 (1) . Between 2000–2019 studies show approximately 489 000 heat-related deaths occur each year, with 45% of these in Asia and 36% in Europe (2) . In Europe alone in the summer of 2022, an estimated 61 672 heat-related excess deaths occurred (3) . High intensity heatwave events can bring high acute mortality; in 2003, 70 000 people in Europe died as a result of the June–August event. In 2010, 56 000 excess deaths occurred during a 44–day heatwave in the Russian Federation. Vulnerability to heat is shaped by both physiological factors, such as age and health status, and exposure factors such as occupation and socio-economic conditions. The negative health impacts of heat are predictable and largely preventable with specific public health and multi-sectoral policies and interventions. WHO has issued guidance for public health institutions to identify and manage extreme heat risks. Action on climate change combined with comprehensive preparedness and risk management can save lives now and in the future. Overview A heatwave is a period where local excess heat accumulates over a sequence of unusually hot days and nights. Heatwaves and prolonged excess heat conditions are increasing in frequency, duration, intensity and magnitude due to climate change. Even low and moderate intensity heat waves can impact the health and well-being of vulnerable populations. The frequency and intensity of extreme heat and heat waves will continue to rise in the 21st century because of climate change. Extended periods of high day and nighttime temperature conditions create cumulative stress on the human body, increasing the risk of illness and death from heat exposure. Heatwaves can acutely impact large populations for short periods of time, often trigger public health emergencies, and result in excess mortality and cascading socioeconomic impacts (for example, lost work capacity and labour productivity). They can also cause loss of health service delivery capacity, when power shortages accompany heatwaves and disrupt health facilities, transport and water infrastructure. Population ageing and the growing prevalence of non-communicable diseases (respiratory and cardiovascular diseases, diabetes, dementia, renal disease and musculoskeletal disease) means that populations are becoming more susceptible to negative heat impacts. Cities are not being designed to minimize the accumulation and generation of urban heat, with a loss of greenspace and inappropriate housing materials (for example, metal roofs) that amplify human exposure to excess heat. Awareness among health workers and the public remains insufficient of the health risks posed by heat. Health professionals should adjust their guidance, planning and interventions to account for increasing heat exposures, as well as to manage acute increases in admissions associated with heatwaves. Practical, feasible and often low-cost interventions at the individual, community, organizational, governmental and societal levels can save lives. Who is affected? Many populations in tropical and subtropical climates are chronically exposed to high temperatures. In mid to high latitudes, population exposure excess heat is seasonal. Individual vulnerability to heat for physiological or clinical factors in adults is well described (4) . Heat can affect health through a variety of direct and indirect mechanisms. There is limited research on the impact of chronic (sustained) exposure to high temperatures and humidity. Outdoor and manual workers, athletes and civil protection employees are exposed to excess heat because of their work and susceptible to exertional heat stress. Urban and rural poor are often disproportionately exposed to overheating due to low quality housing and lack of access to cooling. Due to building materials, informal settlements are often hotter than other urban areas in some cities. Gender can play an important role in determining heat exposure, for example where women are primarily responsible for cooking indoors during hot weather. Infographic: Main heat vulnerability factors How does heat impact health? The amount of heat stored in the human body is determined by a combination of (a) an inability to eliminate internally generated heat from metabolic processes due to environmental heat stress (for example, high temperature, high humidity, low wind, high thermal radiation), (b) clothing creating a barrier to heat loss, (c) external heat gain from the environment. The body’s inability to regulate internal temperature and eliminate heat gain in such conditions increases the risk of heat exhaustion and heatstroke. The strain put on the body as it tries to cool itself also stresses the heart and kidneys. As a result, heat extremes can worsen health risks from chronic conditions (cardiovascular, mental, respiratory and diabetes related conditions) and cause acute kidney injury. Deaths and hospitalizations triggered by extreme hot weather occur rapidly (same day and following days), which means interventions also need to be rapid when a heat alert is issued. Heat can also disrupt and compromise essential health services, such as the loss of power supply and transport. Heat will reduce working productivity and increases the risk of accidents. It is",
+          "sha256_10": "b28ec89c4d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://cem.tti.tamu.edu/indicator/reductions-in-heat-waves-frequency-and-intensity",
+          "title": "Reductions in Heat Waves Frequency and Intensity",
+          "tier": "C",
+          "text": "Reductions in Heat Waves Frequency and Intensity – Center for Efficient Mobility Skip to main content Skip to footer Data Collection Data on the intensity and frequency of heat waves can be collected from the official website of the National Oceanic and Atmospheric Administration (NOAA). NOAA provides timely data about climate changes and heat waves. The National Oceanic and Atmospheric Administration (NOAA) monitors heat waves across the United States through a network of weather stations. NOAA scientists use a variety of data sources to track heat waves, including temperature readings from land-based weather stations, satellite measurements, and computer models. 2 Data can also be collected from the U.S. Annual Heat Wave index, which tracks the occurrence of heat wave conditions across 48 states in the United States. 1 Examples Increasing trends in regional heatwaves Perkins-Kirkpatrick & Lewis (2020) conducted a study to determine the regional and global observed heatwave trends in frequency and intensity, using the Berkeley Earth temperature data set and the key heatwave metrics. The study showed that in almost all regions, there was an increase in the frequency of heat waves which was observed to be rapid and significant. Additionally, the study revealed an acceleration in the intensity and duration of heat waves since the 1950s. A deduction from the study reveals that a reduction in the heatwave frequency and intensity can only occur due to several factors; one such factor is if there is room for availability and accessibility of urban green spaces. https://www.nature.com/articles/s41467-020-16970-7 1. EPA. Climate change indicators: Heat waves. 2021 [cited 2022 Aug 5]; Available from: https://www.epa.gov/climate-indicators/climate-change-indicators-heat-waves 2. Climate [Internet]. Noaa.gov. [cited 2022 Aug 5]. Available from: https://www.noaa.gov/climate",
+          "sha256_10": "7fbf3e2bea",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/euronews/posts/as-the-heat-returns-to-europe-social-media-accounts-online-are-spreading-misinfo/1409685117873481",
+          "title": "As the heat returns to Europe, social media accounts ...",
+          "tier": "C",
+          "text": "As the heat returns to Europe, social media accounts online are spreading misinformation on the cause of the recent temperatures. With some blaming the US for the heat in Europe. Available evidence does not support the claim. #TheCube has the story. | Euronews English",
+          "sha256_10": "0670c1c79b",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://factcheck.afp.com/doc.afp.com.33QJ3JT",
+          "title": "Climate change skeptic misleads on heat-related deaths",
+          "tier": "C",
+          "text": "Patrick Moore, former president of Greenpeace Canada, claims statistics showing more deaths attributed to cold temperatures than to heat prove \"Earth is not",
+          "sha256_10": "487ab2734a",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://factcheck.afp.com/doc.afp.com.C2EL7NR",
+          "title": "Heat records spark solar flare misinformation online | Fact Check",
+          "tier": "C",
+          "text": "This NASA image shows the Sun as it emitted a mid-level solar flare in June 2015 (NASA / Handout). Thousands of excess deaths have been recorded due to intense summer heat, leading several social media posts -- including some generated with artificial intelligence -- to claim the heatwaves were manufactured by a space phenomenon known as solar flares. However, scientists said solar flares do not impact Earth's surface temperatures and that heatwaves are instead worsened by carbon emissions. This is not a heatwave,\" says a June 28, 2026 post on X. A screenshot of an X post taken on July 16, 2026. \"When they want a 'heatwave,' they simply focus the beams over a target area,\" the text says, before repeatedly referencing intense bursts of energy that emanate from the Sun and are known as \"solar flares\" (archived here). A screenshot of a Facebook post taken on July 16, 2026. NASA describes solar flares as intense bursts of radiation, or light, on the Sun's surface (archived here).",
+          "sha256_10": "a0457b90b4",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.apha.org/publications/public-health-newswire/public-health-newswire/articles/extreme-heat-kills-more-people-than-any-other-extreme-weather-event",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://everythingclimate.com/u-s-heat-waves",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.climatesignals.org/climate-signals/extreme-heat-and-heat-waves",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.gbnews.com/health/oxford-scientists-debunk-heat-death-claims",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://journalistsresource.org/environment/heat-waves-united-states-research",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://theconversation.com/how-dangerous-heat-waves-can-kill-121727",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Heat Waves are increasing at an alarming rate and heat kills.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:07:29.355555+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 30126,
+        "output_tokens": 5787
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 306,
+          "output_tokens": 1247
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5686,
+          "output_tokens": 178
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6090,
+          "output_tokens": 1028
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5777,
+          "output_tokens": 747
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6138,
+          "output_tokens": 1553
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6031,
+          "output_tokens": 790
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 98,
+          "output_tokens": 244
+        }
+      ]
+    }
+  }
+}

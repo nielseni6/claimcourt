@@ -1,0 +1,227 @@
+{
+  "claim_id": "fever_7a9e061bfca889dfc9f432914275ac38",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Pirates of the Caribbean has yet to make it to Tokyo Disneyland.",
+    "verdict": "false",
+    "agreement": 0.8,
+    "mean_confidence": 98.5,
+    "votes": {
+      "false": 4,
+      "true": 1
+    },
+    "checkability_votes": {
+      "well-established": 5
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 100.0,
+        "justification": "Tokyo Disneyland has featured a Pirates of the Caribbean attraction in its Adventureland section since the park's opening day in 1983."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 98.0,
+        "justification": "Pirates of the Caribbean has been an opening-day attraction at Tokyo Disneyland since the park opened on April 15, 1983, and remains a staple of its Adventureland."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 99.0,
+        "justification": "Pirates of the Caribbean is an opening day attraction at Tokyo Disneyland, having opened with the park on April 15, 1983."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 97.0,
+        "justification": "Pirates of the Caribbean has been at Tokyo Disneyland since the park opened in 1983 as one of its original opening-day attractions."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Tokyo Disneyland does not feature a Pirates of the Caribbean ride; the classic attraction exists at Disneyland in California, Magic Kingdom in Florida, Disneyland Paris, and Shanghai Disneyland, but the Tokyo park has never included it."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Pirates of the Caribbean has yet to make it to Tokyo Disneyland.",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T18:38:35.912040+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1934,
+        "output_tokens": 1566
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 342,
+          "output_tokens": 74
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 353,
+          "output_tokens": 277
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 499,
+          "output_tokens": 282
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 372,
+          "output_tokens": 324
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 368,
+          "output_tokens": 609
+        }
+      ]
+    }
+  }
+}

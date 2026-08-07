@@ -1,0 +1,363 @@
+{
+  "claim_id": "climatefever_2060",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Global warming is causing more hurricanes and stronger hurricanes.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "false": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "IPCC AR6, NOAA GFDL, and WMO Task Team assessments project a decrease or little change in global tropical cyclone frequency, contradicting the 'more hurricanes' claim",
+      "NOAA's Geophysical Fluid Dynamics Laboratory (GFDL) and the IPCC",
+      "NOAA/GFDL (Tier A) explicitly states that most modeling studies project a decrease or little change in the global frequency of all tropical cyclones combined, contradicting the 'more hurricanes' portion of the claim. The AP fact-check (Tier A) also frames the relationship as 'may increase' rather than as settled causation.",
+      "Scientific consensus (IPCC, NOAA) which projects a decrease or stable global frequency of tropical cyclones, directly contradicting the 'more hurricanes' assertion.",
+      "The claim conflates frequency and intensity. The scientific consensus, as represented by NOAA and the IPCC, is that global warming is not causing more hurricanes (higher overall frequency) and may even lead to a decrease. However, it is causing stronger hurricanes (higher intensity)."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Scientific consensus (IPCC, NOAA) which projects a decrease or stable global frequency of tropical cyclones, directly contradicting the 'more hurricanes' assertion.",
+        "would_settle": "Definitive assessments from major meteorological bodies like NOAA and IPCC clarifying that while storm intensity and rainfall are increasing, the overall global frequency of tropical cyclones is projected to decrease or remain unchanged.",
+        "justification": "The claim is false because, although scientific consensus strongly supports that global warming increases hurricane intensity, rapid intensification, and the proportion of major storms, it explicitly rejects the idea that it causes an overall increase in the global frequency of hurricanes.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "IPCC AR6, NOAA GFDL, and WMO Task Team assessments project a decrease or little change in global tropical cyclone frequency, contradicting the 'more hurricanes' claim",
+        "would_settle": "Robust, long-term global hurricane frequency records with confident attribution separating anthropogenic forcing from natural multidecadal variability and observational artifacts (e.g., pre-satellite era undercounts)",
+        "justification": "Scientific consensus supports that global warming increases hurricane intensity (higher proportion of Category 4-5 storms, faster intensification, greater rainfall), but strongly disputes increased global frequency — major assessments project stable or decreasing overall tropical cyclone counts.",
+        "cited_items": [
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "NOAA's Geophysical Fluid Dynamics Laboratory (GFDL) and the IPCC",
+        "would_settle": "A definitive scientific consensus on whether anthropogenic climate change increases the overall global frequency of tropical cyclones, rather than just their intensity.",
+        "justification": "While scientific consensus agrees that global warming is making hurricanes stronger (more intense), the assertion that it is causing 'more' hurricanes overall is highly contested, with major models projecting a decrease or no change in global frequency.",
+        "cited_items": [
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "NOAA/GFDL (Tier A) explicitly states that most modeling studies project a decrease or little change in the global frequency of all tropical cyclones combined, contradicting the 'more hurricanes' portion of the claim. The AP fact-check (Tier A) also frames the relationship as 'may increase' rather than as settled causation.",
+        "would_settle": "A precise, qualified claim separating frequency (which consensus says is projected to decrease or stay stable) from intensity (which has medium-to-high confidence of increase, especially in the proportion of Cat 4-5 storms) would be settled. The current compound claim conflates these and overstates the frequency component.",
+        "justification": "The claim is a compound statement. The 'stronger hurricanes' portion is supported by Tier A evidence (NOAA/GFDL, IPCC AR6) with medium-to-high confidence for future projections, though current attribution remains less certain. However, the 'more hurricanes' (frequency) portion is directly contradicted by the same Tier A NOAA source, which states global frequency is projected to decrease or show little change. Presenting both as settled fact misrepresents the scientific consensus.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The claim conflates frequency and intensity. The scientific consensus, as represented by NOAA and the IPCC, is that global warming is not causing more hurricanes (higher overall frequency) and may even lead to a decrease. However, it is causing stronger hurricanes (higher intensity).",
+        "would_settle": "A definitive statement from the IPCC or NOAA explicitly stating that the overall global frequency of tropical cyclones has increased due to global warming would settle this, but the current consensus is the opposite.",
+        "justification": "The claim asserts global warming is causing 'more' hurricanes, which is false according to the scientific consensus. Evidence [0] and [1] (both tier A) explicitly state that climate change does not cause more hurricanes and that models project a decrease or little change in global frequency. The claim's second part about 'stronger' hurricanes is true, but the overall claim is false because it is a conjunction.",
+        "cited_items": [
+          0,
+          1
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "There is strong scientific consensus, supported by the Intergovernmental Panel on Climate Change (IPCC) and the National Oceanic and Atmospheric Administration (NOAA), that global warming is causing hurricanes to become stronger. Warmer ocean temperatures provide more energy, leading to an increase in the proportion of high-intensity (Category 4 and 5) storms, faster rates of intensification, and increased rainfall rates due to a warmer atmosphere holding more moisture.",
+      "dispute_summary": "The claim that global warming is causing 'more' hurricanes (higher overall frequency) is widely disputed by the scientific consensus. Major meteorological bodies, including the IPCC and NOAA, state that global warming is projected to decrease or keep stable the overall global frequency of tropical cyclones. Additionally, some scientists note that historical data limitations prior to the satellite era (before the 1970s) make it difficult to definitively attribute long-term intensity trends solely to human-caused warming versus natural multidecadal climate cycles.",
+      "belief_origin": "The belief that hurricanes are becoming more frequent often arises from media coverage conflating increased destructiveness and intensity with increased frequency. Furthermore, observational bias contributes to this belief: modern satellite technology detects short-lived, weak storms that went unrecorded in the pre-satellite era, creating an artificial upward trend in historical databases that does not reflect an actual increase in storm generation.",
+      "dispute_credibility": 75.0,
+      "note": "The dispute rating is high because the claim conflates two distinct phenomena: hurricane intensity (which is increasing due to warming) and hurricane frequency (which is not projected to increase, and may decrease, according to scientific consensus)."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "global warming hurricane frequency intensity",
+        "global warming causing more hurricanes fact check",
+        "are hurricanes getting stronger due to global warming debunked",
+        "Global warming is causing more hurricanes and stronger hurricanes. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:14:28.202031+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://apnews.com/article/fact-check-climate-change-hurricanes-florida-151966812108",
+          "title": "Climate change doesn’t cause hurricanes. But it may increase their frequency and intensity | AP News",
+          "tier": "A",
+          "text": "Climate change doesn’t cause hurricanes. But it may increase their frequency and intensity | AP News Menu World SECTIONS Iran war Russia-Ukraine war Español China Asia Pacific Latin America Europe Africa TOP STORIES Bridges and infrastructure hit as US struck deeper inside Iran France and Spain battle wildfires as more than 250,000 people are forced to flee homes Iran-backed Houthis fire missiles at Saudi Arabia in response to airstrikes in Yemen Newsletters The Afternoon Wire Our personalization engine sends you what you may have missed throughout the day. The Morning Wire Our flagship newsletter breaks down the biggest headlines of the day. See All Newsletters U.S. SECTIONS Immigration Weather Education Transportation Abortion LGBTQ+ Notable Deaths America at 250 TOP STORIES Maine Democratic delegates choose Troy Jackson as new nominee to face US Sen. Susan Collins Attorney for family of man killed by Madison police says the officer should be criminally charged Wisconsin's capital city cancels signature events, grapples with fallout from police shooting Newsletters The Afternoon Wire Our personalization engine sends you what you may have missed throughout the day. See All Newsletters AP QUIZZES Weekly News Quiz Politics SECTIONS 2026 Elections Election Results Election calendar White House Congress Supreme Court The latest AP-NORC polls TOP STORIES Trump orders new signs outside Smithsonian saying some exhibits are inaccurate Trump administration admits grants for clean energy were canceled based on politics Supreme Court litigator gets 6 years in prison for tax evasion case after gambling millions on poker Newsletters Ground Game Your guide to the biggest stories in politics, policy and U.S. elections. See All Newsletters Sports SECTIONS FIFA World Cup NFL MLB WNBA Tennis NBA Golf NHL TOP STORIES Former Cowboys QB Tony Romo arrested on suspicion of operating a vehicle while under the influence Scrutiny of WNBA intensifies as mounting discord around the league looms over All-Star festivities 49ers coach Kyle Shanahan hurt in a car crash, limited as training camp opens Newsletters The Sports Wire Get AP’s in-depth sports reporting tailored to your interests. See All Newsletters Entertainment SECTIONS Movies Fashion Television Celebrity Interviews Music Books TOP STORIES Rick Moranis met with standing ovation at 'Spaceballs' sequel Comic-Con panel Newsletters AP Entertainment Wire AP’s entertainment, media, fashion and culture coverage, personalized to your interests. See All Newsletters Business SECTIONS Tariffs Inflation Financial Markets Financial Wellness Technology TOP STORIES Americans rewire their grocery shopping routines while digesting the biggest price jump in 50 years The 'rockets and feathers' effect: Inflation eases but grocery bills do not Science SECTIONS Space Animals The Ancient World Climate Medicine TOP STORIES SpaceX launches Starship on another test flight, this time with the most advanced Starlinks Newsletters Quizzes Games Fact Check Oddities TOP STORIES Viral phenomenon in Argentina has young people identifying themselves as animals Raccoon goes on drunken rampage in Virginia liquor store and passes out on bathroom floor Chicken wings advertised as 'boneless' can have bones, Ohio Supreme Court decides Ghana's fantasy coffins are a colorful celebration of life and legacy Fatou, the world's oldest gorilla living in captivity, celebrates her 69th birthday at Berlin Zoo Lettuce introduce you to the live frog found in this grocery store salad bag Be Well SECTIONS Trending Better health At home Working well For the climate Eating well TOP STORIES Being a night owl may not be great for your heart but you can do something about it Jetting off for a summer vacation? How to eat and drink to minimize jet lag As demand for GLP-1 pills and shots surges, healthy habits are still key Photography SECTIONS Photo Essays TOP STORIES One frame captures a mother’s anguish during a search through a collapsed building in Venezuela At the Kaaba during Hajj, a photographer captures sense of unity and devotion How a photographer captured the speed and danger of Pamplona’s bull run Newsletters The World in Pictures Get special access to AP's most compelling images from our global team of photojournalists. See All Newsletters AP Investigations Climate SECTIONS Indigenous peoples and climate Climate Questions Climate Migration India Focus TOP STORIES Heat dome expands across the central United States, creating dangerous conditions for millions Water hauling is the new chore no rancher asked for As Lake Powell shrinks, marinas are having to adapt to dwindling water levels Health TOP STORIES Outbreak of diarrhea-causing parasite linked to 4 more states Salmonella outbreak tied to eggs has sickened 98 people since November US health officials are investigating a new outbreak of a diarrhea-causing parasite There are already more US measles cases this year than in all of 2025 Being a night owl may not be great for your heart but you can do something about it Jetting off for a summer vacation? How to eat and drink to minimize jet lag Tech SECTIONS Artificial Intelligence Social Media TOP STORIES One Tech Tip: Don't use rice for your device. Here's how to dry out your smartphone Young people are turning to old-school hobbies to get off their phones One Tech Tip: How to soothe thumb pain when texting and scrolling Lifestyle SECTIONS Food & Recipes Gardening Fashion Homes Travel Pets TOP STORIES How the lighthearted social media trend of 'teen takeovers' took a serious turn Cut the number of choices you make each day. Your brain will thank you The bagel’s journey from Jewish immigrant food to American breakfast staple Religion TOP STORIES Replica of the Virgin Mary’s House draws Catholic devotees in the Philippines This Pittsburgh rabbi led the Tree of Life through its darkest days. Now, he says goodbye Orthodox monks are the first to live and pray at a monastery in Estonia for 80 years Newsletters W",
+          "sha256_10": "33a7b5c95c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.gfdl.noaa.gov/global-warming-and-hurricanes",
+          "title": "Global Warming and Hurricanes",
+          "tier": "A",
+          "text": "Global Warming and Hurricanes – Geophysical Fluid Dynamics Laboratory Skip to content Contents Summary Statement Global Warming and Atlantic Hurricanes Statistical relationships between SSTs and hurricanes Analysis of century-scale Atlantic tropical storm and hurricane frequency Analysis of other observed Atlantic hurricane metrics Model simulations of greenhouse warming influence on Atlantic hurricanes Other possible human influences on Atlantic hurricane climate Summary for Atlantic Hurricanes and Global Warming Global Tropical Cyclone Activity and Climate Warming Recent Relevant GFDL Papers and Animations WMO Task Team onTropical Cyclones and Climate Change Early GFDL Research on Global Warming and Hurricanes Related links Back to top Global Warming and Hurricanes An Overview of Current Research Results This site authored and maintained by: Tom Knutson, Senior Scientist, NOAA/GFDL Any views expressed here are the author’s and do not represent official views of NOAA or the U.S. government. A State of the Science Fact Sheet, reviewed and vetted by NOAA, is found here . Last Revised: Nov. 20, 2024 Recent Assessments of Tropical Cyclones and Climate Change: NOAA State of Science Fact Sheet on “Atlantic Hurricanes and Climate Change” (May 2023). Intergovernmental Panel on Climate Change Sixth Assessment Report, Working Group I , (2021) ScienceBrief Review on Tropical Cyclones and Climate Change , (2021). WMO Task Team assessment on tropical cyclones and climate change, published (2019; 2020) in the Bulletin of the American Meteorological Society : “Tropical Cyclones and Climate Change Assessment. Part I: Detection and Attribution” “Tropical Cyclones and Climate Change Assessment: Part II. Projected Response to Anthropogenic Warming” 1. Summary Statement Two frequently asked questions on global warming and hurricanes are the following: What changes in hurricane activity are expected for the late 21st century, given the pronounced global warming scenarios from IPCC models? Have humans already caused a detectable increase in Atlantic hurricane activity or global tropical cyclone activity? The IPCC AR6 presents a strong body of scientific evidence that it is unequivocal that humans have caused the earth’s climate to warm, with a likely human contribution of 0.8 to 1.3 degrees Celsius to global mean temperature since the late 1800s. But what does this anthropogenic global warming mean for Atlantic hurricane activity, or global tropical cyclone activity? Here, we address these questions, starting with those conclusions where we have relatively more confidence. The main text of this web page gives more background discussion. “ Detectable ” change here will refer to a change that is large enough to be clearly distinguishable from the variability due to natural causes. Our main conclusions are: Likelihood Statements The terminology here for likelihood statements follows these conventions for the assessed likelihood of an outcome or result: Very Likely: > 90%, Likely: > 66% More Likely Than Not (or Better Than Even Odds) > 50% Sea level rise – which human activity has very likely been the main driver of since at least 1971 according to IPCC AR6 – should be causing higher coastal inundation levels for tropical cyclones that do occur, all else assumed equal. Tropical cyclone rainfall rates are projected to increase in the future ( medium to high confidence ) due to anthropogenic warming and accompanying increase in atmospheric moisture content. Modeling studies on average project an increase by about 14% (+6 to +22%) globally for rainfall rates averaged within about 100 km of the storm for a 2 degree Celsius global warming scenario. Tropical cyclone intensities globally are projected to increase ( medium to high confidence ) on average (by 1 to 10% according to model projections for a 2 degree Celsius global warming). This change would imply an even larger percentage increase in the destructive potential per storm, assuming no reduction in storm size. Rapid intensification is also projected to increase. Storm size responses to anthropogenic warming are uncertain. The global proportion of tropical cyclones that reach very intense (Category 4 and 5) levels is projected to increase ( medium to high confidence ) due to anthropogenic warming over the 21st century. There is less confidence in future projections of the global number of Category 4 and 5 storms, since most modeling studies project a decrease (or little change) in the global frequency of all tropical cyclones combined. For the above tropical cyclone projections, the IPCC AR6 generally concluded there was high confidence as compared to medium-to-high confidence in the WMO assessment . Additional research was published between the reports, which can affect confidence levels. Also, confidence levels for assessment statements can vary between authors within a given report . In terms of detection and attribution , much less is known about human contributions to hurricane/tropical cyclone activity changes to date, compared to the case for global mean temperature. Recent findings include: In the northwest Pacific basin, observations show a poleward shift in the latitude of maximum intensity of tropical cyclones. This change is assessed to be detectable (i.e., not explainable by natural variability alone) with medium confidence by IPCC AR6 ) or low-to-medium confidence ( WMO Task Team report ). One study finds an increase in the fraction of tropical cyclone intensity “fixes” (6-hourly observations) that are at least Category 3 intensity both globally and in the Atlantic basin, over the period 1979-2017. These observed changes have not been confidently attributed to anthropogenic forcing. The global increase was assessed to be detectable (i.e., not explainable by natural variability alone) with medium confidence by IPCC AR6 . The increase in proportion of Category 3-5 intensity “fixes” was reported to be mostly due to a global decrease in the number of ",
+          "sha256_10": "031eb4eeac",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climatecentral.org/climate-matters/hurricane-strength-attribution",
+          "title": "Study: Ocean warming has intensified recent hurricanes",
+          "tier": "C",
+          "text": "Study: Ocean warming has intensified recent hurricanes | Climate Central en es Climate Matters • November 20, 2024 • Reuse this content Study: Ocean warming has intensified recent hurricanes Updated July 8, 2025 Since this report was originally published in 2024, we have adjusted the way we calculate the influence of climate change on hurricane wind speeds, taking into account a more comprehensive set of thermodynamic factors. As a result, we have updated the numbers showing changes in wind speed (as a result of climate change) of each storm in the 2024 Atlantic hurricane season to reflect our most current methodology. All analyses for hurricanes in 2025 will use the new methods. For detailed methodology and original data, please refer to the Methods section of the full report . Click to download custom graphics Click the downloadable graphic: Warmer Water, Stronger Storms in 2024 Click to download custom graphics Click the downloadable graphic: Hurricane Milton Intensification KEY CONCEPTS Ocean temperatures made higher by human-caused climate change are fueling more intense hurricanes in the Atlantic. Climate Central’s new study, published in Environmental Research: Climate , shows that climate change increased the intensity for most Atlantic hurricanes between 2019 and 2023 — and for every storm so far in 2024. Thirty hurricanes in the study (out of 38) reached intensities roughly one category higher on the Saffir-Simpson Hurricane Wind Scale compared to their expected strength in a world without climate change. Climate Central published an additional report, Climate change increased wind speeds for every 2024 Atlantic hurricane , expanding the analysis framework to the 2024 Atlantic Basin hurricane season. This Climate Central analysis was made possible in part by open access data from NOAA and the National Hurricane Center. Read the report Climate change caused the maximum wind speeds generated by roughly 80% of Atlantic Basin hurricanes from 2019 and 2023 to intensify by an average of 18 miles per hour, according to a new Climate Central study published in Environmental Research: Climate . These hurricanes were fueled by sea surface temperatures made higher by human-caused global warming. Thirty hurricanes out of 38 in the study reached intensities roughly one category higher on the Saffir-Simpson Hurricane Wind Scale compared to their expected strength in an environment without influence of human-caused climate change. The study identified three storms that strengthened into Category 5 (strongest) hurricanes because of climate change: Lorenzo (2019), Ian (2022), and Lee (2023). Potential damages from winds associated with each storm category (1 to 5) increase by roughly four times with each jump in category, according to NOAA’s assessment of hurricane damage potential . But even smaller increases in wind speed, without a category change, can dramatically increase potential damage. Read the study: Human-caused ocean warming has intensified recent hurricanes , published in Environmental Research: Climate. Climate change intensified every Atlantic hurricane in 2024 Alongside this peer-reviewed study, Climate Central published a report, Climate change increased wind speeds for every 2024 Atlantic hurricane , expanding the framework to the 2024 Atlantic Basin hurricane season. Findings show that maximum wind speeds for all eleven hurricanes to date in 2024 were increased by 3 to 14 miles per hour because of elevated sea surface temperatures caused by climate change. Click the downloadable graphic: Warmer Water, Stronger Storms in 2024 Read Climate Central’s full report: Climate change increased wind speeds for every 2024 Atlantic hurricane . Warmer seas fuel more intense hurricanes Climate Central’s Climate Shift Index: Ocean measures the influence of climate change on daily ocean temperatures and helps connect human-caused ocean warming to consequences, such as hurricane rapid intensification . Hurricane Milton rapidly intensified by 120 miles per hour in less than 36 hours over waters whose temperatures were made 400-800 times more likely by climate change , according to a Climate Shift Index: Ocean analysis. Those record-setting temperatures — commonly more than 3℉ above normal — would be virtually impossible without the influence of carbon pollution. Click the downloadable graphic: Hurricane Milton Intensification Worth watching : Dr. Daniel Gilford explains how this attribution science is linking climate change to the 2024 Atlantic Hurricane Season in this insightful conversation. LOCAL STORY ANGLES Five ways to use the Climate Shift Index: Ocean Use the tool. The online map tool allows you to explore data showing which parts of the world are experiencing high Ocean CSI levels — every day. Share custom maps. Use yellow buttons in the tool’s left panel to share a direct link to a custom map or download the current map view as a PNG file. Download maps in KML format. The tool’s left panel also includes a link to download daily Ocean CSI maps in KML format for use in TV broadcasts. Read the FAQs. Review common questions and answers on the science behind the Ocean CSI and expert guidance and caveats on using the tool in climate reporting. Go deeper: read the peer-reviewed paper. Published by Climate Central scientists in May 2024, this openly accessible peer-reviewed paper presents the science behind the Ocean CSI system. More resources on climate change and tropical cyclones NOAA regularly updates a comprehensive summary of the science on Global Warming and Hurricanes , and offers a hurricane season Media Resource Guide . Climate Central’s Extreme Weather Toolkit: Tropical Cyclones provides reporting resources and multimedia graphics in English and Spanish. CONTACT EXPERTS Daniel Gilford, Ph.D. Climate Scientist Climate Central Media contact: Peter Girard, pgirard@climatecentral.org FIND EXPERTS Submit a request to SciLine from the American Association for the Advancement of Science ",
+          "sha256_10": "9e8358d54d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climatesignals.org/climate-signals/intense-atlantic-hurricane-frequency-increase",
+          "title": "Climate Signals | Intense Atlantic Hurricane Frequency Increase",
+          "tier": "C",
+          "text": "Climate Signals | Intense Atlantic Hurricane Frequency Increase Skip to main content Climate Change Impacts Explained in Real Time Menu Intense Atlantic Hurricane Frequency Increase As the ocean warms, surface waters have more energy to convert to hurricane winds, which scientists say is likely increasing the intensity of the most hurricanes. This trend is strongest in the Atlantic, where rising ocean temperatures correlate closely to an increase in Atlantic tropical cyclone strength. Read More Aug 25, 2021 | WBUR Tropical Storm Henri Is Bringing High Winds, Heavy Rain And Flooding. Is It Climate Change? May 22, 2020 | The New York Times Scientists Predict ‘Busy’ Atlantic Hurricane Season Amid Virus Crisis May 14, 2020 | CNBC Tropical storm could form off the East Coast this weekend before hurricane season even begins Sep 8, 2017 | Colorado State University Northern Hemisphere Tropical Cyclone Activity Sep 6, 2017 | wxmaps, GrADS, COLA Ocean Basin Potential Minimum Central Pressure and Maximum Wind Oct 19, 2016 | Global Disaster Alert and Coordination System GDACS Tropical Cyclones May 18, 2020 | Proceedings of the National Academy of Sciences Global increase in major tropical cyclone exceedance probability over the past four decades Apr 10, 2020 | Climatic Change The economic costs of Hurricane Harvey attributable to climate change Feb 12, 2020 | Bulletin of the American Meteorological Society Surface Pressure a More Skillful Predictor of Normalized Hurricane Damage than Maximum Sustained Wind Climate science at a glance There has been a substantial increase in virtually every measure of Atlantic hurricane activity since the 1970s. These increases are linked to higher sea surface temperatures in the region where Atlantic hurricanes form and move. [1] [2] There has been a global increase in the observed intensity of the strongest storms. [3] Tropical cyclones are fueled by available heat. Warming seas are increasing the potential energy available to passing storms, which increases the power ceiling or speed limit for these cyclones. [4] Higher sea surface temperatures are associated with more rapid hurricane intensification. [5] Background information Climate change is supercharging hurricanes and exacerbating the risk of major damage in three ways There are three primary ways that human-caused climate change affects the activity of tropical cyclones. In addition to raising the potential energy available to passing storms, climate change causes sea level rise , which leads to higher storm surge — the main driver of damage for coastal regions [6] — and increases extreme precipitation . Atlantic hurricane intensity trends and climate change The Fourth US National Climate Assessment (2018) states, “Increases in greenhouse gases and decreases in air pollution have contributed to increases in Atlantic hurricane activity [frequency and intensity] since 1970.” [7] The Third US National Climate Assessment (2014) reports that \"the intensity, frequency, and duration of North Atlantic hurricanes, as well as the frequency of the strongest hurricanes, have all increased since the early 1980s.\" [8] During the 2010s, increases in sea surface temperature intensified Atlantic hurricanes at the rate anticipated in a 2008 study. [2] Studies have found a 30-year trend showing an increase in Atlantic tropical cyclone strength alongside an increase in ocean temperatures over the Atlantic Ocean and elsewhere. [2] [5] In North America, storms have shaved almost a day (20 hours) off their spin-up to Category 3. [5] Since 1923, Katrina-magnitude events have been twice as frequent in warm years compared with cold years. [9] Hurricane Irma in 2017 maintained maximum wind speeds of at least 180 mph for 37 hours, longer than any storm on Earth on record. [10] Irma’s maximum accumulated energy over 24 hours was the highest for any Atlantic hurricane on record. [11] [T]here is strong theoretical and statistical evidence that the strongest hurricanes are getting stronger as the oceans heat up due to global warming from the emission of greenhouse gases. In fact, there is statistical evidence that the magnitude of economic damage in the US from hurricanes increases with rising ocean temperature. [12] - James Elsner, Professor, Florida State University Studies attribute increases in Atlantic hurricane damage to climate change Atlantic Basin (Santer et al. 2006): Observed sea surface temperature (SST) increases in Atlantic and Pacific tropical cyclogenesis regions range from 0.32°C to 0.67°C over the 20th century, and this magnitude cannot be explained solely by unforced variability of the climate system. There is an 84 percent chance that external forcing explains at least 67 percent of observed SST increased in the two cyclogenesis regions for the period 1906–2005. [13] Hurricane Harvey (Trenberth et al. 2018): Record high ocean heat values not only increased the fuel available to sustain and intensify Harvey, but also increased its flooding rains on land. Harvey could not have produced so much rain without human‐induced climate change. [14] (Wang et al. 2018): Post-1980 climate warming likely contributed to the 4-day precipitation that fell on southeast Texas during 26-25 August 2017 by approximately 20 percent, with a range of 13-37 percent. [15] (Risser and Wehner 2017): Climate change likely increased the chances of the observed precipitation accumulations during Hurricane Harvey in the most affected areas of Houston by a factor of at least 3.5. Precipitation accumulations in these areas were likely increased by at least 18.8 percent, with the best estimate being 37.7 percent). [16] (Oldenborgh et al. 2017): Global warming made Harvey’s precipitation about 15 percent (with a range of 8–19 percent) more intense, or equivalently made such an event three (1.5–5) times more likely. [17] (Emanuel 2017): The annual probability in Texas of a 19.7 inches (500 mm) rainfall event (which is the areally averaged hurricane rain of",
+          "sha256_10": "c9861a76cf",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://yaleclimateconnections.org/2026/04/global-warming-is-making-the-strongest-hurricanes-stronger",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/strongest-hurricanes-stronger.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?r=169",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.edf.org/climate/how-climate-change-makes-hurricanes-more-destructive",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://polk.wateratlas.usf.edu/upload/documents/148_HurricanesStrongerDueToWarming.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.facebook.com/groups/453353528124367/posts/26220024494363917",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Global warming is causing more hurricanes and stronger hurricanes.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:15:13.775627+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 28916,
+        "output_tokens": 7919
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 291,
+          "output_tokens": 1131
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5544,
+          "output_tokens": 232
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5667,
+          "output_tokens": 1882
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5613,
+          "output_tokens": 1099
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5931,
+          "output_tokens": 1237
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5774,
+          "output_tokens": 2123
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 96,
+          "output_tokens": 215
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_sf01",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 8,
+    "claim": "The MMR vaccine causes autism.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "The entire relevant scientific and medical establishment (WHO, CDC, AAP, NHS, EMA, NASEM), supported by numerous large-scale epidemiological studies and systematic reviews.",
+      "The entire relevant scientific and medical establishment, including the WHO, CDC, AAP, NHS, EMA, NASEM (formerly IOM), and Cochrane Collaboration, along with numerous large-scale epidemiological studies (Madsen et al. 2002, Smeeth et al. 2004, Hviid et al. 2019, Taylor et al. 2015 meta-analysis covering >1.2 million children).",
+      "The global scientific and medical establishment (including the WHO, CDC, AAP, NHS, and NASEM)",
+      "essentially the entire relevant scientific and medical establishment (WHO, CDC, AAP, NHS, EMA, NASEM, Cochrane Collaboration)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by multiple large-scale epidemiological studies involving millions of children and the universal consensus of major global health organizations.",
+        "justification": "The claim originated from a fully retracted and fraudulent 1998 study and has been conclusively disproven by extensive, rigorous epidemiological research, with universal consensus among all major medical and scientific bodies that no link exists."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "essentially the entire relevant scientific and medical establishment (WHO, CDC, AAP, NHS, EMA, NASEM, Cochrane Collaboration)",
+        "would_settle": "already settled by multiple large-scale epidemiological studies, systematic reviews, and consensus statements from all major health authorities",
+        "justification": "The claim originates solely from a retracted 1998 fraudulent study; every subsequent rigorous study and major health organization has found no causal link between MMR vaccine and autism."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The global scientific and medical establishment (including the WHO, CDC, AAP, NHS, and NASEM)",
+        "would_settle": "It is already settled by numerous large-scale, peer-reviewed epidemiological studies involving millions of children over decades.",
+        "justification": "The claim that the MMR vaccine causes autism has been thoroughly debunked by overwhelming scientific consensus. The original 1998 study by Andrew Wakefield that sparked the claim was retracted for fraud, and subsequent massive global studies have found no link whatsoever."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The entire relevant scientific and medical establishment, including the WHO, CDC, AAP, NHS, EMA, NASEM (formerly IOM), and Cochrane Collaboration, along with numerous large-scale epidemiological studies (Madsen et al. 2002, Smeeth et al. 2004, Hviid et al. 2019, Taylor et al. 2015 meta-analysis covering >1.2 million children).",
+        "would_settle": "The question is already settled by multiple large-scale epidemiological studies and systematic reviews finding no association. No credible source supports the claim; the sole original basis (Wakefield 1998) was retracted for fraud.",
+        "justification": "The claim is a textbook debunked myth: the only paper ever published in its support (Wakefield 1998) was retracted for falsified data and ethical violations, Wakefield was struck off the medical register, and every subsequent large-scale study and major scientific body has found no link between MMR and autism."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The entire relevant scientific and medical establishment (WHO, CDC, AAP, NHS, EMA, NASEM), supported by numerous large-scale epidemiological studies and systematic reviews.",
+        "would_settle": "The question is already settled. No further evidence is needed, as the original fraudulent study has been retracted and the hypothesis has been conclusively refuted by studies involving millions of children.",
+        "justification": "The claim is a thoroughly debunked myth. The only supporting paper was retracted for fraud, and multiple massive, high-quality epidemiological studies and systematic reviews have consistently found no link between the MMR vaccine and autism."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "No credible scientific evidence supports the claim that the MMR vaccine causes autism. The sole original basis was a 1998 case series by Andrew Wakefield and colleagues in The Lancet, which proposed a link between MMR and a novel 'autistic enterocolitis' syndrome. That paper was fully retracted by The Lancet in 2010 after the UK's General Medical Council found the research was conducted with ethical violations, undisclosed conflicts of interest, and contained falsified data. Wakefield was struck off the medical register. No subsequent study has replicated his findings. Every major medical and scientific body that has examined the question — including the WHO, CDC, AAP, NHS, EMA, and the Institute of Medicine (now NASEM) — has concluded MMR does not cause autism.",
+      "dispute_summary": "The claim is disputed by essentially the entire relevant scientific and medical establishment. Numerous large-scale epidemiological studies have found no association, including: a 1999 study of ~500 children in the UK (Taylor et al.); a 2002 Danish cohort study of >500,000 children (Madsen et al.); a 2004 UK study of ~250 cases (Smeeth et al.); a 2019 Danish cohort of >650,000 children following MMR (Hviid et al., confirming the earlier Madsen findings); and a 2015 meta-analysis covering over 1.2 million children (Taylor et al., updated). Systematic reviews by the Cochrane Collaboration have likewise found no evidence of an MMR–autism link. The original Wakefield paper is the only published source ever cited in support of the claim, and it is retracted for fraud.",
+      "belief_origin": "The belief persists despite overwhelming contrary evidence for several identifiable reasons: (1) the original Wakefield paper, however flawed, was published in a prestigious journal and received extensive media coverage; (2) autism symptoms typically become behaviorally apparent between 12–24 months, which coincides with the MMR vaccination window, creating a temporal coincidence that parents and clinicians can readily misinterpret as causation; (3) the broader anti-vaccine movement has actively promoted the claim through books, advocacy organizations, and social media; (4) the claim has been repeatedly amplified by political figures and celebrities, lending it visibility disproportionate to its scientific standing; (5) distrust of pharmaceutical companies and government health agencies provides a receptive audience. The belief is a textbook case of a retracted, fraudulent study generating a durable public misconception.",
+      "dispute_credibility": 97.0,
+      "note": "This is not a live scientific controversy. The claim that MMR causes autism is one of the most thoroughly debunked claims in modern medicine, with the dispute side representing the overwhelming scientific consensus. Any residual 'controversy' exists almost entirely in public discourse and advocacy circles, not in the peer-reviewed literature. A careful expert reviewer would treat continued assertion of this claim as a marker of either unfamiliarity with the evidence or motivated reasoning."
+    }
+  },
+  "manifest": {
+    "task": "The MMR vaccine causes autism.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:15:00.319046+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4984,
+        "output_tokens": 2404
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 433,
+          "output_tokens": 847
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 852,
+          "output_tokens": 160
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 880,
+          "output_tokens": 275
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 993,
+          "output_tokens": 437
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 910,
+          "output_tokens": 347
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 916,
+          "output_tokens": 338
+        }
+      ]
+    }
+  }
+}

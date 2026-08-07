@@ -1,0 +1,255 @@
+{
+  "claim_id": "climatefever_2935",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 5,
+    "claim": "Claims have recently surfaced in the blogosphere that an increasing number of scientists are warning of an imminent global cooling, some even going so far as to call it a \"growing consensus\".",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 2,
+      "true": 3
+    },
+    "status_agreement": 0.0,
+    "disputed_by": [
+      "Fringe climate-skeptic blogs and tabloids",
+      "IPCC, NASA, NOAA, WMO, and major national academies"
+    ],
+    "flag_reason": "truth-polar-conflict",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Fringe climate-skeptic blogs and tabloids",
+        "would_settle": "Reviews of peer-reviewed literature and consensus reports from major scientific academies (e.g., IPCC, NASA), which unequivocally show no such cooling consensus exists.",
+        "justification": "While the literal meta-claim that such blogs exist is trivially true, the underlying assertion they promote—that there is a growing scientific consensus on imminent global cooling—is definitively false and thoroughly debunked by the global scientific consensus."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Direct observation of climate-skeptic blogs and tabloids confirms that claims about a growing scientific consensus on global cooling have indeed surfaced in the blogosphere.",
+        "justification": "The claim is a meta-level observation about the existence of blogosphere narratives, not an endorsement of the underlying cooling hypothesis; such narratives are demonstrably present in skeptical media outlets, making the claim factually accurate."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "Archived blog posts and media reports from climate-skeptic outlets confirming that these specific claims were indeed published and circulated.",
+        "justification": "The literal claim is a meta-statement about the existence of blogosphere rumors, which is a verifiable fact; however, the underlying scientific claim of an imminent global cooling consensus is entirely false."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Archival review of climate-skeptic blogs and tabloid coverage (e.g., 2015 Zharkova coverage, subsequent solar-minimum articles) would confirm such claims have indeed been published.",
+        "justification": "The claim is a meta-statement about blogosphere content — that claims of a 'growing consensus' on imminent global cooling have surfaced in such venues. This is verifiable and accurate; climate-skeptic blogs and tabloids have indeed published such claims. The embedded underlying scientific assertion (that a cooling consensus exists) is false, but the claim as literally written only reports on the existence of these blog claims, not their validity."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "IPCC, NASA, NOAA, WMO, and major national academies",
+        "would_settle": "A peer-reviewed survey of climate scientists showing a majority now project net global cooling over the next century would overturn this, but no such evidence exists.",
+        "justification": "The claim that there is a 'growing consensus' on imminent global cooling is demonstrably false. The overwhelming scientific consensus, supported by empirical data and climate models, is that anthropogenic warming continues and vastly outweighs any minor cooling influences."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Regarding the underlying scientific assertion (a growing consensus on global cooling), there is no credible support. A very small minority of researchers has hypothesized that a 'Grand Solar Minimum' could cause slight cooling, but this does not constitute a consensus and is mathematically outweighed by greenhouse gas forcing. Regarding the literal meta-claim, support is trivial: climate-skeptic blogs and tabloids do indeed publish these claims.",
+      "dispute_summary": "The global scientific consensus (IPCC, NASA, NOAA, WMO, and major national academies) firmly disputes the underlying assertion. Empirical data and climate models demonstrate that anthropogenic warming vastly outweighs any potential cooling from solar variability. There is no 'growing consensus' for global cooling; the settled consensus remains unequivocally focused on continued global warming.",
+      "belief_origin": "The myth of a 'global cooling consensus' stems from misreported solar physics (e.g., sensationalized 2015 tabloid coverage of a solar cycle presentation by Valentina Zharkova), the weaponization of outdated 1970s aerosol-cooling hypotheses, and motivated messaging by climate-skeptic networks aiming to manufacture doubt about anthropogenic climate change.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is phrased as a meta-statement about the blogosphere. While it is literally true that such blog posts exist, standard fact-checking evaluates the embedded scientific premise. The summaries and score reflect the evaluation of the underlying claim (that a scientific consensus on global cooling exists), which is thoroughly debunked."
+    }
+  },
+  "manifest": {
+    "task": "Claims have recently surfaced in the blogosphere that an increasing number of scientists are warning of an imminent global cooling, some even going so far as to call it a \"growing consensus\".",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:01:22.476858+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3621,
+        "output_tokens": 7419
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 325,
+          "output_tokens": 3231
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 615,
+          "output_tokens": 141
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 618,
+          "output_tokens": 915
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 766,
+          "output_tokens": 788
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 648,
+          "output_tokens": 599
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 649,
+          "output_tokens": 1745
+        }
+      ]
+    }
+  }
+}

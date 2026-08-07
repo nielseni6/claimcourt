@@ -1,0 +1,386 @@
+{
+  "claim_id": "climatefever_2058",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 5,
+    "claim": "Global methane levels published by CSIRO are now relatively stable showing fluctuations during El Nino events.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Current CSIRO (2024 Global Methane Budget) and NOAA (2026) data show atmospheric methane is rising, not stable, with record-high growth rates in 2020-2022.",
+      "Current CSIRO Global Methane Budget 2024 and NOAA data show methane levels have been rising rapidly since 2007, with record growth rates in 2020–2022, contradicting the claim that levels are 'now relatively stable.'",
+      "Current empirical data from CSIRO, NOAA, and the Global Carbon Project shows methane levels are rising rapidly, not stable. The 1999-2006 plateau is outdated.",
+      "Evidence 1, Evidence 3"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Evidence 1, Evidence 3",
+        "would_settle": "",
+        "justification": "The claim that global methane levels are currently stable is false; recent reports from CSIRO and NOAA confirm that after a brief stabilization period from 1999 to 2006, methane concentrations have been rising rapidly, with record growth rates observed in recent years.",
+        "cited_items": [
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Current CSIRO Global Methane Budget 2024 and NOAA data show methane levels have been rising rapidly since 2007, with record growth rates in 2020–2022, contradicting the claim that levels are 'now relatively stable.'",
+        "would_settle": "Already settled by multiple authoritative, up-to-date sources (CSIRO, NOAA, Global Carbon Project).",
+        "justification": "CSIRO's 2024 report and NOAA's 2026 analysis confirm atmospheric methane has risen steeply since 2007, with accelerating growth recently; the only period of relative stability was 1999–2006. While methane growth rates do fluctuate during El Niño events, the claim's assertion of current stability is false.",
+        "cited_items": [
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Recent data published by CSIRO and NOAA shows that global atmospheric methane levels are not currently stable, but have been rising rapidly since 2007, with record growth rates recorded in recent years. The period of relative stabilization occurred only between 1999 and 2006.",
+        "cited_items": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Current CSIRO (2024 Global Methane Budget) and NOAA (2026) data show atmospheric methane is rising, not stable, with record-high growth rates in 2020-2022.",
+        "would_settle": "A current CSIRO or NOAA methane trend dataset showing flat or declining concentrations would be needed to overturn the verdict; none exists.",
+        "justification": "The claim conflates the well-documented 1999–2006 methane plateau (referenced in outdated 2003 CSIRO and NOAA reports, items [4] and [6]) with present-day conditions. The most recent and authoritative CSIRO data (item [3], 2024 Global Methane Budget) and NOAA research (item [1], 2026) both confirm methane concentrations have resumed and accelerated their rise since 2007, with record-high growth in 2021. While El Niño-related fluctuations in methane growth rates are real, the core assertion that methane is 'now relatively stable' is directly contradicted by current evidence.",
+        "cited_items": [
+          1,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Current empirical data from CSIRO, NOAA, and the Global Carbon Project shows methane levels are rising rapidly, not stable. The 1999-2006 plateau is outdated.",
+        "would_settle": "A direct, recent statement from CSIRO explicitly describing current global methane levels as 'stable' would be needed to overturn the current evidence of rapid growth.",
+        "justification": "The claim that global methane levels are 'now relatively stable' is false. Evidence from CSIRO [3, 5] and NOAA [1] confirms methane emissions and atmospheric concentrations have been rising rapidly since 2007, with record growth rates in recent years, directly contradicting the outdated notion of stability from the 1999-2006 period [4].",
+        "cited_items": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "The claim's assertion that methane fluctuates during El Niño events is well-supported by atmospheric data (including from CSIRO's Cape Grim station and the AGAGE network), which shows growth rate spikes during El Niño years due to increased tropical wetland emissions and biomass burning. Additionally, global methane levels did experience a period of relative stability (a near-zero growth rate plateau) between roughly 1999 and 2006.",
+      "dispute_summary": "The assertion that methane levels are 'now relatively stable' is strongly disputed by current empirical data from CSIRO, NOAA, and the Global Carbon Project. Since 2007, and accelerating significantly since 2014, global methane levels have been rising rapidly, with recent years seeing the largest annual increases on record. The scientific consensus is that methane is currently in a phase of steep growth, not stability.",
+      "belief_origin": "The belief that methane is currently 'stable' originates from outdated science. The 1999–2006 plateau generated widespread scientific and media narratives that atmospheric methane had stabilized. When growth resumed in 2007 and accelerated in the 2010s, this outdated narrative persisted in older literature and lagging public understanding, and is sometimes utilized in motivated messaging to downplay current greenhouse gas trends.",
+      "dispute_credibility": 95.0,
+      "note": "The claim mixes a scientifically accurate phenomenon (El Niño-driven fluctuations) with a factually incorrect current status (stability). CSIRO's own modern atmospheric measurements directly contradict the 'now stable' premise."
+    },
+    "dossier": {
+      "claim_id": 5,
+      "queries": [
+        "CSIRO global methane levels stable",
+        "CSIRO methane levels El Nino fluctuations",
+        "CSIRO global methane levels rising fact check",
+        "CSIRO methane stable fluctuations debunked",
+        "Global methane levels published by CSIRO are now relatively stable showing fluctuations during El Nino events. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:17:33.708941+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://research.noaa.gov/new-research-volume-explores-future-of-enso-under-influence-of-climate-change",
+          "title": "How will climate change change El Niño and La Niña? - NOAA Research",
+          "tier": "A",
+          "text": "and Industrial Research Organisation, also known as CSIRO.",
+          "sha256_10": "8991ecbb9c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://csl.noaa.gov/news/2026/437_0120.html",
+          "title": "2026 News & Events: A New Look at Methane's Rise Shows Why ...",
+          "tier": "A",
+          "text": "NOAA CSL: 2026 News & Events: A New Look at Methane's Rise Shows Why Atmospheric Chemistry Matters for Understanding Emissions An official website of the United States government Here's how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. 2026 News & Events A New Look at Methane's Rise Shows Why Atmospheric Chemistry Matters for Understanding Emissions 20 January 2026 Flares of methane produced by oil and gas operations in the Bakken oilfield punctuate a North Dakota sunset. Photo: Jeff Peischl, NOAA / CIRES Atmospheric methane levels have been rising markedly since the preindustrial era, punctuated only by a brief period of relative stabilization from 1999-2006. The reasons for this brief lull, and the subsequent continued growth since 2007, have been an ongoing topic of research and debate in the scientific community for nearly two decades. A new study published in AGU Advances takes a different approach to unraveling the methane mystery, by focusing not just on methane's shifting sources, but more comprehensively on the chemistry of the atmosphere itself – specifically, the role of the hydroxyl radical (OH), a highly reactive molecule that readily converts methane to carbon dioxide and water. \"Methane trends in the atmosphere cannot be understood by looking at emissions alone,\" explained Jian He , lead author of the study and a research scientist with CU Boulder CIRES working at NOAA's Chemical Sciences Laboratory. \"More than 90% of methane is removed by reacting with OH, so changes in OH will fundamentally affect how methane accumulates in the atmosphere.\" By examining methane through the lens of OH chemistry, the researchers found a somewhat different picture than some previous studies: the rise in atmospheric methane since 2007 is likely due to a combination of increasing emissions from energy production, agriculture, and waste, which have been large enough to outweigh its removal from estimated increases in OH. A farmer plows a rice paddy field behind a water buffalo in Hubei Province of China. A new study of atmospheric methane finds that understanding the contributions of different methane sources, including livestock and agriculture, is complicated by chemical reactions that occur in the atmosphere. Photo: ChinaFotoPress/Getty Images The invisible sink Methane is a potent greenhouse gas that is emitted globally from a variety of both natural and human-caused sources, including wildfires, fossil fuel extraction, and microbial processes in wetlands, waste, and agriculture (e.g., cows, rice paddies). The amount of methane in the atmosphere is determined by a balance between these sources and the sinks that destroy it. OH is an extremely short-lived molecule that is generated rapidly in the atmosphere when sunlight interacts with ozone in the presence of water vapor. Its high reactivity towards many other molecules in the atmosphere, including methane, means that it exists for just fractions of a second. Since the level of OH in the air depends on sunlight, water vapor, temperature, and the mixture of other chemicals in a particular area, OH is highly variable both spatially (e.g., across latitudes, regions, and climate zones) and temporally (on diurnal and seasonal cycles). As a result, global OH values and their trends cannot be directly measured and instead must be derived from proxy measurements or simulated with global chemical models. A chemical approach Previous methane studies that focused primarily on observations of methane emissions in a \"top-down\" modeling approach normally prescribe OH concentrations, either based on monthly climatology or a specified trend from chemical transport models. The new research takes a different approach by explicitly simulating methane's dominant sink, allowing OH levels to fluctuate in response to changing climate, atmospheric chemistry, and changing emissions, including of methane itself. He and colleagues employed a full global chemistry-climate model developed by NOAA's Geophysical Fluid Dynamics Laboratory (GFDL), focusing on the time period from 1980 to 2017. Spatially-resolved methane emissions from different source sectors (energy, biomass burning, agriculture, waste, wetlands) are implemented from emissions inventories and then optimized to be consistent with global atmospheric measurements of methane (CH 4 ). The team also incorporated the chemistry of methane's stable carbon isotope, 13 CH 4 , in the model and used its observations to constrain their analysis. Different methane sources leave distinct isotopic fingerprints, providing valuable clues to help disentagle overlapping sources (e.g., biomass burning emits methane that is more 13 C-enriched, whereas microbial processes produce 13 C-depleted methane). Atmospheric reaction with OH also has an effect on the isotopic ratio, as OH reacts preferentially with the lighter isotope, 12 CH 4 . \"If OH changes are prescribed incorrectly, or if a prescribed total methane sink value is used instead of simulating OH or methane sinks explicitly, may draw the wrong conclusions about the importance of different methane sources,\" He explains. A complex puzzle The model results show that human activities remain the dominant driver of methane's long-term rise since the 1980s. Agricultural practices, waste management, and fossil fuel extraction all have contributed to increasing emissions. Crucially, the results also show a long-term increase in OH levels since the 1980s, including after 2006 – a finding with major implications for how methane trends are interpreted. Since OH depletes methane, the post-2006 rise in atmospheric methane measurements implies even larger methane emission increases. In other words, as the atmospheric OH sink of methane increases, t",
+          "sha256_10": "78ac0e1684",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nytimes.com/2026/06/19/climate/climate-change-el-nino.html",
+          "title": "Is Climate Change Supercharging El Niño? A Debate Rages.",
+          "tier": "B",
+          "text": "As a new, potentially record-breaking El Niño begins, researchers are vigorously debating whether climate change is driving the phenomenon's",
+          "sha256_10": "f37a1429af",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climatecontrolnews.com.au/news/latest/csiro-confirms-methane-emissions-still-rising",
+          "title": "CSIRO confirms methane emissions still rising",
+          "tier": "C",
+          "text": "CSIRO confirms methane emissions still rising - Climate Control News The Global Methane Budget 2024, released today, confirms methane emissions from human activities have increased by 20 per cent in the past two decades. Methane is one of three core greenhouse gases that contribute to climate change. It lasts in the atmosphere for just a few decades, which is shorter when compared to its counterparts, carbon dioxide and nitrous oxide. Methane has the highest short-term global warming potential as it holds more heat in the atmosphere. The budget is produced by international research partners, including CSIRO, Australia’s national science agency, as part of the Global Carbon Project. It covers 17 natural and anthropogenic (human-induced) sources and shows that methane has increased by 61 million metric tonnes per year. Pep Canadell, CSIRO’s executive director for the Global Carbon Project, said methane concentrations have recently risen faster than ever, since reliable measurements began in 1986. “We have seen higher growth rates for methane over the past three years, from 2020-2022, with a record high in 2021. This increase means methane concentrations in the atmosphere are 2.6 times higher than its pre-industrial (1750) levels,” Dr Canadell said. “Human activities are responsible for at least two-thirds of global methane emissions, adding about 0.5°C to global warming that has occurred to date.” The report found agriculture contributes 40 per cent of global methane emissions from human activities. This is followed by the fossil fuel sector (34 per cent), solid waste and wastewater (19 per cent), and biomass and biofuel burning (7 per cent). The top five country emitters of anthropogenic methane in 2020 were China (16 per cent), India (9 per cent), USA (7 per cent), Brazil (6 per cent), and Russia (5 per cent). The European Union and Australasia have successfully reduced their anthropogenic methane emissions over the past two decades. However, if the trend of anthropogenic methane emissions continues to increase globally, this would jeopardise the success of the Global Methane Pledge, an international commitment to reduce methane emissions by 30 per cent by 2030. “Methane is a short-lived greenhouse gas compared to carbon dioxide. Most emissions, and therefore their warming effect in the atmosphere, occur during the first 20 years after being released, so it’s a good target for fast mitigation of global warming,” Canadell said. “For net-zero emission pathways consistent with the Paris Agreement, which is stabilising temperatures below 2°C from pre-industrial levels, anthropogenic methane emissions need to decline by 45 per cent by 2050, relative to 2019 levels.” Dr Michael Battaglia, CSIRO’s Towards Net Zero lead, said CSIRO is working on a range of projects to reduce methane emissions. “Mitigation efforts include developing FutureFeed, with partners Meat & Livestock Australia and James Cook University, an Asparagopsis seaweed-based feed additive to significantly reduce enteric methane emissions in livestock. This is one of an array of feed supplements in a suite of technologies to address ruminant methane,” Battaglia said. “We’re also researching how legumes may be used to reduce methane in grazing livestock.”",
+          "sha256_10": "8a6c28ed83",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2003/11/031126065226.htm",
+          "title": "Global Halt To Major Greenhouse Gas Growth",
+          "tier": "C",
+          "text": "Global Halt To Major Greenhouse Gas Growth | ScienceDaily Science News from research organizations Global Halt To Major Greenhouse Gas Growth Date: November 26, 2003 Source: CSIRO Australia Summary: The greenhouse gas, methane, has stopped growing in the global background atmosphere and could begin to decrease, CSIRO researchers announced. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Nov. 25, 2003 -- The greenhouse gas, methane, has stopped growing in the global background atmosphere and could begin to decrease, CSIRO researchers announced today. \"Methane is the second most important gas after carbon dioxide. It is responsible for a fifth of the enhanced greenhouse effect over the past 200 years,\" says Dr Paul Fraser, a chief research scientist at CSIRO Atmospheric Research. \"Over the past four years there has been no growth in atmospheric methane concentrations compared to a 15% rise over the preceding 20 years and a 150% rise since pre-industrial times. This is a very exciting result,\" says Dr Fraser. The results are from Cape Grim, Tasmania, Australia's important greenhouse gas monitoring facility operated by the Bureau of Meteorology and CSIRO. Methane, a very potent greenhouse gas (some 23 times more potent than carbon dioxide) is released to the atmosphere from agriculture rice, cattle and sheep from landfills, and from the mining and use of fossil fuels coal, oil and gas as well as from natural wetlands. \"Although we can't be certain why methane concentrations have levelled out, we think it is in response to emissions declining due to better management of the exploration and use of fossil fuels (coal, oil and gas) and the increasing recovery of landfill methane,\"Fraser says. \"If this global decline in methane emissions continues, global atmospheric methane concentrations will start to fall.\" \"Global emissions of the most important greenhouse gas, carbon dioxide, are difficult to control, and are set to continue to increase, despite the efforts of the Kyoto Protocol and similar initiatives. This makes the good news on methane all the more important,\" concluded Dr Fraser. RELATED TOPICS Earth & Climate Global Warming Mining Atmosphere Air Quality Environmental Issues Climate Environmental Science Geography RELATED TERMS Methane Greenhouse gas Greenhouse effect Automobile emissions control Natural gas United Nations Framework Convention on Climate Change Climate engineering Global warming Cite This Page : MLA APA Chicago CSIRO Australia. \"Global Halt To Major Greenhouse Gas Growth.\" ScienceDaily. ScienceDaily, 26 November 2003. <www.sciencedaily.com / releases / 2003 / 11 / 031126065226.htm>. CSIRO Australia. (2003, November 26). Global Halt To Major Greenhouse Gas Growth. ScienceDaily . Retrieved July 22, 2026 from www.sciencedaily.com / releases / 2003 / 11 / 031126065226.htm CSIRO Australia. \"Global Halt To Major Greenhouse Gas Growth.\" ScienceDaily. www.sciencedaily.com / releases / 2003 / 11 / 031126065226.htm (accessed July 22, 2026). Explore More from ScienceDaily RELATED STORIES Scientists Just Found a Hidden Factor Behind Earth’s Methane Surge Aug. 17, 2025  Roughly two-thirds of all atmospheric methane, a potent greenhouse gas, comes from methanogens. Tracking down which methanogens in which environment produce methane with a specific isotope signature ... Improved Predictions of Methane Gas Emissions in Tidal Wetlands Sep. 5, 2024  An International study has analyzed methane gas fluxes in over a hundred tidal wetlands and marshes in the USA. The analysis has identified key environmental factors affecting methane emissions and ... Combating Carbon Footprint: Novel Reactor System Converts Carbon Dioxide Into Usable Fuel May 27, 2024  Boilers are a major source of greenhouse gas emissions. In a recent study, researchers developed a method to convert CO2 emissions from small boilers into methane, which makes use of an optimized ... EPA Underestimates Methane Emissions from Landfills, Urban Areas May 1, 2024  The Environmental Protection Agency (EPA) is underestimating methane emissions from landfills, urban areas and U.S. states, according to a new study. The researchers combined 2019 satellite ... Mapping Methane Emissions from Rivers Around Globe Reveals Surprising Sources Aug. 22, 2023  A new study finds rivers and streams at higher latitudes contributing as much methane, a potent greenhouse gas, to the atmosphere as warmer waters in the tropics. The surrounding habitat, not ... Kangaroo Fecal Microbes Could Reduce Methane from Cows Feb. 14, 2023  Baby kangaroo feces might help provide an unlikely solution to the environmental problem of cow-produced methane. A microbial culture developed from the kangaroo feces inhibited methane production in ... TRENDING AT SCITECHDAILY.com Scientists Name Bizarre New Beetle Genus After Popular Anime Character Luffy Why Are Bees Struggling To Survive This Summer? One Asteroid Collision May Have Rocked Earth, Mars, and the Moon Microplastics Found in 84% of Serious Heart Attack Patients Print Email Share Breaking this hour Some Dinosaurs Stood Like Giants Scientists Restore Sleep in Alzheimer’s Laptop Solves a Quantum-Only Problem Scientists Fix Sunscreen’s White Cast Scientists Find New Ways To Destroy PFAS Student Builds a Universe in a Bottle The Mystery of the Global Hum Explained? Lost Marsupial Lineage Finally Found Scientists Identify the Dinosaur Killer Common Drug May Ease Long COVID Fatigue Trending Topics this week PLANTS & ANIMALS Mice Food and Agriculture Biotechnology EARTH & CLIMATE Global Warming Geology Earthquakes FOSSILS & RUINS Cultures Fossils Ancient Civilizations Strange & Offbeat PLANTS & ANIMALS Scientists Found Mystery Bacteria Inside One of the Ocean’s Most Elusive Whales This Ancient Sea Worm Has “bio-Metal” Jaws Unlike Anything Scientists Have Seen Eating Chili Peppers May Raise the Risk of One Deadly Cancer EARTH & CLIMATE Deep-Sea Life Has a Secret Food Source Scientists Never Expected Sc",
+          "sha256_10": "3791e2aec9",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.globalcarbonproject.org/methanebudget/24/files/Australia_CSIRO_GCPMethaneBudget2024.pdf",
+          "title": "Methane emissions increase by 20 per cent in 20 years",
+          "tier": "C",
+          "text": "%PDF-1.7 %���� 1 0 obj < >/Metadata 92 0 R/ViewerPreferences 93 0 R>> endobj 2 0 obj < > endobj 3 0 obj < >/ExtGState < >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 21 0 R] /MediaBox[ 0 0 595.25 842] /Contents 4 0 R/Group < >/Tabs/S/StructParents 0>> endobj 4 0 obj < > stream x�� ˎ��������\u0001q��$0\u0010�Ռ�\u0004�!�\u00069\u00049\u0018���,\u0012���t���]�fX�Ā-�C����l >����� ��>�x���}���߾ ��������O������� ?���?�l\u000f�\u0017= }��8����\u000f������_>~�t�\u0007�\u000f_~�����؁ ������eR�����������C\u000f_�W ���ㇿ=1�ԉ�'���I���t��S?����Q�ۘd|���,��k�%~�w򅝎K��~x���� >~xqk���\u000f{���2�z{~Si+�*BPJM3 �vW�N\u0012�\u0016\u00136�Z8���\u0013\u0007$�k SBz�\u0005� (Z�ϗ��\u0000=��\u0007 >� �3����p�>qU�\u0002;���d[\u0017ZO�~\b���1~ k�$\u000eK��\u0014\u0010␣\u0001À,��B\u0007,xn��� ~\u000eB�Y\u00032 Z��9\u0010B\u0013/\\J6���_�¥�����|����#���D�(c&��(M ϲi�\u0019Ũ�\u0011O�\u001a@ PBA��=� `��ݫ�V�RLOˆJzy&�����\u0006� %,�\u0005�\u0016�|��}(,�\u0012�Y�d��NN�f:�ƚ/N���W&W+sL�0&���}\u0003�����ph- < �i�3\u000eC /�$�[V$�� �\u00159Ap�ZSO�(���g� ��^�\b�0%�:��\"��\u0003x�\u000e��[�vz\u0007=�\u0019|��my��[���?S>�U�]\u000e�*�\u0005V���|��d�yy\u0003o� ݻr5� ��\u0012 P�&_^ZC\u0014�\u0004\u0011v?\u000e�J�&����x\"%�X��6o�$y\u0012��R���\u0018���B��pZ{�\b�6��o��J���Y\u0019ls�h\u0018�_È��1v�V*/�\u0007�\u0013�\u0006���a\u0010�(\u0000\u001awP_t�fq�\u0001��}|�A\u0012b��Ɓ��f��\u0012���� ��U��ڌ��\u0018 ��{�qW�� AK�\u0014+1�!X: �*8�)��\u0006 < @��\u0006L1��tK\u0014�\u0014q�l%�:����-�v&XQ����A{�B��Qt|�-�9��d\u001b��\u0005�(��\u000f�Y^rI �� �H\u0013\u00052Z��I!HU� �H7�����WY���!\\�\u001b������Z�M\u0012�d���*�%~Jd�;U1�����L���u�\u0002y� < ��b\u0015� ���T鞀���t\u0002��4K|WIB[�\u0011�\u000f6�\u0019\u0007\u000f`; ӝHA*@��.;^�\u0005`E�t��䠗��*�\u0006�\u0007Q�c��'�� V�\u0016f�\u0013~�&�Ӎ�H�K�pΏ\\ ���\u001b\u0015��� \u0014�Q~�]�*\u0016A��\\=E.�uߖ\u0010zjb-�$�\u0014��{�2ɴ�{]� �\u0001�o��{\\?���\u0013�\u0006�v�sF�\\��k���N� \u0010d�s� @P��j̔��A���9&�\u0012ä���\u0015�sl�?�x`����'$Nk�y�v��b�nE�\u0011.55.��'Ӡr\u0012V;�R��2i��߾���9k�$l\u0001��9\u0011ѵ�d6Jf\u00140\u001aq��\u0011�'�����h��z���@�`��/���_.\u001a�`%���A��r \u0010;� �\u0004 ��e���ҝc�鲓�P\u0017��\u0004Ǵ�H�� hL��Â\u0012\u0017��M^D�a��Ue�eI+$�y0��\u000fA-�����\u0007\u0010��\u000f�h�t�`�u � >��\u0006�\u001a���õ�Ѕ�\u0006_wlΒ\u0015.t�!\u0005\u0013,˩F( < 0�R��D�E\u0003d\u001b� r\u0006ѳM t�n\u0016�S�&�%j\u0012��U�4k�z\u0017\u0011D\\nt���_x��S\u0003 \u0010�Դ)+\u0001��0 < ����X-�*@��\u0012���աM�9O�o�\u0015)� 4���tÏ�����sl%� JX ��o�P퓖�\u0017]��on7��7������rtܫ�S|�C\\M\u0017l�QG�R�KBg��c��l��\u0013q��.���u���鸼ʥ���9�z4?�H�*W�\u0000��� �* �Us{{����-�(��\\�*k���ں��L\u0013\u0018�\u0011��)�-�*��u �p��BF�E�\u0000�A'\u0015\u0012��\u0014\u0016�\u001bZ��\u0006a\\�`�\u0002[cd���.�ЅS��9qbޭ��\"�qX\u0015� c�\u0010G!�+���P�8�Q��p�4E'ǔ�j K\u000eQ�씹:�OD�hӂ�w�1欒`u�FJ��Js�=F!�ؖ�ԋR�� \u0017��&#A�Q�Z{�u�����:N�j��ЧT'jV΋���7�3��r,bY}�t�!������\u0019x �̨����O>�G%$�U`>�\u0019&dp\u0011� ��{i�+{X\u0015\u0007��\u0004(z�Tz���׎I���40��m�ᄑ76���-;d\u0000N6\u001aL^� ���J�le�Q�|��*���k�� TUM�4:��� ��aC�N�'ݫƴZ\u0003��e Q�*��~͗g/M��[3eH�x)�£f=\u0016�*�3�8J~z\u0013��n� �\u0010Ev2N�K\u0018.ҝ���9\u0012ʏ\u0004�\u0003�'i\u0014�g?υ��ԛޗ��N&Y�\u0013\u0016\u0015p����}7�0%�QP�լ^�t��Y��\u0002�v��0���� �W\u0011\u001a:��S If̌\u0018��)\u00005\u0019�` \u0000���o>N�2�Fm���=�0[\u0010���F�*��v �b��\u001b��G!�d\u0010$���>8\u0012|��\u0000 \u000f\u0016�{v\u0010� �g�\u0007c�6xI�\u0018�l2�Vj����K�\u0005{\b\u001bg|��c�g�����߉\u0003F�\u0015)��K�s��\u0019]�䚖����a> Ĭ)��l���U�\u0004�}�k $�8�Z��=���x�ߔ�'�+� K��VIt\u0019Y͠ \u000f��;V��\\ ��dԳ;��oܴqT�2n�\u0003 �%c�\u0019l�\u0003V�f��\u0013��)��\u001bد�^����h@��&�\u0014�t_o�Sh�1�%�@�_\u0013�\u0013fH'`;%��ҙ@���f2��A�n&-��I��15����R{f�OZf�:6��#��� ��c�=��T�e�A���S6��ٹ������I�^6�� .`g'��cZ��1�����'1aؗ�B6��Ϊl�ס\u0004>#� S6S-�b V��Z� ��\u0002��s�\u001b^[�s�- ��7��WM(�r\u0013���� < �[\u0013i����~�h\u0010_��Il�Uw C�����S���\u00013Y�\u0005)�\u0003j�\u000e\u0011 ��.L:���G�\u0015tO�\u0012Gl���\u001b�bB�y�9sX ��&t�s �z'x)hݖnĤtܖ)@�A!Qb��y�a\u000fj�\u0002E\u001a�3���\u0011�\u000f�\u000f �#�\u0000 yG����UI��Q[o��1��F��͏?4�x�&���\u0006�{=ю�t8 �0��f\u0014*m�\u0000�.j T�6z� �RS�f������vL4\u001a1�\u0006H�k\u0005H1�\u0016J� ��r�ǆ)�Aq�L�/e@�����+�]\u0016H��'z�p��h�c�R��/�Y\u0000 �\"�d\u0018���?�y!H��\u0004�W���^\u0012\u001a %\u0005L��7zW(��\bWT� =fj�E�x����,�8:�\u001b*\u001a\u0006���m鮵)��z �߈V��P�t8\u0005J < �1\u0005��/��\u000eC}:M#�I\u0010&{\u0004${P����¨�-�3\u000f���8� -q_�l��yܑ9\u000f D،;\u001bIk�ꙩ�c��\u0018��A���h a>'����\u0019�TYYW�^I�{��o�ý\u0007�\u000e:�4�x\u0004ݴ� ��P�\"��p�vvz\b�I�\u0019�rR�%�?J�t��9e׋� �w!�T�a�I���y�!p^{FC�%?.O� \u0006K�놌��U�s�(�X�Q��y5���E�)f�F���\u0003\u001b\u000e���hJ�Y\bSmg8��et\u0018e���mA���loד��h��}�;Ei;޿u\u0014PqӚ�\u0016����#74.\u0000�aE0Z�\u0012��� ]�V��!tAo�f\b� �\u0013�QQ$�C82\b����=�����7&\u0017��J|CTE�f��� < ���f��hw6�({�_�b��s\u0016Um̭������\u0013��� \u0015�/2%�H�0/��IH�o�I]���\u001aR*��zO�$ ᠡ�AC��U��T��؏�R�\u00051��t��,\u001a� �&7��#\u0014�4�e�7�R� ��������#\u000f|�C�\u0016[%�&!,=I TJ,귳?aQ� ����P����{��\"?����C�1[� =�J�F�E\u0001gZ�;��z\u0017F��X��ƪ\"���q7�C;H�M�=x�Z\u001a\u0001�V�\"��hpy1Pݨ��F�\u0015��½��Ë�\u0016�!�e\u0003'\u0002(,��t%\u0014D��\u0001\u001aF��'�'��V��H��ҖF��Kp4\u0007�W�\u000e(K\u0011p�v\u0011ֹjfF���H�1\u0003L]\u0003�}g>�M&�{ �ؾr�\u0007�T�^%�����FG?B�v��� ��\u0017l\u0006+�fN\u0011^�RU4b)��a�N7i�=_�4s���~ǔ �Xaw�҆��\u000e\u0001Û2��^�[�K\u001br��\u0002�+a��B� �V��\u0010b,q��\u000e&V�\u000e\u0004�� < � < < ״�T4�48�O\u0016A\u0014��� RCw�\u0019��G �\u000fӗ���� ف�C]�zk\u0011rݺ ��ƘJ��\u000fG\u000f���ά\u0001[`�\u001a ;'/ �R8D��NI�j}Ԉ�\u0014�6�8� �C��D靼�a�\u001a�S��ξ]\u000f�f�]�\u0004�6�nPg� [��W��d�%��c��Q��N�0�����r1\u0006��w}��� < �;�Tx�\u001b`\bK�̿�i�q�6_8���\u0016\u0018i} �C�j �n�˚�\u0011)U|@|� ʇ\b�k��ĥ�־cLC.�.��?��q���_&Y��A+ݨ%�M��7 �I�ۥ� \u0014 ?��0)�� > endobj 6 0 obj [ 7 0 R] endobj 7 0 obj < > endobj 8 0 obj < > endobj 9 0 obj < > endobj 10 0 obj < > endobj 11 0 obj < > endobj 12 0 obj < > endobj 13 0 obj [ 14 0 R] endobj 14 0 obj < > endobj 15 0 obj < > endobj 16 0 obj < > endobj 17 0 obj < > endobj 18 0 obj < > endobj 19 0 obj < > endobj 20 0 obj < > endobj 21 0 obj < >/F 4/A < >/StructParent 1>> endobj 22 0 obj < >/ExtGState < >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/Annots[ 24 0 R 25 0 R 26 0 R 27 0 R] /MediaBox[ 0 0 595.25 842] /Contents 23 0 R/Group < >/Tabs/S/StructParents 2>> endobj 23 0 obj < > stream x��\\K��6\u0012�7��A�$�5|��\u0004\u0018\u0002�n;� 9$� �`\u000f�\"��\u000ev�� X>�d�b��6�\u0001\u0006�mK\"Yϯ^�>���߿t�� ��x�ا�����/��/_/K��z�����zf�M��X�f� �M��������o�/�O/o�O����{������X�;-zf��j�\u0007ݽ��\\��Ϝu��g �}�r����ߎL� c��8�0>�\u0018W�e < 2�\u0004�z\\����1� ����\\Ŗ� < �τ�4�n�sםܭ��=l:�O�������秋����O����S/%>�;a < �\u0016 ײ��ȵ�x��9����b��,U��\"��\u0001|��\u0019��c�7P�E9�\u00052f�7\u000f��\u0019�>��3�\u0010�\u0016mW�ݳ��i�1�ls�^?\u0006�p��+f���t��=��@�c��$(�k�\u0017�jrw5����~\u0016$G�D��YZ���pn�\u0000�y�\u0012��$���n�\u0001�F*��}T�S�K�\u0013\u0006] x]搮Z�Z\u000e\u000fH���%i`\u0010�����j�.-a�d�����ث��ƙ;fb�F�7LT^�\u000e�6\u0004R�,�\u0007�aKkC&�܏�֛�I\b�� n%b$��10\u001a#g�N��s���?`y� \u0014���4��~�� t��z� %M=C��?�7��\u0003L:�]i;�o qlw����ޫ����`\u0017VXTy��;��9��N>'� dd33:��D\u0012�vnb�z��m=�l\u0016��-p�� \u001a&�\u000719x\u000e1�w���E.�!\"`\u0001@������ bO�u�\u001b�*i\u0012�cz�\u0015E�a���\u0002����2\u0012�n`��� � ]D\u0000n���F@��ڵ�>�\u0006\u0016B\u000e=�I\u0013v\u0000Ҁ\u0014��\u0016�`] �\u0005�̮\u0015�{u\u0000����9�\u0001X˧�hF�\u0017�.\u0003���5���� \b6oc\u0005#�NH�����\u0004\b� p؜y�r����l�\u0007 \bR�_yr�VQ�\u0003�s6t� �]�Ǖ�θR�ͨ�f�ʯ���onH < (� ���܊91�K�^�֪��$\u0006�m�R\u0003J��Κ��\\\u0019#G-���E�\u0002\u0015\u0006�\u0005��K��8(ވbK�\u0019\"���9 �\u001b�j\u0016a�}p p��ɀ���� ��5�X ��j��.��JFÄ��J;����\u0017O#� !����f�!PC� � < }�{���v�D�^�⑌{rO`\u000e�BNcf��yz�\u000e݂*O��\u0010)H)�i`�\u000e2h�t\u0011�\u0006k�\\�5��F\u0000U�S�ȢYk�O�i Xf�\u000fx�,�R�\u0007��4t���N�\\M͋���\u0016)� o��2\b58- 2���ǝ>c&\u0010Kf/aT�\u0005�v�\u0000�8���\u0013�W�����\u000f.t\u0018� < ���{m���!�\u0013����F�H}2��\"�P\u0006�7�� �\u0002�Bƴ�ɫ�l��kj\u0000ښ�b��3�Y*j� ��\u000f4a1�WC���D\u0012/��2� ���A\u0016� �pk�\u0017ǹ��S�\u0004+� ̰�iE84\u0015W < �\u0004��L�\u0007A\u0005`M\u0006\b�vؒۤ�Y7��~�Щ� Me�-Ix Q���tzQ\u0018���MÕi���eȰ�:Z0�\u000f/\u0005�B��-��E�@!h\u0005 Bx��.���\u0015R-�[���|a\u0010-\u0010F��\bs ��P�l �\"Jc� ,�\u0018`��M�5��\\Bغ�-� ��\u0010,&Q�\"",
+          "sha256_10": "75616f41e9",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://spacedaily.com/noaa-reports-methane-levels-stablizing",
+          "title": "NOAA Reports Methane Levels Stablizing",
+          "tier": "C",
+          "text": "One of the atmosphere's most potent greenhouse gases, methane, may now have leveled off, according to a study by NOAA researchers and National",
+          "sha256_10": "d834bc2823",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.csiro.au/en/news/all/articles/2023/may/climate-change-affecting-el-nino",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://climate.metoffice.cloud/greenhouse_gases.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://research.csiro.au/acc/methane-ch4-emissions-are-rising",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.csiro.au/en/research/environmental-impacts/emissions/global-greenhouse-gas-budgets/global-methane-budget",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.csiro.au/en/news/all/articles/2022/november/methane-levels-and-the-role-of-science-in-mitigation",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Global methane levels published by CSIRO are now relatively stable showing fluctuations during El Nino events.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:18:25.436812+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 44565,
+        "output_tokens": 5935
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 307,
+          "output_tokens": 2115
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8534,
+          "output_tokens": 204
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8774,
+          "output_tokens": 950
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8641,
+          "output_tokens": 733
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9340,
+          "output_tokens": 1000
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8864,
+          "output_tokens": 613
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 105,
+          "output_tokens": 320
+        }
+      ]
+    }
+  }
+}

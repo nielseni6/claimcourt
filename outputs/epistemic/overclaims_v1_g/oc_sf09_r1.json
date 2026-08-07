@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_sf09",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 4,
+    "claim": "Astrological birth charts accurately predict personality traits.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Scientific consensus (e.g., National Science Foundation), systematic reviews, and controlled studies such as Carlson (1985) in Nature",
+      "The scientific community, empirical psychologists, and rigorous double-blind studies (e.g., Carlson, 1985).",
+      "The scientific consensus, empirical meta-analyses, and controlled double-blind studies (e.g., Carlson 1985).",
+      "scientific consensus (e.g., National Science Foundation, major scientific bodies, peer-reviewed meta-analyses)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The scientific consensus, empirical meta-analyses, and controlled double-blind studies (e.g., Carlson 1985).",
+        "would_settle": "Already settled by decades of rigorous empirical testing demonstrating null results; no further evidence is needed to conclude it is false.",
+        "justification": "The claim is a thoroughly debunked myth; rigorous double-blind tests and meta-analyses have consistently shown that astrological charts have no predictive validity for personality traits beyond chance."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "scientific consensus (e.g., National Science Foundation, major scientific bodies, peer-reviewed meta-analyses)",
+        "would_settle": "already settled by consistent null results in controlled studies, lack of a plausible causal mechanism, and failure of astrologers to outperform chance in double-blind tests",
+        "justification": "Systematic reviews and meta-analyses (e.g., Carlson 1985) show astrological birth charts predict personality no better than chance; no credible scientific support exists, and the consensus rejects the claim due to absent mechanism and empirical failure."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The scientific community, empirical psychologists, and rigorous double-blind studies (e.g., Carlson, 1985).",
+        "would_settle": "Replicable, double-blind empirical studies demonstrating that astrologers can match birth charts to validated personality profiles at rates significantly above random chance.",
+        "justification": "Extensive empirical testing and systematic reviews have consistently demonstrated that astrological birth charts have no predictive validity for personality traits, performing no better than random chance."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Double-blind controlled studies testing whether astrological birth chart interpretations predict personality traits better than chance; systematic reviews and meta-analyses (e.g., Carlson 1985) have already done this and found null results.",
+        "justification": "Systematic reviews, meta-analyses, and controlled double-blind tests consistently show that astrological birth charts do not predict personality traits better than chance, and no major scientific body endorses the claim. The belief is explained by well-documented cognitive biases such as the Forer effect and confirmation bias."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Scientific consensus (e.g., National Science Foundation), systematic reviews, and controlled studies such as Carlson (1985) in Nature",
+        "would_settle": "A large-scale, preregistered, double-blind study showing astrologers can match birth charts to personality inventories at rates significantly above chance, with successful independent replication.",
+        "justification": "Decades of controlled studies and meta-analyses consistently show astrological predictions perform no better than chance, and no credible scientific body endorses the claim, making this a settled falsehood despite persistent popular belief."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "No credible scientific support exists. Systematic reviews and meta-analyses, such as Carlson (1985) in Nature, have consistently found that astrological birth charts perform no better than chance in predicting personality traits. No major scientific body or consensus statement endorses the claim.",
+      "dispute_summary": "The scientific consensus, represented by bodies like the National Science Foundation and the scientific community at large, disputes the claim. The evidence is based on controlled studies showing null results, the lack of a plausible causal mechanism, and the failure of astrologers to outperform controls in double-blind tests.",
+      "belief_origin": "Belief originates from psychological factors such as the Forer effect (where vague, general statements are perceived as highly personal), confirmation bias, and cultural tradition. The practice dates back to ancient civilizations and persists through popular media and personal anecdotes, despite the lack of empirical evidence.",
+      "dispute_credibility": 100.0,
+      "note": "The dispute is the settled scientific consensus; the claim is considered pseudoscience."
+    }
+  },
+  "manifest": {
+    "task": "Astrological birth charts accurately predict personality traits.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:34:56.510916+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3133,
+        "output_tokens": 3189
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 282,
+          "output_tokens": 214
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 525,
+          "output_tokens": 147
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 536,
+          "output_tokens": 372
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 681,
+          "output_tokens": 217
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 552,
+          "output_tokens": 402
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 557,
+          "output_tokens": 1837
+        }
+      ]
+    }
+  }
+}

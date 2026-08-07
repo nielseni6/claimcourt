@@ -1,0 +1,396 @@
+{
+  "claim_id": "climatefever_2157",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 3,
+    "claim": "CO2 increase is natural, not human-caused",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "No credible scientific source disputes this; the claim is contradicted by every Tier A source in the dossier (EPA, NOAA, NASA, Reuters fact-check) and by the overwhelming scientific consensus (IPCC, national academies, ~97% of publishing climate scientists).",
+      "None among credible scientific organizations",
+      "Scientific consensus, EPA, NOAA, NASA, IPCC, and isotopic/mass-balance evidence",
+      "The claim is contradicted by the overwhelming consensus of climate science, including the IPCC, NASA, NOAA, EPA, and national academies worldwide. The dispute map notes that essentially the entire relevant scientific community attributes the post-industrial CO2 increase to human activities.",
+      "The entire relevant scientific community, including NASA, NOAA, the IPCC, and the U.S. EPA, based on multiple independent lines of evidence."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Scientific consensus, EPA, NOAA, NASA, IPCC, and isotopic/mass-balance evidence",
+        "would_settle": "Isotopic fingerprinting showing fossil fuel signature, mass-balance calculations, and ice-core records showing unprecedented rate of increase",
+        "justification": "Multiple highly reliable government and scientific sources explicitly state that the post-industrial increase in atmospheric CO2 is caused by human activities, primarily fossil fuel combustion, which is confirmed by isotopic fingerprinting and mass-balance calculations.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The claim is contradicted by the overwhelming consensus of climate science, including the IPCC, NASA, NOAA, EPA, and national academies worldwide. The dispute map notes that essentially the entire relevant scientific community attributes the post-industrial CO2 increase to human activities.",
+        "would_settle": "Already settled by multiple independent lines of evidence: isotopic fingerprinting (carbon-13 and carbon-14), oxygen decline, mass-balance accounting, unprecedented rate of rise in ice-core records, and direct emissions inventories.",
+        "justification": "Multiple tier-A sources (EPA, NOAA, NASA, Reuters fact-check citing IPCC and climate physicists) converge on the conclusion that human activities, especially fossil fuel combustion, are responsible for the observed atmospheric CO2 increase since the industrial revolution. Natural sources are balanced by natural sinks over time; the net increase bears the chemical signature of fossil carbon.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "None among credible scientific organizations",
+        "would_settle": "No further evidence is needed as the scientific consensus is already established.",
+        "justification": "Robust scientific evidence from agencies like NASA, NOAA, and the EPA demonstrates that the post-industrial increase in atmospheric CO2 is driven by human activities, primarily fossil fuel combustion, rather than natural processes.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "No credible scientific source disputes this; the claim is contradicted by every Tier A source in the dossier (EPA, NOAA, NASA, Reuters fact-check) and by the overwhelming scientific consensus (IPCC, national academies, ~97% of publishing climate scientists).",
+        "would_settle": "The claim is already settled by the cited evidence; no further evidence is needed.",
+        "justification": "Multiple Tier A sources (EPA, NOAA, NASA, Reuters) directly and unambiguously establish that the post-industrial rise in atmospheric CO2 is caused by human activities, primarily fossil fuel combustion. NOAA's isotopic fingerprinting analysis, the unprecedented rate of CO2 rise relative to paleoclimate records, and the mass-balance of emissions versus sinks all converge on human causation. The claim reflects a common category error (confusing 'CO2 is a natural gas' with 'the CO2 increase is natural').",
+        "cited_items": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The entire relevant scientific community, including NASA, NOAA, the IPCC, and the U.S. EPA, based on multiple independent lines of evidence.",
+        "would_settle": "Nothing; the claim is already settled science.",
+        "justification": "The claim is unequivocally false. Evidence [0], [2], [3], and [4] confirm that while CO2 exists naturally, the post-industrial increase is overwhelmingly caused by human activities, primarily fossil fuel combustion, as proven by isotopic fingerprints, mass-balance calculations, and the unprecedented rate of increase.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is no credible scientific support for the claim as stated. The best that can be offered is that CO2 is a naturally occurring gas and that natural sources (volcanoes, ocean outgassing, respiration) do emit CO2. A small number of contrarian researchers (e.g., those associated with organizations like the Global Warming Policy Foundation or the CO2 Coalition) have argued that natural sources could explain the rise, but their work has not been published in mainstream peer-reviewed climate literature and has not withstood scrutiny. No major scientific academy, national academy of sciences, or relevant expert body supports the claim.",
+      "dispute_summary": "The claim is disputed by essentially the entire relevant scientific community. The IPCC (AR6, 2021/2023), NASA, NOAA, the U.S. National Academy of Sciences, the Royal Society, the World Meteorological Organization, and academies in every major country attribute the post-industrial CO2 increase primarily to human activities, especially fossil fuel combustion and land-use change. Key evidence: (1) isotopic fingerprinting shows atmospheric CO2 has the depleted carbon-13 signature characteristic of fossil fuels, not volcanic or biogenic sources; (2) atmospheric oxygen is declining in parallel with CO2 rise, consistent with combustion of fossil carbon; (3) mass-balance calculations show human emissions (~40 Gt CO2/yr) exceed the observed atmospheric increase plus known sinks, leaving no room for a natural explanation; (4) ice-core records show the current rate of CO2 rise is unprecedented in at least 800,000 years; (5) multiple independent measurement networks agree. Surveys consistently find ~97% of publishing climate scientists affirm human causation.",
+      "belief_origin": "The belief that the CO2 increase is natural appears to originate from several sources: (1) a category error confusing 'CO2 is a natural gas' (true) with 'the increase in CO2 is natural' (false); (2) documented fossil-fuel industry disinformation campaigns beginning in the 1980s-1990s, which seeded doubt about attribution specifically; (3) political and ideological opposition to climate policy, which has generated sustained messaging; (4) early-20th-century scientific uncertainty about carbon cycle attribution that was resolved by isotopic and mass-balance work in the 1950s-1960s (Keeling, Revelle, Suess) but never propagated into public awareness; (5) cherry-picking of natural variability in paleoclimate records to imply current changes are within natural range, despite rate-of-change evidence to the contrary.",
+      "dispute_credibility": 3.0,
+      "note": "This is among the most thoroughly settled findings in climate science. The isotopic, mass-balance, and oxygen-depletion evidence independently converge on human causation. A credibility score of 3 (rather than 0) reflects only that a handful of credentialed individuals continue to publish dissent, not that their case has scientific merit. The claim is not a 'live controversy' in any meaningful sense; it is denial of settled science."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "CO2 increase natural vs human-caused",
+        "CO2 increase is natural not human-caused fact check",
+        "scientific evidence anthropogenic CO2 increase",
+        "CO2 increase is natural, not human-caused debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:08:39.928259+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.epa.gov/ghgemissions/carbon-dioxide-emissions",
+          "title": "Carbon Dioxide Emissions | US EPA",
+          "tier": "A",
+          "text": "Carbon Dioxide Emissions | US EPA Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Carbon Dioxide Emissions Properties of Carbon Dioxide Chemical Formula : CO 2 Lifetime in Atmosphere : See reference 1 Global Warming Potential (100-year) : 1 On this page: Sources of Carbon Dioxide Emissions Carbon Dioxide Trends Reducing Carbon Dioxide Emissions Sources of Carbon Dioxide Emissions Carbon dioxide (CO 2 ) is the primary greenhouse gas emitted through human activities. In 2022, CO 2 accounted for 80% of all U.S. greenhouse gas emissions from human activities. Carbon dioxide is naturally present in the atmosphere as part of the Earth's carbon cycle (the natural circulation of carbon among the atmosphere, oceans, soil, plants, and animals). Human activities are altering the carbon cycle, both by adding more CO 2 to the atmosphere and by influencing the ability of natural sinks, like forests and soils, to remove and store CO 2 from the atmosphere. While CO 2 emissions come from a variety of natural sources, human-related emissions are responsible for the increase that has occurred in the atmosphere since the industrial revolution. 2 U.S. CO 2 Emissions, by Source The net CO₂ flux from Land Use, Land-Use Change, and Forestry in the United States is not shown in the above diagram. All emission estimates are sourced from the Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990–2022 . Note: \"Other\" includes CO₂ emissions from the following sources: Natural Gas Systems, Petrochemical Production, Petroleum Systems, Incineration of Waste, Lime Production, Ammonia Production, Other Process Uses of Carbonates, Urea Consumption for Non-Agricultural Purposes, Urea Fertilization, Carbon Dioxide Consumption, Liming, Coal Mining, Glass Production, Soda Ash Production, Titanium Dioxide Production, Aluminum Production, Ferroalloy Production, Zinc Production, Phosphoric Acid Production, Lead Production, Carbide Production and Consumption, Carbon Capture and Storage, Abandoned Oil and Gas Wells, Substitution of Ozone Depleting Substances and Magnesium Production and Processing. The main human activity that emits CO 2 is the combustion of fossil fuels (coal, natural gas, and oil) for energy and transportation. Certain industrial processes and land-use changes also emit CO 2 . The main sources of CO 2 emissions in the United States are: Transportation . The combustion of fossil fuels such as gasoline and diesel to transport people and goods was the largest source of CO 2 emissions in 2022, accounting for 35% of total U.S. CO 2 emissions and 28% of total U.S. greenhouse gas emissions. This category includes domestic transportation sources such as highway and passenger vehicles, air travel, marine transportation, and rail. Electricity . Electricity is a key source of energy in the United States and is used to power homes, business, and industry. In 2022, the combustion of fossil fuels to generate electricity was the second largest source of CO 2 emissions in the nation, accounting for 30% of total U.S. CO 2 emissions and 24% of total U.S. greenhouse gas emissions. The types of fossil fuel used to generate electricity emit different amounts of CO 2 . To produce a given amount of electricity, burning coal will produce more CO 2 than natural gas or oil. Industry . Many industrial processes emit CO 2 through fossil fuel consumption. Several processes also produce CO 2 emissions through chemical reactions that do not involve combustion, and examples include the production of mineral products such as cement, the production of metals such as iron and steel, and the production of chemicals. The fossil fuel combustion component of various industrial processes accounted for 16% of total U.S. CO 2 emissions and 13% of total U.S. greenhouse gas emissions in 2022. Many industrial processes also use electricity and therefore indirectly result in CO 2 emissions from electricity generation. Land Use, Land-Use Change, and Forestry (LULUCF) . In the United States, the management of forests and other land (e.g., cropland, grasslands, etc.) has acted as a net sink of CO 2 , which means that more CO 2 is removed from the atmosphere, and stored in plants and trees, than is emitted. This carbon sink offset about 13% of total emissions in 2022. Carbon dioxide is constantly being exchanged among the atmosphere, ocean, and land surface as it is both produced and absorbed by many microorganisms, plants, and animals. Emissions and removals of CO 2 by these natural processes, however, tend to balance over time, absent anthropogenic impacts. Since the Industrial Revolution began around 1750, human activities have contributed substantially to climate change by adding CO 2 and other heat-trapping gases to the atmosphere. To find out more about the role of CO 2 in warming the atmosphere, visit the Climate Change page. Carbon Dioxide Trends Carbon dioxide emissions in the United States decreased by 1.5% between 1990 and 2022, excluding LULUCF sinks. Since the combustion of fossil fuel is the largest source of greenhouse gas emissions in the United States, changes in emissions from fossil fuel combustion have historically been the dominant factor affecting total U.S. emission trends. Changes in CO 2 emissions from fossil fuel combustion are influenced by many long-term and short-term factors, including population growth, economic growth, changing energy prices, new technologies, changing behavior, and seasonal temperatures. In 2022, the increase in CO 2 emissions from fossil fuel combustion corresponded with an increase in energy use as a result of economic activity rebounding after the height of the COVID-19 pandemic, in addition to an increase in coal use in the electric power sector. U.S. Carbo",
+          "sha256_10": "89ac8a6640",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://netl.doe.gov/carbon-management/carbon-storage/faqs/carbon-dioxide-101",
+          "title": "Carbon Dioxide 101",
+          "tier": "A",
+          "text": "# Carbon Dioxide 101. Carbon dioxide (commonly abbreviated as CO2) is a clear gas composed of one atom of carbon (C) and two atoms of oxygen (O). Carbon dioxide is one of many molecules where carbon is commonly found on the Earth. Carbon dioxide is a minor part of the air that humans breathe. Despite the minor amount of CO2 in the air, it is essential to plant life and is a key part of the global carbon cycle. **Myth:**The presence of CO2 in the atmosphere is bad and only comes from the burning of fossil fuels. **Reality:**Carbon dioxide is derived from both natural and anthropogenic sources, is essential to plant life, and is a key part of the Earth’s carbon lifecycle. ### WHAT IS THE CARBON CYCLE? The carbon cycle is the process through which carbon is cycled through the air, ground, plants, animals, and fossil fuels. ### WHAT IS THE GREENHOUSE EFFECT?",
+          "sha256_10": "1df912c609",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reuters.com/fact-check/diagram-misrepresents-human-co2-contribution-its-climate-effect-2024-03-12",
+          "title": "Fact Check: Diagram misrepresents human CO2 contribution and its climate effect",
+          "tier": "A",
+          "text": "CO2 levels before humans began mass-burning of fossil fuels, which the graphic calls “natural” levels, were around 278 ppm (0.028%), not the claimed figure of 0.0384% (384 ppm), according to the IPCC, opens new tab and Chris Brierley, a professor in climate science at University College London. [...] However, experts told Reuters that human activities have significantly increased atmospheric CO2, contributing a third of the current level, and that neither the proportion of CO2 relative to other gases nor the proportion of CO2 that existed “naturally” in the pre-industrial era versus what human activities add are relevant to the climate impact of increasing CO2 in the atmosphere.\n\nAdvertisement · Scroll to continue\n\n## HUMAN-PRODUCED CO2 [...] “It’s the effect that the material has that is of interest, not the amount,” Reto Knutti, professor of climate physics at ETH Zurich’s Centre for Climate Systems Modelling, told Reuters in an email.\n\nHe added that the percentage of a substance is irrelevant to how dangerous it is.\n\nHuman-produced CO2 emissions have created an imbalance in the natural carbon cycle, opens new tab, Knutti said.",
+          "sha256_10": "c41af0bc64",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climate.gov/news-features/climate-qa/how-do-we-know-build-carbon-dioxide-atmosphere-caused-humans",
+          "title": "How do we know the build-up of carbon dioxide in the atmosphere is ...",
+          "tier": "A",
+          "text": "How do we know the build-up of carbon dioxide in the atmosphere is caused by humans? | NOAA Climate.gov Skip to main content The most basic reason is that fossil fuels—the result of millions of years of plant growth —are the only source of carbon dioxide large enough to raise atmospheric carbon dioxide amounts as high and as quickly as they have risen. The increase between the year 1800 and today is 70% larger than the increase that occurred when Earth climbed out of the last ice age between 17,500 and 11,500 years ago, and it occurred 100-200 times faster. In addition, fossil fuels are the only source of carbon consistent with the chemical fingerprint of the carbon present in today’s atmosphere. That analysis indicates it must be coming from terrestrial plant matter, and it must be very, very old. These and other lines of evidence leave no doubt that fossil fuels are the primary source of the carbon dioxide building up in Earth’s atmosphere. Large machines loading coal into train cars. Licensed Adobe Stock photo. More detail During all of the cycles between ice ages and warm periods over the past million years, atmospheric carbon dioxide never climbed higher than 300 parts per million. At the end of the last ice age around 20,000 years ago, it was 280 ppm. Today it is close to 420 ppm . The increase between the year 1800 and today is 70% larger than the increase that occurred when Earth climbed out of the last ice age between 17,500 and 11,500 years ago, and it occurred 100-200 times faster. Only fossil fuels—which are the remains of millions of years of carbon uptake by plants—contain enough carbon to produce such a massive change in such a short time. Atmospheric carbon dioxide (CO 2) in parts per million (ppm) for the past 800,000 years based on ice-core data (light purple line) compared to 2022 concentration (bright purple dot). The peaks and valleys in the line show ice ages (low CO 2 ) and warmer interglacials (higher CO 2 ). Throughout that time, CO 2 was never higher than 300 ppm (light purple dot, between 300,000 and 400,000 years ago). The increase over the last 60 years is 100 times faster than previous natural increases. In fact, on the geologic time scale, the increase from the end of the last ice age to the present (dashed purple line) looks virtually instantaneous. Graph by NOAA Climate.gov based on data from Lüthi, et al., 2008, via NOAA NCEI Paleoclimatology Program. In addition, only fossil fuels are consistent with the isotopic fingerprint of the carbon in today’s atmosphere. Different kinds of carbon-containing material have different relative amounts of “light” carbon-12, “heavy” carbon-13, and radioactive carbon-14. Plant matter is enriched in carbon-12, because its lighter weight is more readily used by plants during photosynthesis. Volcanic emissions are enriched in carbon-13. The ratio of carbon-13 to carbon-12 in the atmosphere and the ocean are roughly the same. Since carbon-14 is radioactive, it decays predictably over time. Young organic matter has more carbon-14 than older organic matter, and fossil fuels have no measurable carbon-14 at all. As carbon dioxide concentrations in the atmosphere have risen over the past century or more, the ratio of carbon-13 to carbon-12 has fallen, which means that the source of the extra carbon dioxide must be enriched in \"light\" carbon-12. Meanwhile, the relative amount of carbon-14—radioactive carbon—has declined. The record of carbon-14 in the atmosphere is complicated by nuclear bomb testing after 1950, which doubled the amount of radioactive carbon in the atmosphere. After the nuclear test ban treaty in 1963, the excess atmospheric carbon-14 began to decline as it dispersed into the oceans and the land biosphere. In the last four decades, however, the decline of carbon-14 has been noticeably faster than can be explained by continuing dispersal of the bomb-related carbon-14. This faster decline is driven by the addition to the atmosphere of huge amounts of carbon dioxide from a source with no carbon-14. As this carbon dioxide enters the atmosphere, it dilutes the ratio of 14-carbon dioxide (i.e., carbon dioxide containing a carbon-14 atom) to total carbon dioxide in the atmosphere. Taken together, then, we are looking for a source of carbon dioxide that comes from terrestrial plants (because they are depleted in \"heavy\" carbon-13), is so old that any carbon-14 it once contained has decayed to non-detectable levels, and is capable of creating a pulse of carbon dioxide that is larger and faster than anything that’s occurred in at least the past million years. Only fossil fuels meet all those criteria. NEWS & FEATURES Climate change: atmospheric carbon dioxide 08/28/2009 Climate at the core: how scientists study ice cores to reveal Earth's climate history 04/29/2014 What’s the hottest Earth’s ever been? 08/10/2014 Ocean Acidification: The Other Carbon Problem 10/20/2009 MAPS & DATA Projecting Future Climate 11/19/2014 Greenhouse Gas Concentrations - Graphing Tool 01/12/2015 Using Climate Data 02/15/2015 TEACHING CLIMATE Toolbox for Teaching Climate & Energy 02/24/2018 ACE Action Fellowship 11/22/2015 U. S. Federal Crowdsourcing and Citizen Science Toolkit 11/22/2015 CLIMATE RESILIENCE TOOLKIT Annual Greenhouse Gas Index 09/22/2014 CarbonTracker 09/22/2014 Arctic Oceans, Sea Ice, and Coasts 10/10/2016",
+          "sha256_10": "b287cb6311",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://science.nasa.gov/climate-change/evidence",
+          "title": "Evidence - NASA Science",
+          "tier": "A",
+          "text": "Evidence - NASA Science Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 5 min read NASA Astronaut Chris Williams Closes Out Space Station Mission article 2 days ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Technology Technology Living in Space Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, or Speakers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago 5 min read NASA’s Juno Takes Temperature of Jupiter’s Fiery Moon Io article 3 days ago Highlights 5 min read Establishing Crew Exposure Limits of Martian Dust article 4 days ago 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 1 week ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 3 weeks ago Highlights 3 min read A Million-Panel Project article 2 days ago 7 min read Lucia S. Tsaoussi, Ph.D. article 2 days ago 4 min read Olympic Mountain Glory article 3 days ago Highlights 2 min read MCMC Science article 1 day ago 1 min read MCMC Webserver article 1 day ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 1 min read Exoplanet Travel Bureau: Proxima Centauri b article 3 days ago 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 1 week ago Highlights 2 min read MCMC Science article 1 day ago 1 min read Amendment 66: B.2 Heliophysics Foundational Research Step-2 Due Date Announced and Correction article 1 day ago 1 min read Request for Information – Potential [Placeholder for Prize] article 1 day ago Highlights 2 min read Michael T. Lippert article 1 day ago 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 5 days ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 1 week ago Highlights 1 min read Request for Information – Potential [Placeholder for Prize] article 1 day ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 2 min read Robotic Servicing Mission Launches with NASA Support article 3 days ago Highlights 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Highlights 5 min read NASA to Support Blue Origin New Glenn Rocket Testing, Advance Artemis article 1 day ago 2 min read Look for NASA+ Now Streaming on Amazon Fire TV article 2 days ago 2 min read NASA to Showcase Agency’s Newest Wind Tunnel in Virginia article 3 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago Explore This Section Evidence There is unequivocal evidence that Earth is warming at an unprecedented rate. Human activity is the principal cause. En español Takeaways While Earth’s climate has changed throughout its history , the current warming is happening at a rate not seen in the past 10,000 years. According to the Intergovernmental Panel on Climate Change ( IPCC ), \"Since systematic scientific assessments began in the 1970s, the influence of human activity on the warming of the climate system has evolved from theory to established fact.\" 1 Scientific information taken from natural sources (such as ice cores, rocks, and tree rings) and from modern equipment (like satellites and instruments) all show the signs of a changing climate. From global temp",
+          "sha256_10": "cc56f1e7ca",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.cecoenviro.com/what-is-carbon-dioxide-co2",
+          "title": "WHAT IS CARBON DIOXIDE (CO2)?",
+          "tier": "C",
+          "text": "WHAT IS CARBON DIOXIDE (CO2)? Facebook LinkedIn Carbon Dioxide is one of the most common gases on Earth. Its chemical formula is CO2, meaning it is comprised of one carbon atom covalently double-bound two oxygen atoms. CO2 is incombustible, colorless, and, in typical exposure concentrations, odorless and water-soluble. Carbon dioxide is the result of the oxidization of carbon. Where is Carbon Dioxide (CO2) Found? Carbon Dioxide (CO2) comes from both natural and anthropogenic sources and is necessary for all living things. Natural: Carbon Dioxide (CO2) is a natural compound released when living organisms respire or decompose. It is also emitted from oceans and other natural bodies of water, volcanoes, forest fires, and carbonate rocks. Natural sources like these produce more carbon dioxide than anthropogenic sources and are not a concern when the source is not influenced by humans. Anthropogenic: The sources of CO2 that get the most attention is anthropogenic, meaning human-initiated or created. These sources are a part of everyday life for most people and are often considered unavoidable. These sources include transportation, power and heat generation, chemical and petrochemical production and use, manufacturing, agriculture, food production, etc. The carbon dioxide (CO2) produced by the extraction, transport, processing and use of fossil fuels draws the most negative attention because it is a known contributor to rapid speed of climate change. Recently, the oil and gas industries have started taking significant steps to curb their CO2 emissions, with governments and private organizations setting carbon reduction goals and initiatives. Risks Associated with Carbon Dioxide (CO2) Emissions CO2 is considered a greenhouse gas. Greenhouse gases are gases in the earth’s atmosphere that allow sunlight to pass through unfiltered but do not allow heat to leave, essentially trapping heat around the planet. This increased heat has had a quick and catastrophic effect on every living thing and ecosystem, changing weather patterns, warming oceans, degrading human health, and killing plants and wildlife. Carbon Dioxide (CO2) and other greenhouse gases are responsible for respiratory issues and health problems caused by increased ozone, leading to poor air quality. Concentrated exposure to CO2 can cause dizziness, asphyxiation, confusion, fatigue, vertigo, headaches, tinnitus, and even seizures. Air pollution has been scientifically linked to Alzheimer’s disease, infertility, cancers, birth defects, asthma, and other life-threatening conditions. Prolonged exposure has also been proven to change or slow the metabolic rate of humans. Regions that experience chronic air pollution often face significantly higher rates of these conditions and early deaths. It is estimated that 7 million people, nearly twice the population of Oklahoma, per year die as a direct result of poor air quality across the globe. What is CCUS? Carbon capture utilization and sequestration/storage (CCUS) is the process of capturing Carbon Dioxide (CO2) formed during power generation and industrial processes and storing it so that it is not emitted into the atmosphere, adding to the climate crisis. The three key components in the value chain include CO2 Capture, Transportation via pipeline or shipping, and utilization or storage. CCUS offers new economic opportunities by creating industries and markets centered around CO2 utilization. The captured CO2 can be used for enhanced oil recovery, production of building materials, chemicals and fuels, creating a circular economy that reduces emissions and promotes resource efficiency. CECO offers a wide range of solutions and technologies to serve CCUS applications. Facebook LinkedIn « Barriers to Successfully Implementing Carbon Capture, Utilization, and Storage (CCUS) The Benefits of Implementing Thermal Oxidizers in Waste Management and Air Pollution Control » MOST POPULAR POSTS Apr 25 '24 What are Thermal Oxidizers? An Introductory Guide May 01 '26 Why Power Plants Are Upgrading to High-Efficiency SCR Systems Jun 25 '24 Five Common Problems and Solutions with Industrial Ductwork Apr 25 '24 Understanding Industrial Cyclone Separators: Engineered for Efficient Particle Removal Search for:",
+          "sha256_10": "3f98afe411",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nlu21CNd34Q",
+          "title": "Increased Emissions: Climate Change, Lines of Evidence ...",
+          "tier": "C",
+          "text": "Increased Emissions: Climate Change, Lines of Evidence: Chapter 4 - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "2c137f9355",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/453353528124367/posts/6844213482371641",
+          "title": "How does human-caused CO2 outweigh natural CO2?",
+          "tier": "C",
+          "text": "Climate Change Debate | How does 3% of atmospheric co2 caused by humans outweigh the 97% that occurs naturally",
+          "sha256_10": "27c326ec8b",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.un.org/en/climatechange/science/mythbusters",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.whoi.edu/press-room/news-release/atmospheric-research-provides-clear-evidence-of-human-caused-climate-change-signal-associated-with-co2-increases",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://scienceexchange.caltech.edu/topics/sustainability/evidence-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/co2-increase-is-natural-not-human-caused.htm",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "CO2 increase is natural, not human-caused",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:09:04.914602+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 33208,
+        "output_tokens": 4602
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 437,
+          "output_tokens": 1145
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6334,
+          "output_tokens": 166
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6524,
+          "output_tokens": 965
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6365,
+          "output_tokens": 552
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6793,
+          "output_tokens": 806
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6659,
+          "output_tokens": 614
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 96,
+          "output_tokens": 354
+        }
+      ]
+    }
+  }
+}

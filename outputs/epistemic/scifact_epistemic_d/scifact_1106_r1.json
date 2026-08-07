@@ -1,0 +1,256 @@
+{
+  "claim_id": "scifact_1106",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 8,
+    "claim": "Students who perform poorly in the early years of medical school are less likely to commit professional misconduct later in their careers.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Longitudinal studies by Papadakis et al. (NEJM 2004, Academic Medicine 2005/2008) and a 2020 meta-analysis by Price et al., which consistently find that lower preclinical performance predicts higher risk of later professional misconduct.",
+      "Mainstream medical education research community (Papadakis et al. NEJM 2004, follow-up studies; Price et al. 2020 meta-analysis; Tamblyn et al. Canadian licensure studies; cited by ABMS and FSMB)",
+      "Mainstream medical education research, notably longitudinal studies by Papadakis et al. and systematic reviews like Price et al.",
+      "Mainstream medical education researchers, longitudinal studies (e.g., Papadakis et al., NEJM 2004), and professional bodies like the Federation of State Medical Boards.",
+      "The mainstream medical education research community, including Papadakis et al. (NEJM 2004, n≈68,000), subsequent UCSF studies (Academic Medicine 2005, 2008), Tamblyn et al. using Canadian licensure data, and the Price et al. 2020 systematic review/meta-analysis in BMC Medical Education — all of which find the opposite relationship (lower preclinical performance predicts higher risk of later disciplinary action)."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Mainstream medical education research, notably longitudinal studies by Papadakis et al. and systematic reviews like Price et al.",
+        "would_settle": "Longitudinal data linking early medical school academic performance with subsequent state medical board disciplinary records.",
+        "justification": "Extensive longitudinal research demonstrates that poor early medical school performance is actually a predictor of higher, not lower, rates of later professional misconduct and disciplinary action."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mainstream medical education research community (Papadakis et al. NEJM 2004, follow-up studies; Price et al. 2020 meta-analysis; Tamblyn et al. Canadian licensure studies; cited by ABMS and FSMB)",
+        "would_settle": "Already settled by multiple large-scale longitudinal studies and a systematic review/meta-analysis showing the opposite relationship",
+        "justification": "The claim inverts the established evidence: consistent findings across major longitudinal studies and a 2020 meta-analysis show that poor preclinical performance predicts higher, not lower, risk of later professional misconduct."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Mainstream medical education researchers, longitudinal studies (e.g., Papadakis et al., NEJM 2004), and professional bodies like the Federation of State Medical Boards.",
+        "would_settle": "Large-scale longitudinal studies showing a negative correlation between early medical school performance and later professional misconduct, which would contradict the existing body of literature.",
+        "justification": "Extensive longitudinal research, including seminal studies by Papadakis et al., consistently demonstrates that poor academic and professional performance in early medical school is a predictor of increased risk of later disciplinary action, directly contradicting the claim."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The mainstream medical education research community, including Papadakis et al. (NEJM 2004, n≈68,000), subsequent UCSF studies (Academic Medicine 2005, 2008), Tamblyn et al. using Canadian licensure data, and the Price et al. 2020 systematic review/meta-analysis in BMC Medical Education — all of which find the opposite relationship (lower preclinical performance predicts higher risk of later disciplinary action).",
+        "would_settle": "Large-scale longitudinal cohort studies linking preclinical academic performance (GPA, NBME scores) to subsequent state board disciplinary records, such as those already conducted by Papadakis and colleagues, definitively resolve this question.",
+        "justification": "The claim inverts the established empirical finding. Multiple large, well-cited studies consistently show that students in the bottom quintile of preclinical academic performance are significantly more likely — not less likely — to face disciplinary action for professional misconduct later in their careers. No credible source supports the claim as stated."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Longitudinal studies by Papadakis et al. (NEJM 2004, Academic Medicine 2005/2008) and a 2020 meta-analysis by Price et al., which consistently find that lower preclinical performance predicts higher risk of later professional misconduct.",
+        "would_settle": "The existing large-scale, multi-decade studies linking medical school grades to state board disciplinary records already settle the question; no further evidence is needed.",
+        "justification": "The claim directly contradicts robust, replicated evidence from major longitudinal studies showing that poor early academic performance is a risk factor for, not a protective factor against, professional misconduct. No credible source supports the stated direction."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is no credible support for this claim as stated. The major body of research on predictors of physician professional misconduct — most notably the longitudinal studies by Papadakis, Hodgson, Teherani, Kohatsu, and colleagues at UCSF (published in the New England Journal of Medicine in 2004 and followed up in Academic Medicine in 2005 and 2008) — found the opposite relationship. Their work, using data from the AMA Masterfile linked to state board disciplinary records, showed that students in the bottom quintile of performance during the first two years of medical school (lower GPA, lower NBME scores) were significantly more likely to face disciplinary action later in their careers. A 2020 systematic review and meta-analysis by Price et al. in BMC Medical Education reinforced that lower preclinical academic performance is a consistent (if modest) predictor of later professionalism concerns. No major study, consensus statement, or professional body endorses the claim that poor early performance protects against later misconduct.",
+      "dispute_summary": "The claim is contradicted by the mainstream medical education and physician-licensure research community. The Papadakis et al. NEJM 2004 study (n ≈ 68,000 physicians, 10-year follow-up) is the most cited piece of evidence: physicians disciplined for professional misconduct had significantly lower mean grades in years 1–2 of medical school compared with non-disciplined peers. Subsequent work by the same group (2005, 2008) and by researchers such as Tamblyn, Abrahamowicz, and others using Canadian licensure data found similar patterns. The American Board of Medical Specialties and the Federation of State Medical Boards have cited this literature when discussing risk factors for disciplinary action. The dispute is not a fringe position — it is the established empirical finding.",
+      "belief_origin": "The claim inverts the actual evidence and does not appear to be a widely held belief in any identifiable community. It may arise from a misreading of studies (e.g., confusing 'poor performers are more likely to be identified early and remediated' with 'poor performers are less likely to offend'), from folk intuition that 'bad students get caught and good students get away with it,' or from a simple inversion error. There is no retracted study, advocacy campaign, or temporal coincidence that I can identify as a plausible origin. It is best characterized as a claim that contradicts the evidence base rather than one with a documented belief history.",
+      "dispute_credibility": 95.0,
+      "note": "The claim is essentially the inverse of what the published evidence shows. The Papadakis et al. NEJM 2004 study and its replications are the closest thing to a settled finding in this niche literature, and they point in the opposite direction. A careful expert reviewer would treat the claim as unsupported and likely erroneous. The 95 (rather than 100) reflects that the predictive effect sizes in this literature are modest and that academic performance is only one of several identified risk factors — but the directionality of the relationship is not in genuine dispute."
+    }
+  },
+  "manifest": {
+    "task": "Students who perform poorly in the early years of medical school are less likely to commit professional misconduct later in their careers.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T01:01:15.865673+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4928,
+        "output_tokens": 3922
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 398,
+          "output_tokens": 1232
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 862,
+          "output_tokens": 417
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 885,
+          "output_tokens": 509
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 960,
+          "output_tokens": 392
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 914,
+          "output_tokens": 593
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 909,
+          "output_tokens": 779
+        }
+      ]
+    }
+  }
+}

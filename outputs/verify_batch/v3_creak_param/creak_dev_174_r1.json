@@ -1,0 +1,229 @@
+{
+  "claim_id": "creak_dev_174",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Quantum mechanics existed before the theory of relativity.",
+    "verdict": "false",
+    "agreement": 0.6,
+    "mean_confidence": 95.0,
+    "votes": {
+      "false": 3,
+      "contested": 1,
+      "true": 1
+    },
+    "checkability_votes": {
+      "well-established": 4,
+      "contested": 1
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "While early quantum theory began with Max Planck in 1900, the formal mathematical framework of 'quantum mechanics' was developed in the mid-1920s, well after Einstein published special relativity (1905) and general relativity (1915)."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Special relativity was published in 1905 and general relativity in 1915, while quantum mechanics as a complete theory (matrix mechanics, wave mechanics) was developed in 1925–1926; early quantum theory (Planck 1900, Einstein 1905) began concurrently with special relativity but not before it."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Special relativity (1905) and general relativity (1915) were both established before the formal development of quantum mechanics, which arose in the mid-1920s (1925-1926) through the work of Heisenberg, Schrödinger, and others."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 55.0,
+        "justification": "The claim depends on definitions: 'quantum mechanics' as a full theory (Schrödinger/Heisenberg, 1925-27) came after both special (1905) and general (1915) relativity, making the claim false. However, early quantum theory (Planck's 1900 quantum hypothesis) predates special relativity, making the claim defensible under that interpretation. The definitional ambiguity prevents a clear verdict."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Quantum mechanics originated with Max Planck's work on black-body radiation in 1900, while Einstein's special theory of relativity was published in 1905 and general relativity in 1915."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Quantum mechanics existed before the theory of relativity.",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T19:13:45.076860+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1911,
+        "output_tokens": 3819
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 336,
+          "output_tokens": 66
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 350,
+          "output_tokens": 880
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 494,
+          "output_tokens": 857
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 366,
+          "output_tokens": 634
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 365,
+          "output_tokens": 1382
+        }
+      ]
+    }
+  }
+}

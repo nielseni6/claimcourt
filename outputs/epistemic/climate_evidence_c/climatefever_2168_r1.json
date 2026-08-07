@@ -1,0 +1,373 @@
+{
+  "claim_id": "climatefever_2168",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "IPCC graph showing accelerating trends is misleading",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Christopher Monckton and other climate change skeptics",
+      "Christopher Monckton and other critics who argue the graph's trend-line choices are arbitrary and misleading",
+      "Christopher Monckton and other skeptics; statistical literature on proxy-data splicing; visualization experts criticizing baseline choices and axis scaling",
+      "Christopher Monckton's specific allegation of a 'fraudulent statistical technique' in the 2007 IPCC AR4 trend-line figure has been thoroughly rebutted; the IPCC's actual claims about the figure (accelerated warming over the 20th century, greater recent pace, increase especially since 1950) are all accurate and supported by the underlying data.",
+      "Climate skeptics, notably Christopher Monckton, who argue the trend lines use fraudulent statistical techniques to exaggerate warming."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptics, notably Christopher Monckton, who argue the trend lines use fraudulent statistical techniques to exaggerate warming.",
+        "would_settle": "Peer-reviewed statistical analyses and the broader scientific consensus confirm the IPCC's graphs and trend lines accurately depict the accelerating rate of global warming without relying on misleading or fraudulent methods.",
+        "justification": "The claim is a well-known, debunked climate myth; fact-checkers and climate scientists confirm that the IPCC's statistical methods and trend lines accurately reflect the accelerating pace of global warming, and accusations of graphical manipulation are misrepresentations of the reports.",
+        "cited_items": [
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Christopher Monckton and other skeptics; statistical literature on proxy-data splicing; visualization experts criticizing baseline choices and axis scaling",
+        "would_settle": "Adoption of standardized, transparent visualization guidelines by IPCC (e.g., fixed baselines, consistent axis scaling, clear separation of proxy/instrumental data) with community consensus on best practices",
+        "justification": "The Skeptical Science article (item 3) refutes Monckton's claim that the IPCC's statements about the figure are incorrect, but the dispute map and broader literature acknowledge legitimate methodological debates about baseline selection, proxy splicing, and axis scaling that affect visual perception of acceleration. These are disputes about graphical representation, not the underlying warming trend.",
+        "cited_items": [
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Christopher Monckton and other climate change skeptics",
+        "would_settle": "Analysis of the IPCC report text and the statistical validity of the temperature trend lines",
+        "justification": "The claim that the IPCC graph showing accelerating trends is misleading is a debunked myth. The temperature trend lines and accompanying statements in the IPCC report are mathematically accurate and correctly describe historical warming, contrary to claims of statistical manipulation.",
+        "cited_items": [
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Christopher Monckton's specific allegation of a 'fraudulent statistical technique' in the 2007 IPCC AR4 trend-line figure has been thoroughly rebutted; the IPCC's actual claims about the figure (accelerated warming over the 20th century, greater recent pace, increase especially since 1950) are all accurate and supported by the underlying data.",
+        "would_settle": "A direct comparison of the IPCC's stated claims in the figure caption against the actual trend-line slopes and the instrumental temperature record would settle this; the Skeptical Science rebuttal (item 3) already performs this comparison and confirms the IPCC's statements are correct.",
+        "justification": "The claim is a well-known climate myth (originating with Monckton) that has been debunked. The IPCC's figure shows trend lines over 25, 50, 100, and 150 years, and the report's actual claims—that warming accelerated over the 20th century and that recent decades warmed faster than earlier ones—are accurate descriptions of the instrumental record. The IPCC does not claim continued acceleration or attribute blame based solely on this figure, contrary to Monckton's misrepresentation.",
+        "cited_items": [
+          3
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Christopher Monckton and other critics who argue the graph's trend-line choices are arbitrary and misleading",
+        "would_settle": "A peer-reviewed statistical analysis of the specific IPCC figure's trend-line methodology, or a formal IPCC response addressing the specific graphical criticism",
+        "justification": "The claim that the IPCC graph is misleading is false. Evidence [3] directly refutes the specific criticism by showing the IPCC's statements about the graph are accurate and the 'fraudulent' accusation is a misrepresentation. The graph correctly shows that warming accelerated over the 20th century, a finding supported by the broader scientific consensus documented in [0] and [1].",
+        "cited_items": [
+          3,
+          0,
+          1
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "The IPCC's use of graphs showing accelerating trends is supported by multiple, independent lines of evidence. Global mean surface temperature reconstructions show a clear acceleration of warming since the mid-20th century, with the rate of warming over the last 50 years being unprecedented in at least 2,000 years. This is corroborated by accelerating trends in ocean heat content, sea-level rise (driven by thermal expansion and accelerating ice-sheet mass loss), and atmospheric greenhouse gas concentrations. The scientific consensus, as represented by the IPCC, is that these trends are primarily driven by human activities.",
+      "dispute_summary": "Credible disputes do not generally argue that the underlying physical trends are fabricated, but rather that specific graphical representations can be misleading. Critiques focus on: (1) The choice of baseline period (e.g., a late 19th-century baseline can exaggerate the visual impression of recent acceleration compared to a mid-20th-century baseline). (2) The splicing of proxy data (e.g., tree rings) with instrumental records, which can create an artificial 'hockey stick' shape if not carefully calibrated, a point raised in statistical literature. (3) The scaling of axes, which can visually amplify or diminish the perception of acceleration. These are disputes about data visualization and statistical methodology, not a refutation of the underlying warming trend.",
+      "belief_origin": "The belief that the graphs are 'misleading' originates from a combination of factors. The high-profile controversy over the 'hockey stick' graph in the early 2000s, which involved statistical criticisms (some later validated and others not) and was amplified by political and media commentary, created a lasting public impression of graphical manipulation. This is reinforced by a common psychological heuristic where people are skeptical of data visualizations that show dramatic change, especially when the choice of axis scaling or baseline is not immediately intuitive. The divergence of 'belief' from the physical evidence is thus rooted in a specific historical controversy and visual literacy challenges, not in a body of evidence showing non-acceleration.",
+      "dispute_credibility": 15.0,
+      "note": "The dispute has low credibility as a challenge to the physical reality of accelerating trends, which is robust. However, it has a narrow, credible core concerning best practices in paleoclimatology statistics and transparent data visualization. The claim 'the graph is misleading' is largely a matter of framing and visual rhetoric, not a substantive scientific counter-argument."
+    },
+    "dossier": {
+      "claim_id": 4,
+      "queries": [
+        "IPCC graph accelerating trends misleading",
+        "IPCC graph misleading debunked",
+        "IPCC accelerating trends graph fact check",
+        "IPCC graph showing accelerating trends is misleading debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:45:10.873046+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change",
+          "title": "Intergovernmental Panel on Climate Change - Wikipedia",
+          "tier": "A",
+          "text": "Intergovernmental Panel on Climate Change - Wikipedia Jump to content From Wikipedia, the free encyclopedia Scientific intergovernmental body \"IPCC\" redirects here. For other uses, see IPCC (disambiguation) . Intergovernmental Panel on Climate Change Abbreviation IPCC Formation 1988 ; 38 years ago ( 1988 ) Type Panel Headquarters Geneva , Switzerland Chair Jim Skea Vice-Chair Diana Ürge-Vorsatz , Ramón Pichs Madruga , Ladislaus Chang'a Parent organization World Meteorological Organization United Nations Environment Program Website www .ipcc .ch Intergovernmental Panel on Climate Change IPCC Assessment Reports First (1990) 1992 supplementary report Second (1995) Third (2001) Fourth (2007) Fifth (2014) Sixth (2022) IPCC Special Reports Emissions Scenarios (2000) Renewable energy sources (2012) Extreme events and disasters (2012) Global Warming of 1.5 °C (2018) Climate Change & Land (2019) Ocean & Cryosphere (2019) UNFCCC WMO UNEP Part of a series on the United Nations Charter UN System Principal organs General Assembly · Security Council · Economic and Social Council · International Court of Justice · Secretariat · Trusteeship Council Secretariat Secretary-General · Deputy Secretary-General · Under-Secretary-General · Secretariat structure Funds, programmes, and other bodies UN development programmes UNDP · UNICEF · WFP · UNFPA · UNEP · UN Women · UN Habitat Humanitarian agencies OCHA · UNHCR · IOM · UNRWA · UNDRR Specialized agencies Development & social agencies FAO · IFAD · ILO · UNIDO · UNESCO · WHO · WMO · UN Tourism Technical & regulatory agencies ICAO · IMO · ITU · IAEA · UPU · WIPO Finance & trade IMF · World Bank Group · WTO Peace & security DPO · DPPA · PBC · PBF · UNODA · UNOOSA · UNODC · UNMAS · UNOCT · CTC · OPCW · CTBTO PrepCom Research & training UNITAR · UNRISD · UNIDIR · UNU · UNSSC · UNICRI Human rights UNHRC · OHCHR · UPR · Human Rights Committee · CESCR · ICERD · CEDAW · CAT · CRC · Special rapporteurs · WGAD Membership Members and observers Founding members · Full members · Security Council Permanent members · Permanent representatives to the UN ( list ) · General Assembly Observers ( European Union ) History Preceding years International Telecommunication Union · Universal Postal Union · Hague Conventions of 1899 and 1907 · Permanent Court of Arbitration · International Office of Public Hygiene · League of Nations Preparatory years Declaration of St James's Palace · Atlantic Charter · Declaration by United Nations · Moscow Conference (1943) · Tehran Conference · Bretton Woods Conference · Dumbarton Oaks Conference · Yalta Conference · UNCIO · Genocide Convention Activities Sustainable Development Goals · Peacekeeping ( missions ) · ( governed territories ) · UNPOL · UNDRIP · Universal Declaration of Human Rights · World Heritage Convention · Convention on the Rights of the Child · Declaration on the Rights of Peasants Resolutions v t e The Intergovernmental Panel on Climate Change ( IPCC ) is an intergovernmental body of the United Nations (UN). Its job is to \"provide governments at all levels with scientific information that they can use to develop climate policies \". [ 1 ] The World Meteorological Organization (WMO) and the United Nations Environment Programme (UNEP) set up the IPCC in 1988. The UN endorsed the creation of the IPCC later that year. [ 2 ] It has a secretariat in Geneva , Switzerland, hosted by the WMO. It has 195 member states who govern the IPCC. [ 3 ] The member states elect a bureau of scientists to serve through an assessment cycle. A cycle is usually six to seven years. The bureau selects experts in their fields to prepare IPCC reports. [ 4 ] There is a formal nomination process by governments and observer organizations to find these experts. The IPCC has three working groups and a task force, which carry out its scientific work. [ 4 ] The IPCC informs governments about the state of knowledge of climate change. It does this by examining all the relevant scientific literature on the subject. This includes the natural, economic and social impacts and risks . It also covers possible response options . The IPCC does not conduct its own original research. It aims to be objective and comprehensive. Thousands of scientists and other experts volunteer to review the publications. [ 5 ] They compile key findings into \"Assessment Reports\" for policymakers and the general public; [ 4 ] Experts have described this work as the biggest peer review process in the scientific community. [ 6 ] The IPCC was the first of three global science policy panels to be established, followed by and IPBES (Intergovernmental Platform on Biodiversity and Ecosystem Services), established in 2012 and the Intergovernmental Science-Policy Panel on Chemicals, Waste and Pollution (ISPCWP) established in 2025. Leading climate scientists and all member governments endorse the IPCC's findings. [ 7 ] [ 6 ] This underscores that the IPCC is a well-respected authority on climate change. Governments, civil society organizations, and the media regularly quote from the panel's reports. IPCC reports play a key role in the annual climate negotiations held by the United Nations Framework Convention on Climate Change (UNFCCC). [ 8 ] [ 9 ] The IPCC Fifth Assessment Report was an important influence on the landmark Paris Agreement in 2015. [ 10 ] The IPCC shared the 2007 Nobel Peace Prize with Al Gore for contributions to the understanding of climate change. [ 11 ] The seventh assessment cycle of the IPCC began in 2023. In August 2021, the IPCC published its Working Group I contribution to the Sixth Assessment Report on the physical science basis of climate change. [ 12 ] The Guardian described this report as the \"starkest warning yet\" of \"major inevitable and irreversible climate changes\". [ 13 ] Many newspapers around the world echoed this theme. [ 14 ] In February 2022, the IPCC released its Working Group II report on impacts and adaptation. [ 15 ] It published Working Group III's \"mitigation of",
+          "sha256_10": "a604289deb",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IPCC_Sixth_Assessment_Report",
+          "title": "IPCC Sixth Assessment Report - Wikipedia",
+          "tier": "A",
+          "text": "IPCC Sixth Assessment Report - Wikipedia Jump to content From Wikipedia, the free encyclopedia Intergovernmental report on climate change Intergovernmental Panel on Climate Change IPCC Assessment Reports First (1990) 1992 supplementary report Second (1995) Third (2001) Fourth (2007) Fifth (2014) Sixth (2022) IPCC Special Reports Emissions Scenarios (2000) Renewable energy sources (2012) Extreme events and disasters (2012) Global Warming of 1.5 °C (2018) Climate Change & Land (2019) Ocean & Cryosphere (2019) UNFCCC WMO UNEP The Sixth Assessment Report ( AR6 ) of the United Nations (UN) Intergovernmental Panel on Climate Change (IPCC) is the sixth in a series of reports which assess the available scientific information on climate change . Three Working Groups (WGI, II, and III) covered the following topics: The Physical Science Basis (WGI); Impacts, Adaptation and Vulnerability (WGII); Mitigation of Climate Change (WGIII). Of these, the first study was published in 2021, the second report February 2022, and the third in April 2022. The final synthesis report was finished in March 2023. It served as the scientific foundation for the first Global Stocktake at the 2023 United Nations Climate Change Conference (COP28) and remains the primary baseline for international climate policy and the 2025–2026 revision of Nationally Determined Contributions . [ 1 ] The first of the three working groups published its report on 9 August 2021, Climate Change 2021: The Physical Science Basis . [ 2 ] [ 3 ] A total of 234 scientists from 66 countries contributed to this first working group (WGI) report. [ 4 ] [ 5 ] The authors [ 6 ] built on more than 14,000 scientific papers to produce a 3,949-page report, which was then approved by 195 governments. [ 7 ] The Summary for Policymakers (SPM) document was drafted by scientists and agreed to line-by-line by the 195 governments in the IPCC during the five days leading up to 6 August 2021. [ 6 ] In the report, there are guidelines for both responses in the near term and in the long-term. According to the report, the main source of the increase in global warming is due to the increase in CO 2 emissions, stating that it is likely or very likely to exceed 1.5 °C under higher emission scenarios. [ 8 ] According to the WGI report, it is only possible to avoid warming of 1.5 °C (2.7 °F) or 2.0 °C (3.6 °F) if massive and immediate cuts in greenhouse gas emissions are made. [ 2 ] The Guardian described the report as \"its starkest warning yet\" of \"major inevitable and irreversible climate changes\", [ 9 ] a theme echoed by many newspapers [ 10 ] as well as political leaders and activists around the world. Production [ edit ] See also: Intergovernmental Panel on Climate Change § Assessment reports In April 2016, at the 43rd session which took place in Nairobi , Kenya, the topics for three Special Reports (SR) and one methodology report on Greenhouse Gases (GHG) inventories in the AR6 assessment cycle were decided. [ 11 ] [ 12 ] These reports were completed in the interim phase since the finalisation of the Fifth Assessment Report and the publication of results from the Sixth Assessment Report. Structure [ edit ] The sixth assessment report is made up of the reports of three working groups (WG I, II, and III) and a synthesis report which concluded the assessment in early 2023. [ 13 ] The Physical Science Basis of Climate Change in August 2021 [ 14 ] [ 15 ] (WGI contribution) Impacts, Adaptation and Vulnerability in February 2022 (WGII contribution) Mitigation of Climate Change in April 2022 (WGIII contribution) Synthesis Report in March 2023 [ 16 ] Geopolitics [ edit ] Geopolitics has been included in climate models for the first time, in the form of five Shared Socioeconomic Pathways : SSP1 \"Taking the Green Road\", SSP2 \"Middle of the Road\", SSP3 \"A Rocky Road\", SSP4 \"A Road Divided\", and SSP5 \"Taking the Highway\", which have been published in 2016. Those pathways assume that international cooperation and worldwide increase in GDP will facilitate adaptation to climate change. The geopolitical pathways served as one of the sources for the formation of the Shared Socioeconomic Pathways in the report among with other sources. [ 17 ] : 1–98ff One of the assumptions is that enough GDP and technology derived from fossil fuels development will permit to adapt even to 5.0 °C (9.0 °F) temperature rise. Some experts assume, that while the odds for a worst-case scenario (5 °C) and the best base-case (1.5 °C) today seem lower, the most plausible outcome is around 3.0 °C (5.4 °F) . [ 18 ] Special reports during same assessment cycle [ edit ] Sequence of release dates of special IPCC reports during the same assessment cycle: Special Report on Global Warming of 1.5 °C (SR15) in October 2018 2019 Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories in May 2019 Special Report on Climate Change and Land (SRCCL) in August 2019 Special Report on the Ocean and Cryosphere in a Changing Climate (SROCC) in September 2019 Working Group 1 report (physical science basis) [ edit ] Variation of annual observed global average temperature (1850–2019) relative to the 1850–1900 average (blue line), as reported in the Summary for Policymakers (SPM) [ 19 ] A total of 234 scientists from 66 countries contributed to the first of three working group reports. [ 4 ] [ 5 ] Working group 1 (WGI) published Climate Change 2021: The Physical Science Basis . [ 2 ] [ 3 ] The report's authors [ 6 ] built on more than 14,000 scientific papers to produce a 3,949-page report, which was then approved by 195 governments. [ 7 ] The Summary for Policymakers (SPM) document was drafted by scientists and agreed to line-by-line by the 195 governments in the IPCC during the five days leading up to 6 August 2021. [ 6 ] It was published on Monday, 9 August 2021. According to the report, it is only possible to avoid warming of 1.5 °C or 2 °C if massive and immediate cuts in greenhouse gas emissions are made. [ ",
+          "sha256_10": "796c6e578a",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.net/pdf/rebuttal/ipcc-graph-showing-accelerating-trends-is-misleading-intermediate.pdf",
+          "title": "IPCC graph shows accelerating global warming trend",
+          "tier": "C",
+          "text": "%PDF-1.4 1 0 obj < < /Title (��\u0000I\u0000P\u0000C\u0000C\u0000 \u0000g\u0000r\u0000a\u0000p\u0000h\u0000 \u0000s\u0000h\u0000o\u0000w\u0000s\u0000 \u0000a\u0000c\u0000c\u0000e\u0000l\u0000e\u0000r\u0000a\u0000t\u0000i\u0000n\u0000g\u0000 \u0000g\u0000l\u0000o\u0000b\u0000a\u0000l\u0000 \u0000w\u0000a\u0000r\u0000m\u0000i\u0000n\u0000g\u0000 \u0000t\u0000r\u0000e\u0000n\u0000d) /Creator (��\u0000w\u0000k\u0000h\u0000t\u0000m\u0000l\u0000t\u0000o\u0000p\u0000d\u0000f\u0000 \u00000\u0000.\u00001\u00002\u0000.\u00006) /Producer (��\u0000Q\u0000t\u0000 \u00004\u0000.\u00008\u0000.\u00007) /CreationDate (D:20241030023828Z) >> endobj 3 0 obj < < /Type /ExtGState /SA true /SM 0.02 /ca 1.0 /CA 1.0 /AIS false /SMask /None>> endobj 4 0 obj [/Pattern /DeviceRGB] endobj 6 0 obj < < /Type /XObject /Subtype /Image /Width 4317 /Height 367 /BitsPerComponent 8 /ColorSpace /DeviceRGB /Length 7 0 R /Filter /FlateDecode >> stream x���wt�����]�b�r��\u0005��\u0001\u0002I�\u0010 \u0010\u0012B1!�B\u0012\u0012RH(��B �ƽ��K[]����]��;`c @H2�63g��9g�s�s�:��}����֖l�� �\b|?�Y,��\u0006���}�x_��� \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000����\u001b/h���W���Kn��v�5_?�\u0013_Z��[\u0016��6k�'��^��|������?Ǧ�5������Rf_�h��ڹW�u��w�7VkS��\u0007\u0000�G�]^�` b��:ͱ3��m�;���}ס׹���\u0000P\u0006(\u0006� �\u0007�\u0004�����\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0007\u000e��\u0000\u0000���k)\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��Y|�\u0003g|���ov���ԅ�%�q��M�ܛ|�'�\"��|g�� �2��,gޥ��t�Y\u0012Y�;�y�g{ < �iӒ/OY����ݮ-�����\u000f\u0005\u0000��O\u0007�.�N�\u000e�]d�4;\u0007ڽ��۽��t�\u000e�ν��ċ�\u0001�\u0001�\u0002�\"�jA٠x���P\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�U}�۫����]}��l�'�Xx���gi3�\u0017'L?ӟ�HK�/м���y�{= < �Y�y�F7���\u0002w�ܿ. �wQ�%�׷ԙ�w�\u0005����v� �O�o\u0006\u0000\u0000 :�vauj���^^�Osd�� � }\u0005��\u0001�$�B�ZP6( �\"�\u0013� � e�bc�3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��;��f_����n���\u001am͛���˵9�˒f,��L^ < #i�߿�ﾜ2� U� ����͋nn�\u0001�yq�̋~9�EμK < ��� �j��޸�s?���\u0012\u0000\u0000> tRuX���Ժ����+|�u���\u0012;Ⓨ���wQ\u0015\u0003V\u0005�\u0003EB,\u0018\u0014\u000fV\u0011� E�Յ2C�����\u0012\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��x-\u0005\u0000�\u000f%^K\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�{�{��n��wn�������v�]���w������÷j?��g��'���ڽ�,�򗖭��\"���\u0017�uˢ\u001b���]0?i����$�/��R���Z���y�&?�:7��ma�X�\u0012�oid�e���f/���/>�M��\u0016\u0000\u0000{����Ǝ��ZJ䅔�\u0013/���'����i���Ď�\u0002@\u0019�\u0018�*P (\u0012�\u0016� �\u0007�\b儢��B���PrX{(B�\"�$S��\u0005\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000����\u0014j�J\u0002\u0015�Ձ�b�����5��-��5Mk o�\u000f>SS�VY������g��rw|>s�u럾Z���?v��gOs�F�m�c���� < ���^K�7�!��WK���_��-�L;����7 < 2տa\u0000\u0000�-��\u001b�c��� ָ;\u001b��\u0013^\u0014�7�ZJ�d�F�����=2\u0005�2@1`U� �Y�nw_\u0001� P X\u0015(\u000f\u0014 V �\u0006ŃU�rBQau��pbco��C\u0011\u0012 \u0012ŉ\u0012�Ze�\u0017\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00000�\u000f��4�}C;��+'~��k{���:xthߡ~m��=����V��]���e\u000f�n \u001axR\u001b��NG�s�Oi��Kk3.)Zs���蹏ߵ䚳fz|)Μϝ�:�A��\u001377�ؽ��^K���2�ZJ�͔��)�i���_2��;����\u0004\u0000���n���Ng셔�wRb��D�C�{-e~�+��=�|�N��)v�\u0015\u0000�\u0000ŀU��@�`��lP W�=���~�GS�� \u0000�\u0007���N��J ��\u0003�Y\u0018���un�\u000e�]��7#G9�B�]�� �|���+\u0000�\u0001�\u0001�\u0002�\"�jA٠x��PN(*�.F��S�� � �\u0010��5��D�\u0012�\u0015��5�T��\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000|�U\u000e ׎���7�z��� ю���خC�vj�\u000e\u000e���;��]\u001b � \u0018(�����ڢ�u����Hs�׵�ʛk���̼L+����\u0017/���yڦ ���]g~�c�}-%5�W[�\u0013��R�_K��@��ȜO�>? < ��^��ڴ�KR���T��\u0002\u0000����\u0013i��y\u001b�^99�U�tv# �N��s�x�Ox-E\u0001� P X\u0015(\u000f\u0014 V �\u0006ŃU�rBQau��Pl(9�=\u0014!J\u0011k\u0012ŉ\u0012�ZEѢt�����W\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���; X�>2��_ ��~�ثo ~��������\u000e��94���� ��4k]�� =\u0005�� M�5Z���� TW|Y�Ȼ�$���M�h��.�y����Vh�}֏n=g��s4�'��\u0015�g���7�����׳���Y��O�>£��9��t���R��;;q��� .Ӯ�����\u0019\u0000���Sh7Q�Q'�ne䝔�U�3��\u0014���ٵ+|��U�j��M׹���\u0000P\u0006(\u0006� �\u0007�\u0004�\u0005e���*B9����Pf(6� � �\u0010��5��D�b��hQ�X�(f�4S�� \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��k)\u0000\u0000|��Z \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u000fUC�_��o�y�%�7\u000e =���ѝΎ��988��S� v�6�uUi� EMm\u0019u-[\u0002��i�G*+�]^r�V�qu���r_�H�x���w�����ŷ_>{�Wfi>�-��#��GX� pu���͵��k)qo�,r������\u0012��LIJ�P���֩�m\u0006\u0000`*�\u0014�M�wR�VNz\u000f�=��&��r�k)�g�~��ˤ �� =�΋���W\u0000(\u0003\u0014\u0003V\u0005�\u0003E�Ղ�A�`\u0015��D�\u0011� e�bC�a��\bQ�X�(N�(�*�\u0016��5�bFI3տ�\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0015w>�J�\u0019��\u000f�y㗿:���/k/�8��Ȯ�\u0007���\u001b � \u000f����ƺ�@u[�Vޜ_јVZ����i���Ғ�\u0017�ݠ\u0015��*�e��]�e ߾���`����\u0013� ��~^w���\u0019�-��'�T��\u0003\u0000��c�OGP�p����b��;/�UQb_'�9����^��Q>�k)�#>�9�\u0013 �eS�\u0001�\u0001�\u0002�\"�jA٠x��pr��V\u0017� ņ���C\u0011�\u0014�&Q�(Q�U\u0014-J\u0017k\u0018Ō�Fac�3տ�\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 r��\u0002\u0000�� ��\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�u�\u0003?\u001bؿ�7�}S�կ_{�/ }u��cc�����Ѯ��N���-��P� Њ\u001b*�� �k2���mE\u0015� J )(��������k��|B�Y{I��\u0017e ������ ~��]{���'� < |���{\u000f i;����������pSUsmQC��\u0017(ɪ��.ߦe�o�-y6��ᬬ{����ӷ]���R-������� \u000f�О�g�\u0017�L��4�'%�ZJ�s��9��W�_K�z}s�Oþ��]\u0014{-%e�ٳ�/ON>GKL � �g�������\u0005 �E��3�i ˒�ϙ�|����\"%u�/a����)^�\u0012�?��\u0014�u��T���r~e��\u0017٧OH\\q�����k��\b\u0000\u0000�\u0017�9 ;� < �}�\u0011�^[o� ۭ�\u0013{9E�T'U?�.�N�\u000e�]^�`狧�\u0017Y�Y\u0007�.u�j�|�_۹�\u0013�}���_+My�H�ZP6( �\"�\u0013� � e�bC�a��\bqR�m\u0012ŉ\u0012�ZEѢt��Q�(i\u00146V8J \u0005���\u0012h���\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���\u0014^K\u0001\u0000|D�Z ��\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��*\u0007^�� �Q��ߜ�ů^y���ډ��\u000e ݿk�ξ� -��Z��X�R��T\u0017\u0015V�dWfh�e[ҋVm�\\ۜq߆�w�Z��g��D{��� ��� ߽X��sn�x�ų\u0013�\u0014����Ox\u0012�ym$�(���R|�96�g����,��\u0013������s�\u0012Wؒg,OL>G�M[��-���F_K�� ���u_Nq�3�Z�ǻl��k.���S�?\u0004\u0000���Μ��N^�k)s�7qFܡt��P�.�a� �S;~v���! ?��3���⾖b��Z��?H�x�;��\u0003E�Ղ�A�`\u0015��PTX](3\u0014\u001bJ\u000ek\u000fE�RĚDq�D�VQ�(]�a\u00143J\u001a��\u0015�R� �|�@S�?\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�o�g�������Ox�w�}]��ߟx��/ ?�_;ph��};�F\u0007;�ڴ`GSUkeQ]��[��]�}G�:ms�s�� < ���� |�w���S���쥋����1{���ٚ�3��I�8Ւ=�D���\u0011��ٵ�>�,[�9U�X�S�{g�}s�W�\u0003���L��\\�{��y�%L?�6-aYʌ�ڬ��\u0013�K���R�O�ڿ�����\b� < ���y\u0017����3\u0000\u0000�_t�t�b�Ͻ��&^�ȭ��k#����:�:�vaujcgW'X��.r䫥إ���\u0017y�Ž��'���Sǿx��?4э\u0004�8E�`\u0015��PTX](3\u0014\u001bJ\u000ek\u000fE�RĚDq�D�VQ�(]�a\u00143J\u001a��\u0015�RG�c�\u0004R\bY\u0011M��\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��1ϖti��ӿ��wo���'�w~}��\u001b\u0007\u000f ۩ >�kh�PwWkg���ZS�XZXS�e��o-X�*��ڏ ��o�`���3\u0017�LNN����q��������n�K\"3������n�eo��{&��23i�6���\u0019�Ϛw�6c����+��93ϝ�_��Ϗ=��� $�Kt?���:��=�t�w٬9����3\u0000\u0000�_t��/�\u0012} ��:&���bb�V��n���N�\u000e�]X�Z \\��:��!v/��R�_���x�%\u0014g3'�~7\u0006� &����C,$\"�\u0019� %���\"D)bM�8Q�X�(Z�.�0�\u0019%��� G����Q\u0002)������ \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�ߒ�7��� Nj�������y��v�=G� �;ԯ����=�\u0016�ni\b�i\u0015���u�\u0019�Yږ̍� < ���o�E�3�}�c�+��['��wObKv�q�=t�\u0012�1)�\u0007P��ԔȗP�WT���?��\\��O���,���LK��$)qŬy\u0017k�\u0017^zƙ\u0017��������-q~|���/�2q3=�/�2�~}ߴ�K���6���\u0000\u0000x/�uәs����MuO���n�{C}stRuX��������� Np���� �\"e�o/�� ��}� ��h6�WA��դӵ�mz�+�(B�\"�$�\u0013%����E�b ��Q�(l�p�: + %�BȊHi4���\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�f�Z ��\u0000\u0000>Rx-��R\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000N�gk샯 < ^��� oo������ ��~�\u000f'~����^ݭ 8ط{o���\u000e�g�-��� ��j����Ks�s�\u0016m�~���\u0017_zAB�l-��G�å�%�\u000f�Ns�\u0018�f����S�O���\u0012��\u0019\u0013^Kq_H�|��~���Zb�R���s.Ԗ���sV|b�4���k))q��ƞ��G��f�K\u0019��y\u0017�,�A{?��\u0001\u0000��f�Mg.D��Dܡ��F�b���څթ���˫\u0013�Cl\u0017Y�Y\u0007�.u���I� < 9�Ч��6J���PN���Ƙ �ZM�5��D�b��hQ�X�(f�4 \u001b+ �����G �\u0010�\"R\u001a)�����Xn�\u0002 \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���o���;�kw���׿��}\u000f < ��葵\u000f=���g7j� < ����m��_xq��O>��\u0013O����/囷���v� 7_��/|��[��p�-w�+��Ō\u0012���\u0003���K���\u0011퍷��rb��K��ރ}{\u000e�� k=CM����`ueS�V�P�]��)o��寮L��\u0014}!%��M���Z'�\u0007MS�ߌ}唤蒣\u000f���L�}�\u0010��H��\u0003���ZS��Y��7��Y��.�f%���?'!�\"����\\x�� \u0016]��\u0012��\u0013\u0017��� ��= �;{��f�2)�7_ < �=�Eބs��>�ͩ��\u0000\u0000�{CGͮ�Μ{�R��/�=���8-z+�q\u00074U'U��.�N�\u000e�]^�` b��:�:�v�����Ľ � ��˟Ȁ�`H�{ eR]L�\u000f�I\u0014'J\u0014k\u0015E���\u001aF1��Q�X�(u\u0014 J ��\u0015��H��LR/i '�u��JY\u0015K,�u�\u0002L\u0019�\u0018�*S�)��ce���*N9����S�M��\u0005\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�!��� ����i�_��+n��\u001b��]��{����U���;>w�W�����\u0007 ��O }�'�~��G�o}���|��w�� 틷�u�\u0017n��ƕ�>����;\u000f?����G۽��Wv ;1� zy�Б�����]�{v�붇6\u0007v\u0006�����u�`�VV_�U�k�z~���枑:�Z����&8\u001b-%�\u0010ib�'6O�{�4!�u��ߍ� < 2���O�����x�z=�\u0004�$�9>���?�¤� }",
+          "sha256_10": "07c981a4ee",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?r=420",
+          "title": "IPCC graph shows accelerating global warming trend",
+          "tier": "C",
+          "text": "IPCC graph shows accelerating global warming trend IPCC graph shows accelerating global warming trend What The Science Says: All of the statements made in the IPCC report regarding the figure in question are correct and supported. Climate Myth: IPCC graph showing accelerating trends is misleading \"The IPCC’s Fourth Assessment Report, 2007, carries in three places a graph in which the Hadley Center’s global mean surface temperature anomaly dataset from 1850-2005 is displayed with four arbitrarily-chosen trend-lines overlaid upon it. At each place where the altered graph is displayed, the incorrect conclusion is drawn that because trend-lines starting closer to the present have a steeper slope than those starting farther back, the rate of warming is accelerating and that we are to blame.\" ( Christopher Monckton ) Some 'skeptics', most vocally Christopher Monckton, have taken issue with this figure from the 2007 IPCC report: Figure 1: Depiction of various long-term global temperature trends in the 2007 IPCC report The figure is used in FAQ 3.1 and the Technical Summary of Working Group 1 . Monckton asserts that this graph uses a \"fraudulent statistical technique\" and \"At each place where the altered graph is displayed, the incorrect conclusion is drawn that because trend-lines starting closer to the present have a steeper slope than those starting farther back, the rate of warming is accelerating and that we are to blame.\" This is simply a misrepresentation of the IPCC report. The IPCC makes the following claims using this figure: 1) The pace of warming accelerated over the course of the 20th Century. Notice the past tense. Here is the specific claim (from the caption for Figure 1 of FAQ 3.1, emphasis added): \" Linear trend fits to the last 25 (yellow), 50 (orange), 100 (purple) and 150 years (red) are shown, and correspond to 1981 to 2005, 1956 to 2005, 1906 to 2005, and 1856 to 2005, respectively. Note that for shorter recent periods, the slope is greater, indicating accelerated warming.\" 2) That the pace of warming over the last 25 years is greater than that in preceding years on the record. 3) That the \"... global average temperature has increased, especially since 1950.\" All of these statements are true. The IPCC does not state that the rate of warming continues to accelerate, and does not use this figure to claim that humans are to blame for the accelerated warming, although in the FAQ 3.1 figure caption, the IPCC does explain how we know humans are the cause of the acceleration: \" From about 1940 to 1970 the increasing industrialisation following World War II increased pollution in the Northern Hemisphere, contributing to cooling, and increases in carbon dioxide and other greenhouse gases dominate the observed warming after the mid-1970s.\" Monckton's claims of a \"fraudulent statistical technique\" are without merit, and a misrepresentation of the IPCC report's actual content. The Skeptical Science website by Skeptical Science is licensed under a Creative Commons Attribution 3.0 Unported License .",
+          "sha256_10": "01c8dc8fcb",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/france.diplomacy/posts/climate-myths-busted-ipcc-scientists-set-the-record-straight-and-respond-to-clim/1178045211166917",
+          "title": "Climate myths = busted! IPCC scientists set the record ...",
+          "tier": "C",
+          "text": "Climate myths = busted! IPCC scientists set the record straight and respond to climate misinformation. 👉 Thomas Frölicher, professor in climate and environmental physics of the university of Bern. | French Ministry for Europe and Foreign Affairs",
+          "sha256_10": "cb1054369c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://climate.mit.edu/explainers/intergovernmental-panel-climate-change",
+          "title": "The Intergovernmental Panel on Climate Change | MIT Climate Portal",
+          "tier": "C",
+          "text": "###### New to Climate Change? # The Intergovernmental Panel on Climate Change. The Intergovernmental Panel on Climate Change (IPCC) collects, reviews, and summarizes the best information on climate change and its impacts, and puts forward possible solutions. The IPCC was created by the United Nations Environment Programme in 1988 and is widely considered the world’s top authority on climate science. Its reports are written for policymakers and scientists, but they are available to everyone. All IPCC reports are written by volunteer groups of hundreds of scientists around the world. One focuses on the physical science of climate change, one on the effects climate change will have on people and the planet, and one on ways to slow or prevent climate change. In every IPCC report, scientists lay out the “state of knowledge” on climate change by summarizing current and relevant findings in the field. One strength of the IPCC reports is that they consider how likely each scientific prediction is to be true based on the collected data.",
+          "sha256_10": "633d578b03",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://belux.edmo.eu/graph-uses-cherry-picked-data-in-misleading-posts-about-co2-driven-global-warming-experts",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/ipcc.php",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://wattsupwiththat.com/2010/04/12/the-new-math-ipcc-version",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/ipcc-graph-showing-accelerating-trends-is-misleading.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://rogerpielkejr.blogspot.com/2010/02/ipcc-mystery-graph-solved.html",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "IPCC graph showing accelerating trends is misleading",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:45:44.961495+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 48260,
+        "output_tokens": 4800
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 281,
+          "output_tokens": 513
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9343,
+          "output_tokens": 184
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9570,
+          "output_tokens": 955
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8998,
+          "output_tokens": 847
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 10251,
+          "output_tokens": 1001
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9723,
+          "output_tokens": 1075
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 94,
+          "output_tokens": 225
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "claim_id": "scifact_1090",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 6,
+    "claim": "Smc5/6 engagment halts the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Biochemical and structural studies from research groups such as the Aragon, Zhao, and Uhlmann labs.",
+      "Mechanistic studies from the Aragon, Zhao, and Uhlmann labs and other groups showing ATP binding/hydrolysis by Smc5/6 stimulates or is required for Mms21 SUMO ligase activity",
+      "Mechanistic studies from the Aragon, Zhao, and Uhlmann labs, and the prevailing consensus in the field",
+      "Prevailing biochemical and structural models from labs such as Aragon, Zhao, and Uhlmann, which consistently show ATP-dependent remodeling activates Mms21 SUMO ligase activity, not halts it."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mechanistic studies from the Aragon, Zhao, and Uhlmann labs, and the prevailing consensus in the field",
+        "would_settle": "Biochemical and structural assays measuring Mms21 SUMO ligase activity in the presence and absence of Smc5/6 engagement and ATP, which consistently show activation rather than halting",
+        "justification": "The claim contradicts the established consensus that ATP binding and hydrolysis by the Smc5/6 complex stimulate or are required for Mms21 SUMO ligase activity, rather than halting its activation."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Mechanistic studies from the Aragon, Zhao, and Uhlmann labs and other groups showing ATP binding/hydrolysis by Smc5/6 stimulates or is required for Mms21 SUMO ligase activity",
+        "would_settle": "Additional biochemical and structural studies that directly test whether Smc5/6 engagement can inhibit Mms21 activation under any physiological conditions",
+        "justification": "The claim inverts the established model: ATP-dependent conformational changes in Smc5/6 activate, not halt, Mms21 SUMO E3 ligase activity. No credible evidence supports the phrasing that engagement halts activation via ATP-dependent remodeling."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Biochemical and structural studies from research groups such as the Aragon, Zhao, and Uhlmann labs.",
+        "would_settle": "Replicable biochemical or structural evidence demonstrating that Smc5/6 engagement and ATP-dependent remodeling actively inhibits or halts Mms21 SUMO ligase activity rather than stimulating it.",
+        "justification": "The claim inverts the established scientific consensus; biochemical and structural evidence consistently demonstrates that ATP-dependent remodeling of the Smc5/6 complex activates or licenses Mms21 SUMO ligase activity, rather than halting it."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "",
+        "would_settle": "In vitro reconstitution assays measuring Mms21/Nse2 SUMO ligase activity under conditions of Smc5/6 engagement (e.g., DNA binding) with and without ATP, combined with structural studies (cryo-EM) of engaged vs. unengaged Smc5/6 conformations, would definitively resolve the directionality of regulation.",
+        "justification": "Multiple independent biochemical and structural studies from the Aragon, Zhao, and Uhlmann labs consistently demonstrate that ATP binding and hydrolysis by Smc5/6 drive conformational changes that activate or license Mms21 SUMO ligase activity, not halt it. The claim inverts the established directionality of regulation and does not correspond to any published conclusion."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Prevailing biochemical and structural models from labs such as Aragon, Zhao, and Uhlmann, which consistently show ATP-dependent remodeling activates Mms21 SUMO ligase activity, not halts it.",
+        "would_settle": "The claim is already settled by extensive evidence that ATP binding and hydrolysis stimulate Mms21 activity; no credible study supports the opposite.",
+        "justification": "The claim inverts the established mechanism: ATP-dependent remodeling of Smc5/6 activates Mms21, and no credible expert or study argues that engagement halts this activation. The assertion is factually false and not a live controversy."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "No consensus statement or robust body of evidence directly supports the claim that 'Smc5/6 engagement halts the activation of SUMO E3 ligase Mms21 by ATP-dependent remodeling.' The literature describes ATP-dependent conformational changes in the Smc5/6 complex that *regulate* Mms21 (Nse2) SUMO ligase activity, but the directionality and mechanistic phrasing in the claim are not established. Key studies (e.g., *Mol. Cell* 2020, *Nat. Struct. Mol. Biol.* 2021) show ATP binding/hydrolysis by Smc5/6 *stimulates* or *is required for* Mms21 activity, not that engagement halts it. A few structural models propose autoinhibitory states, but none frame it as engagement halting activation via ATP-dependent remodeling.",
+      "dispute_summary": "The primary dispute comes from mechanistic studies of the Smc5/6 complex itself. Biochemical and structural work (e.g., from the Aragon, Zhao, and Uhlmann labs) consistently demonstrates that ATP binding and hydrolysis drive conformational changes that *activate* or *license* Mms21 SUMO ligase activity, particularly in the context of DNA binding/translocation. The claim's implication that engagement halts activation contradicts the prevailing model where ATP-dependent remodeling is activating. No credible group argues that Smc5/6 engagement halts Mms21 activation via ATP-dependent remodeling as a general principle.",
+      "belief_origin": "The claim appears to conflate or invert elements from two distinct lines of research: (1) older models suggesting Smc5/6 might be autoinhibited until DNA engagement, and (2) the well-established ATPase-driven activation of Mms21. It may originate from a misreading of a specific 2018–2019 preprint or a review that discussed 'engagement' as a switch, but the phrasing 'halts the activation ... by ATP-dependent remodeling' does not match any published conclusion. No retracted study underlies this.",
+      "dispute_credibility": 85.0,
+      "note": "The dispute credibility is high (85) because the claim contradicts the core mechanistic consensus from multiple independent labs using biochemistry, structural biology, and genetics. The claim inverts the established relationship: ATP-dependent remodeling by Smc5/6 is understood to *promote* Mms21 activation, not halt it. The claim as written is not a live controversy; it is a misstatement of the settled model."
+    }
+  },
+  "manifest": {
+    "task": "Smc5/6 engagment halts the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T01:05:19.532217+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4470,
+        "output_tokens": 6075
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 321,
+          "output_tokens": 3078
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 787,
+          "output_tokens": 642
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 810,
+          "output_tokens": 831
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 885,
+          "output_tokens": 451
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 828,
+          "output_tokens": 411
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 839,
+          "output_tokens": 662
+        }
+      ]
+    }
+  }
+}

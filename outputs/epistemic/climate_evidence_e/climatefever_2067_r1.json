@@ -1,0 +1,404 @@
+{
+  "claim_id": "climatefever_2067",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "Arctic, Antarctic and Greenland ice loss is accelerating due to global warming.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate change denial blogs and misrepresentations of short-term natural variability",
+      "Climate skeptics and misinformation outlets (e.g., The Daily Sceptic) that cherry-pick short-term interannual variability or historical cycles to deny long-term acceleration.",
+      "Isolated studies or commentators highlighting short-term regional variability (e.g., a brief Antarctic sea ice increase around 2014–2015) or cherry-picked data, but these do not withstand scrutiny against long-term, pan-regional observations.",
+      "Item [4] (AFP Fact Check) cites a scientist noting that the pace of Greenland melting has slowed in the last decade, and item [3] notes that the September Arctic sea ice minimum trend has been essentially zero since 2007. These reflect short-term variability rather than a fundamental challenge to the long-term acceleration."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptics and misinformation outlets (e.g., The Daily Sceptic) that cherry-pick short-term interannual variability or historical cycles to deny long-term acceleration.",
+        "would_settle": "Long-term satellite gravimetry (GRACE/GRACE-FO), altimetry, and mass balance datasets demonstrating sustained multi-decadal acceleration in ice mass loss across polar regions.",
+        "justification": "High-tier scientific sources (NASA, NOAA) and consensus assessments confirm that long-term ice mass loss from the Greenland and Antarctic ice sheets, as well as Arctic sea ice and glaciers, has accelerated over recent decades due to anthropogenic global warming, despite normal year-to-year variability.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Isolated studies or commentators highlighting short-term regional variability (e.g., a brief Antarctic sea ice increase around 2014–2015) or cherry-picked data, but these do not withstand scrutiny against long-term, pan-regional observations.",
+        "would_settle": "Continued satellite gravimetry (GRACE-FO) and altimetry (ICESat-2, CryoSat-2) records for the Antarctic ice sheet, extending the current multi-decadal time series.",
+        "justification": "Multiple independent tier-A satellite records (GRACE/GRACE-FO, ICESat-2) and the IPCC AR6 confirm accelerating mass loss from the Greenland and Antarctic ice sheets and a long-term accelerating decline in Arctic sea ice extent, all attributed to anthropogenic global warming.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Climate change denial blogs and misrepresentations of short-term natural variability",
+        "would_settle": "Already settled by comprehensive satellite observations (GRACE/ICESat) and IPCC assessments.",
+        "justification": "Multiple lines of scientific evidence and satellite data confirm that long-term ice loss in Greenland, the Arctic, and Antarctica is accelerating due to global warming, despite short-term regional fluctuations.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Item [4] (AFP Fact Check) cites a scientist noting that the pace of Greenland melting has slowed in the last decade, and item [3] notes that the September Arctic sea ice minimum trend has been essentially zero since 2007. These reflect short-term variability rather than a fundamental challenge to the long-term acceleration.",
+        "would_settle": "IPCC AR6 (2021) data showing Greenland loss rising from 34 Gt/yr (1992-2001) to 244 Gt/yr (2016-2020) and Antarctica from 49 to 148 Gt/yr over the same periods would definitively settle this.",
+        "justification": "Multiple tier-A sources (NASA GRACE/GRACE-FO data, NOAA Arctic Report Card 2025, NOAA Climate.gov) and the IPCC AR6 consensus confirm that ice loss from the Greenland and Antarctic ice sheets and Arctic sea ice has accelerated over recent decades due to anthropogenic global warming. Short-term variability (e.g., 2025 Greenland mass balance being less negative than average, or the post-2007 pause in September Arctic sea ice decline) does not overturn the robust long-term acceleration trend.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "The claim is strongly supported by NASA and NOAA data showing long-term accelerating ice loss trends in Greenland and the Arctic, with no credible scientific dispute presented in the evidence.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Multiple independent lines of evidence from satellite gravimetry (GRACE/GRACE-FO), altimetry (ICESat, CryoSat-2), and mass balance studies show that ice loss from the Greenland and Antarctic ice sheets, as well as Arctic glaciers and sea ice, has accelerated over recent decades. The Intergovernmental Panel on Climate Change (IPCC) Sixth Assessment Report (AR6, 2021) states with high confidence that ice sheet mass loss has increased, with Greenland's loss rate rising from 34 Gt/yr (1992-2001) to 244 Gt/yr (2016-2020) and Antarctica's from 49 Gt/yr to 148 Gt/yr over the same periods. Arctic sea ice extent decline has also accelerated, with September minimum extent decreasing by 12.6% per decade since 1979. These trends are attributed primarily to anthropogenic global warming.",
+      "dispute_summary": "There is no credible scientific dispute that ice loss from these regions is accelerating overall. Some isolated studies or commentators may point to short-term regional variability (e.g., a single year of above-average Antarctic sea ice extent or local glacier advance) or historical cycles to question the acceleration, but these arguments do not withstand scrutiny when examining long-term, pan-regional data. The overwhelming consensus among climate scientists and observational evidence confirms the acceleration.",
+      "belief_origin": "Belief in a lack of acceleration often arises from cherry-picked short-term data, confusion between weather and climate, or misinformation campaigns that highlight a brief Antarctic sea ice increase around 2014-2015 while ignoring the subsequent sharp decline. Additionally, older, lower-resolution data sometimes failed to capture the full acceleration trend, leading to outdated conclusions that persist in some non-scientific discourse.",
+      "dispute_credibility": 5.0,
+      "note": "The claim is a well-established scientific finding. The minimal dispute credibility reflects the absence of any robust, peer-reviewed challenge to the acceleration trend."
+    },
+    "dossier": {
+      "claim_id": 4,
+      "queries": [
+        "Arctic Antarctic Greenland ice loss accelerating",
+        "ice loss accelerating global warming fact check",
+        "Greenland Antarctic ice sheet mass loss trends",
+        "Arctic sea ice extent decline debunked",
+        "Arctic, Antarctic and Greenland ice loss is accelerating due to global warming. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:56:55.088835+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://svs.gsfc.nasa.gov/31156",
+          "title": "Greenland Ice Mass Loss 2002-2025",
+          "tier": "A",
+          "text": "NASA SVS | Greenland Ice Mass Loss 2002-2025 Greenland Ice Mass Loss 2002-2025 Released Friday, March 8, 2024 Last updated Thursday, December 11, 2025 at 7:56 PM EST ID: 31156 View full credits The mass of the Greenland ice sheet has rapidly declined in the last several years due to surface melting and iceberg calving. Research based on observations from the Gravity Recovery and Climate Experiment (GRACE) satellites (2002-2017) and GRACE Follow-On (since 2018 - ) indicates that between 2002 and 2025, Greenland shed approximately 264 gigatons of ice per year, causing global sea level to rise by 0.03 inches (0.8 millimeters) per year. These images, created from GRACE and GRACE-FO data, show changes in Greenland ice mass since 2002. Orange and red shades indicate areas that lost ice mass, while light blue shades indicate areas that gained ice mass. White indicates areas where there has been very little or no change in ice mass since 2002. In general, higher-elevation areas near the center of Greenland experienced little to no change, while lower-elevation and coastal areas experienced over 20 feet (6 meters) of ice mass loss (expressed in equivalent-water-height; dark red) over this 21-year period. The largest mass decreases occurred along the West Greenland coast. T he average flow lines (grey; created from satellite radar interferometry) of Greenland’s ice converge into the locations of prominent outlet glaciers, and coincide with areas of highest mass loss. This supports other observations that warming ocean waters around Greenland play a key role in contemporary ice mass loss. Animation showing Greenland icesheet mass losses between 2002 and 2023. Has superimposed ice sheet velocity streamlines. Download Movies gris_200204-202503_black_with_vel_1080p25.mp4 (1920x1080) [12.8 MB] gris_200204-202503_black_with_vel_2160p25.mp4 (3840x2160) [30.2 MB] Images gris_202503_black_with_vel.jpg (960x540) [121.3 KB] gris_202503_black_with_vel.png (1920x1080) [917.7 KB] gris_202503_black_with_vel.tif (3840x2160) [3.0 MB] Animation showing Greenland icesheet mass losses between 2002 and 2025. Has superimposed ice sheet velocity streamlines. Animation showing Greenland icesheet mass losses between 2002 and 2023. Download Movies gris_200204-202503_black_1080p6.mp4 (1920x1080) [1.7 MB] gris_200204-202503_black_2160p6.mp4 (3840x2160) [5.6 MB] Images gris_202503_black.jpg (960x540) [110.1 KB] gris_202503_black.png (1920x1080) [743.5 KB] gris_202503_black.tif (3840x2160) [2.3 MB] Animation showing Greenland icesheet mass losses between 2002 and 2025. Greenland icesheet anomaly on a white background. Download Movies gris_200204-202503_white_1080p6.mp4 (1920x1080) [1.7 MB] gris_200204-202503_white_2160p6.mp4 (3840x2160) [5.6 MB] Images gris_202503_white.jpg (960x540) [110.0 KB] gris_202503_white.png (1920x1080) [746.8 KB] gris_202503_white.tif (3840x2160) [2.3 MB] Greenland icesheet anomaly on a white background. For More Information See https://grace.jpl.nasa.gov Earth Climate Indicators Cryosphere Cryospheric Indicators Earth Science Glacier Mass Balance/Ice Sheet Mass Balance Glaciers/Ice Sheets Grace GRACE-FO Greenland HDTV Hyperwall Ice Growth/Melt Ice Sheets Location Terrestrial Hydrosphere Credits Please give credit for this item to: NASA and JPL/Caltech Scientist Felix W. Landerer (NASA/JPL CalTech) Visualizer Marit Jentoft-Nilsen (Global Science and Technology, Inc.) Missions This page is related to the following missions: Gravity Recovery and Climate Experiment (GRACE) Gravity Recovery and Climate Experiment Follow-on (GRACE-FO) Datasets used Monthly Surface Mass Anomalies [GRACE and GRACE-FO] ID: 1113 Dates used: 04/2002 - 07/2021 Gravity Recovery and Climate Experiment (GRACE) and GRACE Follow-On (FO) Monthly Surface Mass Anomalies See all pages that use this dataset Note: While we identify the data sets used on this page, we do not store any further details, nor the data sets themselves on our site. Related ID: 31158 Visualization Antarctic Ice Mass Loss 2002-2025 ID: 31166 Visualization GRACE and GRACE-FO polar ice mass loss Older Versions ID: 30879 Hyperwall Visual Greenland Ice Loss 2002-2016 Used as a Source In ID: 31168 Hyperwall Visual What NASA Knows from Decades of Earth System Observations Release date This page was originally published on Friday, March 8, 2024. This page was last updated on Thursday, December 11, 2025 at 7:56 PM EST. You may also like... No results. An error occurred. Please reload this page and try again.",
+          "sha256_10": "7ba43608aa",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://arctic.noaa.gov/report-card/report-card-2025/greenland-ice-sheet-2025",
+          "title": "Greenland Ice Sheet",
+          "tier": "A",
+          "text": "Greenland Ice Sheet - NOAA Arctic Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Skip to content Arctic Report Card: Update for 2025 Twenty years of tracking rapid Arctic warming and change Archive of Previous Arctic Report Cards Greenland Ice Sheet Arctic Report Card 2025 2025 Headlines and Overview Executive Summary Videos and Animations Contact Vital Signs Surface Air Temperature Precipitation Terrestrial Snow Cover Greenland Ice Sheet Sea Ice Sea Surface Temperature Arctic Ocean Primary Productivity: The Response of Marine Algae to Climate Warming and Sea Ice Decline Tundra Greenness Other Indicators Glaciers and Ice Caps Outside Greenland Atlantification of the Arctic Ocean Warming Waters and Borealization: Restructuring Ecosystem Dynamics in the Northern Bering and Chukchi Seas, 2002-2022 Frostbites Weaving the Seen and Unseen: Stewarding the Arctic Means Sustaining Indigenous Monitoring Rusting Rivers: Assessing the Causes and Consequences in Alaska and Across the Arctic 20th Anniversary Assessing the State of the Arctic Observing Network: Strengths, Gaps and Risks to Systems that Track Arctic Change AMAP and the Arctic Report Card: A Collaboration that is 20 Years Strong More Information About Arctic Report Card 2025 Report Card Full PDF Arctic Report Card Data Dashboard Arctic Report Card Data Portal Authors and Affiliations References Arctic Report Card Educational Resource Kit Arctic Report Card Photo Contest AGU Report Card Press Conference DOI: 10.25923/rbsh-t897 K. Poinar 1 , J. E. Box 2 , B. E. Smith 3 , T. G. Askjaer 4 , T. L. Mote 5 , B. D. Loomis 6 , B. C. Medley 6 , K. D. Mankoff 7,8 , and R. S. Fausto 2 1 University at Buffalo, Buffalo, NY, USA 2 Geological Survey of Denmark and Greenland, Copenhagen, Denmark 3 University of Washington, Seattle, WA, USA 4 Danish Meteorological Institute, Copenhagen, Denmark 5 Department of Geography, University of Georgia, Athens, GA, USA 6 Goddard Space Flight Center, NASA, Greenbelt, MD, USA 7 Goddard Institute for Space Studies, NASA, New York, NY, USA 8 Autonomic Integra, New York, NY, USA Headlines The mass balance of the Greenland Ice Sheet for 2025 was -129 ± 50 Gt, showing less loss than the 2003-24 annual average of -219 ± 16 Gt but continuing the long-term trend of net loss. Above-average snowfall and below-average melt, despite above-average ice discharge (all compared to the 1991-2020 average), contributed to the ice sheet losing less mass this year than typical. This loss of ice contributes to global sea-level rise, alters regional ocean circulation in the North Atlantic, and changes nutrient levels in local marine food webs. Sustained, routine measurement of the mass balance of the Greenland Ice Sheet is crucial for understanding current changes and projecting future changes, which support effective local to global planning and adaptation. Introduction The Greenland Ice Sheet is susceptible to climate change. Total loss of the Greenland Ice Sheet would raise global sea levels by approximately seven meters (Morlighem et al. 2017). Greenland ice loss affects human societies and environments globally, including through coastal erosion, saltwater intrusion, habitat change, tidal flooding, heightened storm surges, and permanent seawater inundation. Local and regional impacts of negative Greenland Ice Sheet mass balance include potential disruption of North Atlantic thermohaline circulation, which portends local Arctic sea ice expansion and northern European cooling (van Westen et al. 2024). Enhanced runoff also changes nutrient fluxes into marine environments, affecting marine food webs and fisheries (Hendry et al. 2019). Net loss of ice from the Greenland Ice Sheet has occurred every year since the late 1990s (Mouginot et al. 2019; Mankoff et al. 2020; Fig. 1a). We summarize the observed mass change and the factors driving it for 2025. Fig. 1. (a) Full observational record of the mass balance of the Greenland Ice Sheet from GRACE/GRACE-FO (blue) and ICESat-2 (green), with measurement uncertainties shaded. (b) Mass balance over the 2025 mass balance year (GRACE-FO, blue) and through 2 April (ICESat-2, green) (bold lines) and 2003-24 (thinner lines). (c) Histogram of annual mass balance from 2003-24 from GRACE/GRACE-FO, with the GRACE-FO 2025 mass balance of -129 ± 50 Gt in black. Ice-sheet mass balance The Greenland Ice Sheet gains mass primarily through snowfall and loses it primarily through runoff and ice discharge (calving of icebergs and melting of glacier marine termini) into the ocean. The sum of these quantities (and including other minor mass change contributors) is the ice-sheet mass balance: the net gain or loss of ice over a period, typically one year. We report on the 2025 mass balance year, 1 September 2024 through 31 August 2025. The Gravity Recovery and Climate Experiment Follow-on (GRACE-FO) satellite mission measured a 2025 mass balance of -129 ± 50 Gt (Fig. 1b). The observed mass balance was less negative than the 2003-24 annual average measured by GRACE/GRACE-FO of -219 ± 16 Gt (mean ± 1 st. dev.; Fig. 1c). The Ice, Cloud, and land Elevation Satellite-2 (ICESat-2) mission measures the surface height of the ice sheet over time, which we convert to mass change. Adequate data were not available to evaluate the full 2025 mass balance year. From 1 September 2024 to 2 April 2025, however, this ICESat-2 method measured a mass balance of -2 ± 56 Gt (mean ± 1 st. dev.; Fig. 1b), which underestimates the annual loss because the period does not include the melt season. The ICESat-2 partial-year mass balance is 102 Gt below the independent GRACE-FO measurement over the same time period (Fig. 1b) and is slightly below the ICESat-2 1 September-2 April average of +21 ± 40 Gt (mean ± 1 st. dev)",
+          "sha256_10": "9f3562100f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Arctic_sea_ice_decline",
+          "title": "Arctic sea ice decline",
+          "tier": "A",
+          "text": "Arctic sea ice decline - Wikipedia Jump to content From Wikipedia, the free encyclopedia Sea ice loss in recent decades in the Arctic Ocean Decline in arctic sea ice extent (area) since 1979 Decline in arctic sea ice volume since 1979 Sea ice in the Arctic region has declined in recent decades in area and volume due to climate change . It has been melting more in summer than it refreezes in winter. Global warming , caused by greenhouse gas forcing is responsible for the decline in Arctic sea ice. The decline of sea ice in the Arctic has been accelerating during the early twenty-first century, with a decline rate of 4.7% per decade (it has declined over 50% since the first satellite records). [ 1 ] [ 2 ] [ 3 ] Summertime sea ice will likely cease to exist sometime during the 21st century. [ 4 ] The region is at its warmest in at least 4,000 years. [ 5 ] Furthermore, the Arctic-wide melt season has lengthened at a rate of five days per decade (from 1979 to 2013), dominated by a later autumn freeze-up. [ 6 ] The IPCC Sixth Assessment Report (2021) stated that Arctic sea ice area will likely drop below 1 million km 2 in at least some Septembers before 2050. [ 7 ] : 1249 In September 2020, the US National Snow and Ice Data Center reported that the Arctic sea ice in 2020 had melted to an extent of 3.74 million km 2 , its second-smallest extent since records began in 1979. [ 8 ] [ 9 ] Earth lost 28 trillion tonnes of ice between 1994 and 2017, with Arctic sea ice accounting for 7.6 trillion tonnes of this loss. The rate of ice loss has risen by 57% since the 1990s. [ 10 ] Sea ice loss is one of the main drivers of Arctic amplification , the phenomenon that the Arctic warms faster than the rest of the world under climate change. It is plausible that sea ice decline also makes the jet stream weaker, which would cause more persistent and extreme weather in mid-latitudes . [ 11 ] [ 12 ] Shipping is more often possible in the Arctic now, and will likely increase further. Both the disappearance of sea ice and the resulting possibility of more human activity in the Arctic Ocean pose a risk to local wildlife such as polar bears . One important aspect in understanding sea ice decline is the Arctic dipole anomaly . This phenomenon appears to have slowed down the overall loss of sea ice between 2007 and 2021, but such a trend will probably not continue. [ 13 ] [ 14 ] [ 15 ] In March 2026, the US National Snow and Ice Data Center reported that Arctic sea ice reached about 14.22 million km 2 , which was among the lowest yearly high points recorded in more than four decades of satellite monitoring . [ 16 ] Month-by-month chart shows how minimum ice volume usually occurs in September, and maxima usually occurring in April. Decade-by-decade progression of arctic sea ice melting shows continued ice loss, with the greatest percentage loss rate experienced in the late summer and early autumn. [ 17 ] Definitions [ edit ] On September 2, 2012, a record lowest minimum occurred: 3,410,000 square kilometres (1,320,000 sq mi). January 1, 2013, to September 10, 2016, when the sea ice reached its annual minimum extent The Arctic Ocean is the mass of water positioned approximately above latitude 65° N. Arctic Sea Ice refers to the area of the Arctic Ocean covered by ice. The Arctic sea ice minimum is the day in a given year when Arctic sea ice reaches its smallest extent, occurring at the end of the summer melting season, normally during September. Arctic Sea ice maximum is the day of a year when Arctic sea ice reaches its largest extent near the end of the Arctic cold season, normally during March. [ 18 ] [ 19 ] Typical data visualizations for Arctic sea ice include average monthly measurements or graphs for the annual minimum or maximum extent, as shown in the adjacent images. Sea ice extent is defined as the area with at least 15% of sea ice cover; it is more often used as a metric than simple total sea ice area. This metric is used to address uncertainty in distinguishing open sea water from melted water on top of solid ice, which satellite detection methods have difficulty differentiating. This is primarily an issue in summer months. Observations [ edit ] Main article: Measurement of sea ice Global sea ice extent (area), which combines the sea ice extents in both polar regions, reached a new all-time minimum in February 2025. [ 20 ] The area of Arctic sea ice reached a minimum in September 2012, but recent years have shown less area than 2012 in other months. [ 21 ] Late summer shows the greatest percentage loss. Average decadal extent and area of the Arctic Ocean sea ice since the start of satellite observations. Annual trend in the Arctic sea ice extent and area for the 2014–2025 time period. A 2007 study found the decline to be \"faster than forecasted\" by model simulations. [ 22 ] A 2011 study suggested that it could be reconciled by internal variability enhancing the greenhouse gas-forced sea ice decline over the last few decades. [ 23 ] A 2012 study, with a newer set of simulations, also projected rates of retreat that were somewhat less than that actually observed. [ 24 ] Satellite era [ edit ] An animation of the annual Arctic sea ice minimum with a graph overlay showing the area of the minimum sea ice in millions of square kilometres 2018 sea ice extent visualization Observation with satellites shows that Arctic sea ice area, extent, and volume have been in decline for a few decades. [ 25 ] [ 26 ] The amount of multi-year sea ice in the Arctic has declined considerably in recent decades. In 1988, ice that was at least 4 years old accounted for 26% of the Arctic's sea ice. By 2013, ice that age was only 7% of all Arctic sea ice. [ 27 ] Scientists recently measured sixteen-foot (five-meter) wave heights during a storm in the Beaufort Sea in mid-August until late October 2012. This is a new phenomenon for the region, since a permanent sea ice cover normally prevents wave formation. Wave action breaks up sea ice,",
+          "sha256_10": "cca68cffdb",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climate.gov/news-features/understanding-climate/climate-change-arctic-sea-ice-summer-minimum",
+          "title": "Climate Change: Arctic sea ice summer minimum",
+          "tier": "A",
+          "text": "Climate Change: Arctic sea ice summer minimum | NOAA Climate.gov Skip to main content Sea ice extent in the Arctic at the end of the summer melt season each September from 1979-2024, based on satellite observations. The total extent is the area of all pixels in the satellite image where the ice concentration is at least 15 percent. The amount of sea ice ice that survives the summer melt is declining rapidly. NOAA Climate.gov graph, based on extent data from the National Snow and Ice Data Center. The Arctic Ocean occupies about 6 million square miles around Earth's North Pole. Historically, most of the surface of the Arctic Ocean remained ice-covered year round. Around this core of year-round ice was a fringe of seasonal ice that froze each winter and melted each summer. The Arctic ice pack reaches its maximum extent in March, and its minimum extent in September. In September 2024, the area that was at least 15 percent ice covered was 4.38 million square kilometers (1.69 million square miles), sixth lowest in the satellite record. That's 2.03 million square kilometers (784,000 square miles) smaller than the 1981–2010 average—an area larger than Alaska. The smallest daily extent occurred on September 11, when the total ice extent bottomed out for the summer at 4.28 million square kilometers (1.65 million square miles). Arctic sea ice extent for September 19 2023, was 4.23 million square kilometers (1.63 million square miles). It was the sixth smallest summer minimum on record. The orange line shows the 1981 to 2010 average extent for that day. NOAA Climate.gov image, based on data from the National Snow and Ice Data Center. According to the National Snow and Ice Data Center, the amount of ice at the end of the summer melt season shrank by 12.1 percent per decade relative to the 1981–2010 average between 1979 and 2024. In the 2020 Arctic Report Card , experts reported that the average minimum extent for each third of the satellite record has successively declined: 6.85 million square kilometers (2.64 million square miles) for 1979-1992, 6.13 million square kilometers (2.37 million square miles) for 1993-2006, and 4.44 million square kilometers (1.71 million square miles) for 2007-2020. Following the extreme record low of 2012, September ice extents remained relatively stable through September 2024, with the trend since 2007 being essentially zero . Although stable, the September minimums remained low. The 2024 Arctic Report Card stated that the last 18 September extents (2007–2024) were the 18 lowest in the satellite record. How sea ice freezes, melts, and moves Just as ponds and lakes in northern states develop a layer of ice on their surfaces during cold winters, the surface of the Arctic Ocean also freezes, forming sea ice. Seawater has a lower freezing point than fresh water, but once it is chilled to around -2°C (about 28°F), the salty liquid begins to solidify. Ice crystals appear on the sea surface, and if the air is cold enough, the crystals expand to form a slushy mix, then a solid covering of ice that can thicken over time. In the Arctic Ocean, the area covered by sea ice grows and shrinks over the course of the year. Each fall, as less sunlight reaches the Arctic and air temperatures begin to drop, additional sea ice forms. The total area covered by ice increases through the winter, usually reaching its maximum extent in early March. Once spring arrives, bringing more sunlight and higher temperatures, the ice begins to melt back, shrinking to its minimum extent each September. Sea ice minimum and maximum extents occur toward the end of summer and the end of winter in part because the ocean lags behind the atmosphere in warming up and cooling down. Sea ice that hasn't yet survived a summer melt season is first-year ice. When the ice is new and thin, it is vulnerable to melt and disintegration in stormy conditions. As first-year ice continues to grow through the winter, it becomes thicker and more stable. However, compared to first-year ice, ice that survives a summer melt season can grow thicker and less salty—two things that make it more resistant to melt. Multiyear ice is more likely to survive temperatures that would melt first-year ice, and to survive waves and winds that would break up first-year ice. Although sea ice moves more slowly than ocean water, ice still moves. Carried by ocean currents and pushed by winds, Arctic sea ice regularly flows out toward the warmer waters in the Atlantic via the Fram Strait east of Greenland. Long-term changes in Arctic sea ice Scientists use climate proxies like sediment/ice cores, tree rings, and fossilized shells of ocean creatures to infer sea ice extent far back in time. These paleoclimate records show that while there have been several periods over the past 1,450 years when sea ice extents expanded and contracted, the decrease during the modern era is unrivaled. In the 2017 issue of NOAA’s Arctic Report Card, a chapter titled “Paleoceanographic Perspectives on Arctic Ocean Change” reported that today's low extent is far lower than anything that's occurred over at least the past 1,500 years. Not only that, but it is well outside the range of natural variability during that period. This time series shows the Arctic sea ice extent in millions of square kilometers over the past roughly 1,500 years. The vertical axis starts at 8, not 0, to better show year-to-year variations. Taken from the 2017 issue of NOAA’s Arctic Report Card, scientists report on a body of paleoclimate research that shows that the extent and rate of sea ice decline in the Arctic is unprecedented over at least the past 1,500 years. Climate.gov image adapted from Figure 3 in “Paleoceanographic Perspectives on Arctic Ocean Change” in the 2017 Arctic Report Card. Original data from Kinnard et al., 2011. Early observations of sea ice coverage in the Arctic come to us both from the oral histories of native populations and from the records of early European mariners who wer",
+          "sha256_10": "401cc54811",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://factcheck.afp.com/doc.afp.com.32KP6NR",
+          "title": "Article misrepresents studies on Greenland climate | Fact Check",
+          "tier": "C",
+          "text": "The article said: \"We expect that global warming and ice sheet melting in Greenland and the rest of the Arctic will accelerate even further in the future due to the effects of anthropogenic warming.\"\n\n### Holocene cooling event\n\nThe Daily Sceptic article cited a number of other studies about periods of warming thousands of years ago. [...] \"The Greenland ice sheet is melting in the long run due to global warming associated with greenhouse gas emissions, but the pace of that melting has slowed in the last decade,\" he said in the article published by Hokkaido University. \"That slowing was a mystery until our research showed it is connected to changes to the El Niño climate pattern in the Pacific.\" [...] \"In a major challenge to climate alarmism, climate scientists have shown that Greenland ice has recovered since 2012 and the earlier loss was due to 'natural variability' not human CO2 emissions,\" says an October 2, 2022 post from The Daily Sceptic Facebook page.\n\nThe post links to an article on the website of The Daily Sceptic, which has previously published misinformation about climate change. It was also shared on platforms including Twitter and Reddit.\n\nImage",
+          "sha256_10": "f863b0bd84",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESYwHuR6pN3UG6Wq6WCffUNEqMLrDEtyXTrPHRaSUiSsuFL-wmW0v-foZrcxgj2i6ZJIxhF365xs0v70CWWZWL0C88mOZWRMgwKnkMRl0m6111OGOL6nB7iPNn91--mvUTjSoCnA%3D%3D",
+          "title": "The Arctic: a delicate icy ecosystem",
+          "tier": "C",
+          "text": "The Arctic is one of the most rapidly changing regions in the world. Diminishing sea ice, thawing permafrost and melting glaciers are all",
+          "sha256_10": "bd4b76f60f",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESYwHuR6pNouH0vjTbc4xl_ZA8eCUE6bAa34CEVmsUnOuYwYfpGrIfMzBYHa9SBBudJyYxAaeG7QShLrILzm8AxtmLREKJQMMXGyBuCvwdWuTjpxRkU3dYmYtXdj-r8Cza0CPWAQ%3D%3D",
+          "title": "The Arctic",
+          "tier": "C",
+          "text": "The Arctic is a frozen ocean surrounded by land that has been covered in ice year-round for the last 5500 years.",
+          "sha256_10": "eb96005fd4",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.bbc.com/news/science-environment-65317469",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/accelerating-ice-loss-from-antarctica-and-greenland.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://riskfrontiers.com/insights/accelerating-greenland-antarctic-ice-sheet-melting-sea-level-rise",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.ucs.org/resources/ten-signs-global-warming",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.carbonbrief.org/factcheck-why-the-recent-acceleration-in-global-warming-is-what-scientists-expect",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://essd.copernicus.org/articles/15/1597/2023",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://osi-saf.eumetsat.int/community/stories/debunking-false-claims-about-sea-ice",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "/goto?url=CAESZAHuR6pNo43UhfTs74nG4kw3feovAcNw5eMFd4inHZDgxpOjMD7cqa2dB-WC7t254oEquEffbnJWtHR0G51kAANn-9gO4qYU-2WkGtZ3gv1eHQk2ChggWIZz-5ni4x9x-SYWvz0%3D",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Arctic, Antarctic and Greenland ice loss is accelerating due to global warming.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:57:31.788801+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 36457,
+        "output_tokens": 8005
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 288,
+          "output_tokens": 409
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6817,
+          "output_tokens": 97
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7420,
+          "output_tokens": 1651
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6873,
+          "output_tokens": 1236
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7529,
+          "output_tokens": 2733
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7429,
+          "output_tokens": 1394
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 101,
+          "output_tokens": 485
+        }
+      ]
+    }
+  }
+}

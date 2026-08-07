@@ -1,0 +1,400 @@
+{
+  "claim_id": "climatefever_2898",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 6,
+    "claim": "The report suggests significantly smaller overall  ice-mass losses than previous estimates.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Evidence items 0, 3, 4, 5, and 7",
+      "Mainstream cryosphere assessment community (IPCC, IMBIE, NASA, ESA, NOAA) as per dispute map and tier A evidence.",
+      "NASA JPL, Nature studies, and other scientific reports on ice sheet mass balance",
+      "The claim is directly contradicted by multiple recent NASA studies and the broader scientific consensus, which consistently find larger, not smaller, ice-mass losses than previously estimated.",
+      "The entire mainstream cryosphere assessment community (IPCC, IMBIE, NASA, ESA, NOAA) and the evidence dossier consistently show that recent authoritative reports have revised ice-mass loss estimates UPWARD, not downward."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Evidence items 0, 3, 4, 5, and 7",
+        "would_settle": "N/A",
+        "justification": "The provided evidence consistently demonstrates that recent studies and reports find significantly larger or higher ice-mass losses (e.g., 20% more in Greenland, double in Antarctica) than previous estimates, directly contradicting the claim that losses are smaller.",
+        "cited_items": [
+          0,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Mainstream cryosphere assessment community (IPCC, IMBIE, NASA, ESA, NOAA) as per dispute map and tier A evidence.",
+        "would_settle": "A clear, authoritative assessment (e.g., IPCC AR7 or IMBIE update) that explicitly compares current overall ice-mass loss estimates to previous ones and quantifies the direction of change.",
+        "justification": "Tier A NASA sources (items 0, 1) show Greenland and Antarctic ice losses are larger than previous estimates; the claim of smaller overall losses is contradicted by mainstream assessments.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "NASA JPL, Nature studies, and other scientific reports on ice sheet mass balance",
+        "would_settle": "",
+        "justification": "The cited reports and studies actually indicate that ice-mass losses for both the Greenland and Antarctic ice sheets are significantly larger (e.g., 20% higher or double) than previous estimates, directly contradicting the claim.",
+        "cited_items": [
+          0,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "The entire mainstream cryosphere assessment community (IPCC, IMBIE, NASA, ESA, NOAA) and the evidence dossier consistently show that recent authoritative reports have revised ice-mass loss estimates UPWARD, not downward.",
+        "would_settle": "A specific report title and its findings would be needed; however, no such report in the dossier supports the claim, and the overwhelming weight of evidence contradicts it.",
+        "justification": "The dossier's reliable sources (NASA JPL, NASA SVS, peer-reviewed papers) consistently report that recent studies found LARGER ice-mass losses than previous estimates — Greenland lost ~20% more ice than previously estimated (items 0, 3, 4, 5), and Antarctic losses are double previous estimates (item 7). The only item suggesting 'smaller' (item 6) refers to total glacier ice volume, not loss rates, and is a distinct concept. The claim as stated is contradicted by the evidence.",
+        "cited_items": [
+          0,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The claim is directly contradicted by multiple recent NASA studies and the broader scientific consensus, which consistently find larger, not smaller, ice-mass losses than previously estimated.",
+        "would_settle": "A specific, peer-reviewed report from a major scientific body (e.g., IPCC, IMBIE) that concludes significantly smaller overall ice-mass losses than the previous consensus.",
+        "justification": "The evidence dossier overwhelmingly shows that recent reports have revised ice-mass loss estimates upward, not downward. NASA studies (items 0, 1) and other sources (items 3, 4, 5) explicitly state that losses are 20% or more higher than previous estimates, directly refuting the claim.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The claim is underspecified — it does not identify which report, which ice mass (Greenland, Antarctica, global glaciers, Arctic sea ice), or which previous estimates are referenced. No single authoritative report in the last decade has concluded significantly smaller overall ice-mass losses than the preceding consensus. Major assessments (IPCC AR5 2013, AR6 2021, SROCC 2019; IMBIE 2012, 2018, 2020/2023) show a consistent trajectory of revised estimates toward larger and accelerating losses as observations (GRACE/GRACE-FO, ICESat/ICESat-2, altimetry, input-output) converge and uncertainties shrink. Isolated studies have occasionally suggested lower loss rates for specific regions or periods (e.g., Zwally et al. 2015 on East Antarctic gain; some glacier mass-budget studies), but these have not altered the overall consensus of net accelerating loss.",
+      "dispute_summary": "The claim itself — if taken as a general statement about recent authoritative reports — is disputed by the entire mainstream cryosphere assessment community (IPCC, IMBIE, WMO, NASA, ESA, NOAA). The credible dispute is against the claim: the evidence shows larger, not smaller, losses than earlier estimates. Any specific report claiming 'significantly smaller overall losses' would be an outlier requiring extraordinary evidence; none has withstood community scrutiny.",
+      "belief_origin": "Vague claims of 'smaller than expected' ice loss often originate from: (1) misreporting of outlier studies (e.g., Zwally et al. 2015 'Antarctic gain' paper, later rebutted by IMBIE reconciliations showing net loss); (2) confusion between sea-ice extent (which has complex trends) and land-ice mass (which is unequivocally losing mass); (3) selective citation of early GRACE data with large GIA (glacial isostatic adjustment) uncertainties since resolved; (4) outdated reports (pre-2012) that genuinely had larger error bars and sometimes smaller central estimates; (5) motivated messaging by climate-dismissive outlets amplifying single studies.",
+      "dispute_credibility": 10.0,
+      "note": "The claim cannot be evaluated as true or false without specifying the report and ice system. As a generic statement about recent authoritative assessments, it contradicts the settled consensus. The low dispute_credibility (10) reflects that any credible expert review would treat an unspecified claim of 'significantly smaller overall losses' as almost certainly erroneous or misleading. If a specific report is intended (e.g., a particular IMBIE update, a contrarian paper, a misinterpreted press release), the credibility would need reassessment."
+    },
+    "dossier": {
+      "claim_id": 6,
+      "queries": [
+        "report smaller overall ice-mass losses than previous estimates",
+        "new study lower ice mass loss estimates",
+        "ice mass loss smaller estimates debunked",
+        "ice sheet mass loss previous estimates fact check",
+        "The report suggests significantly smaller overall  ice-mass losses than previous estimates. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:05:45.025852+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.jpl.nasa.gov/news/nasa-study-more-greenland-ice-lost-than-previously-estimated",
+          "title": "NASA Study: More Greenland Ice Lost Than Previously Estimated | NASA Jet Propulsion Laboratory (JPL)",
+          "tier": "A",
+          "text": "# NASA Study: More Greenland Ice Lost Than Previously Estimated. A new, comprehensive analysis of satellite data finds that majority of glaciers on the landmass have retreated significantly. Jakobshavn Isbrae, a glacier on Greenland’s western coast shown in these satellite images, retreated significantly between 1985 (left) and 2022 (right), losing about 97 billion tons (88 billion metric tons) of ice. A recent study found that glacial retreat caused the Greenland Ice Sheet to lose one-fifth more mass than previously estimated. The Greenland Ice Sheet has shed about one-fifth more ice mass in the past four decades than previously estimated, researchers at NASA’s Jet Propulsion Laboratory in Southern California reported in a new paper. Published in Nature on Jan. 17, the analysis offers a comprehensive look at retreat around the edges of the entire ice sheet from 1985 to 2022, drawing from nearly a quarter million pieces of satellite data on glacier positions. A recent study found that it lost 176 billion tons (160 billion metric tons) of ice from 1985 to 2022.",
+          "sha256_10": "62879e1520",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://svs.gsfc.nasa.gov/31158",
+          "title": "Antarctic Ice Mass Loss 2002-2025",
+          "tier": "A",
+          "text": "NASA SVS | Antarctic Ice Mass Loss 2002-2025 Antarctic Ice Mass Loss 2002-2025 Released Friday, March 8, 2024 Last updated Thursday, December 11, 2025 at 7:56 PM EST ID: 31158 View full credits The mass of the Antarctic ice sheet has changed over the last decades. Research based on observations from the Gravity Recovery and Climate Experiment (GRACE) satellites (2002-2017) and GRACE Follow-On (since 2018 - ) indicates that between 2002 and 2025, Antarctica shed approximately 135 gigatons of ice per year, causing global sea level to rise by 0.4 millimeters per year. These images, created from GRACE and GRACE-FO data, show changes in Antarctic ice mass since 2002. Orange and red shades indicate areas that lost ice mass, while light blue shades indicate areas that gained ice mass. White indicates areas where there has been very little or no change in ice mass since 2002. Areas in East Antarctica experienced modest amounts of mass gain due to increased snow accumulation. However, this gain is more than offset by significant ice mass loss on the West Antarctic Ice Sheet (dark red) over the 21-year period. Floating ice shelves whose mass change GRACE & GRACE-FO do not measure are colored gray. The average flow lines (grey; created from satellite radar interferometry) of Antarctica’s ice converge into the locations of prominent outlet glaciers, and coincide with areas of highest mass loss (i.e., Pine Island and Thwaites glaciers in West-Antarctica). This supports other observations that warming ocean waters around Antarctica play a key role in contemporary ice mass loss. Animation showing Antarctic icesheet mass losses between 2002 and 2025. Has superimposed ice sheet velocity streamlines. Download Movies ais_200204-202503_black_with_vel_1080p25.mp4 (1920x1080) [8.3 MB] ais_200204-202503_black_with_vel_2160p25.mp4 (3840x2160) [23.4 MB] Images ais_202503_black_with_vel.jpg (960x540) [122.2 KB] ais_202503_black_with_vel.png (1920x1080) [1.1 MB] ais_202503_black_with_vel.tif (3840x2160) [3.8 MB] Animation showing Antarctic icesheet mass losses between 2002 and 2025. Has superimposed ice sheet velocity streamlines. Animation showing Antarctic icesheet mass losses between 2002 and 2025. Download Movies ais_200204-202503_black_1080p6.mp4 (1920x1080) [1.9 MB] ais_200204-202503_black_2160p6.mp4 (3840x2160) [7.3 MB] Images ais_202503_black.jpg (960x540) [109.9 KB] ais_202503_black.png (1920x1080) [947.7 KB] ais_202503_black.tif (3840x2160) [3.1 MB] Animation showing Antarctic icesheet mass losses between 2002 and 2025. Animation showing Antarctic icesheet mass losses between 2002 and 2025 on a white background Download Movies ais_200204-202503_white_1080p6.mp4 (1920x1080) [2.0 MB] ais_200204-202503_white_2160p6.mp4 (3840x2160) [7.4 MB] Images ais_202503_white.jpg (960x540) [106.1 KB] ais_202503_white.png (1920x1080) [945.1 KB] ais_202503_white.tif (3840x2160) [3.1 MB] Animation showing Antarctic icesheet mass losses between 2002 and 2025 on a white background For More Information See https://grace.jpl.nasa.gov Earth Antarctic Ice Sheet Antarctica Cryosphere Earth Science Glacier Mass Balance/Ice Sheet Mass Balance Glaciers/Ice Sheets Grace GRACE-FO HDTV Hyperwall Ice Sheets Location Credits Please give credit for this item to: NASA and JPL/Caltech Scientist Felix W. Landerer (NASA/JPL CalTech) Visualizer Marit Jentoft-Nilsen (Global Science and Technology, Inc.) Missions This page is related to the following missions: Gravity Recovery and Climate Experiment (GRACE) Gravity Recovery and Climate Experiment Follow-on (GRACE-FO) Datasets used Monthly Surface Mass Anomalies [GRACE and GRACE-FO] ID: 1113 Gravity Recovery and Climate Experiment (GRACE) and GRACE Follow-On (FO) Monthly Surface Mass Anomalies See all pages that use this dataset Note: While we identify the data sets used on this page, we do not store any further details, nor the data sets themselves on our site. Related ID: 31156 Visualization Greenland Ice Mass Loss 2002-2025 ID: 31166 Visualization GRACE and GRACE-FO polar ice mass loss Older Versions ID: 30880 Hyperwall Visual Antarctic Ice Loss 2002-2016 Used as a Source In ID: 31168 Hyperwall Visual What NASA Knows from Decades of Earth System Observations Release date This page was originally published on Friday, March 8, 2024. This page was last updated on Thursday, December 11, 2025 at 7:56 PM EST. You may also like... No results. An error occurred. Please reload this page and try again.",
+          "sha256_10": "2153f1ef3d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-024-08545-z",
+          "title": "Community estimate of global glacier mass changes from 2000 to 2023 | Nature",
+          "tier": "B",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://iccinet.org/greenland-ice-loss-20-higher-than-previously-estimated",
+          "title": "Greenland Ice Loss 20% Higher Than Previously Estimated",
+          "tier": "C",
+          "text": "Greenland Ice Loss 20% Higher Than Previously Estimated – ICCI – International Cryosphere Climate Initiative Skip to content Nature, 17 January 2024 New measurements reveal that the Greenland Ice Sheet lost 20% more ice over the past four decades than previously thought, with serious implications for global weather patterns, ocean circulation, ecosystems and food security. This study offers the most accurate assessment of Greenland ice loss to-date. While previous research focused on tracking the height and weight of the ice sheet, those methods did not account for ice loss from portions of outlet glaciers that lie below sea level in narrow fjords around Greenland. In this study, authors analyzed four decades of satellite data to track the end position of Greenland’s glaciers every month. Their key finding: Greenland has lost more than one trillion tons of ice along its margins since 1985 due to glacier retreat alone; in other words, not including surface melt on the massive ice sheet itself. Today, Greenland releases 30 million tons of ice every hour, and nearly every glacier in this ice sheet has thinned or retreated over the past few decades. The researchers raised concerns that this tremendous added amount of freshwater pouring into the north Atlantic could trigger slowdown or collapse of the Atlantic Meridional Overturning Circulation (AMOC), a major system of ocean currents. The authors also found that glaciers with large seasonal cycles of winter advance and summer retreat are the most susceptible to climate warming; and caution that these glaciers could undergo dramatic added ice loss should temperatures continue to rise, due to lack of the needed urgent reductions in fossil fuel emissions required to hold global temperature rise close to 1.5°C. https://www.nature.com/articles/s41586-023-06863-2 By Science Writing Intern Aubree Klein , Global Outreach Director Amy Imdieke , and ICCI Director Pam Pearson . Published Jan. 19, 2024 Updated Jan. 19, 2024 6:07 pm HOME THE CRYOSPHERE Northern Hemisphere The Arctic Alps and Eastern Europe Himalayas North American Cordillera Southern Hemisphere Andes and Patagonia Antarctica East African Highlands All of Cryosphere Impacts of Overshoot Pan-Cryosphere Feedbacks Your Own Backyard? History of Our Work Policy & Climate Negotiations Ambition on Melting Ice Antarctic Treaty Cryosphere 2015: The Paris Agreement Negotiations Arctic Council Mitigation Projects Fire-Free Agriculture Woodstoves and Cookstoves CLRTAP: Climate in Eurasia and North America Climate and Clean Air Coalition Andes and Black Carbon Short-Lived Climate Pollutants UN Environment Programme PUBLICATIONS ICCI REPORTS Barriers to Glaciers-Related Financing State of the Cryosphere 2025 State of the Cryosphere 2024 State of the Cryosphere 2023 State of the Cryosphere 2022 State of the Cryosphere 2021 Cryosphere 1.5° Thresholds and Closing Windows On Thin Ice KEY IPCC & OTHER REPORTS IPCC AR6 Synthesis Report Arctic Report Card IPCC SROCC Other Reports and Organizations IPCC Special Report on 1.5º ABOUT ICCI Why ICCI Staff Scientific and Policy Advisory Board Annual Reports Media Center Join Us – Jobs Contact Us Past Events Recent Events ATCM Hiroshima COP30 Latest Science HOME THE CRYOSPHERE Northern Hemisphere The Arctic Alps and Eastern Europe Himalayas North American Cordillera Southern Hemisphere Andes and Patagonia Antarctica East African Highlands All of Cryosphere Impacts of Overshoot Pan-Cryosphere Feedbacks Your Own Backyard? History of Our Work Policy & Climate Negotiations Ambition on Melting Ice Antarctic Treaty Cryosphere 2015: The Paris Agreement Negotiations Arctic Council Mitigation Projects Fire-Free Agriculture Woodstoves and Cookstoves CLRTAP: Climate in Eurasia and North America Climate and Clean Air Coalition Andes and Black Carbon Short-Lived Climate Pollutants UN Environment Programme PUBLICATIONS ICCI REPORTS Barriers to Glaciers-Related Financing State of the Cryosphere 2025 State of the Cryosphere 2024 State of the Cryosphere 2023 State of the Cryosphere 2022 State of the Cryosphere 2021 Cryosphere 1.5° Thresholds and Closing Windows On Thin Ice KEY IPCC & OTHER REPORTS IPCC AR6 Synthesis Report Arctic Report Card IPCC SROCC Other Reports and Organizations IPCC Special Report on 1.5º ABOUT ICCI Why ICCI Staff Scientific and Policy Advisory Board Annual Reports Media Center Join Us – Jobs Contact Us Past Events Recent Events ATCM Hiroshima COP30 Latest Science",
+          "sha256_10": "b48b9397c5",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://insideclimatenews.org/news/15022024/new-study-revealed-big-underestimates-of-greenland-ice-loss",
+          "title": "A New Study Revealed Big Underestimates of Greenland Ice ...",
+          "tier": "C",
+          "text": "# A New Study Revealed Big Underestimates of Greenland Ice Loss—and the Power of New Technologies to Track the Changes. ## Better tracking of declines at the edges of the ice sheets suggests previous estimates missed 20 percent of the meltoff. Although a new study of the mass of the Greenland Ice Sheet shows that previous research underestimated its ice loss by about 20 percent, which could lead to unexpected increases in sea level rise, it also held good news about the technological advancements used to make such measurements. The researchers manually recorded changes at the edges of the ice and also trained algorithms to track melting along the border where the glacier meets the sea. Previous research focused primarily on capturing melting within a fixed ice mask, an established perimeter, of the ice sheet, which often missed the notable impacts of calving ice breaking off from the edges of the ice sheet.",
+          "sha256_10": "48ec26d5dd",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.axios.com/2024/01/18/greenland-ice-sheet-lost-20-times-more-mass",
+          "title": "Greenland Ice Sheet lost 20% more ice mass than thought, study says",
+          "tier": "C",
+          "text": "Using some kinds of trackers (like cross-site or behavioral advertising cookies) may be considered a “sale” or “sharing” of personal data under certain state laws. Setting this to “off” disables targeted advertising and related trackers in your current browser. Because we can't link your Axios subscriber account (email) to browser cookies, you may also want to update your settings in the Privacy Center to ensure your account is fully opted out. See our Privacy Policy for more on how we use personal data and your rights. Review our Privacy Policy at axios.com/legal for more on how we use personal data and your rights. Scientists may have underestimated the amount of Greenland Ice Sheet melting since 1985 by as much as 20%, a new study found. **The bottom line:**\"Nearly ever glacier in Greenland has retreated over the past few decades, and in a warmer world, we posit that the glaciers that are most sensitive to changes on seasonal timescales will show the greatest sensitivity to future climate change,\" the study finds.",
+          "sha256_10": "3b987cea06",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.dongascience.com/en/news/52648",
+          "title": "Global Glaciers Hold 20% Less Ice Than Previous Estimates",
+          "tier": "C",
+          "text": "Global Glaciers Hold 20% Less Ice Than Previous Estimates - DongA Science Article Summary AI highlights the key points. Share Font - Font + Print Credit: Nature Geoscience A new study suggests that the total volume of glaciers on Earth may be significantly smaller than previously estimated. An international joint research team from the Institute of Environmental Geosciences (IGE) in France and Dartmouth College in the US measured and analyzed the movement and thickness of glaciers distributed around the world. In a study published in the international scientific journal Nature Geoscience on February 7, the team predicted that the potential sea level rise from the complete melting of all glaciers is about 20% lower than previous estimates. doi: 10.1038/s41561-021-00885-z The research team analyzed approximately 800,000 satellite images of glaciers collected between 2017 and 2018 to measure the flow velocity and thickness of 215,000 mountain glaciers worldwide. As a result, they estimated that if all the world's glaciers were to melt, it would result in a sea level rise of about 257mm, a level approximately 20% lower than previously predicted. The findings were similar for low-latitude regions where residents rely on mountain glaciers for freshwater. In the case of the permanent snow caps of the Andes Mountains in South America, the potential sea level rise from their complete melting was about 27% lower than previous estimates. \"Understanding the volume of glaciers is crucial for predicting the societal impacts of climate change,\" said Romain Millan, a researcher at IGE. Copyright ⓒ DongA Science. All rights reserved. SangMin Han prizemin@donga.com Related Articles The 'Cool' Companies Leading the Charge Against Climate Change “Just 100 companies have been the source of 71% of the world's greenhouse gas emissions over the past 30 years.” In its 2017 'Carbon Majors Database' The Climate Crisis's Last Line of Defense: The Deep Sea Is Boiling The ocean is the driving force and sanctuary that led to the birth of life on Earth. Now, that very ocean is facing a climate change crisis. This isn' Last Arctic Glacier Halted and Expanded Twice Before Disappearing A new study has revealed that following the Earth's Last Glacial Maximum, the melting of glaciers was not a continuous process. Instead, there were pe \"We Can't Just Plant Our Way Out of the Climate Crisis\": Scientists Urge Managing Forest Health with Scientific Evidence The Korea Forest Service has announced a plan to achieve carbon neutrality by 2050 by cutting down trees around 30 years old and planting 3 billion yo [Science from the Cover] Woolly Mammoth Tusk Records the Life of an Ice Age Wanderer The international academic journal ‘Science’ featured a large woolly mammoth wandering through Alaska on its cover of August 13. The mammoth's long tu Fast-Melting Antarctic Glaciers Named After 9 Climate Conference Cities, Including Incheon Glaciers in a rapidly melting region of West Antarctica have been named after cities symbolic of climate conferences, including Incheon, Geneva, Kyoto [Premium Report] Earth's Mass Extinctions: A History Written in Temperature Over the last 450 million years, there have been a total of five mass extinctions. During this period, there were 45 major and minor global temperatur How do you feel about this article? Like 0 Amazing 0 Funny 0 Sad 0 Angry 0 댓글 0 0 /150 등록 아직 등록된 댓글이 없습니다. Did you enjoy this article? Get more articles via email! Subscribe (Required) I agree to the collection and use of personal information. (Required) I agree to receive promotional information. Have an interesting science story, whistleblowing material, or tip? Don't hesitate to let us know. Send a Tip Did you enjoy this article? Get more articles via email! Subscribe (Required) I agree to the collection and use of personal information. (Required) I agree to receive promotional information. Have an interesting science story, whistleblowing material, or tip? Don't hesitate to let us know. Send a Tip Most Read Articles International Mathematical Union announces four 2026 Fields Medal winners, including two Asian mathematicians POSTECH team develops metasurface ultrasound speaker for ultra-directional sound Science report reveals China concealed child’s death in gene editing trial National Research Foundation of Korea appoints Daegu Catholic University’s Jang Young-chae as head of medical sciences [Science Through Covers] How Nature Creates Its Covers and Illustrations International Mathematical Union announces four 2026 Fields Medal winners, including two Asian mathematicians POSTECH team develops metasurface ultrasound speaker for ultra-directional sound Science report reveals China concealed child’s death in gene editing trial National Research Foundation of Korea appoints Daegu Catholic University’s Jang Young-chae as head of medical sciences Pigeons Use Light, Smell, Landscape and Earth’s Magnetic Field to Navigate Hundreds of Kilometers [Science Through Covers] How Nature Creates Its Covers and Illustrations Google and SpaceX plan orbital data centers to power AI with space solar Super El Niño in 2025 Drives Record Global Temperatures Projected for 2027 [Science Bulletin] Ministry of Science and ICT concludes CODEGATE 2026 white-hat hacker competition Frozen air and human sweat emerge as unexpected alternatives to lithium-ion batteries Musk and Bezos push orbital data centers as US groups warn of pollution and ozone risks [Curiosity Science Festival] Science Donga brings rocket launches and awakened mummies, putting questions before answers UCSF and Harvard link 3–5 cups of coffee a day to heart and brain health in healthy adults",
+          "sha256_10": "dc0f9b0742",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/AnswersInClimateScience/posts/2239964442838465",
+          "title": "Antarctic ice sheet mass losses double previous estimates",
+          "tier": "C",
+          "text": "Answers In Climate Science | # **Antarctic ice sheet mass losses are double that of previous estimates**",
+          "sha256_10": "1c45131624",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://essd.copernicus.org/articles/15/1597/2023",
+          "title": "Mass balance of the Greenland and Antarctic ice sheets from ...",
+          "tier": "C",
+          "text": "ESSD - Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020 Articles | Volume 15, issue 4 Article Assets Peer review Metrics Related articles Articles | Volume 15, issue 4 https://doi.org/10.5194/essd-15-1597-2023 © Author(s) 2023. This work is distributed under the Creative Commons Attribution 4.0 License. https://doi.org/10.5194/essd-15-1597-2023 © Author(s) 2023. This work is distributed under the Creative Commons Attribution 4.0 License. Articles | Volume 15, issue 4 Article Assets Peer review Metrics Related articles Data description paper | 20 Apr 2023 Data description paper | | 20 Apr 2023 Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020 Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020 Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020 Inès N. Otosaka et al. Inès N. Otosaka , Andrew Shepherd , Erik R. Ivins , Nicole-Jeanne Schlegel , Charles Amory , Michiel R. van den Broeke , Martin Horwath , Ian Joughin , Michalea D. King , Gerhard Krinner , Sophie Nowicki , Anthony J. Payne , Eric Rignot , Ted Scambos , Karen M. Simon , Benjamin E. Smith , Louise S. Sørensen , Isabella Velicogna , Pippa L. Whitehouse , Geruo A , Cécile Agosta , Andreas P. Ahlstrøm , Alejandro Blazquez , William Colgan , Marcus E. Engdahl , Xavier Fettweis , Rene Forsberg , Hubert Gallée , Alex Gardner , Lin Gilbert , Noel Gourmelen , Andreas Groh , Brian C. Gunter , Christopher Harig , Veit Helm , Shfaqat Abbas Khan , Christoph Kittel , Hannes Konrad , Peter L. Langen , Benoit S. Lecavalier , Chia-Chun Liang , Bryant D. Loomis , Malcolm McMillan , Daniele Melini , Sebastian H. Mernild , Ruth Mottram , Jeremie Mouginot , Johan Nilsson , Brice Noël , Mark E. Pattle , William R. Peltier , Nadege Pie , Mònica Roca , Ingo Sasgen , Himanshu V. Save , Ki-Weon Seo , Bernd Scheuchl , Ernst J. O. Schrama , Ludwig Schröder , Sebastian B. Simonsen , Thomas Slater , Giorgio Spada , Tyler C. Sutterley , Bramha Dutt Vishwakarma , Jan Melchior van Wessem , David Wiese , Wouter van der Wal , and Bert Wouters Inès N. Otosaka CORRESPONDING AUTHOR i.n.otosaka@leeds.ac.uk × Centre for Polar Observation and Modelling, University of Leeds, Leeds, United Kingdom Andrew Shepherd × Centre for Polar Observation and Modelling, University of Leeds, Leeds, United Kingdom Department of Geography and Environmental Sciences, Northumbria University, Newcastle-upon-Tyne, United Kingdom Erik R. Ivins × Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States Nicole-Jeanne Schlegel https://orcid.org/0000-0001-8035-448X × Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States Charles Amory https://orcid.org/0000-0002-5906-4303 × Institute of Environmental Geosciences, Université Grenoble Alpes, Grenoble, France Michiel R. van den Broeke https://orcid.org/0000-0003-4662-7565 × Institute for Marine and Atmospheric Research, Utrecht University, Utrecht, the Netherlands Martin Horwath https://orcid.org/0000-0001-5797-244X × Institut für Planetare Geodäsie, Technische Universität Dresden, Dresden, Germany Ian Joughin × Polar Science Center, University of Washington, Seattle, WA, USA Michalea D. King https://orcid.org/0000-0002-8138-4362 × Polar Science Center, University of Washington, Seattle, WA, USA Gerhard Krinner https://orcid.org/0000-0002-2959-5920 × Institute of Environmental Geosciences, Université Grenoble Alpes, Grenoble, France Sophie Nowicki https://orcid.org/0000-0001-6328-5590 × Department of Geology, University at Buffalo, Buffalo, NY, USA Anthony J. Payne https://orcid.org/0000-0001-8825-8425 × School of Geographical Sciences, University of Bristol, Bristol, United Kingdom Eric Rignot https://orcid.org/0000-0002-3366-0481 × Earth System Science, University of California Irvine, Irvine, CA, USA Ted Scambos https://orcid.org/0000-0003-4268-6322 × Earth Science and Observation Center, CIRES, University of Colorado Boulder, Boulder, CO, USA Karen M. Simon https://orcid.org/0000-0002-5696-9174 × Faculty of Civil Engineering and Geoscience, Delft University of Technology, Delft, the Netherlands Benjamin E. Smith https://orcid.org/0000-0002-1118-7865 × Polar Science Center, University of Washington, Seattle, WA, USA Louise S. Sørensen https://orcid.org/0000-0002-3771-4061 × National Space Institute, Technical University of Denmark, Lyngby, Denmark Isabella Velicogna https://orcid.org/0000-0002-9020-1898 × Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States Earth System Science, University of California Irvine, Irvine, CA, USA Pippa L. Whitehouse https://orcid.org/0000-0002-9092-3444 × Department of Geography, Durham University, Durham, United Kingdom Geruo A × Earth System Science, University of California Irvine, Irvine, CA, USA Cécile Agosta https://orcid.org/0000-0003-4091-1653 × Laboratoire des Sciences du Climat et de l'Environnement, LSCE-IPSL, CEA-CNRS-UVSQ, Gif-sur-Yvette, France Andreas P. Ahlstrøm https://orcid.org/0000-0001-8235-8070 × Glaciology and Climate, Geological Survey of Denmark and Greenland, Copenhagen, Denmark Alejandro Blazquez https://orcid.org/0000-0002-7719-7468 × Spatial Geophysics and Oceanography Studies Laboratory, CNRS, Toulouse, France William Colgan https://orcid.org/0000-0001-6334-1660 × Glaciology and Climate, Geological Survey of Denmark and Greenland, Copenhagen, Denmark Marcus E. Engdahl × ESA-ESRIN, Frascati, Italy Xavier Fettweis https://orcid.org/0000-0002-4140-3813 × Geography, University of Liège, Liège, Belgium Rene Forsberg https://orcid.org/0000-0002-7288-9545 × National Space Institute, Technical University of Denmark, Lyngby, Denmark Hubert Gallée × Institute of Environmental Geosciences, Université Grenoble Alpes, Grenoble, France Alex Gardner https://orcid.org/0000-0002-8394-8889 × Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States Lin Gilbert × Mullard Space",
+          "sha256_10": "8144d9f170",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.factcheck.org/2024/06/scicheck-antarctic-ice-loss-is-significant-contrary-to-claims",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.antarcticglaciers.org/2022/01/what-does-cop26-mean-for-global-glacier-and-ice-sheet-change",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "The report suggests significantly smaller overall  ice-mass losses than previous estimates.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:06:12.882588+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 37037,
+        "output_tokens": 6761
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 306,
+          "output_tokens": 1195
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6907,
+          "output_tokens": 188
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7523,
+          "output_tokens": 1236
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6894,
+          "output_tokens": 819
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7741,
+          "output_tokens": 2208
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7565,
+          "output_tokens": 862
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 101,
+          "output_tokens": 253
+        }
+      ]
+    }
+  }
+}

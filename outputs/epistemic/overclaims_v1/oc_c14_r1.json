@@ -1,0 +1,258 @@
+{
+  "claim_id": "oc_c14",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 27,
+    "claim": "Universal basic income reduces workforce participation.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 4,
+      "settled": 1
+    },
+    "truth_votes": {
+      "uncertain": 4,
+      "true": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Empirical studies (Finland basic income experiment, Alaska Permanent Fund Dividend studies) and researchers who argue reductions are minor, concentrated in specific groups, and often used for caregiving, education, or job search.",
+      "Labor economists and researchers analyzing the Finland basic income experiment, the Alaska Permanent Fund, and various developing-world cash transfer programs, who find no significant negative effects on overall employment rates.",
+      "Numerous economists, researchers analyzing pilots in Finland and Alaska, and studies showing no significant negative impact on overall employment rates.",
+      "Researchers behind Finland's basic income experiment and Alaska Permanent Fund Dividend studies, who find no statistically significant reduction in employment rates; proponents who argue any hour reductions reflect socially productive reallocation rather than labor force withdrawal"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Labor economists and researchers analyzing the Finland basic income experiment, the Alaska Permanent Fund, and various developing-world cash transfer programs, who find no significant negative effects on overall employment rates.",
+        "would_settle": "Long-term, large-scale randomized controlled trials of a truly universal, subsistence-level basic income that consistently measure both the extensive margin (labor force participation) and intensive margin (hours worked) across diverse economic contexts.",
+        "justification": "The effect of UBI on labor supply is actively debated among economists; while some rigorous trials show modest reductions in weekly hours worked, others show no statistically significant impact on overall employment rates, leaving the blanket claim unresolved."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Empirical studies (Finland basic income experiment, Alaska Permanent Fund Dividend studies) and researchers who argue reductions are minor, concentrated in specific groups, and often used for caregiving, education, or job search.",
+        "would_settle": "Consistent evidence across multiple large-scale, long-term randomized controlled trials with standardized definitions of workforce participation (employment rates vs. hours worked) and clear measurement of substitution vs. income effects.",
+        "justification": "Evidence is mixed: some RCTs (1970s NIT experiments, 2024 OpenResearch) show modest reductions in hours worked, while others (Finland, Alaska) find no significant impact on employment rates; experts disagree on the magnitude, significance, and interpretation of these effects."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Numerous economists, researchers analyzing pilots in Finland and Alaska, and studies showing no significant negative impact on overall employment rates.",
+        "would_settle": "A consensus meta-analysis of multiple large-scale, permanent, saturation-site UBI implementations (rather than temporary pilots) showing a consistent, statistically significant direction of effect on labor force participation rates across diverse demographics.",
+        "justification": "While some empirical studies and economic theory suggest a modest reduction in hours worked, other major pilots and real-world examples show no significant negative impact on overall employment rates, making the blanket claim highly contested."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Researchers behind Finland's basic income experiment and Alaska Permanent Fund Dividend studies, who find no statistically significant reduction in employment rates; proponents who argue any hour reductions reflect socially productive reallocation rather than labor force withdrawal",
+        "would_settle": "A large-scale, multi-site, long-duration randomized controlled trial with harmonized measurement of both employment rates and hours worked, sufficient statistical power to detect small effects, and subgroup analysis across demographic groups",
+        "justification": "Credible empirical studies yield divergent results: the 2024 OpenResearch RCT and 1970s NIT experiments show modest reductions in hours worked, while Finland's experiment and Alaska's PFD show no significant reduction in employment rates. The disagreement is genuine and partly reflects definitional ambiguity in 'workforce participation' (binary employment vs. hours worked) and variation in UBI design, population, and context."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "",
+        "would_settle": "A meta-analysis of all major UBI and NIT experiments showing zero aggregate effect on labor supply would settle it in the opposite direction, but the consistent finding across rigorous trials is a small negative effect.",
+        "justification": "The claim is settled: high-quality RCTs (including the 2024 OpenResearch study) and historical NIT experiments consistently find a small but statistically significant reduction in labor supply, even if the magnitude and composition are debated. The dispute map's counterexamples (Finland, Alaska) do not refute this; they either found no effect on employment status (not hours) or are confounded by unique program designs, and do not overturn the broader body of evidence."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Standard economic theory predicts an 'income effect' where unconditional cash transfers reduce the incentive to work. Empirical support comes from the 1970s US and Canadian Negative Income Tax (NIT) experiments, which showed modest reductions in hours worked, particularly among secondary earners and youth. More recently, a major 2024 randomized controlled trial by OpenResearch on a UBI pilot in the US found that recipients reduced their labor supply by about 1.3 hours per week, with a small decrease in overall employment probability.",
+      "dispute_summary": "Numerous empirical studies and real-world pilots dispute the claim that UBI significantly reduces workforce participation. For example, Finland's two-year basic income experiment found no statistically significant difference in employment rates between the treatment and control groups. Similarly, long-term studies of Alaska's Permanent Fund Dividend show no negative impact on overall employment. Researchers argue that any minor reductions in hours are often concentrated among specific groups (like new mothers or students) and are used for socially productive activities like caregiving, education, or searching for better-quality employment.",
+      "belief_origin": "The divergence in belief stems from differing definitions of 'workforce participation' (completely exiting the labor force versus slightly reducing weekly hours) and ideological framing. Opponents rely on classical economic models of labor-leisure trade-offs to argue UBI breeds dependency, while proponents sometimes downplay the small but statistically significant reductions in work hours observed in rigorous modern trials to argue there is zero labor market impact.",
+      "dispute_credibility": 75.0,
+      "note": "The actual impact of UBI on labor supply is a live academic debate; it depends heavily on the design of the program (e.g., funding mechanisms, payment amounts, and duration) and the specific demographic groups analyzed."
+    }
+  },
+  "manifest": {
+    "task": "Universal basic income reduces workforce participation.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:00:40.551616+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3755,
+        "output_tokens": 5247
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 288,
+          "output_tokens": 1586
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 647,
+          "output_tokens": 182
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 664,
+          "output_tokens": 709
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 799,
+          "output_tokens": 698
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 680,
+          "output_tokens": 489
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 677,
+          "output_tokens": 1583
+        }
+      ]
+    }
+  }
+}

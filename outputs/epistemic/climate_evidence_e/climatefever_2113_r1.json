@@ -1,0 +1,362 @@
+{
+  "claim_id": "climatefever_2113",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 1,
+    "claim": "IPCC overestimate temperature rise",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate skeptics, political figures, and a minority of researchers using energy budget methods",
+      "Evidence [0] (Climate Central) argues IPCC has consistently UNDERESTIMATED real-world observations; Evidence [2] (Skeptical Science) shows observed warming (~0.15°C/decade since 1990) falls within IPCC projected range (0.10–0.35°C/decade); Evidence [1] (Carbon Brief) documents that claims of IPCC overestimation are misrepresentations of scenarios vs. predictions.",
+      "Mainstream climate science community and IPCC assessment reports",
+      "Minority studies (e.g., Lewis & Curry 2018, 2020) using energy budget methods suggest lower climate sensitivity; climate skeptic organizations and fossil fuel interests promote the claim based on the 1998–2012 'hiatus' and unadjusted model-observation comparisons."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptics, political figures, and a minority of researchers using energy budget methods",
+        "would_settle": "Comprehensive peer-reviewed evaluations comparing IPCC projections to actual observations and realized forcings (e.g., Hausfather et al. 2020)",
+        "justification": "The claim is a debunked myth; mainstream climate science and comprehensive evaluations demonstrate that IPCC temperature projections have been highly accurate when accounting for actual forcings, and in areas like sea-level rise and Arctic ice melt, the IPCC has actually underestimated the rate of change.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Minority studies (e.g., Lewis & Curry 2018, 2020) using energy budget methods suggest lower climate sensitivity; climate skeptic organizations and fossil fuel interests promote the claim based on the 1998–2012 'hiatus' and unadjusted model-observation comparisons.",
+        "would_settle": "Already settled by IPCC AR5/AR6 model-observation comparisons (e.g., AR5 Fig. 1.4) and peer-reviewed evaluations (Hausfather et al. 2020; Rahmstorf et al. 2012; Cowtan et al. 2015) showing observed warming within projected ranges when actual forcings are accounted for.",
+        "justification": "Multiple independent analyses, including the IPCC's own AR5 assessment, show that observed global surface warming since 1990 falls within the range of IPCC projections; claims of overestimation rely on flawed comparisons that ignore forcing scenario differences and internal variability.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Historical evaluations show that IPCC global surface temperature projections have been highly accurate and consistent with observed warming, falling well within the projected ranges rather than overestimating them.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Evidence [0] (Climate Central) argues IPCC has consistently UNDERESTIMATED real-world observations; Evidence [2] (Skeptical Science) shows observed warming (~0.15°C/decade since 1990) falls within IPCC projected range (0.10–0.35°C/decade); Evidence [1] (Carbon Brief) documents that claims of IPCC overestimation are misrepresentations of scenarios vs. predictions.",
+        "would_settle": "Peer-reviewed evaluations (Hausfather et al. 2020; Rahmstorf et al. 2012) and IPCC AR5/AR6 assessments confirming that temperature projections have been accurate or even conservative when accounting for actual forcings.",
+        "justification": "Multiple independent sources, including the IPCC's own AR5 model-data comparison figure, show that observed global surface warming falls within the range of IPCC projections. The claim of systematic overestimation is a well-documented misinterpretation, often arising from comparing model means to observations without adjusting for forcing differences or cherry-picking the 1998–2012 'hiatus' period.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Mainstream climate science community and IPCC assessment reports",
+        "would_settle": "A comprehensive meta-analysis of all IPCC projections against observed temperatures, accounting for actual forcings and emissions scenarios, published in a high-impact peer-reviewed journal.",
+        "justification": "The claim that the IPCC overestimates temperature rise is false. Evidence [0] and [2] show that IPCC projections have generally been accurate or have even underestimated observed warming when accounting for actual emissions and forcings. Evidence [1] clarifies that scenarios like RCP8.5 are not predictions and that the IPCC does not develop them, debunking a common source of this myth.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Limited; a minority of studies (e.g., Lewis & Curry 2018, 2020) using energy budget methods suggest lower climate sensitivity than the CMIP model mean, and some early IPCC projections (e.g., 1990 FAR) overestimated warming due to overestimated forcing. However, these do not represent a consensus and are contradicted by broader evidence.",
+      "dispute_summary": "Mainstream climate science community, IPCC assessment reports (AR5, AR6), and numerous peer-reviewed evaluations (e.g., Hausfather et al. 2020; Rahmstorf et al. 2012; Cowtan et al. 2015) find that IPCC projections have been accurate when accounting for actual forcings and observational uncertainties. The claim is widely regarded as a misinterpretation of model-observation comparisons.",
+      "belief_origin": "Belief stems from the 1998-2012 'hiatus' period where observed warming was slower than the multi-model mean; comparisons of model projections to observations without adjusting for differences in forcing scenarios (e.g., using RCP8.5 vs actual emissions); confusion between model spread and single realizations; and motivated messaging from climate skeptic organizations and fossil fuel interests.",
+      "dispute_credibility": 95.0,
+      "note": "While there is ongoing scientific debate about the exact value of equilibrium climate sensitivity, the overwhelming consensus is that IPCC temperature projections have not systematically overestimated warming; if anything, some impacts (sea-level rise, Arctic sea ice loss) have been underestimated."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "IPCC overestimate temperature rise",
+        "IPCC temperature projections accuracy",
+        "IPCC temperature predictions debunked",
+        "fact check IPCC global warming projections",
+        "IPCC overestimate temperature rise debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:53:56.979794+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.climatecentral.org/news/ipcc-predictions-then-versus-now-15340",
+          "title": "IPCC Predictions: Then Versus Now | Climate Central",
+          "tier": "C",
+          "text": "IPCC Predictions: Then Versus Now | Climate Central News • December 11, 2012 IPCC Predictions: Then Versus Now By Glenn Scherer, The Daily Climate Scientists will tell you: There are no perfect computer models. All are incomplete representations of nature, with uncertainty built into them. But one thing is certain: Several fundamental projections found in U.N. Intergovernmental Panel on Climate Change reports have consistently underestimated real-world observations , potentially leaving world governments in doubt as to how to guide climate policy. Emissions At the heart of all IPCC projections are “emission scenarios:” low-, mid-, and high-range estimates for future carbon emissions. From these “what if” estimates flow projections for temperature, sea-rise, and more. Projection: In 2001, the IPCC offered a range of fossil fuel and industrial emissions trends, from a best-case scenario of 7.7 billion tons of carbon released each year by 2010 to a worst-case scenario of 9.7 billion tons. Graphic of emissions scenarios. The IPCC failed to anticipate China's economic growth, or the intense resistance by the United States and other nations to curbing greenhouse gases. Credit: U.S. Global Change Research Program . Reality: In 2010, global emissions from fossil fuels alone totaled 9.1 billion tons of carbon, according to federal government's Earth Systems Research Laboratory . Why the miss? While technically within the range, scientists never expected emissions to rise so high so quickly, said IPCC scientist Christopher Field. The IPCC, for instance, failed to anticipate China's economic growth, or resistance by the United States and other nations to curbing greenhouse gases. “We really haven't explored a world in which the emissions growth rate is as rapid as we have actually seen happen,” Fields said. Temperature IPCC models use the emission scenarios discussed above to estimate average global temperature increases by the year 2100. Projection: The IPCC's 2007 assessment projected a worst-case temperature rise of 4.3° to 11.5°F, with a high probability of 7.2°F. IPCC emission scenarios underestimated global CO2 emission rates, which means temperature rates were underestimated too. Photo of a climate activist warning of 6ºC warming. Credit: © Adela Nistora Reality: We are currently on track for a rise of between 6.3° and 13.3°F, with a high probability of an increase of 9.4°F by 2100, according to the Massachusetts Institute of Technology. Other modelers are getting similar results, including a study published earlier this month by the Global Carbon Project consortium confirming the likelihood of a 9°F rise. Why the miss? IPCC emission scenarios underestimated global CO2 emission rates, which means temperature rates were underestimated too. And it could get worse: IPCC projections haven’t included likely feedbacks such as large-scale melting of Arctic permafrost and subsequent release of large quantities of CO2 and methane, a greenhouse gas 20 times more potent, albeit shorter lived, in the atmosphere than carbon dioxide. Arctic Meltdown Five years ago, the summer retreat of Arctic sea ice wildly outdistanced all 18 IPCC computer models, amazing IPCC scientists. It did so again in 2012. Projection: The IPCC has always confidently projected that the Arctic sea ice pack was safe at least until 2050 or well beyond 2100. Graphic showing Arctic summer ice projections vs. observations. For scientists, it is increasingly clear that the models are under-predicting the rate of sea ice retreat because they are missing key real-world interactions. Credit: Vancouver Observer Reality: Summer sea ice is thinning faster than every climate projection, and today scientists predict a largely ice-free Arctic Ocean in years, not decades. Last summer, Arctic sea ice extent plummeted to 1.32 million square miles, the lowest level ever recorded – 50 percent below the long-term 1979 to 2000 average. Why the miss? For scientists, it is increasingly clear that the models are under-predicting the rate of sea ice retreat because they are missing key real-world interactions. “Sea ice modelers have speculated that the 2007 minimum was an aberration… a matter of random variability, noise in the system, that sea ice would recover.… That no longer looks tenable,” says Penn State scientist and IPCC contributor Michael Mann. “It is a stunning reminder that uncertainty doesn't always act in our favor.” Ice Sheets Greenland and Antarctica are melting, even though IPCC said in 1995 that they wouldn’t be. Projection: In 1995, IPCC projected “little change in the extent of the Greenland and Antarctic ice sheets… over the next 50-100 years.” In 2007 IPCC embraced a drastic revision: “New data… show[s] that losses from the ice sheets of Greenland and Antarctica have very likely contributed to sea level rise over 1993 to 2003.” Reality: Today, ice loss in Greenland and Antarctica is trending at least 100 years ahead of projections compared to IPCC's first three reports. Why the miss? “After 2001, we began to realize there were complex dynamics at work – ice cracks, lubrication and sliding of ice sheets,” that were melting ice sheets quicker, said Kevin Trenberth, a scientist at the National Center for Atmospheric Research . New feedbacks unknown to past IPCC authors have also been found. A 2012 study, for example, showed that the reflectivity of Greenland's ice sheet is decreasing, causing ice to absorb more heat, likely escalating melting. Sea-Level Rise The fate of the world's coastlines has become a classic example of how the IPCC, when confronted with conflicting science, tends to go silent. Projection: In the 2001 report, the IPCC projected a sea rise of 2 millimeters per year. The worst-case scenario in the 2007 report, which looked mostly at thermal expansion of the oceans as temperatures warmed, called for up to 1.9 feet of sea-level-rise by century's end. A “king tide” leaves parts of Sausalito, Calif., flooded in 2010. Disagr",
+          "sha256_10": "30a43915a0",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.carbonbrief.org/factcheck-trumps-false-claims-about-the-ipcc-and-rcp8-5-climate-scenario",
+          "title": "Factcheck: Trump's false claims about the IPCC and 'RCP8 ...",
+          "tier": "C",
+          "text": "Factcheck: Trump’s false claims about the IPCC and ‘RCP8.5’ climate scenario - Carbon Brief Skip to content Close Carbon Brief is a specialist climate change publication producing in-depth coverage of climate science and policy. View all View all View all Stay up to date Get the latest climate news direct to your inbox. Subscribe Among a flurry of posts on social media last weekend, US president Donald Trump declared “good riddance” to a specific emissions scenario used in global climate projections. The “ RCP8.5 ” scenario, which envisages a future of very high carbon emissions, was “wrong, wrong, wrong”, the president wrote in block capitals. This was “just admitted” by the UN’s “top climate committee”, he falsely claimed, referring to the Intergovernmental Panel on Climate Change (IPCC). The post was quickly picked up by right-leaning media, amplifying Trump’s misrepresentation of emissions scenarios and the role of the IPCC. His claim follows the publication of a new set of emissions scenarios that will feed into the next IPCC reports. While the new scenarios no longer include such high emissions as in RCP8.5, they also show it is “not possible” to limit global warming to 1.5C above pre-industrial levels without significant “ overshoot ”, one of the authors tells Carbon Brief. Moreover, projections suggest that the world is still on course for between 2.5C and 3C of warming, another author says. This level of warming was previously described as “ catastrophic ” by the UN. In this factcheck, Carbon Brief looks at Trump’s comments, the debate around RCP8.5 and the “good” and “bad” news within the latest scenarios. What did Trump say? What is RCP8.5? Why is RCP8.5 so hotly debated? How has RCP8.5 been replaced? How is the IPCC involved? What did Trump say? In the late evening of Saturday 16 May, Trump posted the following message on his Truth Social social-media platform: “Dumocrats” is a derogatory nickname for Democrat politicians, debuted by the president in a televised Fox News interview on Thursday 14 May, according to the Independent . By “top climate committee”, the president was presumably referring to the IPCC, the UN body responsible for assessing science about human-caused climate change. However, the IPCC does not develop, control or own climate scenarios. Moreover, it has not published anything stating that any climate scenario is “wrong”. (For more, see: How is the IPCC involved? ) Nevertheless, right-leaning media outlets have reported on Trump’s comments, in many instances repeating his false assertion that the RCP8.5 climate scenario had been developed by the IPCC. The New York Post misleadingly claimed that the IPCC “had quietly adjusted” its framework of emission scenarios. The Daily Caller , a pro-Trump conspiratorial US outlet, adds its own falsehoods stating that “IPCC researchers revised their modelling approach last month, swapping the extreme pathway for seven alternative scenarios”. The climate-sceptic Australian claimed that scientists had “quietly scrapped the apocalyptic forecasts that have terrified policymakers and the public”. With Fox News also covering Trump’s comments, along with an earlier article by the Times , much of the reporting around RCP8.5 in recent days has been driven by media controlled by the climate-sceptic mogul Rupert Murdoch. It is not the first time the Trump administration has attacked RCP8.5. In an executive order issued in May 2025 – entitled, “Restoring gold-standard science” – the White House included the climate scenario in a list of examples of how the previous government had “used or promoted scientific information in a highly misleading manner”. Excerpt from White House executive order , issued in May 2025. Federal agencies, it claimed, had been using RCP8.5 to “assess the potential effects of climate change in a higher warming scenario”, despite scientists warning that “presenting RCP8.5 as a likely outcome is misleading”. The executive order came after Project 2025 – a policy wishlist for Trump’s second term published in 2023 by the Heritage Foundation, an influential rightwing, climate-sceptic thinktank in the US – criticised the climate scenario. The manifesto said a “day-one” priority for the new government should be to “eliminate” the US Environmental Protection Agency’s “use of unauthorised regulatory inputs”, such as “unrealistic climate scenarios, including those based on RCP8.5”. What is RCP8.5? Scientists use emissions scenarios to explore potential future climates, based on how global energy and land use could change in the decades to come. These scenarios are not predictions or forecasts of what will happen in the future. Therefore, Trump’s declaration that projections under RCP8.5 were “wrong, wrong, wrong” misrepresents the purpose of emissions scenarios. Different modelling groups have produced thousands of different scenarios over the years. RCP8.5 was developed by scientists back in the early 2010s as one of a set of four consistent “ representative concentration pathways ”, or RCPs, for climate modellers to use. As their name suggests, the RCPs were representative of the vast array of scenarios in the scientific literature. Their corresponding numbers – 2.6, 4.5, 6.0 and 8.5 – do not describe temperature rise (as some mistakenly assume), but the level of “ radiative forcing ” that each pathway reaches by 2100. This forcing level is a measure of the change in the Earth’s “energy balance” (in watts per square metre) caused by human-caused greenhouse gas emissions. As the highest forcing of the set, RCP8.5 was a scenario of very high emissions and extensive global warming. When it was originally published in 2011, RCP8.5 was intended to reflect the high end – roughly the 90th percentile – of the baseline scenarios available in the scientific literature at the time. A “baseline” scenario is one that assumes no climate mitigation, explains Dr Chris Smith , senior research scholar at the International Institute f",
+          "sha256_10": "ea31fb7041",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/ipcc-global-warming-projections.htm",
+          "title": "IPCC global surface warming projections have been accurate",
+          "tier": "C",
+          "text": "IPCC global surface warming projections have been accurate Look up a Term Close Panel CLAM Bake Close Clams Climate Science Glossary Term Lookup Enter a term in the search box to find its definition. Settings Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off). Term Lookup Term: Define Settings Beginner Intermediate Advanced No Definitions Definition Life: 5 seconds 10 seconds 20 seconds 30 seconds 1 minute Until closed All IPCC definitions taken from Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Annex I, Glossary, pp. 941-954. Cambridge University Press. Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Skeptical Science New Research for Week #30 2026 Canada's boreal wildfires aren't just bad forest management Dangerous and historic wildfire smoke pollution event engulfs the U.S. and Canada The Strongest El Niño Ever 2026 SkS Weekly Climate Change & Global Warming News Roundup #29 Skeptical Science New Research for Week #29 2026 Home batteries could become the next must-have household appliance Fact brief - Do electric vehicles stop working in extreme heat? Deadly heat wave in France shows the future of climate risk 2026 SkS Weekly Climate Change & Global Warming News Roundup #28 Skeptical Science New Research for Week #28 2028 Six charts show how clean power was world’s largest source of new energy in 2025 Eastern U.S. broils after heat wave kills over 1,300 in Europe How climate change influences extreme weather 2026 SkS Weekly Climate Change & Global Warming News Roundup #27 Skeptical Science New Research for Week #27 2026 Climate Adam - Is Climate Change Ramping Up El Niño Risks? Fact brief - Are injuries from wind turbines common? How bad is AI for the environment? 2026 SkS Weekly Climate Change & Global Warming News Roundup #26 Skeptical Science New Research for Week #26 2026 What Americans can learn from London’s war on cars New Publication: Identifying Flawed Reasoning in Contrarian Claims about Climate Change The Merchants of Doubt are coming for Extreme Event Attribution science 2026 SkS Weekly Climate Change & Global Warming News Roundup #25 Cooking up the Climate Stripes, with Ed Hawkins Skeptical Science New Research for Week #25 2026 How ‘balcony solar’ could help fight rising utility costs Fact brief - Does solar energy need subsidies to compete with fossil fuels? Plateauing CO2 emissions have slowed atmospheric growth Archives IPCC global surface warming projections have been accurate Link to this page What the science says... Global surface temperature measurements fall within the range of IPCC projections. Climate Myth... IPCC global warming projections were wrong \" Yet the leaked report makes the extraordinary concession that over the past 15 years, recorded world temperatures have increased at only a quarter of the rate of IPCC claimed when it published its last assessment in 2007. Back then, it said observed warming over the 15 years from 1990-2005 had taken place at a rate of 0.2C per decade, and it predicted this would continue for the following 20 years, on the basis of forecasts made by computer climate models. But the new report says the observed warming over the more recent 15 years to 2012 was just 0.05C per decade - below almost all computer predictions.\" ( David Rose ) The figure below from the 2013 Intergovernmental Panel on Climate Change (IPCC) report compares the global surface warming projections made in the 1990, 1995, 2001, and 2007 IPCC reports to the temperature measurements. IPCC AR5 Figure 1.4. Solid lines and squares represent measured average global surface temperature changes by NASA (blue), NOAA (yellow), and the UK Hadley Centre (green). The colored shading shows the projected range of surface warming in the IPCC First Assessment Report (FAR; yellow), Second (SAR; green), Third (TAR; blue), and Fourth (AR4; red). Since 1990, global surface temperatures have warmed at a rate of about 0.15°C per decade, within the range of model projections of about 0.10 to 0.35°C per decade. As the IPCC notes, \"global climate models generally simulate global temperatures that compare well with observations over climate timescales ... The 1990–2012 data have been shown to be consistent with the [1990 IPCC report] projections, and not consistent with zero trend from 1990 ... the trend in globally-averaged surface temperatures falls within the range of the previous IPCC projections.\" What about the Naysayers? In the weeks and months leading up to the publication of the final 2013 IPCC report, there has been a flood of opinion articles in blogs and the mainstream media claiming that the models used by the IPCC have dramatically over-predicted global warming and thus are a failure. This narrative clearly conflicts with the IPCC model-data comparison figure shown above, so what's going on? These mistaken climate contrarian articles have all suffered from some combination of the following errors. 1) Publicizing the flawed draft IPCC model-data comparison figure Late last year, an early draft of the IPCC report was leaked, including the first draft version of the figure shown above. The first version of the graph had some flaws, including a significant one immediately noted by statistician and climate blogger Tamino . \"The flaw is this: all the series (both projections and observations) are aligned at 1990. But observations include random year-to-year fluctuations, whereas the projections do not because the averag",
+          "sha256_10": "9f8d17d2fd",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "http://www.daviddfriedman.com/Ideas%20I/Climate/Have%20Past%20IPCC%20Temperature%20Projections.pdf",
+          "title": "Have Past IPCC Temperature Projections/Predictions Been ...",
+          "tier": "C",
+          "text": "%PDF-1.3 %��������� 3 0 obj < < /Filter /FlateDecode /Length 7427 >> stream x\u0001�]ے\u001bGr}���Pt�D�� �� wE�v-?8�݉P8L?� qFK =�vv���'���㓕u����$0�B!\u0002�KV�++�2?�����?~�K���%߸�~y��ͺj��|)��0l�|;l�e;4�˟�h��4u~�2���1>��\u0006m�!o�:��)|yY�e~�*���8�� |/�ݿ\u000f.�*/>���x�J���]��\"�~~q������S��Y\u0004��E�\u0002�UT�v�\u0015�\u0007��U� �tt��qmJ�Y�T1>�CW\u001b5h�\u0015��6\"C\u0001i�ց�^�\u0005�\u0003�Ш�u����e0�� I�%Q�L�V i����;�����K'���\u001bdZ�U���}*SA��ǁU-�n�j[CU\u0006�L���R��| �\u0002ͼ�_��t!��\u0017?������_�(Ǘ�\\�y�j��\u0017��!�Y��s�/?\u0012�A!���j��\"sc�C)��\u0018�k���\u001aC�/��A{�� ��R��ױ \u0007!\u0017��� ʪ��e] ��=a2��Q\u0012 ��ۼ���� -2��d�i�\u0016a���u�iw ���� E� \u0013ᇃ�h��Ô�w \u0003e��tzn\u0003��y��'V~{�6���Pǡ[��@Dyp�\u0000w��m5��\u0015���x(\u0005;�ͺ.�Uh�dڪ/Y��pb��9���,&R�H� \b�\u0013l-z�6U���;q`U+!\u0019ǻ\u0019� < \u000eф$1�6��uX�b\u0018�L��H\u0015���X\u00034��D�m���W v� ���hﬠE\u0006��r�/6��G (0�f\u0007��\"s�J,��6�34+ �U~i\u0016���u�`���1ʺ\u0000�n���\u0011l�`��3v�\bϦ.\u0017H{\u0001Iܧ_��w�{)(���l������3��ȶ�{�س (\u0007�i�\u0015\u0007\"\u0014v�x�m`�����\u0015�\u0012� Z�N|p]�n#+�&12#��\"\u0012���\u000e 4\u0011m� �v���\u000e�a 鱗�OP�z\b`�\u001as�\"6p�}=t��\u0014,\u0014�E��s&�\u0000k��C��|��&��J n�J�\u001a�t5��f %O ,�S wW#��F4�L���C ,h �E��:�QĎ-�}\u0002�X��Nhbɋ�+H��#�����ݕE\"n�\u0018��6\u0014�yj�Ć��Hг\u0001��\u0016��T��\u0004��ɪo\u0013 !��ņ$[�[��慛O0�#'��ϊW�\u0002cΎ����I��z��э�\u0003�0�U'�� �z�\"%7'�$ �7�zS�e\u0002\u0015\u0006f�Hr�L;�� \u0018s�i�������\"�]͵�2�:� '��,7�\u0015T��s\u0012S˲��]�� L%\u000f�S�Gr�}8Mb����\u001a^\"su�sg��ֿڬ�L~�� 9\u0013\u0012]_�@��o�$��\u0005�a\u0017\"��Ė�o�\u0001!H��\u0006��o��ُw�'���>\u0002��8R���D!��\u0010�\u0019�a4!\u0013^��>\u0007�rD4J>\u001b\u0010\u0012Y9]�O\u0007��!^����#\u0010#����aE�I\b+�\u0003�\"�\u0012�-��\u0005 < 1o\u0018-ZM��;\u00017�-n�� -\u0006$����\u0002\u0003C��9\u0007\u001bIN\u0017\b�З��\u00017�E\u0018�7[ �:\u0014�gΎJ�[z��p\u0015�0�\b\u00059� \u0001\u0016�~*�[\u0017:�[IJ��\u0004��q�W��%\u0016X�\u0000��&�q2T��8$P�T���\u0016!��;ǒ�� < ��}�1Z < �>��\u0018'�D�p�պ*� ��kr���\u0007^ �����L2�,�\u0012���\u0012���މ��Ħ�l�%`�UqΜ�M{���\u000f�LssYl\u00149q����xy� < �g\u0002l\u000f��YF��g�(L\u0006� /N�,�snX�\u0010,\u0015%�s\u0003)�n+6���\u001a�������\u0013I\u0004�;��x� �A'��w�y����d�r\u000fy����)\u0016��\u0010�����\u0013t#h26��� ���\u0007�]���t�$��&7� �'U\u0000j����zky�yS�b\u0017\u000ea]Y�����=v^�\bòI\u0004\u0012D�- �x��((VH@�`\u0013$)��06H���-\u0002#\u0016�Zz�n\u0013� ��3�g� \u000em� < + ..�]�6�\u0016��Hx\u0014f\b�d\"u� �d��\u0016�q��p\u000f�̯A/�*ݶ�mZ��z-���W���#�LfJ䤍I,��̲�\u0002k\\\u0002F\u001b\u0013L$0 \u00140�s\b+\u0000\u0003�XN ��U���C\u0012\u001b�@9.��\u0018D�͉��gw&g|�ݻ��5�Ԙx�hB��\u0018���� 0�d +��O⾻va�\u0017 �E�^�f\u0001&� %p�4�Ia�#�5 �l��D �}\u0014\u0007,��^����4�-{�MS9��\u0002Dh��Syj\u0016\u0015R�\"�\u0019L\u0010}� < �����`\u000eyF1�z2\u0006�����ԙ\u001a��;{$���VD�\u0000�������(&\u0005�\u0015N۵� g����\u0006���:�UT3�B ��!�hz\u0003��\u0014V�\u0012��\u00186�\b < �\u0000v�t�i�9\u0019E�L�@\u0018o�\u0012\u0019�Iy��Yhw�FC0�h < \"h� �\u0019��h|\u0012�\u0006�]�\u0019Aw\u00120�������Q=I\u0015Q\\�}!]��\u0015�+���\u0011A�m�Kۨ�`�����͇���U~ȥ)�W��S��ǃrI�\u0019 q�X���9�X�S[ 崍aK��\b&����֒]DB1wI ��\u0015�86���Sy�\u0019e�\u0013\u0018u��%ьcR� p����-��ú��EH���\u0012�V� YK$e&����̉\u001aD9tʜl�̉\u0004�b�ù��\u0018�ݛ�\u0001瑠S�j\u0014tb���.�c�ȪA���\u000ee�\u0002\u0016��\u000e~t2Drٙ�Â+�w�\"��p�Y�8��\u0017;h`[s��\u0002� �{�\u0005\u0004\u001bD\u0016�^�#�ȓ�E\u0018f��ŷeC҄$��12o�C � \u0010�� ff\u001b�p�>�\u001b !�d\u0005�\u0005b�\u0013A��,�P��*�&\u0001Cx �Z��\"\u001a�� p�\u0014�ʉB�H_�Ʈ-�cb�α�@��G���\u0003rt\b�\u0007,M�w�\u0006Y\\P4 i���\u001b��{K����6�x�\u00044��?\\ r\u001b�N�f\u000e\u0017�\u0003����~�r�\u0019�C�@��(Ĩ�+�\b���0��?PX�J\u0007\";�Ǌ->�Xw �P�5U?�\u0015\u000f�h27�M�sp�\u000e\u0017Ԛ^�����h*�f\u0013�/�=��$�4՝��\u001b ?:M����r0 ��t�g�r�5��u ���()$� N`[�{�f���22%\u0003����,̌�\u0006&Nb\u0015� �� ���\u0002�����&A�9��qs�[h��\u000f^�i(��j;H�Ȅl'�̒ȥq�� �^O|��/,9�TPZ�c����4M&T6jО*\u0005TU4zH��j\u0002��ԣ�� ¶`l\u0010 C\u0015\u0001(ޱ� ��\u0012(=� L��f��\b�I��0%?e[���\u0017)Y�� u��t� m\br�T[�L�)�q�W.��1\u0018�gr�i��)8���f\u0005� ����t�MM��c�� ��À�:(�\u0013�\u0014E�1�^�g��P�mM�L\u00059����Imͺh0[��7:X�\u0006��\u000e\u0015��V)ugrZG\\�Ţ�� �\bQ\u000e֋\u0015�R-�m�*`���|چJ\u0014]'S� ��t�Yd �1 hq�\u0014�ɈT�g `☔� k$vt\u00060��b Eu��و h\b\u0007\"�y��jt���./XHNL&!�m�� '�Z�� u��!�.���Vk]�; �h�\u0016\u0017���ሩ�c����u{6��F�QU��4a�I �-�Ɩm �$p��\u0005�A��s� \u0006��G�J�b��}G�Ȝ�\u0001�YI�[C�� ��}�\u000f���aK��$�o�i��\u001aFw�O�/v#c\u0003�����$���\u0011�'�\u0001�w�3 8�#9\u0013Sl��z6(�>bT\u0003x�?�8Ɗ�� �$��\u0007T|\u0016�p q� \u0002���\u0018q�F}+K�!��8����tNG�\u0003s��ω{��� ��i�\b OО�B\u0019�Ǜ�\b t�!�0�lq�6$���؛ �\\��\u001a�J߰v[t� >��\u0004�� �n���XB�I\u0011g_�ꀗBR��8I{:\u000f \u0011s85ɖր5�PW؈Pj>ֆ��l4.�!�\u0001�I�c:ͪx(mQ\\-� G7 �/ݮ�L�\"���@Z�xVL'xJ�}�C�\"��E\u000f\"F(!\u0004\u000f�0�3�� cU�T�\u0001�Y�Zu!�^z��y*�\u0006\u0012\"�E�g��K��9�\u0013�&X=���\u0019-r*�1+L38z\u0010\u0012��9P���\"\u0005eA�pZ�\u0018�X�M��[�h���i\u0019!�!�\u00046{,)���\u000e���:�\u0010q ��dM��M� ��|%ܝ:Փ\\ `b2�`�)`�\u0018w < ]YB�\u0019G&ӟ\u0018�2��\b < �P�R���\u0005�{\\�nZ�\u0000�vs��L�1 I���+\u0007��|X�cu/J3i]�i۱\b{��\u0012���{-�0i\u001aV��4\u0003��N\u0002�T���(�ơ�`���h��P\u001a�ŭÕT ��\u0018��-���6��� &�f:�c���\u0007�\u0016.%Y 9�\u001b�\u0011={\u0012�t�i�I�*�(��ۊ�?\u00035���� �&�.�ݤ����W �\\$��l\u0006OF��r:�M�DdKZ�g�\u0014��*���D���O����r�n��\u0013��g�1!4�xd+�or;U��\u000f@ ���pd\u0017�`0��ӌ�k��F.!-\u0000�\b���m\u001b�/�\u0005�&NJej\\�I�4��`�\u0011D�+\u0010�@]r��\u0016ٱ��z��7]��\u0016��x����s*`�S��݊����XYVC\u0012}�vo򨯕��\\�ys��%r��C��7��ʷ�aC��oX# < �\u000f{ kf�Z�ɒ� _c�}3\u0000 �aEnK\u0011E4q�\u0015 ��\u0004�m�r��V#n\u000f����a���Dg�E� �\u000e�� DFb\u0011 \"B��\u0017G\u00022\u0012�0�\u0014\\\u0002�0^v�\u0005&\u0011W��iY�\u0012�F��u�\u0002�S�:�\u00140ްl �_3-d\u0006�U8���2 � �F�K� \u000f��r3�a��M6)�l�g���e��L�\u0015X�!��j�[�ǀ�8��8T㼇������;�XG���N)r ��\u0007T�{�\u0014�x�\u0015ߵ ����U��B@�?�����\"C;��a\u0001��r�*t� �p��\u0019}�{\u0007\u0015��5�;��;�M�D�#�\\:Ty��p���p¯�8z2s��X� ����eUz1�\u0015�\u0005ú���\u0019Pn !�.\u001a�\b\u001aYz��� ��\u0017���\u000ea��9�E��6\u0013.� /\u001b� }���p \\�3ppɆp\u0014i3��>\u0003��7�З \u0010�%�[7 DvJ�ݔS�E < \u0003��#V�\u000f��Nh\u000f�PV�\u0000!\u0014\u0015*�ʞ���oV�A�?e��>�rh� �F�� `��ݭ\u0006_��ǯ[� �\u001avrY�\u0004Uޔ�O�n�C�G:; �x49��#���˜+�S < �Ј_�3t�OeR �}\b��-�\u001b�PZ�\u001b�ڄ��N>x�y*ݼ�\u001b q뭄2 *d���bG�ľ��=��\bN�y�㋇��1{^�A�8h܅�\u001bp6�\u0003ܪ�_F�\u0017�����\u0017\u0018\u0013G\u001a\u001b��\"�n\u0000\u0002\"r_\u0011��,��� r�Xq���$^A^� \u0006ܢ���\u0001�\u0014\u0011�O|ttܬV9��J(�s�6\u000e � HE���'�6\"\"0_P\u0005�'�Wy�ڨx6�i�|�s\u00038G�=~G�\u0019G�re��0\u000fV���_X);�+�Y�F5��{6�^�\u0014\u001718���b��k�(+�Bc�u'�V���B\u0002�g��� � \u0000� z\u0012)lk\u000fS\u0007=!6��\u0013bzF�=iW�>{��\u000f߈�\u0010 }v\u0006YxE9�9�lbg�8��HB� �y��ʊ�W���lG��o\"��̴� \u0006�H�A'�>�S@�`Z\u0014��\u0015�ώ�k�\b�~�&0� �\u001a��Q.� \u000e���\u0011���ۤ �4f\u0003��IYwYqm��[��t�Q�/���ۨ�ͮ���\u001a�E[\u0005�J�u\u0016\\1,������-\u0018��\u0017�\u0013):\u000e{[�\b2\u0001ra\u0018��\u0006@F'�D���\u0011�\b����� b\"�y��2\u0010I\u0014�(~����h�l���9ěM\u0013l�\u000f$��쫕fE���~�ַ�+3 \\�\u0004�����'^�d�n 0����˓�|Ғ�����@�gcq�\u0011��Ń��\u0005F{e7ݣ\"�� < \u0011����2� ln���\u0015\u0019$[\u001b����I�\u000f��쥋%�h@C �z�#o��I�D�� c�f\u0007\u0016���h\u0015Gy ?��\u0010��X����z�ץV�d,e�yVjn�KL��\u0013�)|���\u0013,$�\u0001 ���0(�)\u0006G�y�d�ō�v]��\u001b�V�A?��\u0016\u0000�\b\b\u0003���F�4L�.8]�ыAr�8�' $��Ux]nZ�&��6��\u0010.� �Z���\u0003�w�y�C\u0014[�\u0011�� nu@\u0016 �J\u0007��\u0011 �G����e�9���\u000f8 � w��]��%٣1p\u0012��WږƐ$Թ���\u000f��\u0007��+$��P�9r���k��/�,:Z�~�`���z �D_�=�:\"� �B�]�!� �\u0014�\u0014��\u001a ~\\��3�\u0007�#���\u0014C$��\u0017�S��ɐ�O��=\u0004\u000f�Ư@Ss|T#��F�޽\u0014Yz�B�ם\\0}\u0007��Fp�|��-�#G� �m@�\u0015�\u0005\u0016������\\����� `�6\u0014\"1\u0018u���^��o�E�DZ���\u0003�a}�3\u0000C\u0013I b �\b�\b����o)b �x\u001a d\u0006��瘵�.�;�� `� +$\u0002����FrQ��c�\u001b��}�+�n\u0019q���7b�\u0004ñ� \u0011��Ą`\u0013��)\u000e:R��ԉ�=�\u0012̨l� �/��Ԍ�o��4y�� < #����B��\u001a0 �:�B=$\u0002��\u0017\u0004��������5Ou�� �E?\b �����s�qT���s( �D\u0015\u0011{���KL|�\u0010�9�\u0005ҟ < �M`x%\bABD�C�r�wwj�� ��\u0005r��^pP���Z�C �ײ,�I�� (�ݛ < �˲���pB�� ��\u00121��7 �O�~�� �\u001b�� ���\">Α\u0001��\u000f��ۉy�\u0006�P4 �\u000f�\u0010ȳ��4&M�~�\u0007-�F?z�z���9���\u001a���bC\b���\u001b��\u0018�?'�޵\u0003\u0006��)B \u0005���l�zP{G)n\u000f��eVGs���\"f�\u0011��z }-��\u0010��y�G_�� _\u0018�\u0006��>}��z�-��Ӛ��b�\u001ayM���]� �����\u00010\u0006\u0011� endstream endobj 1 0 obj < < /Type /Page /Parent 2 0 R /Resources 4 0 R /Contents 3 0 R /MediaBox [0 0 612 792] >> endobj 4 0 obj < < /ProcSet [ /PDF /Text ] /ColorSpace < < /Cs1 5 0 R >> /Font < < /TT2 7 0 R /TT3 8 0 R /TT5 10 0 R /",
+          "sha256_10": "620f8f651a",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ar4-wg1-chapter10-1.pdf",
+          "reason": "injection"
+        },
+        {
+          "url": "https://www.hoover.org/research/flawed-climate-models",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://ncnewsline.com/briefs/ipcc-report-on-climate-change-a-reality-check-and-that-reality-is-grim",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?n=1791",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.quora.com/Is-it-true-that-the-IPCCs-predictions-about-global-warming-are-consistently-overestimated-For-example-the-IPCC-predicted-a-sea-level-rise-of-0-43-meters-over-100-years-vs-the-actual-rate-is-0-003-meters-per-year-or",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://scienceofclimatechange.org/wp-content/uploads/SCC-Grok-3-Review-V5-1.pdf",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "IPCC overestimate temperature rise",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:54:44.184255+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 47927,
+        "output_tokens": 6166
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 299,
+          "output_tokens": 2276
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9253,
+          "output_tokens": 171
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9413,
+          "output_tokens": 831
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9322,
+          "output_tokens": 727
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 10039,
+          "output_tokens": 1211
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9509,
+          "output_tokens": 733
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 92,
+          "output_tokens": 217
+        }
+      ]
+    }
+  }
+}

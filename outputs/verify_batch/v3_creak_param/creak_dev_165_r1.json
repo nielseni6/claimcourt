@@ -1,0 +1,226 @@
+{
+  "claim_id": "creak_dev_165",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Seeing a jaguar means you saw a large species of dog.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 98.8,
+    "votes": {
+      "false": 5
+    },
+    "checkability_votes": {
+      "well-established": 5
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 100.0,
+        "justification": "A jaguar is a large species of cat (feline) belonging to the family Felidae, not a dog (canine) of the family Canidae."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 100.0,
+        "justification": "Jaguars (Panthera onca) are large felids (cats) in the family Felidae, not canids (dogs) in the family Canidae; they are taxonomically distinct."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 100.0,
+        "justification": "A jaguar (Panthera onca) is a member of the Felidae (cat) family, not the Canidae (dog) family."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 99.0,
+        "justification": "A jaguar (Panthera onca) is a large feline, belonging to the family Felidae, not a canine. It is one of the big cats, not a species of dog."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "A jaguar (Panthera onca) is a large species of cat in the family Felidae, not a dog (family Canidae). This is a basic biological classification fact."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Seeing a jaguar means you saw a large species of dog.",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T19:42:21.281007+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1929,
+        "output_tokens": 1178
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 341,
+          "output_tokens": 66
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 353,
+          "output_tokens": 160
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 498,
+          "output_tokens": 147
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 370,
+          "output_tokens": 204
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 367,
+          "output_tokens": 601
+        }
+      ]
+    }
+  }
+}

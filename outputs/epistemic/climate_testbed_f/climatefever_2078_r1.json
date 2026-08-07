@@ -1,0 +1,255 @@
+{
+  "claim_id": "climatefever_2078",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 3,
+    "claim": "Droughts and floods have not changed since weve been using fossil fuels",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "IPCC AR6, World Meteorological Organization, U.S. National Academies, American Meteorological Society, World Weather Attribution initiative, and the broader climate science community",
+      "IPCC AR6, World Meteorological Organization, U.S. National Academies, American Meteorological Society, World Weather Attribution, and the overwhelming majority of peer-reviewed climate science",
+      "IPCC, WMO, U.S. National Academies, American Meteorological Society, World Climate Attribution initiative, and the broader climate science community",
+      "The Intergovernmental Panel on Climate Change (IPCC), the World Meteorological Organization (WMO), the National Academies of Sciences, and the overwhelming majority of climate scientists."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "IPCC, WMO, U.S. National Academies, American Meteorological Society, World Climate Attribution initiative, and the broader climate science community",
+        "would_settle": "Comprehensive global and regional observational data and attribution studies on precipitation extremes and drought frequency/intensity since the pre-industrial era (which already exist and contradict the claim)",
+        "justification": "The claim is definitively false according to the overwhelming consensus of climate science, including the IPCC AR6, which documents significant increases in the frequency and intensity of heavy precipitation events and regional droughts driven by anthropogenic warming."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "IPCC AR6, World Meteorological Organization, U.S. National Academies, American Meteorological Society, World Weather Attribution initiative, and the broader climate science community",
+        "would_settle": "Already settled by multiple lines of evidence including attribution studies, physical mechanisms (Clausius-Clapeyron), and consensus assessments.",
+        "justification": "The claim is false; scientific consensus confirms that droughts and floods have changed in frequency and intensity due to anthropogenic warming since the industrial era."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The Intergovernmental Panel on Climate Change (IPCC), the World Meteorological Organization (WMO), the National Academies of Sciences, and the overwhelming majority of climate scientists.",
+        "would_settle": "A reversal of the global scientific consensus on climate change, backed by peer-reviewed observational data showing no change in extreme weather patterns since the industrial revolution, which does not exist.",
+        "justification": "Extensive empirical data and physical models demonstrate that both heavy precipitation events (floods) and regional droughts have increased in frequency and intensity since the widespread use of fossil fuels began."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "IPCC AR6, World Meteorological Organization, U.S. National Academies, American Meteorological Society, World Weather Attribution initiative, and the broader climate science community",
+        "would_settle": "Analysis of long-term observational records of precipitation extremes, streamflow peaks, and drought indices (e.g., PDSI, SPI) globally, combined with attribution studies using climate models with and without anthropogenic forcings",
+        "justification": "The claim is contradicted by overwhelming scientific evidence and consensus. Heavy precipitation events have intensified globally (consistent with Clausius-Clapeyron scaling), drought patterns have shifted regionally, and formal attribution studies have linked specific flood and drought events to anthropogenic warming. The claim has no support in the peer-reviewed literature."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "IPCC AR6, World Meteorological Organization, U.S. National Academies, American Meteorological Society, World Weather Attribution, and the overwhelming majority of peer-reviewed climate science",
+        "would_settle": "A comprehensive meta-analysis or consensus report from a major scientific body finding no statistically significant change in the frequency or intensity of hydrological extremes globally since the pre-industrial era, which would overturn the current physical understanding and observational record.",
+        "justification": "The claim is demonstrably false. The IPCC and virtually all major scientific bodies have concluded with high confidence that heavy precipitation events have intensified and drought patterns have shifted due to anthropogenic warming, supported by direct observations and well-understood physics (Clausius-Clapeyron)."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is no credible scientific support for this claim. No major scientific body, peer-reviewed consensus study, or authoritative assessment finds that droughts and floods are unchanged since the industrial era. The closest one could come to 'support' is selective regional or temporal cherry-picking (e.g., pointing to specific river gauges or short windows where trends are flat), or arguments that global averages of total precipitation or drought area have not changed monotonically — but these do not address the actual claim about extremes and intensity, which is what the literature measures.",
+      "dispute_summary": "The claim is disputed by essentially the entire relevant scientific establishment. The IPCC AR6 (2021) states with high confidence that heavy precipitation events have become more frequent and intense over most land areas since the 1950s, and that agricultural and ecological droughts have increased in some regions (Mediterranean, western North America, southern Africa, parts of South America) while decreasing in others. The Clausius-Clapeyron relation (~7% more atmospheric moisture per °C of warming) provides the physical mechanism. The World Meteorological Organization, the U.S. National Academies, the American Meteorological Society, and the World Climate Attribution initiative all document changes in extremes. Attribution science has formally linked individual flood and drought events to anthropogenic warming (e.g., the 2021 Pacific Northwest heat dome, European floods, Western North American megadrought).",
+      "belief_origin": "The belief appears to originate from several sources: (1) confusion between mean precipitation totals and precipitation extremes — globally averaged precipitation has not changed dramatically, but its distribution has shifted toward heavier events and longer dry spells; (2) cherry-picked regional data or short time series that obscure trends; (3) conflation of 'flood' with total runoff rather than peak discharge; (4) motivated messaging from fossil fuel interests and ideologically motivated commentators who have a stake in minimizing climate impacts; (5) outdated or misrepresented drought indices (e.g., conflating different drought metrics). The claim is widely believed only in contrarian and denial-adjacent circles; it has no traction in the peer-reviewed literature.",
+      "dispute_credibility": 3.0,
+      "note": "This claim is essentially a denial of well-established climate science. The 'dispute' side (i.e., those disputing the claim) is the scientific consensus itself. A careful expert reviewer would view the claim as contradicted by overwhelming evidence from observations, physical theory (Clausius-Clapeyron), and formal event attribution studies. The few voices asserting the claim are not publishing in mainstream climate science venues and rely on selective data presentation rather than comprehensive analysis."
+    }
+  },
+  "manifest": {
+    "task": "Droughts and floods have not changed since weve been using fossil fuels",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:32:18.522889+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4635,
+        "output_tokens": 2845
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 443,
+          "output_tokens": 978
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 789,
+          "output_tokens": 180
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 804,
+          "output_tokens": 447
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 944,
+          "output_tokens": 265
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 829,
+          "output_tokens": 582
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 826,
+          "output_tokens": 393
+        }
+      ]
+    }
+  }
+}

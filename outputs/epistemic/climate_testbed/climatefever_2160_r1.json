@@ -1,0 +1,255 @@
+{
+  "claim_id": "climatefever_2160",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 4,
+    "claim": "Renewable energy investment kills jobs",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Fossil fuel advocacy groups, conservative think tanks (e.g., Institute for Energy Research), and some economists focusing on localized manufacturing job losses or short-term transition costs.",
+      "International Energy Agency (IEA), International Labour Organization (ILO), International Renewable Energy Agency (IRENA), and mainstream macroeconomic consensus",
+      "Some economists and policy analysts (e.g., Institute for Energy Research, certain NBER working papers) argue net job effects can be negative in specific regions or sectors due to displaced fossil fuel workers, higher energy costs, and opportunity costs of capital. However, these critiques are largely about distributional and contextual effects, not the general claim.",
+      "Some economists and policy analysts (e.g., Institute for Energy Research, certain NBER working papers) argue that net job losses can occur in specific regions, sectors, or timeframes due to fossil-fuel displacement, transitional energy-cost increases, and capital opportunity costs, but this dispute concerns distributional and temporal nuances, not the aggregate global effect."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Fossil fuel advocacy groups, conservative think tanks (e.g., Institute for Energy Research), and some economists focusing on localized manufacturing job losses or short-term transition costs.",
+        "would_settle": "Comprehensive macroeconomic longitudinal data tracking net employment changes attributable to renewable investments, which already largely exists and demonstrates a net positive effect.",
+        "justification": "The overwhelming consensus among major international organizations (IEA, IRENA, ILO) and mainstream economic research is that renewable energy investment is a net job creator. While it displaces workers in specific fossil fuel sectors, the blanket claim that it 'kills jobs' overall is factually incorrect."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Some economists and policy analysts (e.g., Institute for Energy Research, certain NBER working papers) argue that net job losses can occur in specific regions, sectors, or timeframes due to fossil-fuel displacement, transitional energy-cost increases, and capital opportunity costs, but this dispute concerns distributional and temporal nuances, not the aggregate global effect.",
+        "would_settle": "The claim is already settled by overwhelming evidence from IRENA, IEA, ILO, and peer-reviewed meta-analyses demonstrating net job creation globally and in most major economies; further research would only refine estimates of localized transition impacts.",
+        "justification": "The absolute claim that renewable energy investment kills jobs is contradicted by consensus evidence from major international organizations showing it is a net job creator globally (13.7 million jobs in 2022, projected 14 million more by 2030 vs. 5 million fossil-fuel losses); credible dispute exists only about net losses in specific regions, sectors, or transition periods, not the overall aggregate effect."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "International Energy Agency (IEA), International Labour Organization (ILO), International Renewable Energy Agency (IRENA), and mainstream macroeconomic consensus",
+        "would_settle": "Comprehensive global and national employment data demonstrating a net decrease in total jobs directly resulting from renewable energy investment.",
+        "justification": "While renewable energy investment leads to job losses in specific fossil-fuel sectors and localized regions, the overwhelming consensus of empirical data and macroeconomic models shows that it is a net job creator overall, as renewable energy technologies generally require more labor per unit of energy and dollar invested than fossil fuels."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 88.0,
+        "disputed_by": "Some economists and policy analysts (e.g., Institute for Energy Research, certain NBER working papers) argue net job effects can be negative in specific regions or sectors due to displaced fossil fuel workers, higher energy costs, and opportunity costs of capital. However, these critiques are largely about distributional and contextual effects, not the general claim.",
+        "would_settle": "Comprehensive economy-wide employment studies comparing scenarios with and without renewable energy investment, accounting for direct, indirect, and induced job effects across all sectors and regions. The existing body of such studies (IRENA, IEA, ILO, numerous peer-reviewed analyses) consistently shows net job creation.",
+        "justification": "The claim is stated as an absolute ('kills jobs'), but the overwhelming evidence from major international bodies (IRENA, IEA, ILO) and peer-reviewed research shows renewable energy investment is a net job creator globally, creating more jobs per dollar invested than fossil fuels. While legitimate debate exists about distributional effects (e.g., displaced coal workers, regional impacts), the absolute claim as stated is contradicted by the consensus evidence."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "A meta-analysis of global, peer-reviewed studies showing a negative net employment effect from renewable energy investment, or a consensus statement from major international bodies (IEA, IRENA, ILO) reversing their current position.",
+        "justification": "The claim is a settled falsehood. The dispute map confirms that no credible support exists for the absolute claim that investment 'kills jobs,' while the overwhelming consensus from major international bodies and peer-reviewed research shows it is a net job creator. The identified 'dispute' only concerns localized or transitional net effects, which does not credibly support the unqualified claim."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "No credible support exists for the claim that renewable energy investment kills jobs. The overwhelming body of evidence from major international bodies (IRENA, IEA, ILO) and peer-reviewed studies shows renewable energy investment is a net job creator. IRENA's 2023 annual review reports global renewable energy employment reached 13.7 million in 2022, nearly doubling in a decade. The IEA's Net Zero by 2050 roadmap projects 14 million new clean energy jobs by 2030, offset by 5 million fossil fuel job losses. Multiple studies find renewable energy creates more jobs per dollar invested and per unit of energy produced than fossil fuels, due to higher labor intensity in manufacturing, installation, and maintenance.",
+      "dispute_summary": "Credible dispute comes from economists and policy analysts who argue that while renewable investment creates gross jobs, it can cause net job losses in specific regions, sectors, or timeframes due to several mechanisms: (1) job destruction in fossil fuel industries and dependent communities, where workers' skills are not directly transferable; (2) higher energy costs in the transition period, which can suppress economic activity and employment in energy-intensive industries; (3) the opportunity cost of capital, where investment in renewables may yield fewer economy-wide jobs than alternative uses of that capital. Studies from the Institute for Energy Research and some NBER working papers find that renewable portfolio standards have led to electricity price increases and modest job losses in manufacturing sectors in some U.S. states. The dispute is not that renewables create zero jobs, but that the net effect can be negative when accounting for displaced workers, higher energy prices, and economy-wide adjustments.",
+      "belief_origin": "This claim originates from several sources: (1) political messaging by fossil fuel interests and some conservative think tanks (e.g., Institute for Energy Research, Heritage Foundation) that frame climate policy as a trade-off between environmental protection and economic prosperity; (2) conflation of gross and net job effects—pointing to specific job losses in coal mining or power plant operation without accounting for jobs created elsewhere; (3) temporal coincidence, where manufacturing job losses from automation and globalization were attributed to environmental regulations and renewable subsidies in political discourse; (4) a 2017 study by the Institute for Energy Research claiming the Obama-era Clean Power Plan would destroy jobs, which was widely cited but relied on assumptions about energy price increases that did not materialize. The belief persists because job losses in fossil fuel industries are concentrated, visible, and affect politically influential communities, while renewable job gains are diffuse and often in different geographic locations.",
+      "dispute_credibility": 15.0,
+      "note": "The dispute has very low credibility when framed as a universal claim that renewable investment 'kills jobs.' The overwhelming consensus among energy economists, international agencies, and the weight of empirical evidence is that renewable energy investment is a net job creator. The credible kernel within the dispute is the legitimate concern about transitional job losses in fossil fuel-dependent communities and the need for just transition policies. However, the claim as stated—that renewable energy investment kills jobs—is not supported by credible evidence and is contradicted by the preponderance of data. A careful expert reviewer would view the dispute as largely a political framing exercise that selectively highlights transitional costs while ignoring net employment gains."
+    }
+  },
+  "manifest": {
+    "task": "Renewable energy investment kills jobs",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:59:50.718141+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4889,
+        "output_tokens": 5417
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 280,
+          "output_tokens": 676
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 870,
+          "output_tokens": 163
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 896,
+          "output_tokens": 912
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1023,
+          "output_tokens": 830
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 911,
+          "output_tokens": 1491
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 909,
+          "output_tokens": 1345
+        }
+      ]
+    }
+  }
+}

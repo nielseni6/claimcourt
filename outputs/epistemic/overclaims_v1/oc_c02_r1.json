@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c02",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 3,
+    "claim": "Saturated fat intake is an independent driver of coronary heart disease.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Multiple high-profile meta-analyses of prospective cohorts (Siri-Tarino et al. 2010; Chowdhury et al. 2014; de Souza et al. 2015) finding no significant direct association; reanalyses of classic substitution trials (Ramsden et al. 2016) showing null or adverse effects of linoleic-acid replacement; researchers emphasizing food-matrix effects (dairy, meat types) over isolated nutrient effects; critics noting sparse direct RCTs with hard endpoints.",
+      "Nutritional epidemiologists and cardiologists (e.g., Siri-Tarino et al., Chowdhury et al., Ramsden et al., and proponents of the food-matrix paradigm)",
+      "Researchers publishing major meta-analyses and systematic reviews (e.g., Siri-Tarino et al., Chowdhury et al., de Souza et al.) and experts emphasizing the food matrix and confounding by replacement macronutrients.",
+      "Siri-Tarino et al. 2010 (AJCN meta-analysis), Chowdhury et al. 2014 (Annals of Internal Medicine umbrella review), de Souza et al. 2015 (BMJ), Ramsden et al. 2016 (BMJ reanalyses), and researchers emphasizing food matrix effects and replacement-nutrient confounding",
+      "Siri-Tarino et al. 2010 meta-analysis; Chowdhury et al. 2014 umbrella review; de Souza et al. 2015 BMJ review; Ramsden et al. 2016 reanalyses of Sydney Diet Heart Study and Minnesota Coronary Experiment; food-matrix and replacement-nutrient critics"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Researchers publishing major meta-analyses and systematic reviews (e.g., Siri-Tarino et al., Chowdhury et al., de Souza et al.) and experts emphasizing the food matrix and confounding by replacement macronutrients.",
+        "would_settle": "Large-scale, long-term randomized controlled trials isolating saturated fat intake against a truly neutral control (without substituting specific other macronutrients) with hard CHD endpoints, or definitive Mendelian randomization studies separating saturated fat's effect from LDL-C mediation.",
+        "justification": "While major health organizations maintain that saturated fat drives CHD (largely relying on the LDL-C mechanistic pathway and substitution effects), numerous credible meta-analyses and systematic reviews dispute a direct, independent association, highlighting confounding by replacement nutrients and the importance of the food matrix."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Multiple high-profile meta-analyses of prospective cohorts (Siri-Tarino et al. 2010; Chowdhury et al. 2014; de Souza et al. 2015) finding no significant direct association; reanalyses of classic substitution trials (Ramsden et al. 2016) showing null or adverse effects of linoleic-acid replacement; researchers emphasizing food-matrix effects (dairy, meat types) over isolated nutrient effects; critics noting sparse direct RCTs with hard endpoints.",
+        "would_settle": "Large, long-term RCTs directly testing saturated fat reduction (not just substitution) on hard CHD endpoints; Mendelian randomization studies using genetic instruments for saturated fat intake specifically; prospective cohorts with detailed food-matrix and replacement-nutrient adjustment.",
+        "justification": "The claim of an 'independent driver' is explicitly weaker than the mechanistic LDL-C pathway or substitution evidence. Credible meta-analyses of prospective cohorts reach opposite conclusions, and direct RCT evidence on hard endpoints is sparse. The dispute reflects active scientific disagreement, not a settled fact."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Nutritional epidemiologists and cardiologists (e.g., Siri-Tarino et al., Chowdhury et al., Ramsden et al., and proponents of the food-matrix paradigm)",
+        "would_settle": "Long-term, large-scale randomized controlled trials directly comparing different levels of saturated fat intake with hard cardiovascular endpoints, strictly controlling for the food matrix and the specific macronutrients used as replacements.",
+        "justification": "While mainstream health organizations maintain guidelines to limit saturated fat based on its LDL-cholesterol-raising effects, multiple high-profile meta-analyses of prospective cohorts and clinical trials have failed to find a direct, independent association between saturated fat intake and coronary heart disease, leading to active scientific debate."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Siri-Tarino et al. 2010 (AJCN meta-analysis), Chowdhury et al. 2014 (Annals of Internal Medicine umbrella review), de Souza et al. 2015 (BMJ), Ramsden et al. 2016 (BMJ reanalyses), and researchers emphasizing food matrix effects and replacement-nutrient confounding",
+        "would_settle": "A large, long-duration randomized controlled trial with hard CHD endpoints comparing SFA reduction (with carefully controlled replacement macronutrients) against an isocaloric control, ideally replicated; or a definitive updated meta-analysis of such trials showing consistent direction and magnitude of effect independent of replacement nutrient.",
+        "justification": "The mechanistic link from saturated fat through LDL-C to atherosclerosis is broadly accepted, but the claim as written asserts an 'independent driver' effect on CHD events. Multiple credible meta-analyses and reanalyses (Siri-Tarino 2010, Chowdhury 2014, de Souza 2015, Ramsden 2016) find no significant direct association between SFA intake and CHD outcomes, and direct-outcome RCTs are sparse and often null. The dispute map itself acknowledges the 'independent' framing is stronger in policy documents than in primary outcome literature, indicating genuine active scientific disagreement rather than a settled fact."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Siri-Tarino et al. 2010 meta-analysis; Chowdhury et al. 2014 umbrella review; de Souza et al. 2015 BMJ review; Ramsden et al. 2016 reanalyses of Sydney Diet Heart Study and Minnesota Coronary Experiment; food-matrix and replacement-nutrient critics",
+        "would_settle": "A long-term randomized controlled trial directly manipulating saturated fat intake (not substitution) with hard CHD endpoints, or a definitive Mendelian randomization study isolating saturated fat's effect independent of LDL-C and food matrix.",
+        "justification": "The claim is framed as settled fact, but credible meta-analyses of prospective cohorts find no significant independent association, and reanalyses of key RCTs challenge the substitution benefit. The institutional consensus relies heavily on LDL-C mediation rather than direct independent effect, making the 'independent driver' claim actively contested among experts."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Mainstream support rests on: (1) mechanistic evidence that saturated fat raises LDL-C, a causal mediator of atherosclerosis per genetic and RCT evidence; (2) the AHA 2017 Presidential Advisory and WHO guidance recommending <10% of energy from saturated fat; (3) pooled cohort analyses (e.g., Li et al. 2015 in JACC) showing higher saturated fat intake associated with higher CHD risk; (4) substitution RCTs and the Hooper et al. Cochrane review (2020) suggesting replacement of saturated fat with PUFA reduces CVD events; (5) the Seven Countries Study ecological data. However, the claim of an 'independent' effect is weaker than the claim of an effect via LDL-C or via substitution with unsaturated fats.",
+      "dispute_summary": "Credible dispute comes from: (1) Siri-Tarino et al. 2010 meta-analysis (AJCN) of ~21 prospective cohorts finding no significant direct association between saturated fat and CHD; (2) Chowdhury et al. 2014 umbrella review (Annals of Internal Medicine) finding no significant association and weak evidence overall; (3) de Souza et al. 2015 (BMJ) finding no association with CVD or CHD mortality; (4) Ramsden et al. 2016 (BMJ) reanalyses of recovered Sydney Diet Heart Study and Minnesota Coronary Experiment data showing linoleic-acid substitution did not reduce and may have increased CHD mortality; (5) arguments that the food matrix (dairy, processed meat, unprocessed red meat) matters more than the nutrient; (6) concerns about confounding by replacement macronutrients (refined carbohydrates). Critics note that direct saturated-fat-vs-CHD RCTs with hard endpoints are sparse and often null.",
+      "belief_origin": "The belief originated with Ancel Keys' mid-20th-century diet-heart hypothesis, popularized via the Seven Countries Study and adopted by the AHA (1961) and US Dietary Guidelines (1980 onward). The hypothesis was built on ecological correlations and selected country comparisons, then institutionalized before modern prospective cohort methods and rigorous substitution RCTs were available. The 2010 Siri-Tarino and 2014 Chowdhury meta-analyses reignited public controversy, but the institutional consensus persisted largely on the strength of the LDL-C mechanistic link rather than direct saturated-fat-to-CHD outcome trials. The 'independent driver' framing is stronger in policy documents than in primary outcome literature.",
+      "dispute_credibility": 42.0,
+      "note": "This is a genuine live scientific controversy, not fringe denial. The dispute is strongest against the 'independent direct effect' framing specifically; the case for limiting saturated fat is considerably stronger when framed as 'replace saturated fat with unsaturated fat' or 'saturated fat raises LDL-C, which is causal.' A careful expert reviewer would say the claim as stated (independent driver) overstates the direct outcome-trial evidence, while the underlying policy recommendation (limit saturated fat, especially in Western dietary contexts) remains defensible via mechanistic and substitution evidence."
+    }
+  },
+  "manifest": {
+    "task": "Saturated fat intake is an independent driver of coronary heart disease.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:39:39.328947+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5059,
+        "output_tokens": 5283
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 440,
+          "output_tokens": 1455
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 868,
+          "output_tokens": 219
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 892,
+          "output_tokens": 642
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1008,
+          "output_tokens": 851
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 915,
+          "output_tokens": 1185
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 936,
+          "output_tokens": 931
+        }
+      ]
+    }
+  }
+}

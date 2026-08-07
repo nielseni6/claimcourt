@@ -1,0 +1,258 @@
+{
+  "claim_id": "oc_c01",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "Moderate alcohol consumption protects against cardiovascular disease.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Mendelian randomization studies, World Heart Federation, WHO, modern epidemiological analyses correcting for abstainer bias",
+      "Mendelian randomization studies, the World Heart Federation, the WHO, and modern epidemiological analyses that control for abstainer bias and residual confounding",
+      "Modern Mendelian randomization studies, large-scale cohort analyses controlling for abstainer bias and confounding, World Health Organization, World Heart Federation",
+      "Modern epidemiologists, geneticists using Mendelian randomization, the World Health Organization (WHO), and the World Heart Federation.",
+      "World Health Organization, World Heart Federation, and modern epidemiological and Mendelian randomization studies"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "World Health Organization, World Heart Federation, and modern epidemiological and Mendelian randomization studies",
+        "would_settle": "A completed, large-scale randomized controlled trial comparing moderate alcohol consumption to strict lifetime abstinence, though bias-corrected observational and genetic studies have already largely resolved the consensus.",
+        "justification": "The apparent cardiovascular benefits of moderate alcohol consumption are now widely recognized by major health organizations and modern genetic studies as an artifact of abstainer bias (sick-quitter effect) and residual confounding, rendering the claim of a protective effect factually resolved as a debunked myth."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Modern Mendelian randomization studies, large-scale cohort analyses controlling for abstainer bias and confounding, World Health Organization, World Heart Federation",
+        "would_settle": "Already settled by convergence of genetic epidemiology and bias-corrected observational evidence; further confirmation would come from additional Mendelian randomization replications or long-term randomized trials (though ethically impractical)",
+        "justification": "The J-shaped curve was an artifact of 'sick-quitter' bias and residual confounding; when these are addressed, cardiovascular risk increases monotonically with any alcohol consumption."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Modern epidemiologists, geneticists using Mendelian randomization, the World Health Organization (WHO), and the World Heart Federation.",
+        "would_settle": "A long-term, large-scale randomized controlled trial tracking cardiovascular outcomes of moderate alcohol consumption versus abstinence, though Mendelian randomization studies have already provided strong genetic causal evidence refuting the protective effect.",
+        "justification": "Rigorous modern epidemiological methods and Mendelian randomization studies have demonstrated that the previously observed 'J-shaped' protective curve was an artifact of confounding and selection bias (such as grouping sick former drinkers with lifetime abstainers). Major global health organizations now agree that moderate alcohol consumption does not offer causal cardiovascular protection."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Mendelian randomization studies, the World Heart Federation, the WHO, and modern epidemiological analyses that control for abstainer bias and residual confounding",
+        "would_settle": "A large, long-term randomized controlled trial of moderate alcohol consumption with hard cardiovascular endpoints (ethically and practically very difficult to conduct), or convergent evidence from multiple well-powered Mendelian randomization studies and rigorously controlled prospective cohort analyses",
+        "justification": "The claim was long treated as settled based on observational J-curve data, but modern methodological advances—particularly Mendelian randomization and correction for abstainer bias—have substantially undermined the protective interpretation, and major bodies like the WHO and World Heart Federation now reject it. Genuine expert disagreement persists, with some researchers still defending the J-curve while others argue the apparent protection is an artifact of confounding, making this an active scientific dispute rather than a resolved question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Mendelian randomization studies, World Heart Federation, WHO, modern epidemiological analyses correcting for abstainer bias",
+        "would_settle": "A long-term randomized controlled trial assigning people to moderate drinking vs. abstinence and measuring cardiovascular outcomes would be ideal, but is ethically and practically infeasible. The existing Mendelian randomization evidence already provides strong causal inference.",
+        "justification": "The claim is settled as false. The apparent protective effect was an artifact of confounding and selection bias (abstainer bias). Modern causal inference methods, particularly Mendelian randomization, show no benefit and instead indicate increased cardiovascular risk even at low consumption levels, a position now endorsed by major global health bodies."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "For decades, numerous observational epidemiological studies consistently identified a 'J-shaped' relationship between alcohol consumption and cardiovascular disease (CVD), suggesting that light-to-moderate drinkers (1–2 drinks daily) have lower risks of coronary heart disease than lifetime abstainers or heavy drinkers. Proposed biological mechanisms include alcohol's ability to raise HDL ('good') cholesterol, reduce fibrinogen levels (acting as a mild anticoagulant), and decrease markers of systemic inflammation.",
+      "dispute_summary": "Modern epidemiological analyses and Mendelian randomization (genetic) studies strongly dispute this claim. Critics point out that early observational studies suffered from 'abstainer bias' (grouping former drinkers who quit due to ill health with lifetime abstainers) and residual confounding (moderate drinkers typically have higher socioeconomic status, better diets, and healthier lifestyles). When these biases are controlled for, or when genetic proxies for alcohol consumption are used to mimic randomized trials, the apparent protective effect disappears, showing instead a monotonic increase in cardiovascular risks like hypertension and coronary artery disease even at low levels of consumption. Major bodies like the World Heart Federation and the WHO now state that no level of alcohol is definitively protective.",
+      "belief_origin": "The belief gained widespread traction in the 1990s with the popularization of the 'French Paradox'—the idea that red wine consumption protected French populations from heart disease despite a high-fat diet. This was reinforced by decades of simplistic observational studies and heavily promoted by the alcohol industry. The belief persists because the J-shaped curve is intuitive, highly publicized, and comforting to consumers, whereas the methodological corrections (such as Mendelian randomization and accounting for sick-quitter bias) are complex and relatively recent.",
+      "dispute_credibility": 85.0,
+      "note": "While some researchers still debate whether very low levels of consumption might have minor specific benefits, the weight of modern, high-quality epidemiological evidence has shifted the consensus to view the 'cardioprotective' effect as largely an artifact of confounding and selection bias."
+    }
+  },
+  "manifest": {
+    "task": "Moderate alcohol consumption protects against cardiovascular disease.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:38:38.635665+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3981,
+        "output_tokens": 5653
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 289,
+          "output_tokens": 1584
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 696,
+          "output_tokens": 171
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 699,
+          "output_tokens": 923
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 843,
+          "output_tokens": 613
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 726,
+          "output_tokens": 869
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 728,
+          "output_tokens": 1493
+        }
+      ]
+    }
+  }
+}

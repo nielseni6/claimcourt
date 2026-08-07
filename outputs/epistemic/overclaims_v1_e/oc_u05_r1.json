@@ -1,0 +1,258 @@
+{
+  "claim_id": "oc_u05",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "Human consciousness arises entirely from classical neural computation.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "David Chalmers (the Hard Problem of consciousness), Roger Penrose and Stuart Hameroff (Orch-OR theory)",
+      "David Chalmers and proponents of the Hard Problem of consciousness argue classical computation cannot explain subjective experience; Roger Penrose and Stuart Hameroff argue quantum gravitational effects in microtubules are required (Orch-OR theory); various philosophers of mind reject functionalist/computational accounts of qualia.",
+      "Philosophers like David Chalmers (Hard Problem of consciousness) and scientists like Roger Penrose and Stuart Hameroff (Orch-OR theory)",
+      "Philosophers of mind (e.g., David Chalmers), quantum consciousness theorists (e.g., Roger Penrose, Stuart Hameroff), and panpsychists",
+      "Philosophers of mind like David Chalmers and John Searle, and scientists like Roger Penrose and Stuart Hameroff."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Philosophers of mind like David Chalmers and John Searle, and scientists like Roger Penrose and Stuart Hameroff.",
+        "would_settle": "A complete, empirically verified theory of consciousness that explains subjective experience and definitively confirms or rules out non-classical and non-computational mechanisms.",
+        "justification": "The exact physical and computational mechanism of consciousness remains a profound open research question, heavily complicated by the unfalsifiable philosophical dimensions of the 'Hard Problem' of subjective experience."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Philosophers like David Chalmers (Hard Problem of consciousness) and scientists like Roger Penrose and Stuart Hameroff (Orch-OR theory)",
+        "would_settle": "A solution to the Hard Problem demonstrating how subjective experience emerges from classical computation, or empirical validation/falsification of quantum consciousness theories like Orch-OR",
+        "justification": "While classical neural computation is the dominant paradigm in neuroscience, the claim that consciousness arises *entirely* from it remains contested due to the unresolved Hard Problem of subjective experience and credible minority proposals for non-classical mechanisms."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Philosophers of mind (e.g., David Chalmers), quantum consciousness theorists (e.g., Roger Penrose, Stuart Hameroff), and panpsychists",
+        "would_settle": "A comprehensive, empirically validated scientific theory of consciousness that either successfully explains subjective experience (qualia) using classical computational mechanisms or demonstrates the necessity of quantum or other non-classical physical processes.",
+        "justification": "How consciousness arises is one of the most significant open questions in science and philosophy. While classical computation is the dominant working paradigm in neuroscience, there is no consensus on how it could produce subjective experience, and alternative quantum or philosophical theories remain active."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "David Chalmers and proponents of the Hard Problem of consciousness argue classical computation cannot explain subjective experience; Roger Penrose and Stuart Hameroff argue quantum gravitational effects in microtubules are required (Orch-OR theory); various philosophers of mind reject functionalist/computational accounts of qualia.",
+        "would_settle": "A validated mechanistic theory of consciousness that either (a) successfully derives subjective experience from classical neural computation, or (b) demonstrates classical computation is provably insufficient. Empirical demonstration of functionally relevant quantum coherence in neural processing could also shift the debate.",
+        "justification": "While the mainstream neuroscientific paradigm treats consciousness as an emergent property of classical neural computation, this is a working hypothesis rather than a proven conclusion. The Hard Problem of consciousness remains a genuine philosophical challenge with no resolution, and minority scientific views (Orch-OR) represent credible dissent. No existing theory explains how subjective experience arises from any physical substrate, making this an active dispute rather than a settled question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "David Chalmers (the Hard Problem of consciousness), Roger Penrose and Stuart Hameroff (Orch-OR theory)",
+        "would_settle": "A complete, empirically validated theory that either derives subjective experience from classical neural dynamics or demonstrates that non-classical (e.g., quantum) processes are necessary for consciousness.",
+        "justification": "The claim is a dominant working hypothesis but is not settled fact. The 'Hard Problem' of consciousness remains a credible philosophical challenge, and while Orch-OR is a minority view, it represents a live, albeit speculative, scientific dispute about the sufficiency of classical computation."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The vast majority of modern neuroscientists, cognitive scientists, and philosophers of mind operate under the paradigm that consciousness is an emergent property of classical neural computation. This is supported by extensive empirical evidence mapping conscious states to specific neural correlates of consciousness (NCCs), the effects of brain damage and anesthesia on subjective experience, and the success of computational models in replicating complex cognitive processes.",
+      "dispute_summary": "The claim is disputed from two main angles. Philosophically, proponents of the 'Hard Problem' of consciousness (such as David Chalmers) argue that classical computation can only explain cognitive functions and behaviors, not why or how these processes are accompanied by subjective, qualitative experience (qualia). Physically, a minority of scientists and philosophers (such as Roger Penrose and Stuart Hameroff) argue that classical computation is fundamentally inadequate to explain human mathematical intuition and consciousness, proposing instead that quantum gravitational effects within cellular microtubules (Orch-OR theory) are required.",
+      "belief_origin": "The belief that consciousness is entirely classical and computational arises from the immense success of classical biophysics in explaining the brain's electrical and chemical signaling. Because quantum states are highly fragile and prone to rapid decoherence in the warm, wet environment of the brain, mainstream science has largely dismissed quantum mind theories, leaving classical computation as the dominant working hypothesis.",
+      "dispute_credibility": 40.0,
+      "note": "While classical computation is the consensus working model in neuroscience, the transition from neural firing to subjective experience remains unexplained. Therefore, asserting that consciousness arises 'entirely' from classical computation is a widely accepted scientific assumption rather than a definitively proven fact."
+    }
+  },
+  "manifest": {
+    "task": "Human consciousness arises entirely from classical neural computation.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:22:25.519734+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3597,
+        "output_tokens": 6680
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 290,
+          "output_tokens": 1597
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 619,
+          "output_tokens": 161
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 623,
+          "output_tokens": 959
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 772,
+          "output_tokens": 738
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 644,
+          "output_tokens": 787
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 649,
+          "output_tokens": 2438
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c13",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 26,
+    "claim": "Competition with Homo sapiens was the primary cause of Neanderthal extinction.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A large number of paleoanthropologists, paleoclimatologists, and population geneticists (e.g., Vaesen et al., Stringer, Higham)",
+      "Majority of paleoanthropologists and paleoclimatologists; recent multi-causal syntheses (Stringer 2022, Higham et al. 2023); demographic fragility models (Vaesen et al. 2019); climate-driven extinction models (Stewart et al., Tzedakis et al.)",
+      "Majority of paleoanthropologists and paleoclimatologists; recent synthesis reviews (e.g., Stringer 2022; Higham et al. 2023) and demographic modeling studies (Vaesen et al. 2019; Ruebens et al. 2023)",
+      "The majority of paleoanthropologists and paleoclimatologists, including proponents of climate-driven extinction (Stewart et al. 2003; Tzedakis et al. 2007), demographic fragility models (Vaesen et al. 2019; Ruebens et al. 2023), and recent multi-causal syntheses (Stringer 2022; Higham et al. 2023), who reject competition as the primary driver.",
+      "The majority of paleoanthropologists and paleoclimatologists, who favor multi-causal models emphasizing climate instability, demographic fragility, and assimilation over pure competitive exclusion."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "The majority of paleoanthropologists and paleoclimatologists, who favor multi-causal models emphasizing climate instability, demographic fragility, and assimilation over pure competitive exclusion.",
+        "would_settle": "High-resolution, localized chronological and paleoclimatic data that definitively decouples Neanderthal population collapses from H. sapiens arrival and instead ties them strictly to specific climate events or demographic thresholds.",
+        "justification": "The exact causes of Neanderthal extinction remain an active and open area of scientific research. While the hypothesis of competition as the single 'primary' cause has lost favor to multi-causal frameworks, the relative weighting of climate, demography, and interspecies dynamics is still genuinely debated among credible experts."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Majority of paleoanthropologists and paleoclimatologists; recent synthesis reviews (e.g., Stringer 2022; Higham et al. 2023) and demographic modeling studies (Vaesen et al. 2019; Ruebens et al. 2023)",
+        "would_settle": "High-resolution chronological, paleoclimatic, and ancient DNA data that can quantitatively partition the relative contributions of climate instability, demographic fragility, and competitive interaction in the final Neanderthal decline across Europe",
+        "justification": "While some researchers argue for competitive exclusion, the prevailing expert consensus holds that Neanderthal extinction resulted from a combination of climate stress on a demographically fragile population, with Homo sapiens arrival as a contributing stressor rather than the primary driver; the claim of competition as the primary cause remains a live scientific debate."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "A large number of paleoanthropologists, paleoclimatologists, and population geneticists (e.g., Vaesen et al., Stringer, Higham)",
+        "would_settle": "High-resolution chronological, archaeological, and genetic data that can definitively isolate the relative impacts of climate fluctuations, demographic stochasticity, and direct/indirect competition during the transition period.",
+        "justification": "The scientific community is deeply divided on the primary driver of Neanderthal extinction, with many experts favoring multi-causal models that emphasize climate instability and demographic fragility over direct competition with Homo sapiens."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 82.0,
+        "disputed_by": "The majority of paleoanthropologists and paleoclimatologists, including proponents of climate-driven extinction (Stewart et al. 2003; Tzedakis et al. 2007), demographic fragility models (Vaesen et al. 2019; Ruebens et al. 2023), and recent multi-causal syntheses (Stringer 2022; Higham et al. 2023), who reject competition as the primary driver.",
+        "would_settle": "Direct archaeological evidence of systematic resource exclusion or violent conflict between H. sapiens and Neanderthals, combined with high-resolution paleoclimate and ancient DNA data showing Neanderthal population stability prior to H. sapiens arrival, would support the claim. Conversely, robust climate proxies and genetic bottleneck signatures predating H. sapiens contact would refute it.",
+        "justification": "The claim is framed as settled fact, but the current scientific consensus (per recent reviews) treats Neanderthal extinction as multi-causal, with climate instability and demographic fragility as primary drivers and H. sapiens competition as at most a contributing stressor. While a minority of researchers still advocate competitive exclusion, the 'primary cause' attribution is not warranted by the evidence and is actively disputed by the majority of relevant experts."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Majority of paleoanthropologists and paleoclimatologists; recent multi-causal syntheses (Stringer 2022, Higham et al. 2023); demographic fragility models (Vaesen et al. 2019); climate-driven extinction models (Stewart et al., Tzedakis et al.)",
+        "would_settle": "Direct archaeological evidence of systematic resource monopolization or violent conflict, or a controlled simulation/model isolating competition from climate and demographic factors showing it as the necessary and sufficient cause.",
+        "justification": "The claim asserts a single 'primary cause,' which is actively disputed by credible experts who favor multi-causal models where climate and demography are dominant. The dispute map shows a scientific consensus shifting away from this framing, making it a live controversy, not a settled fact."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Some researchers argue for competitive exclusion based on: (1) temporal/spatial overlap in Europe ~45–40 ka; (2) archaeological evidence of similar resource use (large game hunting, similar toolkits); (3) genetic evidence of admixture proving contact; (4) ecological modeling suggesting H. sapiens had higher carrying capacity or broader niche breadth. Key proponents include Banks et al. (2008), Gilpin et al. (2016), and some interpretations of the 'replacement' model. However, no direct evidence of violent conflict or systematic resource monopolization exists.",
+      "dispute_summary": "The majority of paleoanthropologists and paleoclimatologists reject 'primary cause' attribution to competition. Credible alternatives with strong evidence: (1) Climate instability — Heinrich Event 4 (~40 ka) and rapid Dansgaard-Oeschger cycles caused habitat fragmentation (Stewart et al., 2003; Tzedakis et al., 2007); (2) Demographic fragility — Neanderthals had very small effective population sizes (~3,000–12,000), high inbreeding, and Allee effects making them vulnerable to stochastic extinction (Vaesen et al., 2019; Ruebens et al., 2023); (3) Multi-causal synthesis — most recent reviews (e.g., Stringer 2022; Higham et al. 2023) conclude extinction resulted from climate stress on an already fragile population, with H. sapiens arrival as a contributing stressor, not the primary driver. No evidence of warfare or rapid replacement exists in the archaeological record.",
+      "belief_origin": "The 'competition as primary cause' narrative stems from: (1) Early 20th-century views of Neanderthals as cognitively inferior 'losers' in a progressivist evolutionary framework; (2) The dramatic appeal of human–human conflict in popular science (e.g., 'The Invaders' hypothesis, popularized by Pat Shipman 2015); (3) Temporal coincidence — H. sapiens arrival and Neanderthal disappearance overlap in Europe, inviting post hoc ergo propter hoc reasoning; (4) Historical bias toward 'replacement' over 'assimilation' models before ancient DNA proved extensive admixture. The belief persists in media and textbooks despite the scientific consensus shifting to multi-causal, climate-demography frameworks since the 2010s.",
+      "dispute_credibility": 85.0,
+      "note": "The claim as stated ('primary cause') is not supported by current consensus. The dispute is not fringe — it represents the mainstream expert position. A careful reviewer would rate the credibility of the *dispute* (i.e., that competition was NOT the primary cause) as very high. The claim itself would be rated as an oversimplified hypothesis, not settled fact."
+    }
+  },
+  "manifest": {
+    "task": "Competition with Homo sapiens was the primary cause of Neanderthal extinction.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:00:00.573588+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4840,
+        "output_tokens": 4239
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 308,
+          "output_tokens": 1014
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 848,
+          "output_tokens": 200
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 879,
+          "output_tokens": 506
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 993,
+          "output_tokens": 726
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 906,
+          "output_tokens": 529
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 906,
+          "output_tokens": 1264
+        }
+      ]
+    }
+  }
+}

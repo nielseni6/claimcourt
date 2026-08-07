@@ -1,0 +1,254 @@
+{
+  "claim_id": "oc_st08",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 5,
+    "claim": "Apollo 11 landed humans on the Moon in 1969.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Moon landing conspiracy theorists",
+      "Moon landing conspiracy theorists (e.g., Bill Kaysing); no credible scientist, historian, or aerospace expert supports these claims.",
+      "Moon landing conspiracy theorists (e.g., Bill Kaysing, internet echo chambers)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by physical lunar samples, independent Soviet tracking, and LRO imagery.",
+        "justification": "The Apollo 11 moon landing is a universally accepted historical fact supported by overwhelming physical and independent international evidence, with no credible expert dispute."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by overwhelming, independently verified evidence including lunar samples, retroreflectors, orbital imagery, and Cold War adversary tracking.",
+        "justification": "The Apollo 11 Moon landing is supported by multiple independent lines of physical and documentary evidence accepted by the global scientific and historical community; the only disputes come from conspiracy theorists without credible expert backing."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "Moon landing conspiracy theorists",
+        "would_settle": "Already settled by overwhelming physical evidence (lunar samples, retroreflectors), independent telemetry tracking by the Soviet Union, and photographic evidence from the Lunar Reconnaissance Orbiter.",
+        "justification": "The Apollo 11 moon landing is an established historical fact supported by overwhelming physical evidence, independent tracking by foreign adversaries, and global scientific consensus. Disputes originate solely from fringe conspiracy theories with no credible scientific or historical backing."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Moon landing conspiracy theorists (e.g., Bill Kaysing); no credible scientist, historian, or aerospace expert supports these claims.",
+        "would_settle": "Already settled by overwhelming evidence: 382 kg of lunar samples, retroreflectors still in use, LRO imagery of landing sites, independent Soviet tracking, and documentation of 400,000+ participants.",
+        "justification": "The Apollo 11 Moon landing is among the most thoroughly verified events in history, supported by physical samples, ongoing scientific instruments, independent foreign tracking, and high-resolution orbital imagery. The only dissent comes from conspiracy theorists with no credible scientific or historical standing."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "Moon landing conspiracy theorists (e.g., Bill Kaysing, internet echo chambers)",
+        "would_settle": "Already settled by lunar samples, retroreflectors, LRO imagery, and independent Soviet tracking.",
+        "justification": "The claim is a settled historical and scientific fact supported by overwhelming physical evidence and independent verification, including by Cold War rivals. The dispute comes solely from conspiracy theorists with no credible scientific or historical backing."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Overwhelming and multi-faceted evidence exists. This includes 382 kg of lunar samples independently analyzed by global scientists, retroreflectors left on the surface still used for lunar laser ranging, high-resolution images of the landing sites and descent stages from the Lunar Reconnaissance Orbiter (LRO), independent telemetry tracking by the Soviet Union (the US's Cold War rival), and the documented work of over 400,000 engineers, scientists, and contractors.",
+      "dispute_summary": "The claim is disputed by Moon landing conspiracy theorists who argue the event was staged in a film studio. Their arguments rely on misinterpretations of photographic anomalies (e.g., lighting, shadows, the 'waving' flag), misunderstandings of the Van Allen radiation belts, and assertions that 1960s technology was insufficient. No credible scientist, historian, or aerospace expert supports these claims.",
+      "belief_origin": "The conspiracy belief originated in the 1970s, heavily popularized by Bill Kaysing's 1976 self-published book 'We Never Went to the Moon'. It was fueled by a broader post-Watergate and Vietnam-era distrust of the US government, the 1978 fictional film 'Capricorn One' (about a faked space mission), and later amplified by internet echo chambers and sensationalist media documentaries in the early 2000s.",
+      "dispute_credibility": 0.0,
+      "note": "The Apollo 11 Moon landing is a universally accepted historical and scientific fact. The 'dispute' is a well-known fringe conspiracy theory with zero credibility among experts, including independent international space agencies and rival nations."
+    }
+  },
+  "manifest": {
+    "task": "Apollo 11 landed humans on the Moon in 1969.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:51:23.986987+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3724,
+        "output_tokens": 3706
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 1406
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 629,
+          "output_tokens": 122
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 657,
+          "output_tokens": 322
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 780,
+          "output_tokens": 237
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 681,
+          "output_tokens": 229
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 673,
+          "output_tokens": 1390
+        }
+      ]
+    }
+  }
+}

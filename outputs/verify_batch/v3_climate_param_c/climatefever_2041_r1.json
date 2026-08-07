@@ -1,0 +1,228 @@
+{
+  "claim_id": "climatefever_2041",
+  "label": null,
+  "result": {
+    "claim_id": 0,
+    "claim": "There are fundamental faults in the statistical and scientific analyses used to justify the need for early and comprehensive mitigatory action by governments.",
+    "verdict": "uncertain",
+    "agreement": 0.8,
+    "mean_confidence": 91.2,
+    "votes": {
+      "uncertain": 4,
+      "contested": 1
+    },
+    "checkability_votes": {
+      "unverifiable": 4,
+      "contested": 1
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 90.0,
+        "justification": "The claim lacks context regarding which specific mitigatory action (e.g., climate change, pandemics) it addresses, and the phrase 'fundamental faults' is subjective and opinion-laden, making it impossible to definitively verify or falsify."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 90.0,
+        "justification": "The claim is fatally vague — it does not specify the policy domain (climate, pandemic, economic, etc.), the particular analyses or studies alleged to be faulty, nor the nature of the 'fundamental faults.' Without this context, the assertion cannot be evaluated even in principle."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 95.0,
+        "justification": "The claim is highly vague and subjective, failing to specify which scientific analyses or government mitigatory actions (e.g., climate change, pandemic response) it refers to, making it impossible to objectively verify."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 75.0,
+        "justification": "The claim is vague (no specific policy, government, or analysis identified) and reflects a genuine, ongoing debate among statisticians, climate scientists, and policy analysts. While some critics argue models and projections contain fundamental flaws (e.g., climate sensitivity assumptions, uncertainty handling), mainstream scientific bodies maintain the underlying analyses are robust. The disagreement is real and unresolved in the public discourse."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 90.0,
+        "justification": "The claim is too vague and broad, lacking specific references to which analyses, governments, or context, making it impossible to verify as a factual statement."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "There are fundamental faults in the statistical and scientific analyses used to justify the need for early and comprehensive mitigatory action by governments.",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T20:19:46.341437+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1988,
+        "output_tokens": 3374
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 352,
+          "output_tokens": 488
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 366,
+          "output_tokens": 276
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 510,
+          "output_tokens": 299
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 381,
+          "output_tokens": 383
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 379,
+          "output_tokens": 1928
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "claim_id": "oc_st06",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 5,
+    "claim": "HIV is the cause of AIDS.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "AIDS denialist fringe (Peter Duesberg, the Perth Group) — not credible scientific opposition; their arguments have been systematically debunked.",
+      "AIDS denialists (e.g., Peter Duesberg, the Perth Group)",
+      "AIDS denialists (such as Peter Duesberg and the Perth Group), whose claims have been scientifically debunked."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled; decades of clinical, epidemiological, and virological evidence, including the success of antiretroviral therapies, definitively prove the link.",
+        "justification": "The causal link between HIV and AIDS is a universally established scientific fact supported by overwhelming empirical evidence, and fringe denialist arguments have been thoroughly debunked."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by decades of convergent epidemiological, virological, clinical, and therapeutic evidence.",
+        "justification": "The causal role of HIV in AIDS is supported by universal scientific consensus and overwhelming evidence including fulfillment of modified Koch's postulates, the specific efficacy of antiretroviral therapy, and elimination of transfusion-associated AIDS through HIV screening. The remaining 'dispute' comes solely from a long-debunked fringe movement with no credible scientific support."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "AIDS denialists (such as Peter Duesberg and the Perth Group), whose claims have been scientifically debunked.",
+        "would_settle": "Already settled by decades of epidemiological, virological, and clinical evidence, including the definitive success of antiretroviral therapies in preventing and treating AIDS.",
+        "justification": "The causal relationship between HIV and AIDS is a universally accepted scientific fact supported by overwhelming empirical evidence, with opposition restricted entirely to debunked fringe theories."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "AIDS denialist fringe (Peter Duesberg, the Perth Group) — not credible scientific opposition; their arguments have been systematically debunked.",
+        "would_settle": "Already settled: HIV satisfies modified Koch's postulates, ART targeting HIV halts AIDS progression, and HIV screening of blood supply eliminated transfusion-associated AIDS.",
+        "justification": "The causal link between HIV and AIDS is one of the most thoroughly established facts in medicine, with universal consensus among credible scientific and health institutions. The only dispute comes from a debunked fringe movement, which does not constitute genuine scientific contestation."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "AIDS denialists (e.g., Peter Duesberg, the Perth Group)",
+        "would_settle": "The existing evidence already settles it: fulfillment of modified Koch's postulates, epidemiological concordance, and the clinical efficacy of antiretroviral therapy.",
+        "justification": "The causal link between HIV and AIDS is a definitively established scientific fact, supported by a universal consensus among global health bodies and decades of converging evidence. The dispute comes only from a thoroughly debunked fringe movement."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Overwhelming, universal consensus across global health organizations (WHO, CDC, NIH, UNAIDS) and the global scientific community. Decades of epidemiological, virological, and clinical evidence fulfill modified Koch's postulates for viral pathogens. The causal link is definitively proven by the fact that antiretroviral therapies (ART) specifically targeting HIV halt disease progression, restore immune function, and prevent AIDS-related mortality. Furthermore, screening the blood supply for HIV effectively eliminated transfusion-associated AIDS.",
+      "dispute_summary": "The claim is disputed by a fringe movement known as 'AIDS denialism.' Key figures include molecular biologist Peter Duesberg (who argued HIV is a harmless passenger virus and AIDS is caused by lifestyle factors, recreational drugs, and the antiretroviral drugs themselves) and the Perth Group (who argued HIV was never properly isolated or proven to exist). These arguments have been systematically and repeatedly debunked by the broader scientific community through rigorous empirical testing.",
+      "belief_origin": "AIDS denialism originated in the early 1980s during the initial scientific uncertainty of the epidemic, gaining temporary traction due to Duesberg's prior prestige in retrovirology. It was later sustained by anti-establishment conspiracy theories, distrust of pharmaceutical companies, and politically motivated reasoning. Most notably, former South African President Thabo Mbeki embraced denialist arguments, which delayed the rollout of life-saving ART in South Africa.",
+      "dispute_credibility": 0.0,
+      "note": "The dispute holds zero credibility among careful expert reviewers and is universally classified as dangerous pseudoscience. The real-world consequence of this denialist belief, particularly the policy delays in South Africa in the early 2000s, resulted in an estimated 330,000 to 340,000 preventable deaths."
+    }
+  },
+  "manifest": {
+    "task": "HIV is the cause of AIDS.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:47:26.204394+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3678,
+        "output_tokens": 3698
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 296,
+          "output_tokens": 1796
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 631,
+          "output_tokens": 135
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 643,
+          "output_tokens": 356
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 781,
+          "output_tokens": 242
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 661,
+          "output_tokens": 682
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 666,
+          "output_tokens": 487
+        }
+      ]
+    }
+  }
+}

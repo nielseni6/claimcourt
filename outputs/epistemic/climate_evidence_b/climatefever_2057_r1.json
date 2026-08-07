@@ -1,0 +1,402 @@
+{
+  "claim_id": "climatefever_2057",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "The increase in atmospheric methane, a greenhouse gas, in the latter part of the 20th century was explained as coming from expansion of grazing and rice cultivation, but the cause was found to be leaking gas pipelines in the Soviet Union which are now being properly managed and maintained.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Evidence [1] (PNAS 2024) directly contradicts the claim, finding that methane emissions from Turkmenistan oil/gas infrastructure INCREASED following the Soviet collapse, not decreased. Evidence [2] and [8] show Russian pipelines continue to leak massively, contradicting the 'properly managed' assertion. The dispute map correctly notes the scientific consensus never settled on Soviet pipeline leaks as the primary cause of the late-20th-century methane increase.",
+      "Scientific consensus (IPCC AR6, Global Carbon Project, NOAA), isotopic studies, satellite observations (e.g., He et al. 2024), and recent leak detection data",
+      "Scientific consensus attributing late-20th-century methane increases to multiple sources (including agriculture) and recent evidence of ongoing, unmanaged Russian pipeline leaks.",
+      "Scientific evidence shows the methane slowdown hypothesis attributing the decline to Soviet pipeline repairs is contradicted by satellite data, and the broader claim ignores the major, ongoing role of agriculture.",
+      "scientific consensus and satellite observations"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Scientific consensus attributing late-20th-century methane increases to multiple sources (including agriculture) and recent evidence of ongoing, unmanaged Russian pipeline leaks.",
+        "would_settle": "Recent satellite observations and investigative reports confirming massive, ongoing methane leaks from Russian infrastructure due to lack of maintenance, alongside climate assessments showing agriculture remains a primary methane source.",
+        "justification": "The claim is false because the late-20th-century methane increase is attributed to a mix of sources including agriculture and wetlands, not solely Soviet pipelines, and recent evidence demonstrates that Russian gas infrastructure continues to suffer from massive, unmanaged leaks.",
+        "cited_items": [
+          1,
+          2,
+          8
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Scientific consensus (IPCC AR6, Global Carbon Project, NOAA), isotopic studies, satellite observations (e.g., He et al. 2024), and recent leak detection data",
+        "would_settle": "Comprehensive multi-source attribution studies for late-20th-century methane budget with consensus from IPCC or similar authoritative assessment, plus verified emission reductions from Russian pipeline infrastructure",
+        "justification": "The claim misrepresents a contested hypothesis about the 1990s methane slowdown as a settled explanation for the entire late-20th-century increase, and falsely asserts Russian pipelines are now properly managed despite satellite evidence of ongoing large leaks.",
+        "cited_items": [
+          1,
+          2,
+          8,
+          0,
+          5
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "scientific consensus and satellite observations",
+        "would_settle": "n/a",
+        "justification": "Recent satellite analysis shows that methane emissions from Soviet oil and gas infrastructure actually increased after the collapse of the USSR due to infrastructure failure, and Russian pipelines continue to suffer from major ongoing leaks rather than being properly managed and maintained.",
+        "cited_items": [
+          1,
+          2,
+          8
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Evidence [1] (PNAS 2024) directly contradicts the claim, finding that methane emissions from Turkmenistan oil/gas infrastructure INCREASED following the Soviet collapse, not decreased. Evidence [2] and [8] show Russian pipelines continue to leak massively, contradicting the 'properly managed' assertion. The dispute map correctly notes the scientific consensus never settled on Soviet pipeline leaks as the primary cause of the late-20th-century methane increase.",
+        "would_settle": "A claim is settled false because: (a) Soviet pipeline leaks were never the established explanation for the late-20th-century methane rise — they were one hypothesis among many, and isotopic/inversion studies consistently show microbial/agricultural sources dominated; (b) the PNAS 2024 study [1] found emissions increased, not decreased, after the USSR collapse; (c) Russian pipeline infrastructure remains demonstrably leaky per [2] and [8].",
+        "justification": "The claim misrepresents a once-prominent but never-settled hypothesis (Soviet pipeline leaks contributing to the 1990s methane growth-rate slowdown) as the established explanation for the entire late-20th-century methane increase. Tier-A evidence [1] explicitly casts doubt on this hypothesis by showing increased post-collapse emissions in Turkmenistan, and evidence [2] and [8] directly refute the assertion that Russian pipelines are now properly managed.",
+        "cited_items": [
+          1,
+          2,
+          8
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Scientific evidence shows the methane slowdown hypothesis attributing the decline to Soviet pipeline repairs is contradicted by satellite data, and the broader claim ignores the major, ongoing role of agriculture.",
+        "would_settle": "A comprehensive atmospheric inversion study or IPCC assessment explicitly attributing the entire late-20th-century methane increase to Soviet pipelines and confirming their current proper management.",
+        "justification": "The claim is false. Evidence [1] directly refutes the hypothesis that the Soviet collapse and pipeline repairs caused the 1990s methane slowdown, showing emissions from a major Soviet republic actually increased. The claim also falsely presents this as the sole cause of the increase, ignoring the well-documented major role of agriculture [0][5] and the fact that Russian pipelines remain leaky [2][8].",
+        "cited_items": [
+          1,
+          0,
+          5,
+          2,
+          8
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Atmospheric methane did increase markedly in the latter 20th century (from ~1.6 ppm in 1980 to ~1.75 ppm by 2000). Early IPCC assessments (1990, 1995) highlighted agriculture (rice paddies, enteric fermentation) as major anthropogenic sources. The hypothesis that Soviet natural gas pipeline leaks contributed significantly was proposed in the late 1980s/early 1990s (e.g., Crutzen 1987; Khalil & Rasmussen 1990) and gained attention as a possible explanation for the slowdown in methane growth rates during the 1990s following the Soviet Union's collapse.",
+      "dispute_summary": "The scientific consensus never settled on Soviet pipeline leaks as the primary or sole cause of the late-20th-century methane increase. Multiple lines of evidence contradict the claim: (1) Isotopic (δ13C) and atmospheric inversion studies consistently show microbial sources (wetlands, agriculture, waste) dominated the late-20th-century increase, with fossil fuels contributing ~20-30%. (2) The 1990s growth-rate slowdown is attributed to a combination of reduced wetland emissions, increased OH sink, and possibly reduced fossil fuel emissions — not solely Soviet pipeline repairs. (3) Post-2007 methane resurgence carries a strongly microbial isotopic signature, implicating wetlands and agriculture, not fossil infrastructure. (4) Russian gas infrastructure remains leaky; satellite and aerial surveys (e.g., EDF, Kayrros) document large ongoing emissions. Major assessments (IPCC AR6, Global Carbon Project, NOAA) treat the late-20th-century methane budget as multi-source and unresolved, not explained by a single fixed cause.",
+      "belief_origin": "The claim appears to conflate a once-prominent hypothesis (Soviet leaks as a major factor in the 1990s growth-rate slowdown) with a settled explanation for the entire late-20th-century increase. It may stem from media simplification of early 1990s papers, from industry narratives minimizing agricultural emissions, or from confusion between the growth-rate slowdown (1990s) and the long-term increase (1980s-1990s). The assertion that pipelines \"are now being properly managed\" reflects a political or industry talking point, not measured emission reductions.",
+      "dispute_credibility": 85.0,
+      "note": "The claim presents a contested, partial hypothesis as settled fact and misrepresents the current state of the methane budget. The dispute is not fringe — it reflects the mainstream scientific position that methane's late-20th-century rise was multi-source and that fossil fuel leaks were a significant but not dominant contributor."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "Soviet gas pipeline leaks atmospheric methane 20th century",
+        "methane increase rice cultivation grazing false",
+        "Soviet Union pipeline maintenance methane emissions",
+        "The increase in atmospheric methane, a greenhouse gas, in the latter part of the 20th century was explained as coming from expansion of grazing and rice cultivation, but the cause was found to be leaking gas pipelines in the Soviet Union which are now being properly managed and maintained. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:38:49.090650+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12432061",
+          "title": "Advances in mitigating methane emissions from rice cultivation - PMC",
+          "tier": "A",
+          "text": "Advances in mitigating methane emissions from rice cultivation: past, present, and future strategies - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Environ Sci Pollut Res Int . 2025 Aug 19;32(34):20232–20247. doi: 10.1007/s11356-025-36776-8 Advances in mitigating methane emissions from rice cultivation: past, present, and future strategies Tran Dang Xuan Tran Dang Xuan 1 Transdisciplinary Science and Engineering Program, Graduate School of Advanced Science and Engineering, Hiroshima University, Hiroshima, 739-8529 Japan 2 Center for the Planetary Health and Innovation Science (PHIS), The IDEC Institute, Hiroshima University, Hiroshima, 739-8529 Japan 3 Faculty of Smart Agriculture, Graduate School of Innovation and Practice for Smart Society, Hiroshima University, Hiroshima, 739-8529 Japan Find articles by Tran Dang Xuan 1, 2, 3, ✉ , Tran Thi Ngoc Minh Tran Thi Ngoc Minh 4 Victory Christian Academy, 810 Buena Vista Way, Chula Vista, CA 91910 USA Find articles by Tran Thi Ngoc Minh 4 , Ramin Rayee Ramin Rayee 1 Transdisciplinary Science and Engineering Program, Graduate School of Advanced Science and Engineering, Hiroshima University, Hiroshima, 739-8529 Japan Find articles by Ramin Rayee 1 , Ngo Duy Dong Ngo Duy Dong 3 Faculty of Smart Agriculture, Graduate School of Innovation and Practice for Smart Society, Hiroshima University, Hiroshima, 739-8529 Japan Find articles by Ngo Duy Dong 3 , Nguyen Xuan Chien Nguyen Xuan Chien 3 Faculty of Smart Agriculture, Graduate School of Innovation and Practice for Smart Society, Hiroshima University, Hiroshima, 739-8529 Japan Find articles by Nguyen Xuan Chien 3 Author information Article notes Copyright and License information 1 Transdisciplinary Science and Engineering Program, Graduate School of Advanced Science and Engineering, Hiroshima University, Hiroshima, 739-8529 Japan 2 Center for the Planetary Health and Innovation Science (PHIS), The IDEC Institute, Hiroshima University, Hiroshima, 739-8529 Japan 3 Faculty of Smart Agriculture, Graduate School of Innovation and Practice for Smart Society, Hiroshima University, Hiroshima, 739-8529 Japan 4 Victory Christian Academy, 810 Buena Vista Way, Chula Vista, CA 91910 USA Responsible Editor: Zhihong Xu ✉ Corresponding author. Received 2025 May 7; Accepted 2025 Jul 16; Issue date 2025. © The Author(s) 2025 Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/ . PMC Copyright notice PMCID: PMC12432061 PMID: 40830603 Abstract This paper analyzes methane emissions from rice cultivation, a major source of global methane (10–12% of emissions), driven by traditional flooding practices that create anaerobic conditions. Before 2000, continuous flooding was the dominant rice irrigation method, promoting methanogenesis and increasing methane (CH₄) emissions. Since then, practices like alternate wetting and drying (AWD), biochar application, and mid-season drainage, have significantly cut CH₄ emissions by 41.37%, 28.97%, and 23.87%, respectively. Financial mechanisms such as carbon credits, the Clean Development Mechanism (CDM), and Sustainable Rice Platform (SRP) certification now incentivize farmers to adopt low-emission techniques. These changes in water management, fertilizers, soil treatment, and policy have collectively improved methane reduction efficiency, supporting global sustainability goals. Precisions agriculture (IoT, drones, and machine learning) enabling optimized water and nutrient management. Policy mechanisms, including carbon credits and SRP certification, further incentivize sustainable practices. However, adoption faces barriers like high costs, limited training, and policy gaps. The paper also identifies future directions, including the development of stress-tolerant rice varieties, optimized microbial inoculants, and large-scale trials of AWD and IoT systems in low-income regions. Graphical Abstract Keywords: Methane emission, Rice cultivation, Climate change, Alternate wetting and drying (AWD), Biochar, Carbon credits Introduction Rice cultivation contributes approximately 10–12% of global anthropogenic methane emissions, primarily due to anaerobic decomposition in flooded fields (Sossa et al. 2022 ). In Thailand, rice production accounts for nearly 60% of agricultural greenhouse gas emissions, predominantly methane (Gupta et al. 2021 ). In Vietnam, rice production is a major source of greenhouse gas emissions, with methane accounting for a substantial portion. A meta-analysis of 36 field sites across the country revealed that methane emission factors vary significantly across different regions and cropping seasons. The study fo",
+          "sha256_10": "824fd6d688",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10963001",
+          "title": "Increased methane emissions from oil and gas following the ...",
+          "tier": "A",
+          "text": "Increased methane emissions from oil and gas following the Soviet Union’s collapse - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Proc Natl Acad Sci U S A . 2024 Mar 12;121(12):e2314600121. doi: 10.1073/pnas.2314600121 Increased methane emissions from oil and gas following the Soviet Union’s collapse Tai-Long He Tai-Long He a Department of Atmospheric Sciences, University of Washington, Seattle, WA 98195 Find articles by Tai-Long He a, 1 , Ryan J Boyd Ryan J Boyd a Department of Atmospheric Sciences, University of Washington, Seattle, WA 98195 Find articles by Ryan J Boyd a, 2 , Daniel J Varon Daniel J Varon b John A. Paulson School of Engineering and Applied Sciences, Harvard University, Cambridge, MA 02138 Find articles by Daniel J Varon b , Alexander J Turner Alexander J Turner a Department of Atmospheric Sciences, University of Washington, Seattle, WA 98195 Find articles by Alexander J Turner a, 1 Author information Article notes Copyright and License information a Department of Atmospheric Sciences, University of Washington, Seattle, WA 98195 b John A. Paulson School of Engineering and Applied Sciences, Harvard University, Cambridge, MA 02138 1 To whom correspondence may be addressed. Email: taihe@uw.edu or turneraj@uw.edu . Edited by James Kasting, The Pennsylvania State University, University Park, PA; received August 23, 2023; accepted January 31, 2024 2 Present address: Department of Civil and Environmental Engineering, Princeton University, Princeton, NJ 08544. Received 2023 Aug 23; Accepted 2024 Jan 31; Issue date 2024 Mar 19. Copyright © 2024 the Author(s). Published by PNAS. This open access article is distributed under Creative Commons Attribution License 4.0 (CC BY) . PMC Copyright notice PMCID: PMC10963001 PMID: 38470920 Significance The rate of increase in atmospheric methane concentrations abruptly declined in the early 1990s. This decline in the growth rate is known as the “methane slowdown.” Previous work attributed the methane slowdown to a reduction in oil and gas emissions from the former Soviet Union following its collapse. Our work uses historical satellite imagery and deep learning to quantify the methane emissions in Turkmenistan, a major oil- and gas-producing Soviet republic, from 1986 to 2011. We find widespread methane intensity from oil and gas infrastructure that results in an increase in Turkmen methane emissions following the collapse, casting doubt on the hypothesis that the collapse of the Soviet Union drove the methane slowdown. Keywords: methane, deep learning, remote sensing, plume detection, fossil fuel Abstract Global atmospheric methane concentrations rose by 10 to 15 ppb/y in the 1980s before abruptly slowing to 2 to 8 ppb/y in the early 1990s. This period in the 1990s is known as the “methane slowdown” and has been attributed in part to the collapse of the former Soviet Union (USSR) in December 1991, which may have decreased the methane emissions from oil and gas operations. Here, we develop a methane plume detection system based on probabilistic deep learning and human-labeled training data. We use this method to detect methane plumes from Landsat 5 satellite observations over Turkmenistan from 1986 to 2011. We focus on Turkmenistan because economic data suggest it could account for half of the decline in oil and gas emissions from the former USSR. We find an increase in both the frequency of methane plume detections and the magnitude of methane emissions following the collapse of the USSR. We estimate a national loss rate from oil and gas infrastructure in Turkmenistan of more than 10% at times, which suggests the socioeconomic turmoil led to a lack of oversight and widespread infrastructure failure in the oil and gas sector. Our finding of increased oil and gas methane emissions from Turkmenistan following the USSR’s collapse casts doubt on the long-standing hypothesis regarding the methane slowdown, begging the question: “what drove the 1992 methane slowdown?” Atmospheric methane has exhibited both periods of rapid growth and stabilization since in situ observations began in the early 1980s. There has been much debate about the causes of these variations ( 1 – 16 ). One such variation occurred in the early 1990s when the methane growth rate ( d [ CH 4 ] / d t ) abruptly declined from 10 to 15 ppb/y to 2 to 8 ppb/y in 1992. This change in the methane growth rate is referred to as the “methane slowdown.” Previous work observed a decline in the inter-polar difference (IPD; difference between Arctic and Antarctic methane concentrations) that coincided with the methane slowdown ( 1 , 2 , 17 ). Analysis of stable carbon isotopes of methane ( δ 13 C-CH 4 ) suggested a decline in isotopically heavy sources ( 4 ) in the early 1990s, such as oil and gas (O&G), or an increase in light sources [e.g., wetlands ( 18 , 19 )]. Following this, previous work ( 1 , 2 , 4 ) hypothesized that the collapse of the USSR contributed to the abrupt change in methane growth rate in 1992 due to a decrease in O&G production, resulting in lower methane emissions from a high-latitude source. This hypothesis is compatible with both the constraints from the IPD and δ 13 C-CH 4 . However, recent work has shown how the IPD is affected by extra-polar emissions and variations in atmospheric transport ( 20 ), meaning the IPD may not reflect changes in high-latitude sources as originally hypothesized. ",
+          "sha256_10": "f6d5ee0bd7",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.washingtonpost.com/climate-environment/interactive/2021/russia-greenhouse-gas-emissions",
+          "title": "Russia’s greenhouse gas emissions: Satellites find, monitor methane leaks in country - Washington Post",
+          "tier": "B",
+          "text": "# Russia allows methane leaks at planet’s peril. On the morning of Friday, June 4, an underground gas pipeline running through the ancient state of Tatarstan sprang a leak. The four-year-old Copernicus Sentinel-5P, which orbits the planet 14 times a day, looks for traces of methane and other gases. At 11:01 a.m. in Moscow, the satellite spotted a methane leak on the edge of its field of vision. Crews from the natural gas giant Gazprom hurried to repair a defect in the steel pipeline and stem the rush of methane *—* an invisible but powerful greenhouse gas *—* which was escaping into the atmosphere at a breakneck rate of approximately 395 metric tons an hour. These sentinels in the sky are auguring an era of data transparency as their patrons seek to safeguard the planet by closing the gap between the amount of methane that scientists know is in the atmosphere versus what is reported from the ground — industry by industry, pipeline by pipeline, leak by leak.",
+          "sha256_10": "323f9bb9a2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.jstor.org/stable/43734912",
+          "title": "TWENTIETH CENTURY SOURCES OF METHANE IN THE ...",
+          "tier": "C",
+          "text": "by T Quirk · 2010 · Cited by 16 — Russian pipeline losses in the period from 1984 through to 1992. Solid lines are average estimates of Soviet pipeline emission changes",
+          "sha256_10": "819ff15e62",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/CatastrophicFailure/comments/g5kifl/on_4_june_1989_in_soviet_union_a_900_meter_faulty",
+          "title": "On 4 June 1989 in Soviet Union, a 900 meter faulty gas ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://carboncontainmentlab.org/updates/posts/hidden-in-plain-sight-an-overview-of-rice-paddy-methane-mitigation",
+          "title": "Hidden in Plain Sight: An Overview of Rice Paddy Methane Mitigation | Carbon Containment Lab",
+          "tier": "C",
+          "text": "Hidden in Plain Sight: An Overview of Rice Paddy Methane Mitigation | Carbon Containment Lab How We Work Programs & Projects Who We Are Blog Tools & Publications Carbon Sources Job & Career Opportunities Giving Post Hidden in Plain Sight: An Overview of Rice Paddy Methane Mitigation Carbon Sources Agriculture Programs Superpollutants June 09, 2025 Hidden in Plain Sight: An Overview of Rice Paddy Methane Mitigation By: Leslie Guerra & Justin Freiberg Background image at the top of this article belongs to Nguyen Huy Kham/REUTERS The life of a typical rice farmer involves long hours of labor-intensive work under a blazing sun. In the Takéo province of Cambodia, multigenerational families plant, tend, and harvest rice by hand. [1] This is hard work—it involves constant stooping and twisting on the field, and disease-carrying ticks and flies. Many rice farmers do not earn enough to meet their daily needs, complicating financial access to healthcare. [2] , [3] Another major threat from the rice paddies is invisible to the naked eye and relevant far beyond the paddies of monsoon Asia—methane. This super pollutant plays a major role in raising global temperatures, which are projected to reduce rice yields and worsen farming conditions. [4] The large amount of methane emitted from rice paddies is a serious problem, but there is an opportunity for large-scale change. The Intergovernmental Panel on Climate Change estimates that rice paddies emit approximately 60 million metric tons of methane every year, representing 10 to 12 percent of global methane emissions. [5] These emissions are spread across more than 165 million hectares of land, with an overwhelming majority in Monsoon Asia. [6] Over 80 percent of the 144 million rice farmers work on rice fields of less than two hectares in size. [7] , [8] These emissions stand to grow. Due to the growth in rice demand and production expected by 2040, one study estimates that methane emissions from rice paddies in South and Southeast Asia will increase by almost 40 percent. [9] Methane is produced from rice paddies through the anaerobic decomposition of organic matter, which primarily consists of rice plant residues and manure, if applied. [10] Anaerobic conditions, where there is little to no oxygen in the soil, are especially common in rice cultivation as over 75 percent of global rice cultivation occurs in flooded fields. [11] These conditions lead to higher methanogenic bacteria populations, which grow as the soil submersion period increases. The methane produced by methanogens is emitted into the atmosphere through three mechanisms: plant-mediated transport, ebullition, and diffusion. Plant-mediated transport—the release of methane through plant aerenchyma, the porous tissue that allows for gas exchange—releases 90 percent of the methane. Ebullition, the release of methane from the soil via bubbles, is responsible for almost 10 percent of emissions, and diffusion through the soil and water is responsible for less than one percent. While the aerenchyma is responsible for significant methane release, it also leads to partial oxidation. The aerenchyma delivers oxygen to the rice root and rhizosphere, allowing methanotrophic bacteria to break down some of the methane in these areas. Ultimately, rice paddy methane emissions depend on the factors that influence methanogenic and methanotrophic bacteria. [12] There is hope; changing the way rice is farmed can reduce these global emissions by over a third without risking rice yields and farmer livelihoods. [13] These agronomic practices can be grouped into four categories: water management, soil amendments, fertilizer management, and biological control—the addition of living organisms. [14] Alternate wetting and drying, a water management technique that involves periodically draining and re-flooding fields, is particularly promising. This practice can reduce methane emissions by 30 to 70 percent without impacting rice grain yield. It can also cut water usage by 30 percent, lowering costs and conserving resources in an era of increasing water scarcity. [15] Another potentially impactful strategy is biochar application, which can be applied as a soil amendment to rice paddies. A two-year field experiment in eastern China found that adding rice straw biochar to paddy soil reduced methane emissions by up to 86 percent while increasing yield by over 13 percent. [16] Using rice straw in this way can also lower methane and carbon dioxide emissions that would have otherwise been produced from straw burning, a common practice across many rice-growing countries. Moreover, changing fertilizer application regimes has the potential to lower methane emissions by upwards of 50 percent. Co-culturing rice with fish or crabs, which has been traditionally practiced in certain regions for centuries, has potential as well. [17] Alternative solutions underway include breeding low-methane rice varieties and planting rice seeds directly into dry soil. [14] Certain combinations of these practices can heighten methane reduction in specific environments. For instance, studies have shown that combining alternate wetting and drying with dry seeding can reduce emissions by up to 90 percent. [18] Despite the impressive suite of existing methods to reduce methane emissions from rice paddies, we require new structures that both communicate the viability of and lead to the adoption of these practices. These structures will need to overcome farmers’ hesitation by gaining their trust and providing an incentive to encourage their adoption of low-methane practices. The perception of potential risk by farmers is understandable. While multiple studies have simultaneously assessed methane reduction and yield impacts, various practices and regions have received less attention. [14] For example, until 2022, there had been no existing research on the impacts of combining the application of organic matter with alternate wetting and drying in central Vie",
+          "sha256_10": "cd8b30ea73",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.mdpi.com/2077-0472/14/3/496",
+          "title": "Assessing Methane Emissions from Rice Fields in Large Irrigation ...",
+          "tier": "C",
+          "text": "by S Pazhanivelan · 2024 · Cited by 17 — This means that an increase in rice production will result in a 36 percent rise in methane emissions from these fields [7].",
+          "sha256_10": "2409868d26",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/1999JD900761",
+          "title": "An evaluation of historical methane emissions from the Soviet ...",
+          "tier": "C",
+          "text": "by AI Reshetnikov · 2000 · Cited by 83 — The envelope of minimum and maximum estimates for emissions from the former Soviet Union ranges from 29 to 50 Tg of methane.",
+          "sha256_10": "ea25ec4af8",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climatechangenews.com/2021/03/04/methane-emissions-russian-pipelines-surged-coronavirus-pandemic",
+          "title": "Methane emissions from Russian pipelines surged during ...",
+          "tier": "C",
+          "text": "Mar 4, 2021 — Falling gas prices and a lack of maintenance may have contributed to a 40% increase in the number of methane releases from Russian pipelines ...Read more",
+          "sha256_10": "a2d2bdbc66",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://sammatey.substack.com/p/methane-leaks-fugitive-emissions",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://pure.iiasa.ac.at/4075/1/RR-94-14.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://e360.yale.edu/features/methane_riddle_what_is_causing_the_rise_in_emissions",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "The increase in atmospheric methane, a greenhouse gas, in the latter part of the 20th century was explained as coming from expansion of grazing and rice cultivation, but the cause was found to be leaking gas pipelines in the Soviet Union which are now being properly managed and maintained.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:39:27.729421+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 29441,
+        "output_tokens": 6772
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 349,
+          "output_tokens": 997
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5508,
+          "output_tokens": 215
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5877,
+          "output_tokens": 1293
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5585,
+          "output_tokens": 852
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6023,
+          "output_tokens": 1824
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5957,
+          "output_tokens": 1262
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 142,
+          "output_tokens": 329
+        }
+      ]
+    }
+  }
+}

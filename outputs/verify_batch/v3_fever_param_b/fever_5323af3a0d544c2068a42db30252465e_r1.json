@@ -1,0 +1,226 @@
+{
+  "claim_id": "fever_5323af3a0d544c2068a42db30252465e",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Tijuana is the center of the Tijuana metropolitan area.",
+    "verdict": "true",
+    "agreement": 1.0,
+    "mean_confidence": 97.6,
+    "votes": {
+      "true": 5
+    },
+    "checkability_votes": {
+      "well-established": 5
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 99.0,
+        "justification": "Tijuana is the principal city and demographic core of the officially recognized Tijuana metropolitan area in the state of Baja California, Mexico."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 98.0,
+        "justification": "The Tijuana metropolitan area (Zona Metropolitana de Tijuana) is officially defined by Mexico's INEGI with the city of Tijuana as its core and principal municipality, making Tijuana the center by definition."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 99.0,
+        "justification": "Tijuana is the core city and namesake of the Tijuana metropolitan area (Zona Metropolitana de Tijuana) in Baja California, Mexico."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 97.0,
+        "justification": "Tijuana is the largest and principal city of the Tijuana metropolitan area (Zona Metropolitana de Tijuana), making it the center of that metropolitan zone."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Tijuana is the core city of the Tijuana metropolitan area, which includes parts of the municipality of Tijuana and extends across the U.S.-Mexico border to San Diego County, and is consistently defined as such by Mexican statistical agencies and urban geography sources."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Tijuana is the center of the Tijuana metropolitan area.",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T19:12:14.628655+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1928,
+        "output_tokens": 1179
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 341,
+          "output_tokens": 82
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 352,
+          "output_tokens": 148
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 497,
+          "output_tokens": 118
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 370,
+          "output_tokens": 358
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 368,
+          "output_tokens": 473
+        }
+      ]
+    }
+  }
+}

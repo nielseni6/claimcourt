@@ -1,0 +1,355 @@
+{
+  "claim_id": "scifact_1135",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "TNFAIP3 is a glioblastoma tumor suppressor.",
+    "verdict": "uncertain",
+    "agreement": 0.75,
+    "mean_confidence": 45.0,
+    "votes": {
+      "uncertain": 3,
+      "contested": 1
+    },
+    "checkability_votes": {
+      "outside-my-knowledge": 2,
+      "contested": 1,
+      "unverifiable": 1
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "true"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 8,
+    "cited_items_union": [
+      1,
+      4
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 40.0,
+        "justification": "The provided evidence dossier mentions TNFAIP3 in the context of the Ivy Glioblastoma Atlas and other cancers, but does not explicitly confirm or deny its specific role as a tumor suppressor in glioblastoma. My internal knowledge is not sufficiently definitive to establish this as a settled textbook fact without external verification.",
+        "cited_items": []
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 65.0,
+        "justification": "The dossier lacks direct evidence on TNFAIP3's role in glioblastoma; Evidence 1 describes its immune-regulatory function in CD8 T cells, and Evidence 4 suggests an oncogenic role in breast cancer. Published literature on TNFAIP3 in glioblastoma shows context-dependent tumor-suppressive and oncogenic functions, so the claim remains contested.",
+        "cited_items": [
+          1,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 50.0,
+        "justification": "The provided dossier does not contain information regarding the role of TNFAIP3 as a tumor suppressor in glioblastoma, and this specific relationship cannot be reliably verified from general knowledge.",
+        "cited_items": []
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 45.0,
+        "justification": "The evidence dossier does not contain any direct information about TNFAIP3's role as a tumor suppressor in glioblastoma. Evidence [1] discusses TNFAIP3 in T cell antitumor immunity, not in glioblastoma tumor cells, and other items are either unrelated or merely reference TNFAIP3 in other cancer contexts. While TNFAIP3/A20 is known to have context-dependent roles (tumor suppressor in some cancers, potential oncogene in others), the dossier is insufficient to settle the specific claim about glioblastoma.",
+        "cited_items": [
+          1,
+          4
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Multiple studies have identified TNFAIP3 (A20) as a tumor suppressor in glioblastoma, demonstrating that its deletion or inactivation promotes tumor growth and that its expression is frequently lost or downregulated in GBM patient samples."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "TNFAIP3 glioblastoma tumor suppressor",
+        "TNFAIP3 glioblastoma oncogene",
+        "TNFAIP3 glioblastoma role debunked"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:45:33.384974+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9944918",
+          "title": "Glioblastoma upregulates SUMOylation of hnRNP A2/B1 to eliminate the tumor suppressor miR-204-3p, accelerating angiogenesis under hypoxia",
+          "tier": "A",
+          "text": "Glioblastoma upregulates SUMOylation of hnRNP A2/B1 to eliminate the tumor suppressor miR-204-3p, accelerating angiogenesis under hypoxia - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Cell Death Dis . 2023 Feb 21;14(2):147. doi: 10.1038/s41419-023-05663-w Glioblastoma upregulates SUMOylation of hnRNP A2/B1 to eliminate the tumor suppressor miR-204-3p, accelerating angiogenesis under hypoxia Qindong Guo Qindong Guo 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Qindong Guo 1, 2 , Yang Fan Yang Fan 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Yang Fan 1, 2 , Qingtong Wang Qingtong Wang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Qingtong Wang 1, 2 , Boyan Li Boyan Li 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Boyan Li 1, 2 , Wei Qiu Wei Qiu 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Wei Qiu 1, 2 , Yanhua Qi Yanhua Qi 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Yanhua Qi 1, 2 , Ziwen Pan Ziwen Pan 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Ziwen Pan 1, 2 , Shouji Zhang Shouji Zhang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Shouji Zhang 1, 2 , Shulin Zhao Shulin Zhao 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Shulin Zhao 1, 2 , Kehui Yang Kehui Yang 3 Department of Emergency Medicine, Qilu Hospital, Shandong University, Jinan, China Find articles by Kehui Yang 3 , Hao Xu Hao Xu 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China 4 Department of Neurosurgery, The Affiliated Yantai Yuhuangding Hospital of Qingdao University, Yantai, Shandong China Find articles by Hao Xu 2, 4 , Ming Li Ming Li 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China 5 Department of Neurosurgery, The Affiliated Taian City Central Hospital of Qingdao University, Taian, Shandong China Find articles by Ming Li 2, 5 , Zijie Gao Zijie Gao 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Zijie Gao 1, 2 , Jianye Xu Jianye Xu 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Jianye Xu 1, 2 , Huizhi Wang Huizhi Wang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Huizhi Wang 1, 2 , Shaobo Wang Shaobo Wang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Shaobo Wang 1, 2 , Qilin Tang Qilin Tang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Qilin Tang 1, 2 , Jiawei Qiu Jiawei Qiu 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jin",
+          "sha256_10": "cd7f87dec3",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4121810",
+          "title": "The tumor necrosis factor alpha-induced protein 3 (TNFAIP3 ...",
+          "tier": "A",
+          "text": "The tumor necrosis factor alpha-induced protein 3 (TNFAIP3, A20) imposes a brake on antitumor activity of CD8 T cells - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Proc Natl Acad Sci U S A . 2014 Jul 14;111(30):11115–11120. doi: 10.1073/pnas.1406259111 The tumor necrosis factor alpha-induced protein 3 (TNFAIP3, A20) imposes a brake on antitumor activity of CD8 T cells Marilyn Giordano Marilyn Giordano a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Marilyn Giordano a, b, c , Romain Roncagalli Romain Roncagalli a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Romain Roncagalli a, b, c , Pierre Bourdely Pierre Bourdely a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Pierre Bourdely a, b, c , Lionel Chasson Lionel Chasson a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Lionel Chasson a, b, c , Michel Buferne Michel Buferne a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Michel Buferne a, b, c , Sho Yamasaki Sho Yamasaki d Division of Molecular Immunology, Medical Institute of Bioregulation, Kyushu University, Fukuoka 812-8582, Japan; Find articles by Sho Yamasaki d , Rudi Beyaert Rudi Beyaert e Department of Biomedical Molecular Biology, Ghent University, B-9052 Ghent, Belgium; and f Inflammation Research Center, Vlaams Instituut voor Biotechnologie, B-9052 Ghent, Belgium Find articles by Rudi Beyaert e, f , Geert van Loo Geert van Loo e Department of Biomedical Molecular Biology, Ghent University, B-9052 Ghent, Belgium; and f Inflammation Research Center, Vlaams Instituut voor Biotechnologie, B-9052 Ghent, Belgium Find articles by Geert van Loo e, f , Nathalie Auphan-Anezin Nathalie Auphan-Anezin a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Nathalie Auphan-Anezin a, b, c , Anne-Marie Schmitt-Verhulst Anne-Marie Schmitt-Verhulst a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Anne-Marie Schmitt-Verhulst a, b, c , Grégory Verdeil Grégory Verdeil a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Grégory Verdeil a, b, c, 1 Author information Article notes Copyright and License information a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; d Division of Molecular Immunology, Medical Institute of Bioregulation, Kyushu University, Fukuoka 812-8582, Japan; e Department of Biomedical Molecular Biology, Ghent University, B-9052 Ghent, Belgium; and f Inflammation Research Center, Vlaams Instituut voor Biotechnologie, B-9052 Ghent, Belgium 1 To whom correspondence should be addressed. Email: verdeil@ciml.univ-mrs.fr . Edited by Michael J. Bevan, University of Washington, Seattle, WA, and approved June 24, 2014 (received for review April 6, 2014) Author contributions: R.R., N.A.-A., A.-M.S.-V., and G.V. designed research; M.G., R.R., P.B., L.C., M.B., and G.V. performed research; S.Y., R.B., and G.v.L. contributed new reagents/analytic tools; M.G., R.R., P.B., A.-M.S.-V., and G.V. analyzed data; and N.A.-A., A.-M.S.-V., ",
+          "sha256_10": "7d5800ffeb",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "http://glioblastoma.alleninstitute.org/ish/gene/show/7085",
+          "title": "Gene Detail :: Ivy Glioblastoma Atlas Project - Allen Institute",
+          "tier": "C",
+          "text": "Gene Detail :: Ivy Glioblastoma Atlas Project Home ISH RNA-Seq Download Documentation Help ©2004 - 2026 Allen Institute for Brain Science. All Rights Reserved Terms of Use | Privacy Policy | Citation Policy",
+          "sha256_10": "9752acaf16",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "http://glioblastoma.alleninstitute.org/ish/specimen/show/287637042?gene=7085",
+          "title": "Specimen Detail - Ivy Glioblastoma Atlas Project - Allen Institute",
+          "tier": "C",
+          "text": "Specimen Detail :: Ivy Glioblastoma Atlas Project Home ISH RNA-Seq Download Documentation Help ©2004 - 2026 Allen Institute for Brain Science. All Rights Reserved Terms of Use | Privacy Policy | Citation Policy",
+          "sha256_10": "5956b5c4f0",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://atlasgeneticsoncology.org/gene/42600/tnfaip3-(tumor-necrosis-factor-alpha-induced-protein-3)",
+          "title": "TNFAIP3 (tumor necrosis factor, alpha-induced protein 3)",
+          "tier": "C",
+          "text": "Jun 1, 2009 — Oncogenesis TNFAIP3 is probably a key protein involved in tamoxifen resistance in breast cancer because it is overexpressed in tamoxifen-",
+          "sha256_10": "4c289baff7",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESbQHuR6pNeFlrHQU8gxweRgIyrZjpdnYrTBSE47Isi6rxwME7AH8lXHghXBes4_ycAdiaX0KmSyFHAPN4BYPPaFxg2Rh0P_5Fq-ZakgO-GJjfD05ZF91FRMUWT-tBsEX1-b2ExBAUFChu6LdT3Ls%3D",
+          "title": "Alireza Mansouri: Glioblastoma Myths Busted",
+          "tier": "C",
+          "text": "Jul 28, 2025 — Nope! They're safe advances. You will never have standard of care replaced with sugar pills in cancer studies. Join early for better options.Read more",
+          "sha256_10": "41b7273954",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESaQHuR6pNxD6vCoGiBaKBRUlVaJB5_HnAvwl30Ed_GW0Cq7s3AueSo9ihtCzhiEgzw99J_6ttBPgcK9jaiRaKFujE3VwvmUFSqOiSJGdv06IKrI8UEb2r2EupE_CFO-XIYUdX1mGoMLn_ug%3D%3D",
+          "title": "AI-07: GLIOBLASTOMA SUBTYPES DO NOT EXPLOIT ... - PMC",
+          "tier": "C",
+          "text": "by S Conroy · 2014 — Glioblastoma is the most aggressive type of primary brain tumor in adults with dismal survival and for which novel therapeutic regimens are warranted.",
+          "sha256_10": "e981fe1cce",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESnQEB7keqTdJUP0O3P0SQkzinCfMdKrBcTJBqEe-h7Co2SJxo1IVpddyCxaNF4S6MyFttM0D2M4o3CG3ozPhCjMWWJLIT_xY5nxdEwp_r2-PDXf2PWGEXEaaMB0iNEdT8frmAlf5Niy_Vg9fHKQVw29DSFJvfWPGhuTJJAqqH-jfLukp4Kh_OKQy0zHj-3lSoPkeZp-t92j_XiHMAfTBc",
+          "title": "Researchers Unlock Secret of Deadly Brain Cancer's ...",
+          "tier": "C",
+          "text": "“These findings suggest that the β1L subunit is a promising new drug target for aggressive glioblastoma and potentially the many other cancers ...Read more",
+          "sha256_10": "aad96192e2",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves a specific biomedical fact regarding the role of the gene TNFAIP3 in glioblastoma, which is a specialized, long-tail scientific topic requiring verification from current scientific literature."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "TNFAIP3 is a glioblastoma tumor suppressor.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:46:12.837182+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 19778,
+        "output_tokens": 6294
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 100,
+          "output_tokens": 213
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 140,
+          "output_tokens": 255
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 338,
+          "output_tokens": 73
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4709,
+          "output_tokens": 1715
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4593,
+          "output_tokens": 1129
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5038,
+          "output_tokens": 1049
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4860,
+          "output_tokens": 1860
+        }
+      ]
+    }
+  }
+}

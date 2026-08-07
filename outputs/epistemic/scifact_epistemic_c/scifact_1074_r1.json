@@ -1,0 +1,259 @@
+{
+  "claim_id": "scifact_1074",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "Sequence conservation in gene regulatory regions between species is a high-accuracy predictor of conserved functionality.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "false": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Comparative functional genomics studies demonstrating extensive transcription factor binding site turnover and developmental system drift (e.g., work by the Odom, Villar, and Stergachis labs); large-scale cross-species reporter assays (STARR-seq, MPRA) showing that many functionally conserved enhancers lack detectable sequence conservation while many conserved non-coding regions lack regulatory activity; comparative epigenomic studies from the mouse ENCODE and similar projects.",
+      "Modern functional genomics (cross-species ChIP-seq, histone modification assays, massively parallel reporter assays, CRISPR screens) demonstrating widespread decoupling of sequence conservation and regulatory function, including developmental system drift and flexible regulatory grammar.",
+      "Modern functional genomics and comparative epigenomics consensus",
+      "Modern functional genomics researchers and comparative genomicists",
+      "Modern functional genomics studies (e.g., ChIP-seq, MPRA assays) demonstrating widespread decoupling of sequence conservation and regulatory function across species."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Modern functional genomics and comparative epigenomics consensus",
+        "would_settle": "Large-scale cross-species functional assays (e.g., STARR-seq, ChIP-seq, ATAC-seq) comparing sequence alignment with empirical regulatory activity, which have already been conducted and demonstrated widespread regulatory turnover.",
+        "justification": "Extensive comparative epigenomics research has established that regulatory elements undergo rapid turnover and developmental system drift, meaning sequence conservation has low sensitivity and is not a high-accuracy predictor of conserved regulatory function across species."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Modern functional genomics (cross-species ChIP-seq, histone modification assays, massively parallel reporter assays, CRISPR screens) demonstrating widespread decoupling of sequence conservation and regulatory function, including developmental system drift and flexible regulatory grammar.",
+        "would_settle": "Large-scale, systematic cross-species functional validation of predicted regulatory elements (e.g., MPRA, STARR-seq, CRISPRi/a screens) across diverse taxa, quantifying the positive predictive value and sensitivity of sequence conservation for conserved regulatory activity.",
+        "justification": "While sequence conservation reliably identifies ultraconstrained developmental enhancers, genome-wide assays show many conserved sequences lack conserved function and many functionally conserved enhancers lack detectable sequence conservation, making the general claim of 'high-accuracy' prediction actively disputed."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Modern functional genomics researchers and comparative genomicists",
+        "would_settle": "Systematic cross-species functional assays (such as ChIP-seq and transgenic reporter assays) demonstrating that sequence conservation has high sensitivity and specificity (e.g., >90%) for predicting actual in vivo regulatory activity across diverse taxa.",
+        "justification": "Decades of functional genomics research have firmly established that sequence conservation and functional conservation are frequently decoupled due to transcription factor binding site turnover and developmental system drift, making sequence conservation a low-to-moderate accuracy predictor of functional conservation."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Comparative functional genomics studies demonstrating extensive transcription factor binding site turnover and developmental system drift (e.g., work by the Odom, Villar, and Stergachis labs); large-scale cross-species reporter assays (STARR-seq, MPRA) showing that many functionally conserved enhancers lack detectable sequence conservation while many conserved non-coding regions lack regulatory activity; comparative epigenomic studies from the mouse ENCODE and similar projects.",
+        "would_settle": "Systematic, genome-wide cross-species functional assays (e.g., massively parallel reporter assays or self-transcribing active regulatory region sequencing) performed in matched tissues across multiple species, paired with sequence alignment metrics, would yield quantitative sensitivity/specificity figures. Existing evidence already indicates accuracy is moderate at best, with substantial false-positive and false-negative rates, but a definitive benchmark study would settle the quantitative claim.",
+        "justification": "The claim conflates two distinct regimes: for highly constrained elements (e.g., ultraconserved enhancers), sequence conservation is indeed a strong predictor, but as a general rule across all regulatory regions, comparative functional genomics has demonstrated pervasive decoupling between sequence and function, including widespread binding site turnover and developmental system drift, making 'high-accuracy' an overstatement that active research continues to challenge."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Modern functional genomics studies (e.g., ChIP-seq, MPRA assays) demonstrating widespread decoupling of sequence conservation and regulatory function across species.",
+        "would_settle": "A large-scale systematic analysis quantifying the sensitivity and specificity of sequence conservation for predicting conserved regulatory function across diverse species and element types, with consensus on accuracy thresholds.",
+        "justification": "While sequence conservation identifies some highly constrained functional elements, extensive evidence shows many conserved sequences lack conserved function and many functionally conserved elements lack sequence conservation, making the claim of 'high-accuracy' prediction actively contested."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Sequence conservation (often analyzed via phylogenetic footprinting tools like PhastCons or PhyloP) is a foundational concept in evolutionary biology. It successfully identifies highly constrained, vital regulatory elements—such as ultraconserved enhancers driving embryonic development—where mutations are strongly deleterious. For these specific, highly constrained loci, sequence similarity remains a reliable indicator of shared ancestral function.",
+      "dispute_summary": "Modern functional genomics widely disputes the claim that sequence conservation is a 'high-accuracy' predictor of functional conservation. Cross-species functional assays (such as ChIP-seq for transcription factor binding and histone modifications) have revealed a widespread decoupling between sequence and function. Many highly conserved sequences do not retain their regulatory activity across species, while conversely, many functionally conserved enhancers exhibit extreme sequence divergence with no detectable alignment (a phenomenon known as developmental system drift or flexible regulatory grammar).",
+      "belief_origin": "The belief originates from the early genome-sequencing era of the late 1990s and early 2000s, when sequence alignment was the only high-throughput tool available, and evolutionary constraint was theoretically equated with functional indispensability. This assumption was reinforced by the discovery of highly conserved developmental enhancers, but has been heavily revised since the advent of high-throughput epigenomic and reporter assays in the 2010s.",
+      "dispute_credibility": 80.0,
+      "note": "While sequence conservation is still used as a heuristic to find candidate regulatory regions, the consensus among functional genomicists is that it is a low-to-moderate accuracy predictor of actual in vivo functional conservation due to high rates of both false positives and false negatives."
+    }
+  },
+  "manifest": {
+    "task": "Sequence conservation in gene regulatory regions between species is a high-accuracy predictor of conserved functionality.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:51:21.560390+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3611,
+        "output_tokens": 6020
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 299,
+          "output_tokens": 1295
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 623,
+          "output_tokens": 953
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 635,
+          "output_tokens": 637
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 724,
+          "output_tokens": 789
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 656,
+          "output_tokens": 542
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 674,
+          "output_tokens": 1804
+        }
+      ]
+    }
+  }
+}

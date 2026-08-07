@@ -1,0 +1,398 @@
+{
+  "claim_id": "climatefever_2076",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 6,
+    "claim": "Snowfall is increasing in the fall and winter in the Northern Hemisphere and North America with many records being set.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climatologists and scientific organizations such as NOAA, Rutgers Global Snow Lab, and the IPCC",
+      "IPCC, NOAA, and peer-reviewed climate studies (e.g., Kunkel et al.)",
+      "Kunkel et al. 2016 (Current Climate Change Reports) finds robust negative trends in maximum seasonal snow depth in North America and generally negative trends in snow cover extent and snow water equivalent; AFP fact-check [7] cites a 2019 study showing strong negative NH snow extent trends in early winter and spring and consistently strong, negative snow mass trends from November through May; IPCC AR6 reports high confidence in declining spring extent and declining snow mass since 1980.",
+      "Multiple peer-reviewed studies and major climate assessments show declining snow mass, snow water equivalent, and spring snow cover extent across the Northern Hemisphere, with no consensus for a hemispheric increase in fall/winter snowfall.",
+      "Peer-reviewed literature and major assessments (IPCC, NOAA, WMO) show declining snow depth, extent, and mass in North America and the Northern Hemisphere overall; the claim confuses regional/seasonal nuances and individual extreme events with a hemispheric trend."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC, NOAA, and peer-reviewed climate studies (e.g., Kunkel et al.)",
+        "would_settle": "Long-term observational datasets and major climate assessment reports demonstrating consistent negative trends in snow mass, depth, and cover extent across the Northern Hemisphere and North America.",
+        "justification": "Reliable scientific assessments and observational data consistently show declining trends in snow mass, snow depth, and snow cover extent across North America and the broader Northern Hemisphere, directly contradicting the claim of a general hemispheric or continental increase.",
+        "cited_items": [
+          4,
+          7
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Peer-reviewed literature and major assessments (IPCC, NOAA, WMO) show declining snow depth, extent, and mass in North America and the Northern Hemisphere overall; the claim confuses regional/seasonal nuances and individual extreme events with a hemispheric trend.",
+        "would_settle": "Long-term, hemispheric snowfall and snow mass datasets from NOAA/Rutgers Global Snow Lab and IPCC assessments already settle this.",
+        "justification": "Evidence from a 2016 peer-reviewed study (Kunkel et al.) shows robust negative trends in maximum seasonal snow depth, snow cover extent, and snow water equivalent for North America and Eurasia, with only regional increases in extreme events. A 2019 study cited by AFP fact-checks confirms decreasing snow extent and mass trends across the Northern Hemisphere from November through May.",
+        "cited_items": [
+          4,
+          7
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climatologists and scientific organizations such as NOAA, Rutgers Global Snow Lab, and the IPCC",
+        "would_settle": "",
+        "justification": "Long-term observational data and scientific consensus show that snow cover extent, depth, and mass in the Northern Hemisphere and North America are generally decreasing, rather than increasing, despite occasional short-term anomalies.",
+        "cited_items": [
+          4,
+          7
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Kunkel et al. 2016 (Current Climate Change Reports) finds robust negative trends in maximum seasonal snow depth in North America and generally negative trends in snow cover extent and snow water equivalent; AFP fact-check [7] cites a 2019 study showing strong negative NH snow extent trends in early winter and spring and consistently strong, negative snow mass trends from November through May; IPCC AR6 reports high confidence in declining spring extent and declining snow mass since 1980.",
+        "would_settle": "A comprehensive hemispheric snowfall trend analysis (e.g., Mudryk et al. 2020, 2021) or NOAA's State of the Climate report showing positive fall/winter snowfall trends across the Northern Hemisphere and North America would be needed to support the claim.",
+        "justification": "The peer-reviewed evidence and major climate assessments consistently show declining snow depth, snow cover extent, and snow mass across the Northern Hemisphere and North America in fall and winter, contradicting the claim. While some extreme snowfall events have occurred and there is limited regional evidence of increased extreme events, this does not constitute a systematic hemispheric or continental increase, and 'records being set' reflects individual events rather than a long-term trend.",
+        "cited_items": [
+          4,
+          6,
+          7,
+          1
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Multiple peer-reviewed studies and major climate assessments show declining snow mass, snow water equivalent, and spring snow cover extent across the Northern Hemisphere, with no consensus for a hemispheric increase in fall/winter snowfall.",
+        "would_settle": "A comprehensive, peer-reviewed meta-analysis or an IPCC assessment report specifically concluding that Northern Hemisphere fall/winter snowfall is increasing on a hemispheric scale.",
+        "justification": "The claim is contradicted by the evidence dossier. Item [4] reports a robust negative trend in maximum seasonal snow depth in North America and generally negative trends in snow cover extent and snow water equivalent. Item [7] cites experts and studies confirming that snow cover extent is variable and has decreased overall, with a single month's data not disproving the long-term warming trend. No evidence supports a hemispheric increase in fall/winter snowfall.",
+        "cited_items": [
+          4,
+          7
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Limited and regionally specific. Some peer-reviewed studies document increased fall snow cover extent over parts of Eurasia (e.g., Cohen et al. 2012, 2014) and increased lake-effect snowfall downwind of the Great Lakes (e.g., Notaro et al. 2013, 2015). Theoretical work supports increased snowfall where temperatures remain below freezing but moisture availability rises (e.g., O'Gorman 2014). However, no major assessment body (IPCC, NOAA, WMO) concludes that snowfall is increasing hemispherically or continentally in fall/winter. IPCC AR6 (2021) reports medium confidence in increased autumn snow cover extent in some regions but high confidence in declining spring extent and declining snow mass since 1980.",
+      "dispute_summary": "The broader peer-reviewed literature and major assessments dispute the claim as a generalisation. Multiple studies show declining snowfall fractions (snow vs. rain) and declining snow water equivalent across much of North America and mid-latitude Eurasia (e.g., Mote et al. 2018; Kluver et al. 2016; Mudryk et al. 2020, 2021). NOAA's State of the Climate reports and the IPCC consistently highlight declining snow cover duration, spring extent, and snow mass. Observed records being set are individual extreme events, not a systematic trend; attribution studies often link heavy snowfall events to transient circulation patterns rather than a long-term increase.",
+      "belief_origin": "The belief likely stems from: (1) high-profile extreme snowfall events (e.g., 2010 'Snowmageddon', 2015 Boston, 2023 California) receiving disproportionate media attention; (2) confusion between snow cover extent (which increased in October in parts of Eurasia) and snowfall amount or snow mass; (3) the physically plausible but regionally limited mechanism that warmer air holds more moisture, leading to heavier snowfalls where it stays cold enough; (4) earlier studies (Cohen et al.) emphasising October Eurasian snow cover increases without later context of declining snow mass and mixed November–December trends; and (5) cherry-picking of regional/seasonal trends to support a hemispheric narrative.",
+      "dispute_credibility": 85.0,
+      "note": "The claim conflates distinct metrics (snowfall vs. snow cover extent vs. snow mass), seasons (fall vs. winter), and spatial scales (regional vs. hemispheric). While some regions show increasing fall/winter snowfall, the preponderance of evidence indicates declining snow metrics overall, especially in spring and at lower elevations/latitudes. The dispute is not a fringe position but reflects the mainstream assessment of cryosphere changes."
+    },
+    "dossier": {
+      "claim_id": 6,
+      "queries": [
+        "Northern Hemisphere snowfall trends fall winter",
+        "North America snowfall records increasing",
+        "is Northern Hemisphere snowfall increasing false",
+        "snowfall increasing North America debunked",
+        "Snowfall is increasing in the fall and winter in the Northern Hemisphere and North America with many records being set. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:00:04.041310+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/North",
+          "title": "North",
+          "tier": "A",
+          "text": "North - Wikipedia Jump to content From Wikipedia, the free encyclopedia One of the four cardinal directions For other uses, see North (disambiguation) . This article needs more citations . Please help improve this article by adding citations to reliable sources . Unsourced material may be challenged and removed . Find sources: \"North\" – news · newspapers · books · scholar · JSTOR ( December 2011 ) ( Learn how and when to remove this message ) A 16-point compass rose with north highlighted and at the top North is one of the four compass points or cardinal directions . It is the opposite of south and is perpendicular to east and west . North is a noun , adjective , or adverb indicating direction or geography . Etymology [ edit ] The word north is related to the Old High German nord , [ 1 ] both descending from the Proto-Indo-European unit * ner- , meaning \"left; below\" as north is to left when facing the rising sun. [ 2 ] Similarly, the other cardinal directions are also related to the sun's position. [ 3 ] [ 4 ] [ 5 ] The Latin word borealis comes from the Greek boreas \"north wind, north\" which, according to Ovid , was personified as the wind-god Boreas , the father of Calais and Zetes . Septentrionalis is from septentriones , \"the seven plow oxen\", a name of Ursa Major . The Greek ἀρκτικός ( arktikós ) is named for the same constellation, and is the source of the English word Arctic . Other languages have other derivations. For example, in Lezgian , kefer can mean both \"disbelief\" and \"north\", since to the north of the Muslim Lezgian homeland there are areas formerly inhabited by non-Muslim Caucasian and Turkic peoples. In many languages of Mesoamerica , north also means \"up\". In Romanian the old word for north is mĭazănoapte , from Latin mediam noctem meaning midnight and in Hungarian is észak , which is derived from éjszaka (\"night\"), since between the Tropic of Cancer and the Arctic Circle the Sun never shines from the north. North is sometimes abbreviated as N . Mapping and navigation [ edit ] By convention , the top or upward-facing side of a map is north. To go north using a compass for navigation , set a bearing or azimuth of 0° or 360°. Traveling directly north traces a meridian line upwards. North is specifically the direction that, in Western culture , is considered the fundamental direction: North is used (explicitly or implicitly) to define all other directions. The (visual) top edges of maps usually correspond to the northern edge of the area represented, unless explicitly stated otherwise or landmarks are considered more useful for that territory than specific directions. On any rotating astronomical object, north often denotes the side appearing to rotate counterclockwise when viewed from afar along the axis of rotation. However, the International Astronomical Union (IAU) defines the geographic north pole of a planet or any of its satellites in the Solar System as the planetary pole that is in the same celestial hemisphere, relative to the invariable plane of the Solar System, as Earth's north pole. [ 6 ] This means some objects, such as Uranus , rotate in the retrograde direction: when seen from the IAU north, the spin is clockwise. Magnetic north and declination [ edit ] Magnetic north is of interest because it is the direction indicated as north on a properly functioning (but uncorrected) magnetic compass . [ 7 ] The difference between it and true north is called the magnetic declination (or simply the declination where the context is clear). For many purposes and physical circumstances, the error in direction that results from ignoring the distinction is tolerable; in others a mental or instrument compensation, based on assumed knowledge of the applicable declination, can solve all the problems. But simple generalizations on the subject should be treated as unsound, and as likely to reflect popular misconceptions about terrestrial magnetism . Maps intended for usage in orienteering by compass will clearly indicate the local declination for easy correction to true north. Maps may also indicate grid north , which is a navigational term referring to the direction northwards along the grid lines of a map projection . Roles of north as prime direction [ edit ] The visible rotation of the night sky around the visible celestial pole provides a vivid metaphor of that direction corresponding to \"up\". Thus, the choice of the north as corresponding to \"up\" in the Northern Hemisphere, or of south in that role in the southern, is, before worldwide communication, anything but an arbitrary one - at least for night-time astronomers. [ 8 ] (Note: the Southern Hemisphere lacks a prominent visible analog to the northern Pole Star .) On the contrary, Chinese and Islamic cultures considered south as the proper \"top\" end for maps . [ 9 ] In the cultures of Polynesia , where navigation played an important role, winds - prevailing local or ancestral - can define cardinal points . [ 10 ] In Western culture : Maps tend to be drawn for viewing with either true north or magnetic north at the top. Globes of the earth have the North Pole at the top, or if the Earth's axis is represented as inclined from vertical (normally by the angle it has relative to the axis of the Earth's orbit), in the top half. Maps are usually labelled to indicate which direction on the map corresponds to a direction on the earth, usually with a single arrow oriented to the map's representation of true north, occasionally with a single arrow oriented to the map's representation of magnetic north, or two arrows oriented to true and magnetic north respectively, occasionally with a compass rose , but if so, usually on a map with north at the top and usually with north decorated more prominently than any other compass point. \"Up\" is a metaphor for north. The notion that north should always be \"up\" and east at the right was established by the Greek astronomer Ptolemy . [ 11 ] The historian Daniel Boorstin suggests that perhaps t",
+          "sha256_10": "f8f4256fad",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-023-06794-y",
+          "title": "Evidence of human influence on Northern Hemisphere snow loss | Nature",
+          "tier": "B",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://search.proquest.com/openview/d6d7578308a74ce2e712254c027a84ed/1?pq-origsite=gscholar&cbl=32902",
+          "title": "Future Changes in Northern Hemisphere Snowfall",
+          "tier": "C",
+          "text": "Future Changes in Northern Hemisphere Snowfall - ProQuest You shouldn't see this Skip to main content Select language × العربية Azərbaycan Bahasa Indonesia Čeština Deutsch Español Français 한국어 Italiano Magyar 日本語 Norsk Polski Português (Brasil) Português (Portugal) Русский ไทย Türkçe 中文(简体)‎ 中文(繁體)‎ Document Preview Copyright information Copyright American Meteorological Society 2013 Access to the complete full text This is a short preview of the document. Your library or institution may give you access to the complete full text for this document in ProQuest. Explore ProQuest Full Text Scholarly Journal Future Changes in Northern Hemisphere Snowfall Future Changes in Northern Hemisphere Snowfall Krasting, John P ; Broccoli, Anthony J ; Dixon, Keith W ; Lanzante, John R . Journal of Climate ; Boston Vol. 26, Iss. 20, (Oct 2013): 7813-7828. DOI:10.1175/JCLI-D-12-00832.1 Back to top ProQuest, part of Clarivate About ProQuest Contact Us Terms and Conditions Privacy Policy Cookie Policy Credits Copyright © 2026 ProQuest LLC. lZVMgu/NylMvuM5qHXtDxQ==:OLq2C37yZNTQpVXy0769/Is7LUzM7BDYvzNjTrueZL4zS6Iy6TXoxzZmkegC3L2f2JKkBwSkJuiGrkKkVMkWlD6QEKaW0I2STlOOnIA9La4GKA2EF9g5olbI58b3ompKOOBhbWe/57Wq3dVewESSPorwlwfUozBq0+9PI2n3dRVXlh9GTHASHOWZLD03mH1hLQnLf/3WtI4EChQFnCj/vaiE60xLCG1pUb5iV37jCEZmRkSDUyRy2idZkmDRS9VL8P3pb8WZCUo6OxNE0OEsdofn5YgmooTQJD7N9jvJKva7ZVzgU8+c//71vhQAqKlvtlVTvP+mGNHss6St8lk7F00LW9GHgdnOwvUv41TJD/A3GYDb+MpVZGoFLdqOU6XxsV2rJ0H5WuLTXhqWxhAsIg==",
+          "sha256_10": "de378e8231",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/Goldstandardweather/posts/northern-hemisphere-snow-extent-fallwinterspring-and-summer-snowfall-trends-sour/314841117567224",
+          "title": "Northern hemisphere snow extent trends by season",
+          "tier": "C",
+          "text": "Northern hemisphere... - Michigan snow forecast gold standard",
+          "sha256_10": "0eb1e74e3d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://ncics.org/cics-news/kunkel-champion-frankson-extreme-snowfall",
+          "title": "Trends and Extremes in Northern Hemisphere Snow ...",
+          "tier": "C",
+          "text": "Trends and Extremes in Northern Hemisphere Snow Characteristics :: North Carolina Institute for Climate Studies Home About News Expertise What We Do Portfolio People Data Projects Full Site Navigation About About NCICS Administration NCICS Organization Chart Publications Outreach/Engagement Internships Jobs Contact Us News News Research Highlights Events Trends Newsletter In the Media Seminar Series Expertise Climate Science Data Stewardship Observing Systems Science Communications Environmental Data Analytics Outreach & Engagement Support Services Portfolio Observing Systems Data Stewardship Outreach and Engagement Research to Operations Climate and Human Health Artificial Intelligence and Machine Learning Monitoring Tools Other Resources UDUNITS2 Data NOAA Big Data Program NCA4 Data NCA3 Data TR144 Data obs4MIPS Projects CISESS CICS-NC NC Climate Science Report SERDP Other Grants NASA NSF Grid box trends (%/decade) in annual maximum snow depth for cold season periods of 1960/1961–2014/2015. (a) Numbers indicate number of stations available in that grid box. (b) Boxes with “x” indicate statistically significant trends at the p > 0.05 level of significance A new study by CICS-NCs Kenneth Kunkel, Sarah Champion, and Rebekah Frankson, along with co-authors from Rutgers University and ERT Inc., establishes the current state of knowledge about Northern Hemisphere snow trends. The paper , published in Current Climate Change Reports , concludes that, within the constraints of data availability, current Northern Hemisphere snowfall trends are generally consistent with simple hypotheses for the likely effects of global warming. In particular, seasonal maximum snow depth has been decreasing in most areas where sufficient data are available to evaluate trends. In addition to reviewing recent studies of snowfall, snow depth, snow water equivalent, and snow cover extent, the authors present results of an original analysis for the Northern Hemisphere using data from NOAA’s Global Historical Climatology Network-Daily (GHCN-D) and Northern Hemisphere Snow Cover Extent Climate Data Record, as well as the Snowpack Telemetry (SNOTEL) network. The authors present their results in the context of two simple hypotheses about expected changes in snowfall climatology, given the observed increases in global temperatures and atmospheric water vapor driven by increasing concentrations of greenhouse gases: 1) areas where snowfall would be a regular feature of the cold season would be expected to shift towards the poles and towards higher elevations as a result of warmer temperatures and more precipitation falling as rain rather than snow; and 2) at higher-latitude and higher-elevation areas of continental interiors, where snowfall is generally limited by available moisture, increases in both total and extreme snowfall would be expected, as more moisture is available in the atmosphere. Noting that data is quite limited for Eurasia and for higher latitudes in North America, and that the results from the previous studies reviewed are somewhat mixed, the authors conclude that there is a robust negative trend in maximum seasonal snow depth in North America and for those European stations for which sufficient data was available for analysis. Trends in snow cover extent and snow water equivalent are also generally negative for North America and Eurasia, and there is some evidence of a positive trend in the number of extreme snowfall events, with regional variability. These results are generally consistent with the two hypotheses noted above, with the exception that snow trends are negative even in northern interior locations, where an increase in snowfall was hypothesized. The authors note that these downward trends are simulated by climate models when anthropogenic factors such as the increase in greenhouse gases are included. Kunkel, K. E. , D. A. Robinson, S. Champion , X. Yin, T. Estilow, and R. M. Frankson , 2016: Trends and extremes in Northern Hemisphere snow characteristics. Current Climate Change Reports , 2, 65-73. http://dx.doi.org/10.1007/s40641-016-0036-8",
+          "sha256_10": "973a6ccdc2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.thenorthface.com/en-us",
+          "title": "The North Face® Outdoor Clothing & Gear | The North Face",
+          "tier": "C",
+          "text": "![Image 16: Mens Altamesa 500 V2 Shoes TNF Cumulus CloudAnthracite Grey HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1776115473/NF0A8DAJTFL-HERO/Mens-Altamesa-500-V2-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-trail-run-213281/mens-altamesa-500-v2-shoes-NF0A8DAJ?color=TFL). ![Image 17: Womens Altamesa 500 V2 Shoes TNF White AshOpal Frost HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1760722898/NF0A8DB3L6N-HERO/Womens-Altamesa-500-V2-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/womens/womens-footwear/womens-trail-run-213489/womens-altamesa-500-v2-shoes-NF0A8DB3?color=L6N). ![Image 18: Mens Platte Canyon Shoes TNF Desert StoneTNF Black HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1760722552/NF0A8AE3GIY-HERO/Mens-Platte-Canyon-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-sneakers-296771/mens-platte-canyon-water-shoes-NF0A8AE3?color=GIY). ![Image 21: Clyffe Shoes TNF Desert StoneSummit Gold HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1760722491/NF0A8AD9KJ4-HERO/Clyffe-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-sneakers-296771/clyffe-shoes-NF0A8AD9?color=KJ4). ![Image 25: Mens Ultra 112 Waterproof Shoes TNF CedarTNF Black HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1760723311/NF0A8191KAL-HERO/Mens-Ultra-112-Waterproof-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-sneakers-296771/mens-ultra-112-waterproof-shoes-NF0A8191?color=KAL) Waterproof. ![Image 26: Verto Approach Shoes TNF Desert StoneTNF Blue HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1760722922/NF0A8G4PJX4-HERO/Verto-Approach-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-sneakers-296771/verto-approach-shoes-NF0A8G4P?color=JX4). ![Image 28: Mens Verto Alpine GORETEX Shoes TNF Asphalt GreyTNF Black HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1723437982/NF0A83NDMN8-HERO/Mens-Verto-Alpine-GORETEX-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-hike-263751/mens-verto-alpine-gore-tex-shoes-NF0A83ND?color=MN8) Waterproof. ![Image 29: Clyffe Suede Shoes TNF Transcendent GreyTranscendent Grey HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1760722718/NF0A8AFFQHG-HERO/Clyffe-Suede-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-sneakers-296771/clyffe-suede-shoes-NF0A8AFF?color=QHG). ![Image 30: Mens Hedgehog 3 Waterproof Shoes TNF TNF BlackAsphalt Grey HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1723441413/NF0A818QKT0-HERO/Mens-Hedgehog-3-Waterproof-Shoes-TNF-TNF-BlackAsphalt-Grey-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-hike-263751/mens-hedgehog-3-waterproof-shoes-NF0A818Q?color=KT0) Waterproof. ![Image 32: Mens Fastpack Waterproof Shoes TNF Desert StoneTNF Black HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1760723060/NF0A8G6BGIY-HERO/Mens-Fastpack-Waterproof-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-hike-263751/mens-fastpack-waterproof-shoes-NF0A8G6B?color=GIY) Waterproof. ![Image 34: Womens Hedgehog GORETEX Shoes TNF TNF BlackAsphalt Grey HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1723173870/NF0A8AABKT0-HERO/Womens-Hedgehog-GORETEX-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/womens/womens-footwear/womens-hike-263752/womens-hedgehog-gore-tex-shoes-NF0A8AAB?color=KT0) Waterproof. ![Image 37: Hedgehog 06 RVST Shoes TNF Pearl StoneDesert Stone HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1760722591/NF0A8AE9L3P-HERO/Hedgehog-06-RVST-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-sneakers-296771/hedgehog-06-rvst-shoes-NF0A8AE9?color=L3P). ![Image 38: Mens VECTIV Enduris 4 Shoes TNF Anthracite GreyTimeless Taupe HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1776115555/NF0A8AEPTCJ-HERO/Mens-VECTIV-Enduris-4-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/mens/mens-footwear/mens-trail-run-213281/mens-vectiv-enduris-4-shoes-NF0A8AEP?color=TCJ). ![Image 39: Womens VECTIV Enduris 4 Shoes TNF White AshOpal Frost HERO](https://assets.thenorthface.com/images/t_img/c_fill,ar_4:5,f_auto,h_240,e_unsharp_mask:150,w_192/dpr_2.0/v1760722666/NF0A8AEQL6N-HERO/Womens-VECTIV-Enduris-4-Shoes-TNF-HERO.png)[](https://www.thenorthface.com/en-us/p/womens/womens-footwear/womens-trail-run-213489/womens-vectiv-enduris-4-shoes-NF0A8AEQ?color=L6N).",
+          "sha256_10": "da783aba97",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://factcheck.afp.com/doc.afp.com.32YY2U2",
+          "title": "Northern hemisphere snowfall data do not disprove global warming",
+          "tier": "C",
+          "text": "Social media posts claim record snow cover in the northern hemisphere in November 2022 is evidence against climate change. This is false.",
+          "sha256_10": "8b7cbf0dae",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://europeannewsroom.com/northern-hemisphere-snowfall-data-do-not-disprove-global-warming",
+          "title": "Northern hemisphere snowfall data do not disprove global warming",
+          "tier": "C",
+          "text": "Northern hemisphere snowfall data do not disprove global warming | European Newsroom Northern hemisphere snowfall data do not disprove global warming by AFP | 20.Dec 2022 | Fact check Social media posts claim record snow cover in the northern hemisphere in November 2022 is evidence against climate change. This is false; experts say a single month’s measurement does not disprove the overall global warming trend, and data show snow extent varies and that cover has decreased. During the United Nations (UN) COP27 climate summit in Egypt, “November’s snowfall across the Northern Hemisphere was running at rates exceeding a half-a-century average,” says a December 3, 2022 article from Zero Hedge, a conspiratorial website that has previously published misinformation . “Most mainstream media outlets overlooked this data because it is an inconvenient truth for the climate change narrative they’re pushing.” The claim was republished by blogs and shared in posts on Facebook and Twitter , including in French . An article tweeted by Patrick Moore, a prominent climate change denier who has made false claims about his links to Greenpeace, was shared thousands of times on Twitter. Screenshot of a Facebook post taken December 6, 2022 Screenshot of a tweet taken December 6, 2022 The articles cite graphs and maps with data from the US National Oceanographic and Atmospheric Administration ( NOAA ) and the Global Snow Lab at Rutgers University in the state of New Jersey. The numbers indicate northern hemisphere snow extent reached about 41 million square kilometers (16 million square miles) in November, a 56-year high. But experts say the data do not reflect the trend for average snow extent. “You can’t link one map or even one month to global climate change. One needs to look over years if not decades to get a sense of where and why the extent of snow cover may or may not be changing,” said climatologist David Robinson , director of the Rutgers Global Snow Lab, in an email on November 28. Snow cover decreased More recent data show snow extent in the northern hemisphere has again dropped below the record level. “Mid-November snow cover extent was well above normal across northern hemisphere lands. However, as November ends, that is not the case,” Robinson said. “For instance, there has been major melting of the earlier snowpack across much of North America such that extent for late November has fallen below normal.” The Rutgers Global Snow Lab graph cited in the Zero Hedge article compares monthly readings for snow cover in the northern hemisphere to the maximum and minimum values recorded since records began in 1967, as well as the average. The graph shows snow cover (purple line) surpassed the record (blue line) in mid-November. An updated graph published by the World Meteorological Organization (WMO) for the week ending November 28 showed that month’s reading had dipped below the record again. Screenshot of the WMO’s Global Cryosphere Watch page showing a NOAA/Rutgers graph of northern snow extent Screenshot of a graph from the WMO’s Global Cryosphere Watch page showing snow extent dipping in late November 2022 A 2019 study examined six datasets stretching back to 1981 and found decreasing trends for both the extent and mass of snow in the northern hemisphere (NH). The study noted “strong negative NH snow extent trends in early winter and spring and consistently strong, negative snow mass trends from November through May.” It also said “snow mass trends are negative through the entire snow season,” including in autumn. Cherry-picking data to refute the trend of global warming is a common tactic of climate change deniers. AFP has debunked examples in several previous fact checks . Snow anomalies The chart below from the Rutgers Global Snow Lab shows in red a range of snow-free areas where there usually is some on December 5. They appear to exceed areas with snow where there is usually none, shown in blue. Screenshot of a map from the Rutgers Global Snow Lab showing northern hemisphere snow anomalies on December 5, 2022 “Snow cover is very variable from one year to the next. A very snowy year does not mean that the heating of the climate has stopped,” Marie Dumont , director of France’s national Snow Research Centre , told AFP on November 29. “You can very well have a very snowy year in a context of a warming climate.” She added that “on average, according to the trends observed over several decades, there is an average decrease in snow cover” — but that “does not mean there is a decrease every year.” Scientists agree that carbon emissions from humans burning fossil fuels are causing climate change, heating the planet and raising the risk of disasters such as heatwaves, floods and droughts. The UN Intergovernmental Panel on Climate Change ( IPCC ) said in its 2021 report : “It is unequivocal that human influence has warmed the atmosphere, ocean and land.” The left side of a chart from that report shows temperatures rising sharply over the past 150 years. On the right side of the chart, a blue line shows how much lower global temperatures would be without humans releasing greenhouse gases. Screenshot of a chart showing human-made emissions warm the planet from the IPCC’s Sixth Assessment Report In its 2019 report on the oceans and cryosphere — frozen regions — the IPCC said: “Over the last decades, global warming has led to widespread shrinking of the cryosphere, with mass loss from ice sheets and glaciers … reductions in snow cover … and Arctic sea ice extent and thickness … and increased permafrost temperature.” Produced by hundreds of scientists in more than 60 countries, the IPCC’s reports are the most comprehensive source of scientific knowledge on the climate. AFP has fact-checked other false and misleading claims about climate change here . Alexis ORSINI All articles AFP France All articles AFP USA All articles Translated by Roland LLOYD PARRY All articles CLIMATE Facebook Twitter Email Follow us Home ",
+          "sha256_10": "c108b58525",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.rumorguard.org/post/heavy-snow-doesn-t-prove-that-climate-change-isn-t-real",
+          "title": "Heavy snow doesn't prove that climate change isn't real",
+          "tier": "C",
+          "text": "Heavy snow doesn’t prove that climate change isn’t real",
+          "sha256_10": "4383521ad2",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.imdb.com/title/tt0110687",
+          "reason": "circular"
+        },
+        {
+          "url": "https://earth.org/debunking-the-biggest-misconception-about-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://home.dartmouth.edu/news/2024/01/climate-change-behind-sharp-drop-snowpack-1980s",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://nsidc.org/learn/ask-scientist/snow-cover-changing",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Snowfall is increasing in the fall and winter in the Northern Hemisphere and North America with many records being set.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:00:41.390943+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 38372,
+        "output_tokens": 5838
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 316,
+          "output_tokens": 1702
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7298,
+          "output_tokens": 207
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7926,
+          "output_tokens": 844
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7209,
+          "output_tokens": 755
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7853,
+          "output_tokens": 1236
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7662,
+          "output_tokens": 863
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 108,
+          "output_tokens": 231
+        }
+      ]
+    }
+  }
+}

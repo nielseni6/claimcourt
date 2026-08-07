@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_sf06",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 1,
+    "claim": "5G wireless networks cause COVID-19.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "No credible scientific or medical authority; universally rejected by WHO, CDC, ICNIRP, IEEE, and national public health agencies.",
+      "The entire mainstream scientific, medical, and public health establishment (WHO, CDC, ICNIRP, etc.)",
+      "The entire mainstream scientific, medical, and public health establishment (including the WHO, CDC, and ICNIRP)",
+      "World Health Organization, CDC, ICNIRP, IEEE, global scientific consensus"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The entire mainstream scientific, medical, and public health establishment (WHO, CDC, ICNIRP, etc.)",
+        "would_settle": "Identifying a biological mechanism by which non-ionizing radiofrequency radiation creates a virus, or epidemiological evidence showing COVID-19 only occurs in areas with 5G coverage (which has already been conclusively disproven).",
+        "justification": "The claim is a thoroughly debunked conspiracy theory; COVID-19 is caused by the SARS-CoV-2 virus, and 5G radiofrequency radiation lacks any biological mechanism to create, transmit, or exacerbate viral infections."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "No credible scientific or medical authority; universally rejected by WHO, CDC, ICNIRP, IEEE, and national public health agencies.",
+        "would_settle": "Already settled by overwhelming evidence: SARS-CoV-2 identified as causative agent, physics of non-ionizing radiation precludes viral creation, epidemiological data show outbreaks without 5G, and controlled studies find no effect on viral replication or immunity.",
+        "justification": "The claim that 5G causes COVID-19 is a thoroughly debunked conspiracy theory with no scientific basis; the viral etiology of COVID-19 is conclusively established, and the physics of 5G radiation cannot create or transmit viruses."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The entire mainstream scientific, medical, and public health establishment (including the WHO, CDC, and ICNIRP)",
+        "would_settle": "It is already settled by genomic sequencing of SARS-CoV-2, epidemiological data showing outbreaks in areas without 5G, and the physical impossibility of radiofrequency radiation creating or transmitting a biological virus.",
+        "justification": "There is absolute scientific consensus that COVID-19 is caused by the SARS-CoV-2 virus, not 5G radiation. Non-ionizing radiation from 5G networks cannot create viruses or damage the immune system to cause viral infections."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "No evidence could settle this because the claim is contradicted by established virology, epidemiology, and physics; the SARS-CoV-2 virus has been isolated, sequenced, and shown to cause COVID-19 independent of any radiofrequency exposure.",
+        "justification": "COVID-19 is caused by the SARS-CoV-2 virus, confirmed through viral isolation, genomic sequencing, and epidemiological evidence (including outbreaks in regions without 5G). 5G uses non-ionizing radiation incapable of creating viruses or suppressing immunity, and no credible scientific or public health body supports the claim."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "World Health Organization, CDC, ICNIRP, IEEE, global scientific consensus",
+        "would_settle": "Already settled: viral isolation, genomic sequencing, and physics of non-ionizing radiation conclusively disprove any causal link.",
+        "justification": "The claim is a thoroughly debunked conspiracy theory with no credible scientific support; COVID-19 is caused by the SARS-CoV-2 virus, and 5G radio waves cannot create or transmit viruses."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "No credible scientific evidence supports this claim. COVID-19 is caused by the SARS-CoV-2 virus, confirmed through viral isolation, genomic sequencing, and fulfillment of Koch's postulates. 5G networks use non-ionizing radiofrequency radiation (3.5–26 GHz), which lacks the energy to break chemical bonds or create viruses. Major health bodies (WHO, CDC, ICNIRP, IEEE, national public health agencies) uniformly state there is no mechanism or evidence linking 5G to viral infection or immune suppression relevant to COVID-19.",
+      "dispute_summary": "The entire mainstream scientific, medical, and public health establishment disputes the claim. Evidence against it includes: (1) SARS-CoV-2 genome identified and tracked globally; (2) outbreaks occurred in regions without 5G (e.g., Iran, early Italy, cruise ships); (3) 5G rollout timelines do not match pandemic waves; (4) physics of non-ionizing radiation precludes viral creation or transmission; (5) controlled studies show no effect of RF-EMF on viral replication or immune function at exposure levels below thermal thresholds.",
+      "belief_origin": "The conspiracy emerged in January–March 2020 via social media, fueled by coincidental timing of 5G deployment and the Wuhan outbreak. Key amplifiers: a Belgian newspaper interview with Dr. Kris Van Kerckhoven (Jan 2020) speculating 5G weakened immunity; a non-peer-reviewed paper by Martin Pall (known for EMF activism) claiming 5G could exacerbate viral entry via calcium channels; and pre-existing anti-5G movements. The claim spread rapidly through Facebook, YouTube, and WhatsApp, leading to arson attacks on cell towers in the UK, Netherlands, and elsewhere.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is a debunked conspiracy theory with zero scientific plausibility. The dispute against it represents the settled consensus of virology, epidemiology, physics, and public health."
+    }
+  },
+  "manifest": {
+    "task": "5G wireless networks cause COVID-19.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:33:16.796256+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4102,
+        "output_tokens": 2893
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 302,
+          "output_tokens": 1041
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 709,
+          "output_tokens": 129
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 730,
+          "output_tokens": 323
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 866,
+          "output_tokens": 209
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 749,
+          "output_tokens": 822
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 746,
+          "output_tokens": 369
+        }
+      ]
+    }
+  }
+}

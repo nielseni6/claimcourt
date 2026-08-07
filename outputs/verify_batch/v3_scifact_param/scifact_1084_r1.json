@@ -1,0 +1,228 @@
+{
+  "claim_id": "scifact_1084",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Side effects associated with antidepressants increases risk of stroke.",
+    "verdict": "contested",
+    "agreement": 0.8,
+    "mean_confidence": 82.0,
+    "votes": {
+      "contested": 4,
+      "true": 1
+    },
+    "checkability_votes": {
+      "contested": 4,
+      "well-established": 1
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 80.0,
+        "justification": "The medical literature is divided on whether antidepressants independently increase the overall risk of stroke. While some studies link certain antidepressants (like SSRIs) to a slightly higher risk of hemorrhagic stroke due to antiplatelet side effects, other experts and studies argue that observed associations are largely due to confounding by indication, as underlying depression is itself a major risk factor for stroke."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 88.0,
+        "justification": "Meta-analyses and observational studies reach conflicting conclusions about whether antidepressants as a class increase stroke risk; confounding by indication (depression itself raises stroke risk), heterogeneity across drug classes (SSRIs vs. TCAs vs. others), and differing proposed mechanisms (bleeding, arrhythmia, metabolic effects) mean credible experts genuinely disagree on the magnitude and even direction of any causal effect."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "While numerous observational studies and meta-analyses show a statistical association between antidepressant use and an increased risk of stroke, establishing a direct causal link remains highly contested due to confounding factors like the underlying depression itself."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 75.0,
+        "justification": "Multiple studies and meta-analyses have examined the link between antidepressants (particularly SSRIs) and stroke risk, with findings ranging from small increased risk of hemorrhagic stroke to no significant association. The relationship is complicated by confounding factors such as depression itself being a stroke risk factor, and different antidepressant classes showing different risk profiles. The medical literature shows genuine disagreement on the magnitude and clinical significance of any increased stroke risk."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple large-scale observational studies and meta-analyses have found a statistically significant association between the use of certain antidepressants (particularly SSRIs) and a modestly increased risk of hemorrhagic stroke, likely due to their effects on platelet serotonin and bleeding risk."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Side effects associated with antidepressants increases risk of stroke.",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T20:37:06.689433+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1915,
+        "output_tokens": 3023
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 337,
+          "output_tokens": 77
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 351,
+          "output_tokens": 779
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 495,
+          "output_tokens": 408
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 367,
+          "output_tokens": 438
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 365,
+          "output_tokens": 1321
+        }
+      ]
+    }
+  }
+}

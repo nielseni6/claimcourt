@@ -3,7 +3,24 @@ __pycache__/
 *.pyc
 .env
 dev/
-outputs/
+# outputs/ stays local EXCEPT the archived run artifacts behind the published
+# numbers (docs/validation_results.md §8): the v3/v3.1 verify_batch runs, the
+# epistemic runs + merged metrics, and the baseline JSONLs. Smoke tests, batch
+# driver files, logs, and ad-hoc runs stay unpublished.
+outputs/*
+!outputs/verify_batch/
+outputs/verify_batch/*
+!outputs/verify_batch/v3_*/
+!outputs/verify_batch/v31_*/
+# v1 ceiling run cited by evidence_mode_spec.md section 9
+!outputs/verify_batch/20260707_180552/
+!outputs/epistemic/
+outputs/epistemic/*.log
+outputs/epistemic/*_todo.jsonl
+outputs/epistemic/smoke/
+outputs/epistemic/ev_smoke/
+!outputs/baselines/
+outputs/baselines/vanilla.log
 # datasets are regenerable via convert_dataset.py, EXCEPT the hand-curated
 # sets below, which cannot be regenerated and are published
 datasets/*

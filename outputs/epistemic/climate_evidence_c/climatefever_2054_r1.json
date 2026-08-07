@@ -1,0 +1,369 @@
+{
+  "claim_id": "climatefever_2054",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 2,
+    "claim": "During the period 1940 to 1976 there was a cooling of the climate despite increasing CO2 levels.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Minor dispute exists over the magnitude and geographic extent of the cooling (modern SST bias corrections suggest it was less pronounced and more Northern Hemisphere-focused than older datasets indicated), but the basic factual observation of a mid-century temperature plateau/cooling from ~1940 to ~1975 is not in dispute.",
+      "Some climate scientists dispute the magnitude and global extent of the mid-century cooling, noting modern data adjustments show it was less pronounced and more Northern Hemisphere–localized than earlier datasets indicated; mainstream climate science disputes any implication that this period contradicts greenhouse gas warming theory.",
+      "Some dispute the framing of a 'significant' global cooling, noting data adjustments show it was less pronounced and more localized than older datasets suggested."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Historical climate data and scientific consensus confirm that global temperatures experienced a slight cooling or plateau from the 1940s to the mid-1970s despite rising CO2 levels, an effect primarily attributed to sulfate aerosol emissions masking greenhouse warming. The claim accurately reflects this established feature of the instrumental temperature record.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 92.0,
+        "disputed_by": "Some climate scientists dispute the magnitude and global extent of the mid-century cooling, noting modern data adjustments show it was less pronounced and more Northern Hemisphere–localized than earlier datasets indicated; mainstream climate science disputes any implication that this period contradicts greenhouse gas warming theory.",
+        "would_settle": "Full consensus on the adjusted sea-surface temperature record (especially the 1945 measurement-bias correction) and a unified quantification of the aerosol forcing contribution during 1940–1976.",
+        "justification": "Multiple independent sources (Wikipedia tier A, New Scientist, Skeptical Science, RealClimate) confirm that global average surface temperatures declined slightly (~0.1–0.2 °C) or plateaued from the early 1940s to the mid-1970s while atmospheric CO₂ rose from ~311 to ~332 ppm. The cooling is attributed to sulfate aerosol increases, not a failure of CO₂ warming physics.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Multiple sources confirm that global average temperatures experienced a slight cooling trend from approximately 1940 to the mid-1970s, even as atmospheric CO2 levels continued to rise, with the cooling primarily driven by sulfate aerosols.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 92.0,
+        "disputed_by": "Minor dispute exists over the magnitude and geographic extent of the cooling (modern SST bias corrections suggest it was less pronounced and more Northern Hemisphere-focused than older datasets indicated), but the basic factual observation of a mid-century temperature plateau/cooling from ~1940 to ~1975 is not in dispute.",
+        "would_settle": "The claim is a straightforward factual observation about the instrumental temperature record and concurrent CO2 rise, which is confirmed across all evidence sources including the tier A Wikipedia article.",
+        "justification": "All five evidence sources, including the tier A Wikipedia article on Global cooling, confirm that global average surface temperatures plateaued or declined slightly from the 1940s to the mid-1970s while atmospheric CO2 continued to rise. The claim makes no causal inference beyond the observation itself, and that observation is well-established in the climate record.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Some dispute the framing of a 'significant' global cooling, noting data adjustments show it was less pronounced and more localized than older datasets suggested.",
+        "would_settle": "A peer-reviewed reconstruction of global surface temperatures from 1940-1976 that definitively shows no cooling or plateau, which would contradict the current consensus.",
+        "justification": "The evidence confirms a global temperature cooling or plateau from roughly 1940 to the mid-1970s while CO2 levels rose. This is explicitly stated in the Wikipedia article [0] and the Skeptical Science analysis [2], and is the premise of the New Scientist article [1] which explains the cooling was due to sulfate aerosols masking the CO2 warming effect.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Mainstream historical temperature reconstructions (such as NASA GISTEMP, NOAA, and HadCRUT) show that global average surface temperatures plateaued or declined slightly from the early 1940s until the mid-1970s. During this same period, atmospheric carbon dioxide levels continued to rise steadily, from approximately 311 ppm to 332 ppm. This mid-century cooling/plateau is a recognized feature of the instrumental climate record.",
+      "dispute_summary": "While the existence of a mid-century temperature plateau is generally accepted, some climate scientists dispute the framing of a significant global 'cooling.' Modern data adjustments—particularly correcting for changes in how sea surface temperatures were measured during and after World War II—have shown that the cooling was less pronounced and more localized (primarily in the Northern Hemisphere) than older datasets suggested. Furthermore, mainstream climate science disputes any implication that this period contradicts greenhouse warming, explaining that the cooling was driven by a rapid rise in industrial sulfate aerosols (which reflect sunlight) and natural ocean cycles, which temporarily masked the warming effect of rising CO2.",
+      "belief_origin": "The claim is often highlighted by climate change skeptics to argue that CO2 is not the primary driver of global temperatures. This argument relies on isolating a single variable (CO2) while ignoring other radiative forcings, specifically the dramatic post-WWII increase in sulfur dioxide emissions (air pollution), which had a cooling effect until clean air regulations were enacted in the 1970s.",
+      "dispute_credibility": 20.0,
+      "note": "The dispute score is low regarding the physical existence of a mid-century temperature plateau/slight cooling, which is a matter of historical record. However, the dispute is extremely high (near 100) against the contrarian interpretation that this period disproves the greenhouse effect, as aerosol cooling and natural variability are well-established physical explanations for the trend."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "global cooling 1940 to 1976 CO2 levels",
+        "1940 to 1976 global cooling debunked",
+        "mid-20th century climate cooling causes",
+        "During the period 1940 to 1976 there was a cooling of the climate despite increasing CO2 levels. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:43:30.016949+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Global_cooling",
+          "title": "Global cooling",
+          "tier": "A",
+          "text": "Global cooling - Wikipedia Jump to content From Wikipedia, the free encyclopedia Discredited 1970s hypothesis of imminent cooling of the Earth For other uses, see Global cooling (disambiguation) . Mean temperature anomalies during the period 1965 to 1975 with respect to the average temperatures from 1937 to 1946. This dataset was not available at the time. Anthropogenic global warming —not global cooling or \"imminent ice ages\"—dominated peer-reviewed literature in the 1970s, contrary to false claims that climate science subsequently reversed its consensus. [ 1 ] Global cooling was a conjecture, especially during the 1970s, of imminent cooling of the Earth culminating in a period of extensive glaciation , due to the cooling effects of aerosols or orbital forcing . Some press reports in the 1970s speculated about continued cooling; these did not accurately reflect the scientific literature of the time, which was generally more concerned with warming from an enhanced greenhouse effect . [ 2 ] An overall warming trend from the late Industrial Revolution did slow and reverse slightly from the 1940s to the 1970s, but then continued sharply upward into the 2020s. Introduction: general awareness and concern [ edit ] By the 1970s, scientists were becoming increasingly aware that estimates of global temperatures showed cooling since 1945, as well as the possibility of large scale warming due to emissions of greenhouse gases. In the scientific papers which considered climate trends of the 21st century, fewer than 10% were inclined towards future cooling, while most papers predicted future warming. [ 2 ] The general public had little awareness of carbon dioxide's effects on climate, but Science News in May 1959 forecast a 25% increase in atmospheric carbon dioxide in the 150 years from 1850 to 2000, with a consequent warming trend. [ 3 ] The actual increase in this period was 29%. Paul R. Ehrlich mentioned global warming from greenhouse gases as a counterforce to the cooling effect of aerosols in 1968. [ 4 ] By the time the idea of global cooling reached the public press in the mid-1970s temperatures had stopped falling, and there was concern in the climatological community about carbon dioxide 's warming effects. [ 5 ] In response to such reports, the World Meteorological Organization issued a warning in June 1976 that \"a very significant warming of global climate\" was probable. [ 6 ] Currently, there are some concerns about the possible regional cooling effects of a slowdown or shutdown of thermohaline circulation , which might be provoked by an increase of fresh water mixing into the North Atlantic due to glacial melting . The probability of this occurring is generally considered to be very low, and the IPCC notes, \"even in models where the THC weakens, there is still warming over Europe. For example, in all AOGCM integrations where the radiative forcing is increasing, the sign of the temperature change over north-west Europe is positive.\" [ 7 ] Physical mechanisms [ edit ] The cooling period is reproduced by current (1999 on) global climate models that include the physical effects of sulfate aerosols , and there is now general agreement that aerosol effects were the dominant cause of the mid-20th century cooling. At the time there were two physical mechanisms that were most frequently advanced to cause cooling: aerosols and orbital forcing. Aerosols [ edit ] Main article: Particulates § Climate effects Human activity — mostly as a by-product of fossil fuel combustion , partly by land use changes — increases the number of tiny particles ( aerosols ) in the atmosphere. These have a direct effect: they effectively increase the planetary albedo , thus cooling the planet by reducing the solar radiation reaching the surface; and an indirect effect: they affect the properties of clouds by acting as cloud condensation nuclei . [ 8 ] In the early 1970s some speculated that this cooling effect might dominate over the warming effect of the CO 2 release: see discussion of Rasool and Schneider (1971), below. As a result of observations and a switch to cleaner fuel burning, this no longer seems likely; current scientific work indicates that global warming is far more likely. Although the temperature drops foreseen by this mechanism have now been discarded in light of better theory and the observed warming, aerosols are thought to have contributed a cooling tendency (outweighed by increases in greenhouse gases) and also have contributed to global dimming . Orbital forcing [ edit ] Main article: Orbital forcing CO 2 , temperature, and dust concentration measured by Petit et al. from Vostok ice core at Antarctica. Orbital forcing refers to the slow, cyclical changes in the tilt of Earth's axis and shape of its orbit . These cycles alter the total amount of sunlight reaching the Earth by a small amount and affect the timing and intensity of the seasons . This mechanism is thought to be responsible for the timing of the ice age cycles , and understanding of the mechanism was increasing rapidly in the mid-1970s. The paper of Hays, Imbrie, and Shackleton \"Variations in the Earth's Orbit: Pacemaker of the Ice Ages\" qualified its predictions with the remark that \"forecasts must be qualified in two ways. First, they apply only to the natural component of future climatic trends - and not to anthropogenic effects such as those due to the burning of fossil fuels . Second, they describe only the long-term trends, because they are linked to orbital variations with periods of 20,000 years and longer. Climatic oscillations at higher frequencies are not predicted ... the results indicate that the long-term trend over the next 20,000 years is towards extensive Northern Hemisphere glaciation and cooler climate\". [ 9 ] The idea that ice age cycles were predictable appears to have become conflated with the idea that another one was due \"soon\" - perhaps because much of this study was done by geologists, who are accustomed to dealin",
+          "sha256_10": "3e6657138c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.newscientist.com/article/1903587-climate-myths-the-cooling-after-1940-shows-co2-does-not-cause-warming",
+          "title": "Climate myths: The cooling after 1940 shows CO2 does not cause warming",
+          "tier": "C",
+          "text": "Climate myths: The cooling after 1940 shows CO2 does not cause warming | New Scientist Advertisement Subscribe now Global temperature graph (Image: Global Warming Art) Factors altering the climate (Image: IPCC 2007) See all climate myths in our special feature. After rising rapidly during the first part of the 20 th century, global average temperatures did cool by about 0.2°C after 1940 and remained low until 1970, after which they began to climb rapidly again. Advertisement The mid-century cooling appears to have been largely due to a high concentration of sulphate aerosols in the atmosphere, emitted by industrial activities and volcanic eruptions . Sulphate aerosols have a cooling effect on the climate because they scatter light from the Sun, reflecting its energy back out into space . The rise in sulphate aerosols was largely due to the increase in industrial activities at the end of the second world war. In addition, the large eruption of Mount Agung in 1963 produced aerosols which cooled the lower atmosphere by about 0.5°C , while solar activity levelled off after increasing at the beginning of the century The clean air acts introduced in Europe and North America reduced emissions of sulphate aerosols. As levels fell in the atmosphere, their cooling effect was soon outweighed by the warming effect of the steadily rising levels of greenhouse gases. The mid-century cooling can be seen in this NASA/GISS animation , which shows temperature variation from the annual mean for the period from 1880 through 2006. The warmest temperatures are in red. Climate models that take into account only natural factors, such as solar activity and volcanic eruptions, do not reproduce 20th century temperatures very well. If, however, the models include human emissions, including greenhouse gases and aerosols, they accurately reproduce the 1940 to 1970 dip in temperatures. How aerosols will influence the climate over the coming century is unclear. While aerosol emissions have fallen in Europe and the US (and in the former Soviet Union after 1991), they are now rising rapidly in China and India. The picture is complicated because different kinds of aerosols can have different effects: black carbon or soot has warming rather than a cooling effect, for instance. Then there is the question of how all the different aerosols affect clouds. Climate scientists acknowledge that the aerosol issue is one of the key uncertainties in their understanding. UPDATE: The sudden drop in temperatures in 1945 now appears to be an artefact of a switch from using mainly US ships to collect sea surface temperature data to using mainly UK ships. The two fleets used a different method. The temperature record is currently being updated to reflect this bias, but in essence it means that the cooling after 1940 was more gradual and less pronounced than previously thought. If you would like to comment on this article, visit our blog. Topics: Climate change More from New Scientist Explore the latest news, articles and features Earth Negatives saved from Shackleton’s Antarctic trip reveal hidden details Regulars Earth A volcano has erupted remnants of Earth’s primordial magma ocean News Earth Huge crater in Australia may be the oldest impact structure on Earth News Earth Almost the whole of Japan moved eastward after 2011 earthquake News Popular articles Trending New Scientist articles There are only a few anti-ageing supplements that actually work Extremely basic AI prompt cracks decades-old maths problem Inhaling high-dose CO2 clears Alzheimer’s proteins from the brain What the world’s happiest countries can teach us about joyful living The strange metals forcing us to rethink how electricity really works Phone breathalyser can detect when your body switches to burning fat This El Niño will be the hottest by a huge margin AI’s solution to 87-year-old riddle takes mathematicians by surprise Most neurons seem to be jacks-of-all-trades, not specialists More than a gut feeling Advertisement",
+          "sha256_10": "9ea021d41b",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?r=267",
+          "title": "Why did climate cool in the mid-20th Century?",
+          "tier": "C",
+          "text": "Why did climate cool in the mid-20th Century? Why did climate cool in the mid-20th Century? What The Science Says: The average global surface temperature decreased slightly from 1940 to 1975. The main reason behind this mid-century cooling was global dimming due to anthropogenic sulfate aerosol emissions. Climate Myth: It cooled mid-century \"It was the post war industrialization that caused the rapid rise in global CO2 emissions, but by 1945 when this began, the Earth was already in a cooling phase that continued until 1975. With 32 years of rapidly increasing global temperatures and only a minor increase in global CO2 emissions, followed by 33 years of slowly cooling global temperatures with rapid increases in global CO2 emissions, it was deceitful for the IPCC to make any claim that CO2 emissions were primarily responsible for observed 20th century global warming.\" ( Norm Kalmanovitch ) Mid-20th Century Cooling There was a very slight cooling in the average global surface temperature from about 1940 to 1975. Although the global temperature only decreased by approximately 0.1°C, this period represents a divergence from the warming periods of 1915 to 1940 and 1975 to Present. Figure 1: Global temperature anomaly and distinct linear trends over the 21st century ( Open Mind ) Climate scientists believe that the primary cause of this mid-century cooling was an increase in atmospheric aerosols due to anthropogenic emissions (primarily from the burning of fossil fuels). Aerosols have a complex effect on the climate, because they have both direct and indirect impacts. Direct Effect The direct effect of aerosols on climate is the mechanism by which aerosols scatter and absorb shortwave and longwave radiation (a.k.a. \"global dimming\"), thereby altering the radiative balance of the Earth-atmosphere system. The key parameters for determining the direct aerosol radiative forcing are the aerosol optical properties and distribution in the atmosphere ( IPCC 2007 ). Indirect Effect The indirect effect of aerosols on climate is the mechanism by which they modify the microphysical and, therefore, radiative properties, amount, and lifetime of clouds. A key parameter for determining the indirect effect of aerosols on the global surface temperature is the effectiveness of an aerosol particle to act as a cloud condensation nucleus - a function of the aerosol size, chemical composition, mixing state, and ambient environment ( IPCC 2007 ). Figure 2: Diagram of direct and indirect aerosols' radiative mechanisms ( IPCC 2007 ) Radiative Forcing We can attempt to quantify the impact of anthropogenic aerosol emissions on the average global temperature by first examining the associated radiative forcing. The radiative forcing is a measure of the influence that a factor has in altering the balance of incoming and outgoing energy in the Earth-atmosphere system. According to the IPCC, the total (direct + indirect) radiative forcing due to anthropogenic aerosols could range anywhere from -0.4 to -2.7 Watts per square meter (W/m 2 ), although the most likely value is -1.2 W/m 2 . Figure 3: Radiative forcing from various sources compared to 1750 (AR5 version) The aerosol radiative forcing, particularly the indirect cloud albedo effect, is the largest source of uncertainty among all anthropogenic radiative forcings. However, keeping the range of possible values in mind, we can still estimate the cooling effect caused by these forcings during the mid-20th century. The majority of the increase in atmospheric sulfates occurred during this period: Figure 4: Atmospheric sulfate aerosol concentration in parts per billion (ppb) from the GISP2 ice core (black) vs. anthropogenic sulfate emissions (red) since 1800 ( Open Mind ) The general natural baseline is around 30 ppb, with a rise to about 65 ppb in the early 20th century. Then from 1945 to 1970 (the mid-century period in question), atmospheric sulfate concentration increased from 65 to 120 ppb. This tells us that approximately 60% of the total sulfate increase since 1800 occurred during the mid-century cooling period. Direct Aerosol Forcing The change in reflected solar flux is proportional to the optical thickness of the aerosol layer ( Charlson et al. 1991 ). where F R is reflected solar flux, Q o is the solar constant (total solar irradiance), T i is the atmospheric transmittance, A c is the fractional coverage of clouds, β is the fraction of upward scattered flux, and δ is the optical thickness. Using Q o = 1366 W/m 2 , A c = 0.61 for globally averaged cloud cover, T i = 0.76, and Rs = 0.15 (see Charlson 1991 for references to the sources of these values), F R is approximately 32 times the optical thickness δ. Charlson et al. estimate the optical thickness as the product of the aerosol burden and mass scattering coefficient, and find for cloudless skies, the optical thickness is approximately 2.8x10 -2 . Thus from the formula above, the reflected solar flux is approximately 0.9 W/m 2 , which is on the high end of the IPCC range of values for the direct aerosol forcing. The indirect sulfate effect on cloud formation is more complex, but we'll proceed under the assumption that the total sulfate radiative forcing is approximately proportional to the atmospheric sulfate aerosol concentration, in order to come up with a ballpark estimate regarding its impact on mid-century cooling. In other words, we'll assume that a 60% increase in atmospheric sulfate concentration corresponds to a 60% increase in radiative forcing. Also note that sulfates are not the only anthropogenic aerosols, but do comprise the majority of the radiative forcing. Approximation of sulfate aerosol cooling effect With these assumptions in mind, approximately 60% of the -0.4 to -2.7 W/m 2 net aerosol forcing occurred during mid-century, or -0.24 to -1.62 W/m 2 , with a most likely value of -0.72 W/m 2 . To convert this to a surface temperature change, we need to multiply by the climate sensitivity factor (λ), ",
+          "sha256_10": "c40621309f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.realclimate.org/index.php/archives/2005/01/the-global-cooling-myth",
+          "title": "RealClimate: The global cooling myth Le mythe du refroidissement global",
+          "tier": "C",
+          "text": "RealClimate: The global cooling myth Le mythe du refroidissement global Skip to primary navigation Skip to main content Skip to primary sidebar Skip to footer You are here: Home / Climate Science / The global cooling myth Le mythe du refroidissement global Every now and again, the myth that “we shouldn’t believe global warming predictions now, because in the 1970’s they were predicting an ice age and/or cooling” surfaces. Recently, George Will mentioned it in his column (see Will-full ignorance ) and the egregious Crichton manages to say “in the 1970’s all the climate scientists believed an ice age was coming” (see Michael Crichton’s State of Confusion ). You can find it in various other places too [ here , mildly here , etc]. But its not an argument used by respectable and knowledgeable skeptics, because it crumbles under analysis. That doesn’t stop it repeatedly cropping up in newsgroups though. Par William Connolley (Traduit par Pierre Allemand) De temps en temps, le mythe selon lequel “nous n’allons pas croire aujourd’hui les prédictions concernant le réchauffement global car dans les années 70, on prédisait un nouvel âge glaciaire et/ou un refroidissement”, refait surface. Récemment, George Will le mentionnait dans son éditorial (voir Will-full ignorance ) et le fameux Crichton s’arrange pour dire “dans les années 70, tous les chercheurs dans le domaine climatique pensaient qu’un nouvel âge glaciaire allait arriver” (voir Michael Crichton’s State of Confusion ). Vous pouvez le trouver également dans divers autres endroits [ ici , ici (en termes plus nuancés), etc]. Cependant, cet argument n’en est pas un pour les sceptiques respectables et bien informés, car il ne résiste pas à l’analyse. Cela n’empêche pas, néanmoins, qu’il soit régulièrement repris dans les groupes de discussion . (suite…) I should clarify that I’m talking about predictions in the scientific press . There were some regrettable things published in the popular press (e.g. Newsweek ; though National Geographic did better). But we’re only responsible for the scientific press. If you want to look at an analysis of various papers that mention the subject, then try http://www.wmconnolley.org.uk/sci/iceage/. Where does the myth come from? Naturally enough, there is a kernel of truth behind it all. Firstly, there was a trend of cooling from the 40’s to the 70’s (although that needs to be qualified, as hemispheric or global temperature datasets were only just beginning to be assembled then). But people were well aware that extrapolating such a short trend was a mistake ( Mason, 1976 ) . Secondly, it was becoming clear that ice ages followed a regular pattern and that interglacials (such as we are now in) were much shorter that the full glacial periods in between. Somehow this seems to have morphed (perhaps more in the popular mind than elsewhere) into the idea that the next ice age was predicatable and imminent . Thirdly, there were concerns about the relative magnitudes of aerosol forcing (cooling) and CO2 forcing (warming), although this latter strand seems to have been short lived. The state of the science at the time (say, the mid 1970’s), based on reading the papers is, in summary: “…we do not have a good quantitative understanding of our climate machine and what determines its course. Without the fundamental understanding, it does not seem possible to predict climate…” (which is taken directly from NAS, 1975 ). In a bit more detail, people were aware of various forcing mechanisms – the ice age cycle; CO2 warming; aerosol cooling – but didn’t know which would be dominant in the near future. By the end of the 1970’s, though, it had become clear that CO2 warming would probably be dominant; that conclusion has subsequently strengthened. George Will asserts that Science magazine (Dec. 10, 1976) warned about “extensive Northern Hemisphere glaciation.” . The quote is from Hays et al . But the quote is taken grossly out of context. Here, in full, is the small section dealing with prediction: Future climate. Having presented evidence that major changes in past climate were associated with variations in the geometry of the earth’s orbit, we should be able to predict the trend of future climate. Such forecasts must be qualified in two ways. First, they apply only to the natural component of future climatic trends – and not to anthropogenic effects such as those due to the burning of fossil fuels. Second, they describe only the long-term trends, because they are linked to orbital variations with periods of 20,000 years and longer. Climatic oscillations at higher frequencies are not predicted. One approach to forecasting the natural long-term climate trend is to estimate the time constants of response necessary to explain the observed phase relationships between orbital variation and climatic change, and then to use those time constants in the exponential-response model. When such a model is applied to Vernekar’s (39) astronomical projections, the results indicate that the long-term trend over the next 20,000 years is towards extensive Northern Hemisphere glaciation and cooler climate (80). The point about timescales is worth noticing: predicting an ice age (even in the absence of human forcing) is almost impossible within a timescale that you could call “imminent” (perhaps a century: comparable to the scales typically used in global warming projections) because ice ages are slow, when caused by orbital forcing type mechanisms. Will also quotes “a full-blown 10,000-year ice age” (Science, March 1, 1975) . The quote is accurate, but the source isn’t. The piece isn’t from “Science”; it’s from “Science News”. There is a major difference: Science is (jointly with Nature) the most prestigous journal for natural science; Science News is not a peer-reviewed journal at all, though it is still respectable. In this case, its process went a bit wrong: the desire for a good story overwhelmed its reading of the NAS report which was presumably ",
+          "sha256_10": "1e1f25d0bb",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://esg.nornickel.com/tpost/ijfm6j02s1-the-mid-20th-century-cooling-proves-that",
+          "title": "the mid-20th century cooling proves that CO₂ does not ...",
+          "tier": "C",
+          "text": "Debunking the myth: the mid-20th century cooling proves that CO₂ does not affect the climate Myths The mid-20th century cooling proves that CO₂ does not affect the climate In the 1940s, 1950s, and 1960s, there was a period of global cooling. Yet, human-caused greenhouse gas emissions continued to increase. Some argue that this data demonstrates that CO₂ concentration has no effect on temperature levels. This assertion is a misconception reflecting a lack of understanding of the climate system. No proponent of man-made climate change maintains that carbon dioxide is the sole factor influencing global temperature. The climate depends on many variables: solar activity, volcanic activity, airborne pollution, ocean cycles and other natural and human-caused factors. In recent decades, CO₂ has emerged as the leading cause of climate change. Between the mid-19th century and 1960, the atmospheric CO₂ content increased by about 35 ppm, or 35 parts per million. Following that, there was another 65-ppm jump. An example of an event that impacts the climate Temperature changes have never been linear; they have always been subject to temporal oscillations caused by external factors. For example, in the early 1990s, the eruption of Mount Pinatubo in the Philippines resulted in a notable short-term cooling. The eruption emitted a considerable volume of aerosols into the atmosphere. This resulted in reduced solar radiation at the Earth’s surface, and hence a half-degree drop in global temperature. However, this did not remove the effect of CO₂, but rather obscured it for a while. Once volcanic ash had settled, warming continued, and the end of the 20th century was the warmest in the last 1,000 years. Therefore, short-term cooling does not offset CO₂'s role in climate change, but rather highlights the complexity of the climate system. Photo: A_Mikhail/Shutterstock/FOTODOM 2025-08-15 11:38",
+          "sha256_10": "ee8d12d3c0",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://journals.ametsoc.org/view/journals/bams/89/9/2008bams2370_1.pdf",
+          "reason": "circular"
+        },
+        {
+          "url": "https://skepticalscience.com/global-cooling-mid-20th-century-advanced.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/global-cooling-mid-20th-century.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://ruby.fgcu.edu/courses/twimberley/EnviroPhilo/Evidence.pdf",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "During the period 1940 to 1976 there was a cooling of the climate despite increasing CO2 levels.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:44:09.073935+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 30973,
+        "output_tokens": 7359
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 308,
+          "output_tokens": 1913
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5939,
+          "output_tokens": 187
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6169,
+          "output_tokens": 1280
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5941,
+          "output_tokens": 729
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6280,
+          "output_tokens": 1492
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6225,
+          "output_tokens": 1464
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 111,
+          "output_tokens": 294
+        }
+      ]
+    }
+  }
+}

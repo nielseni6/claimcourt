@@ -1,0 +1,257 @@
+{
+  "claim_id": "scifact_1135",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 3,
+    "claim": "TNFAIP3 is a glioblastoma tumor suppressor.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Cancer biologists and oncologists studying glioblastoma microenvironments and therapy resistance",
+      "Multiple research groups and review articles describing A20's role in GBM as context-dependent rather than a straightforward tumor suppressor; studies reporting pro-survival/pro-tumorigenic effects of A20 in GBM contexts",
+      "Several research groups and reviews reporting pro-survival or pro-tumorigenic effects of A20 in certain contexts, lack of consistent correlation between A20 loss and poor prognosis in GBM datasets, and links between higher A20 expression and therapy resistance.",
+      "Some glioblastoma researchers and reviews that describe A20's role as context-dependent rather than a straightforward tumor suppressor, citing pro-survival effects and inconsistent prognostic data.",
+      "Studies reporting pro-survival or pro-tumorigenic effects of A20 in GBM (e.g., protection from TNF-induced apoptosis, association with therapy resistance and mesenchymal phenotype); multiple reviews describing A20's role in GBM as 'context-dependent' rather than a straightforward tumor suppressor; GBM datasets showing no consistent correlation between A20 loss and poor prognosis"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Several research groups and reviews reporting pro-survival or pro-tumorigenic effects of A20 in certain contexts, lack of consistent correlation between A20 loss and poor prognosis in GBM datasets, and links between higher A20 expression and therapy resistance.",
+        "would_settle": "Comprehensive, multi-cohort in vivo functional studies and genomic analyses definitively resolving the net effect of TNFAIP3 loss or overexpression across diverse GBM subtypes and microenvironments.",
+        "justification": "While TNFAIP3 is a well-established tumor suppressor in B-cell lymphomas, its role in glioblastoma is actively debated; functional and clinical data are mixed, with credible evidence pointing to context-dependent, and sometimes pro-tumorigenic, effects."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Multiple research groups and review articles describing A20's role in GBM as context-dependent rather than a straightforward tumor suppressor; studies reporting pro-survival/pro-tumorigenic effects of A20 in GBM contexts",
+        "would_settle": "Definitive evidence of recurrent biallelic TNFAIP3 inactivation in GBM (comparable to lymphoma), large-scale functional studies systematically mapping context-dependency across GBM subtypes, and prospective clinical correlation of A20 status with outcomes in uniformly treated cohorts",
+        "justification": "Credible experts genuinely disagree: while some data support tumor-suppressor function (frequent 6q23 loss, NF-κB inhibition, functional suppression in models), other studies show pro-tumorigenic roles, therapy resistance links, and inconsistent prognostic correlations, leading reviews to characterize the role as context-dependent rather than settled."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Cancer biologists and oncologists studying glioblastoma microenvironments and therapy resistance",
+        "would_settle": "Comprehensive in vivo functional assays across diverse glioblastoma subtypes and genetic backgrounds to determine if TNFAIP3 loss consistently drives tumorigenesis or if its role is strictly context-dependent.",
+        "justification": "While TNFAIP3 is a well-established tumor suppressor in B-cell lymphomas, its role in glioblastoma is highly contested, with evidence supporting both tumor-suppressive and pro-survival/pro-tumorigenic functions depending on the cellular context."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Studies reporting pro-survival or pro-tumorigenic effects of A20 in GBM (e.g., protection from TNF-induced apoptosis, association with therapy resistance and mesenchymal phenotype); multiple reviews describing A20's role in GBM as 'context-dependent' rather than a straightforward tumor suppressor; GBM datasets showing no consistent correlation between A20 loss and poor prognosis",
+        "would_settle": "Demonstration of recurrent somatic TNFAIP3 mutations/deletions in GBM at frequencies comparable to B-cell lymphomas, combined with consistent functional data across multiple in vivo GBM models showing that A20 loss accelerates and A20 restoration suppresses tumorigenesis in a non-context-dependent manner; alternatively, rigorous stratification defining the specific molecular subtypes or signaling contexts in which A20 is tumor-suppressive versus pro-tumorigenic",
+        "justification": "While there is genuine evidence supporting a tumor-suppressor role (reduced expression, 6q23 deletions, NF-κB rationale, some functional studies), the claim is overstated as settled because the literature also contains credible reports of pro-tumorigenic effects, inconsistent prognostic correlations, and reviews explicitly framing the role as context-dependent. The extrapolation from B-cell lymphoma genetics to GBM is weaker than the lymphoma evidence, and the field has not reached consensus on a simple tumor-suppressor label."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Some glioblastoma researchers and reviews that describe A20's role as context-dependent rather than a straightforward tumor suppressor, citing pro-survival effects and inconsistent prognostic data.",
+        "would_settle": "Definitive in vivo genetic experiments (e.g., conditional TNFAIP3 knockout in GBM mouse models) that consistently show tumor suppression or promotion, and resolution of the context-dependent mechanisms.",
+        "justification": "Evidence of TNFAIP3 loss and tumor-suppressive effects in some GBM models is countered by studies showing pro-survival roles and no consistent prognostic correlation, leading to active debate and reviews labeling its role as context-dependent."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Multiple studies report that TNFAIP3 (A20) expression is reduced or lost in glioblastoma relative to normal brain, and that the 6q23 locus harboring TNFAIP3 is recurrently deleted in a subset of GBMs. A20 is a ubiquitin-editing enzyme that terminates NF-κB signaling, and constitutive NF-κB activity is a known driver of GBM aggressiveness. Functional studies in GBM cell lines and xenograft models have shown that restoring A20 expression can suppress proliferation, invasion, and tumor growth, while A20 knockdown can enhance these phenotypes. The tumor-suppressor framing is also extrapolated from well-established loss-of-function roles in B-cell lymphomas (e.g., Hodgkin lymphoma, MALT lymphoma, subsets of DLBCL) where biallelic inactivation of TNFAIP3 is a recognized driver event.",
+      "dispute_summary": "The 'tumor suppressor' label is not uncontested in GBM. Several groups have reported that A20 can exert pro-survival or even pro-tumorigenic effects in certain cellular contexts, including protection from TNF-induced apoptosis and promotion of cell survival under stress. Some GBM datasets show no consistent correlation between A20 loss and poor prognosis, and a few studies have linked higher A20 expression to therapy resistance or mesenchymal phenotype. The mechanistic picture is complicated by A20's dual ubiquitin-editing activity (it both removes K63-linked ubiquitin and adds K48-linked ubiquitin on substrates such as RIP1), which can produce opposing biological outcomes depending on the signaling context. As a result, several reviews describe A20's role in GBM as 'context-dependent' rather than as a straightforward tumor suppressor.",
+      "belief_origin": "The tumor-suppressor framing largely originates from two sources: (1) the well-characterized genetic inactivation of TNFAIP3 in B-cell lymphomas, which established A20 as a bona fide tumor suppressor in cancer biology generally, and (2) the strong rationale that inhibiting NF-κB should be anti-tumorigenic in GBM. These two pillars have encouraged extrapolation to GBM even though direct genetic evidence (recurrent somatic mutation of TNFAIP3 in GBM) is much weaker than in lymphoma, and functional data in GBM are more mixed.",
+      "dispute_credibility": 35.0,
+      "note": "The claim is directionally supported but oversimplified. TNFAIP3 is best characterized as a context-dependent regulator of GBM cell behavior with predominantly tumor-suppressive activity in most published functional studies, rather than a definitively established GBM tumor suppressor on par with genes like PTEN or TP53. A careful expert would treat the claim as 'reasonably supported, not settled.'"
+    }
+  },
+  "manifest": {
+    "task": "TNFAIP3 is a glioblastoma tumor suppressor.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:57:57.762477+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4681,
+        "output_tokens": 4743
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 389,
+          "output_tokens": 1301
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 819,
+          "output_tokens": 876
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 837,
+          "output_tokens": 603
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 906,
+          "output_tokens": 712
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 844,
+          "output_tokens": 721
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 886,
+          "output_tokens": 530
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "claim_id": "scifact_1102",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Established consensus in mechanobiology and stem cell niche research (e.g., Engler et al., 2006)",
+      "Established mechanobiology literature, including Engler et al. (2006) and subsequent studies, which demonstrate the opposite relationship.",
+      "The established consensus in mechanobiology and seminal studies on matrix elasticity (e.g., Engler et al., 2006)",
+      "established consensus in mechanobiology (e.g., Engler et al., 2006 and subsequent studies)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The established consensus in mechanobiology and seminal studies on matrix elasticity (e.g., Engler et al., 2006)",
+        "would_settle": "Direct experimental observation of beta-catenin stability and mesodermal lineage commitment on stiff versus soft substrates, which has already been extensively documented and shows the opposite effect.",
+        "justification": "The claim is a direct inversion of well-established mechanotransduction principles; stiff substrates are known to promote mesodermal differentiation and stabilize beta-catenin via integrin-mediated tension, while soft substrates inhibit these pathways and promote beta-catenin degradation."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "established consensus in mechanobiology (e.g., Engler et al., 2006 and subsequent studies)",
+        "would_settle": "already settled by extensive, replicated literature showing stiff substrates promote mesodermal differentiation via integrin-mediated β-catenin stabilization",
+        "justification": "The claim inverts the well-documented mechanotransduction pathway: stiff substrates activate integrin signaling that inhibits GSK-3β, stabilizing β-catenin and driving mesodermal differentiation, not degrading it."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Established consensus in mechanobiology and stem cell niche research (e.g., Engler et al., 2006)",
+        "would_settle": "Scientific literature demonstrating that stiff substrates promote (rather than inhibit) mesodermal differentiation and stabilize (rather than degrade) beta-catenin via integrin-mediated signaling.",
+        "justification": "The claim is a factual inversion of well-established mechanobiology; stiff substrates actually promote mesodermal differentiation and stabilize beta-catenin, whereas soft substrates or loss of adhesion lead to its degradation."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "Established mechanobiology literature, including Engler et al. (2006) and subsequent studies, which demonstrate the opposite relationship.",
+        "would_settle": "Reproducible experimental evidence showing that stiff substrates inhibit mesodermal differentiation via integrin-dependent β-catenin degradation would be required, but no such evidence exists; the weight of mechanistic and functional data contradicts the claim.",
+        "justification": "The claim is a factual inversion of well-documented mechanotransduction biology. Stiff substrates promote (not inhibit) mesodermal differentiation, and integrin-mediated adhesion on stiff substrates stabilizes β-catenin by inhibiting the GSK-3β destruction complex, rather than degrading it. Soft substrates or loss of integrin engagement are what lead to β-catenin degradation and suppression of mesodermal fate."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "Controlled experiments measuring beta-catenin stability and mesodermal markers on varying stiffness substrates with integrin manipulation; existing evidence already refutes the claim.",
+        "justification": "The claim inverts the established mechanobiology consensus: stiff substrates promote mesodermal differentiation by stabilizing beta-catenin through integrin-mediated adhesion, not degrading it."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "There is no credible scientific support for the claim that stiff substrates inhibit mesodermal differentiation by degrading beta-catenin. In mechanobiology, the relationship between substrate stiffness, beta-catenin stability, and lineage commitment is understood to be the opposite.",
+      "dispute_summary": "The established consensus in mechanobiology directly contradicts this claim. Seminal research (e.g., Engler et al., 2006) and subsequent studies demonstrate that stiff substrates promote mesodermal differentiation (such as osteogenesis), whereas soft substrates favor neuroectodermal lineages. Mechanistically, integrin-mediated adhesion to stiff substrates triggers intracellular tension and activates pathways (such as FAK, ILK, or AKT) that inhibit the GSK-3beta destruction complex. This stabilizes beta-catenin and promotes its nuclear translocation to drive mesodermal gene expression, rather than degrading it.",
+      "belief_origin": "This claim represents a factual inversion of well-documented mechanotransduction pathways. It likely stems from a confusion of the biological effects of soft versus stiff substrates, or a misinterpretation of how integrin signaling modulates the beta-catenin destruction complex (where it is actually soft substrates or loss of integrin adhesion that leads to beta-catenin degradation and the inhibition of mesodermal pathways).",
+      "dispute_credibility": 95.0,
+      "note": "The claim reverses both the physical stimulus (stiff vs. soft) and the biochemical mechanism (stabilization vs. degradation of beta-catenin) established in stem cell mechanobiology."
+    }
+  },
+  "manifest": {
+    "task": "Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:57:21.631653+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3573,
+        "output_tokens": 5092
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 302,
+          "output_tokens": 1912
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 616,
+          "output_tokens": 699
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 627,
+          "output_tokens": 462
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 722,
+          "output_tokens": 453
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 636,
+          "output_tokens": 466
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 670,
+          "output_tokens": 1100
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "claim_id": "climatefever_2170",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Climate change isn't increasing extreme weather damage costs",
+    "verdict": "false",
+    "agreement": 0.6,
+    "mean_confidence": 91.7,
+    "votes": {
+      "false": 3,
+      "contested": 2
+    },
+    "checkability_votes": {
+      "well-established": 3,
+      "contested": 2
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The scientific and economic consensus, as reflected in IPCC reports and data from major reinsurance firms, establishes that climate change is a contributing factor to the rising costs of extreme weather damage by increasing the frequency and intensity of certain extreme events, alongside socioeconomic factors like increased exposure."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The IPCC AR6 and major scientific assessments conclude that human-caused climate change has increased the frequency and intensity of many extreme weather events (e.g., heatwaves, heavy precipitation, droughts, major tropical cyclones), and that this change has contributed to increasing economic damages from such events, although socioeconomic factors (exposure, vulnerability) are the primary drivers of the overall upward trend in absolute losses."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 95.0,
+        "justification": "While overall economic losses from extreme weather are rising, scientists and economists debate the extent to which this is driven by climate change versus societal factors like population growth and increased wealth in high-risk areas."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 75.0,
+        "justification": "The mainstream scientific consensus (IPCC, major reinsurance analyses) holds that climate change is contributing to increased extreme weather damage costs, but there is genuine debate about the magnitude of this contribution relative to socioeconomic factors (population growth, urbanization, increased wealth in vulnerable areas). Some peer-reviewed studies attribute most of the cost increase to exposure/vulnerability rather than climate change itself, making the claim's strong negative framing contested rather than clearly false."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Scientific assessments, including those from the IPCC, conclude that climate change is increasing the frequency and intensity of many extreme weather events, which in turn drives up associated economic damage costs."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Climate change isn't increasing extreme weather damage costs",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T20:01:12.850704+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1907,
+        "output_tokens": 3267
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 336,
+          "output_tokens": 68
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 349,
+          "output_tokens": 547
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 493,
+          "output_tokens": 935
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 366,
+          "output_tokens": 733
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 363,
+          "output_tokens": 984
+        }
+      ]
+    }
+  }
+}

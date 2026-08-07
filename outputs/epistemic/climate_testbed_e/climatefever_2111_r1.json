@@ -1,0 +1,254 @@
+{
+  "claim_id": "climatefever_2111",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 5,
+    "claim": "'Global warming' and 'climate change' mean different things and have both been used for decades.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate change skeptics and political commentators",
+      "Only political commentators and climate skeptics falsely claim the terms are interchangeable or that 'climate change' was a recent PR rebrand; no credible scientific or historical source supports this.",
+      "political commentators and climate skeptics (not credible scientific sources)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Reviewing the official glossaries of major scientific institutions (e.g., NASA, NOAA, IPCC) and examining historical peer-reviewed climate literature from the 1970s.",
+        "justification": "Major scientific bodies explicitly distinguish the two terms, defining 'global warming' as the specific long-term heating of the surface and 'climate change' as the broader systemic effects, and historical records confirm both terms have been used concurrently in science since the 1970s."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "political commentators and climate skeptics (not credible scientific sources)",
+        "would_settle": "already settled by consensus definitions from NASA, NOAA, IPCC and historical scientific literature dating to the 1970s",
+        "justification": "Major scientific bodies explicitly define 'global warming' as the long-term heating of Earth's surface and 'climate change' as the broader systemic effects; both terms appear distinctly in peer-reviewed literature since at least the 1970s, with no credible scientific dispute over their distinct meanings or historical usage."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Climate change skeptics and political commentators",
+        "would_settle": "Historical scientific literature and official definitions from major scientific organizations (such as NASA, NOAA, and the IPCC) confirming their distinct meanings and decades-long usage.",
+        "justification": "Scientific bodies explicitly distinguish 'global warming' (surface heating) from 'climate change' (broader systemic effects), and peer-reviewed literature has used both terms distinctly since at least the 1970s."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Only political commentators and climate skeptics falsely claim the terms are interchangeable or that 'climate change' was a recent PR rebrand; no credible scientific or historical source supports this.",
+        "would_settle": "A review of peer-reviewed scientific literature from the 1970s onward (e.g., Broecker 1975, WMO 1979 World Climate Conference) and the explicit definitions provided by NASA, NOAA, and the IPCC.",
+        "justification": "Major scientific bodies explicitly distinguish 'global warming' (long-term surface heating) from 'climate change' (broader systemic effects), and both terms appear in peer-reviewed science since at least the 1970s, well before any alleged PR rebrand."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "The definitions from NASA, NOAA, and the IPCC, combined with the historical record of scientific literature from the 1970s, already settle this.",
+        "justification": "Major scientific bodies explicitly define the terms differently, and peer-reviewed literature has used both terms distinctly since the 1970s. No credible scientific dispute exists; the only challenges are politically motivated myths."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Major scientific bodies (NASA, NOAA, IPCC) explicitly distinguish the terms: 'global warming' refers specifically to the long-term heating of Earth's surface due to human activities, while 'climate change' encompasses global warming plus its broader systemic effects (e.g., sea-level rise, extreme weather, shifting precipitation). Historical literature confirms both terms have been used concurrently in peer-reviewed science since at least the 1970s (e.g., Wallace Broecker's 1975 paper, the WMO's 1979 World Climate Conference).",
+      "dispute_summary": "No credible scientific or historical dispute exists. The only challenges come from political commentators and climate skeptics who falsely claim the terms are interchangeable, or that 'climate change' was recently invented as a public relations rebrand to replace 'global warming' after temperatures supposedly stopped rising.",
+      "belief_origin": "The myth that the terms were swapped as a PR tactic originated from a misunderstanding of a 2002 memo by political strategist Frank Luntz (who advised politicians to use 'climate change' because it sounded less frightening, even though the term was already standard in science). This was later amplified by skeptics claiming scientists changed the name to hide a 'hiatus' in warming, ignoring decades of prior scientific literature using both terms distinctly.",
+      "dispute_credibility": 5.0,
+      "note": "The claim is a settled fact in both climatology and the history of science. The distinction is functional: global warming is a specific metric (surface temperature increase), while climate change is the broader systemic response."
+    }
+  },
+  "manifest": {
+    "task": "'Global warming' and 'climate change' mean different things and have both been used for decades.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:25:46.233305+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3667,
+        "output_tokens": 4532
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 308,
+          "output_tokens": 2375
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 622,
+          "output_tokens": 116
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 647,
+          "output_tokens": 424
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 774,
+          "output_tokens": 444
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 662,
+          "output_tokens": 369
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 654,
+          "output_tokens": 804
+        }
+      ]
+    }
+  }
+}

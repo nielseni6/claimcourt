@@ -1,0 +1,252 @@
+{
+  "claim_id": "climatefever_2877",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 4,
+    "claim": "Benny Peiser conducted a search of peer-reviewed literature on the ISI Web of Science database between 1993 and 2003.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 4,
+      "unresolvable": 1
+    },
+    "truth_votes": {
+      "true": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Peiser's own 2005 publications (such as his CCNet newsletter) and his subsequent retractions, which confirm he performed the search.",
+        "justification": "The claim strictly asserts that Peiser performed a specific literature search, which is a verifiable historical fact underlying his widely discussed 2005 climate skepticism argument. While his conclusions from the search were heavily disputed and later retracted, the act of conducting the search itself is a settled historical event."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Documentation of Peiser's search (e.g., his 2005 letter to Science, his 2005 article in Energy & Environment, or his later admissions) would confirm the claim.",
+        "justification": "The claim describes a specific historical action by Benny Peiser; he publicly documented conducting a literature search on the ISI Web of Science for 1993–2003 in a 2005 letter to Science and subsequent writings, and the occurrence of the search is not contested by credible sources."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "Academic records, Peiser's own published letters, and correspondence from 2005 confirming he ran the search on the ISI Web of Science database to replicate Naomi Oreskes' study.",
+        "justification": "It is a well-documented historical fact that Benny Peiser conducted this literature search in 2005 to challenge Naomi Oreskes' 2004 consensus study. While his findings and methodology were later discredited and partially retracted by Peiser himself, the fact that he performed the search is undisputed."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 97.0,
+        "disputed_by": "",
+        "would_settle": "Peiser's 2005 letter published in Science explicitly describes conducting this exact search of the ISI Web of Science database for the period 1993–2003.",
+        "justification": "The claim is a straightforward factual statement about an action Peiser took, documented in his own 2005 letter to Science. The dispute map conflates the fact of the search with the (separately debunked) interpretation of its results; the search itself indisputably occurred."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "The claim is not a truth-apt proposition; it describes an action without a verifiable outcome. To be settled, it would need to assert a specific, falsifiable finding from that search.",
+        "justification": "The claim is a sentence fragment describing an action, not a factual assertion that can be true or false. It lacks a predicate that makes a claim about reality, rendering it unresolvable as stated."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "No credible support exists for the claim as stated. The claim is a fragment that does not assert a factual proposition that can be supported or refuted. It merely describes an action (a literature search) without stating any finding, result, or conclusion from that search.",
+      "dispute_summary": "There is no credible dispute because the claim itself is not a factual assertion about reality; it is an incomplete statement. No evidence can dispute the fact that a person conducted a search, unless one were to claim the search never happened, which is not a matter of scientific evidence.",
+      "belief_origin": "The fragment originates from a widely circulated but misleading claim in climate change denial circles. The full, unstated claim is that Peiser's search found 'no evidence' or 'almost no papers' supporting the scientific consensus on climate change. This belief stems from a 2005 letter by Peiser to the journal Science, which was later thoroughly debunked. Peiser's own search criteria were flawed, and he later admitted his analysis was wrong, but the truncated claim persists as a zombie meme.",
+      "dispute_credibility": 100.0,
+      "note": "The provided text is not a complete claim but a sentence fragment. The actual, implied claim (that Peiser's search disproved the climate consensus) is a debunked falsehood. The fragment itself is a classic example of a 'factoid' used to imply a false conclusion without stating it explicitly."
+    }
+  },
+  "manifest": {
+    "task": "Benny Peiser conducted a search of peer-reviewed literature on the ISI Web of Science database between 1993 and 2003.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:15:57.315836+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3469,
+        "output_tokens": 4988
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 300,
+          "output_tokens": 311
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 587,
+          "output_tokens": 129
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 602,
+          "output_tokens": 816
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 743,
+          "output_tokens": 461
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 619,
+          "output_tokens": 1423
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 618,
+          "output_tokens": 1848
+        }
+      ]
+    }
+  }
+}

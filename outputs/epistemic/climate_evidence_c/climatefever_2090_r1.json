@@ -1,0 +1,383 @@
+{
+  "claim_id": "climatefever_2090",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "Arctic icemelt is a natural cycle",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "The claim is contradicted by the mainstream scientific consensus (IPCC AR6, NSIDC, NASA, NOAA) and by every reliable source in the dossier. Natural variability (e.g., Arctic dipole, AMO) modulates year-to-year and decadal fluctuations but does not drive the sustained, accelerating, pan-Arctic decline.",
+      "The claim is rejected by the mainstream climate science community (IPCC AR6, NASA, NOAA, NSIDC, WMO, and major national academies). A small number of contrarian blogs, think tanks, and dissenting scientists argue natural cycles dominate, but they have not produced peer-reviewed attribution studies that withstand scrutiny.",
+      "The entire mainstream climate science community, as summarized in the dispute map and supported by evidence [0] and [1].",
+      "climate change contrarians and fossil-fuel-funded networks",
+      "climate change skeptics and contrarian blogs"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "climate change contrarians and fossil-fuel-funded networks",
+        "would_settle": "authoritative climate science consensus (e.g., IPCC, NASA, NSIDC)",
+        "justification": "The scientific consensus clearly attributes the long-term decline of Arctic sea ice to anthropogenic global warming and greenhouse gas forcing, not a natural cycle. While natural atmospheric patterns like the Arctic dipole can temporarily modulate or stall the rate of ice loss, they do not drive the overarching, accelerating trend of melting.",
+        "cited_items": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The claim is rejected by the mainstream climate science community (IPCC AR6, NASA, NOAA, NSIDC, WMO, and major national academies). A small number of contrarian blogs, think tanks, and dissenting scientists argue natural cycles dominate, but they have not produced peer-reviewed attribution studies that withstand scrutiny.",
+        "would_settle": "Already settled by overwhelming evidence; further paleoclimate reconstructions showing the current melt is unprecedented in rate and pan-Arctic extent, or formal detection/attribution studies quantifying the anthropogenic fraction, would only reinforce the conclusion.",
+        "justification": "Reliable tier-A sources (Wikipedia summarizing IPCC, NASA, NSIDC) state that Arctic sea ice decline since 1979 is driven by greenhouse gas forcing, not natural cycles. While natural variability (e.g., the Arctic dipole) modulates the rate on decadal timescales, it cannot account for the sustained, accelerating, pan-Arctic loss across all seasons.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "climate change skeptics and contrarian blogs",
+        "would_settle": "peer-reviewed attribution studies demonstrating that natural variability is the primary driver of the long-term, multi-decadal decline in Arctic sea ice",
+        "justification": "While natural atmospheric cycles like the Arctic dipole can temporarily accelerate or slow down the rate of melting, scientific consensus establishes that the long-term decline of Arctic sea ice is driven by human-caused global warming.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "The claim is contradicted by the mainstream scientific consensus (IPCC AR6, NSIDC, NASA, NOAA) and by every reliable source in the dossier. Natural variability (e.g., Arctic dipole, AMO) modulates year-to-year and decadal fluctuations but does not drive the sustained, accelerating, pan-Arctic decline.",
+        "would_settle": "Any authoritative attribution study (e.g., IPCC AR6 Chapter 9) or consensus statement from national academies would settle this; the dossier already provides sufficient Tier A evidence.",
+        "justification": "Tier A sources (Wikipedia/NSIDC-sourced data, Reuters fact-check) and the Woodwell Climate research (item 4) explicitly state that the long-term Arctic sea ice decline is driven by greenhouse-gas-induced global warming, with natural cycles (e.g., the Arctic dipole) only temporarily modulating the rate of loss. The claim that Arctic icemelt is 'a natural cycle' misrepresents the scientific consensus.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The entire mainstream climate science community, as summarized in the dispute map and supported by evidence [0] and [1].",
+        "would_settle": "A peer-reviewed attribution study demonstrating that natural cycles, not anthropogenic greenhouse gas forcing, are the primary driver of the observed long-term Arctic sea ice decline.",
+        "justification": "The claim is false. Evidence [0] explicitly states that 'Global warming, caused by greenhouse gas forcing is responsible for the decline in Arctic sea ice' and documents a long-term accelerating decline. Evidence [1] confirms the Arctic is affected by current global warming. While evidence [4] notes a natural cycle (Arctic dipole) temporarily slowed the loss, it does not support the claim that the overall melt is a natural cycle; it explains a short-term variation within a long-term anthropogenic trend.",
+        "cited_items": [
+          0,
+          1,
+          4
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "There is no credible scientific support for the claim that the observed long-term Arctic sea ice decline since the late 1970s is primarily a natural cycle. The IPCC AR6 (2021), NASA, NOAA, NSIDC, WMO, and every major national science academy conclude it is 'virtually certain' that human-caused greenhouse gas forcing is the dominant driver. Natural variability (e.g., Atlantic/Pacific multidecadal oscillations, Arctic Oscillation) modulates year-to-year and decadal variability and may explain 30–50% of the trend in some sub-periods, but cannot account for the sustained, accelerating, pan-Arctic loss across all seasons.",
+      "dispute_summary": "The claim is disputed by the entire mainstream climate science community. The dispute is not a scientific controversy but a rejection of the overwhelming consensus. A small number of contrarian blogs, think tanks (e.g., Heartland Institute, GWPF), and a handful of dissenting scientists argue that natural cycles dominate, but they have not produced peer-reviewed attribution studies that withstand scrutiny or explain the observed fingerprint of change (e.g., seasonality, vertical structure, correlation with CO2).",
+      "belief_origin": "The belief stems from: (1) misinterpretation of early 20th-century Arctic warming (which had a larger natural component but was less extensive and not pan-Arctic); (2) cherry-picking short-term rebounds (e.g., 2013–2014 after the 2012 record low) as 'recovery'; (3) conflation of weather-scale variability with climate trends; (4) motivated messaging from fossil-fuel-funded networks promoting 'natural cycle' narratives since the 1990s; and (5) outdated pre-1990s science when attribution was uncertain.",
+      "dispute_credibility": 5.0,
+      "note": "The 5/100 reflects that while natural variability's *modulating role* is a legitimate research topic, the claim that the *observed long-term melt is a natural cycle* is a frivolous denial of a settled fact. No expert reviewer would find the 'natural cycle' explanation credible as the primary cause."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "Arctic ice melt natural cycle",
+        "Arctic sea ice decline human vs natural causes",
+        "Arctic ice melt natural cycle debunked",
+        "Arctic sea ice loss fact check",
+        "Arctic icemelt is a natural cycle debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:42:23.717829+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arctic_sea_ice_decline",
+          "title": "Arctic sea ice decline - Wikipedia",
+          "tier": "A",
+          "text": "Arctic sea ice decline - Wikipedia Jump to content From Wikipedia, the free encyclopedia Sea ice loss in recent decades in the Arctic Ocean Decline in arctic sea ice extent (area) since 1979 Decline in arctic sea ice volume since 1979 Sea ice in the Arctic region has declined in recent decades in area and volume due to climate change . It has been melting more in summer than it refreezes in winter. Global warming , caused by greenhouse gas forcing is responsible for the decline in Arctic sea ice. The decline of sea ice in the Arctic has been accelerating during the early twenty-first century, with a decline rate of 4.7% per decade (it has declined over 50% since the first satellite records). [ 1 ] [ 2 ] [ 3 ] Summertime sea ice will likely cease to exist sometime during the 21st century. [ 4 ] The region is at its warmest in at least 4,000 years. [ 5 ] Furthermore, the Arctic-wide melt season has lengthened at a rate of five days per decade (from 1979 to 2013), dominated by a later autumn freeze-up. [ 6 ] The IPCC Sixth Assessment Report (2021) stated that Arctic sea ice area will likely drop below 1 million km 2 in at least some Septembers before 2050. [ 7 ] : 1249 In September 2020, the US National Snow and Ice Data Center reported that the Arctic sea ice in 2020 had melted to an extent of 3.74 million km 2 , its second-smallest extent since records began in 1979. [ 8 ] [ 9 ] Earth lost 28 trillion tonnes of ice between 1994 and 2017, with Arctic sea ice accounting for 7.6 trillion tonnes of this loss. The rate of ice loss has risen by 57% since the 1990s. [ 10 ] Sea ice loss is one of the main drivers of Arctic amplification , the phenomenon that the Arctic warms faster than the rest of the world under climate change. It is plausible that sea ice decline also makes the jet stream weaker, which would cause more persistent and extreme weather in mid-latitudes . [ 11 ] [ 12 ] Shipping is more often possible in the Arctic now, and will likely increase further. Both the disappearance of sea ice and the resulting possibility of more human activity in the Arctic Ocean pose a risk to local wildlife such as polar bears . One important aspect in understanding sea ice decline is the Arctic dipole anomaly . This phenomenon appears to have slowed down the overall loss of sea ice between 2007 and 2021, but such a trend will probably not continue. [ 13 ] [ 14 ] [ 15 ] In March 2026, the US National Snow and Ice Data Center reported that Arctic sea ice reached about 14.22 million km 2 , which was among the lowest yearly high points recorded in more than four decades of satellite monitoring . [ 16 ] Month-by-month chart shows how minimum ice volume usually occurs in September, and maxima usually occurring in April. Decade-by-decade progression of arctic sea ice melting shows continued ice loss, with the greatest percentage loss rate experienced in the late summer and early autumn. [ 17 ] Definitions [ edit ] On September 2, 2012, a record lowest minimum occurred: 3,410,000 square kilometres (1,320,000 sq mi). January 1, 2013, to September 10, 2016, when the sea ice reached its annual minimum extent The Arctic Ocean is the mass of water positioned approximately above latitude 65° N. Arctic Sea Ice refers to the area of the Arctic Ocean covered by ice. The Arctic sea ice minimum is the day in a given year when Arctic sea ice reaches its smallest extent, occurring at the end of the summer melting season, normally during September. Arctic Sea ice maximum is the day of a year when Arctic sea ice reaches its largest extent near the end of the Arctic cold season, normally during March. [ 18 ] [ 19 ] Typical data visualizations for Arctic sea ice include average monthly measurements or graphs for the annual minimum or maximum extent, as shown in the adjacent images. Sea ice extent is defined as the area with at least 15% of sea ice cover; it is more often used as a metric than simple total sea ice area. This metric is used to address uncertainty in distinguishing open sea water from melted water on top of solid ice, which satellite detection methods have difficulty differentiating. This is primarily an issue in summer months. Observations [ edit ] Main article: Measurement of sea ice Global sea ice extent (area), which combines the sea ice extents in both polar regions, reached a new all-time minimum in February 2025. [ 20 ] The area of Arctic sea ice reached a minimum in September 2012, but recent years have shown less area than 2012 in other months. [ 21 ] Late summer shows the greatest percentage loss. Average decadal extent and area of the Arctic Ocean sea ice since the start of satellite observations. Annual trend in the Arctic sea ice extent and area for the 2014–2025 time period. A 2007 study found the decline to be \"faster than forecasted\" by model simulations. [ 22 ] A 2011 study suggested that it could be reconciled by internal variability enhancing the greenhouse gas-forced sea ice decline over the last few decades. [ 23 ] A 2012 study, with a newer set of simulations, also projected rates of retreat that were somewhat less than that actually observed. [ 24 ] Satellite era [ edit ] An animation of the annual Arctic sea ice minimum with a graph overlay showing the area of the minimum sea ice in millions of square kilometres 2018 sea ice extent visualization Observation with satellites shows that Arctic sea ice area, extent, and volume have been in decline for a few decades. [ 25 ] [ 26 ] The amount of multi-year sea ice in the Arctic has declined considerably in recent decades. In 1988, ice that was at least 4 years old accounted for 26% of the Arctic's sea ice. By 2013, ice that age was only 7% of all Arctic sea ice. [ 27 ] Scientists recently measured sixteen-foot (five-meter) wave heights during a storm in the Beaufort Sea in mid-August until late October 2012. This is a new phenomenon for the region, since a permanent sea ice cover normally prevents wave formation. Wave action breaks up sea ice,",
+          "sha256_10": "cca68cffdb",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Arctic",
+          "title": "Arctic",
+          "tier": "A",
+          "text": "Arctic - Wikipedia Jump to content From Wikipedia, the free encyclopedia Polar region of the Earth's northern hemisphere For other uses, see Arctic (disambiguation) . The Arctic Circle , currently at roughly 66° north of the Equator , defines the boundary of the Arctic seas and lands A political map showing land ownership within the Arctic region Artificially coloured topographical map of the Arctic region MODIS image of the Arctic Aerial photo of the Greenlandic Ice Sheet The Arctic ( / ˈ ɑːr ( k ) t ɪ k / ; [ 1 ] [ Note 1 ] from Ancient Greek ἄρκτος ( árktos ) ' bear ' ) is the polar region of Earth that surrounds the North Pole , lying north of the Arctic Circle . The Arctic region, from the IERS Reference Meridian travelling east, consists of parts of northern Norway ( Nordland , Troms , Finnmark , Svalbard and Jan Mayen ), northernmost Sweden ( Västerbotten , Norrbotten and Lappland ), northern Finland ( North Ostrobothnia , Kainuu and Lappi ), Russia ( Murmansk , Siberia , Nenets Okrug , Novaya Zemlya ), the United States ( Alaska ), Canada ( Yukon , Northwest Territories , Nunavut ), Danish Realm ( Greenland ), and northern Iceland ( Grímsey and Kolbeinsey ), along with the Arctic Ocean and adjacent seas. Land within the Arctic region has seasonally varying snow and ice cover , with predominantly treeless permafrost under the tundra . Arctic seas contain seasonal sea ice in many places. The Arctic region is a unique area among Earth's ecosystems. The cultures in the region and the Arctic indigenous peoples have adapted to its cold and extreme conditions. Life in the Arctic includes zooplankton and phytoplankton , fish and marine mammals , birds, land animals, plants, and human societies. [ 3 ] Arctic land is bordered by the subarctic . Definition and etymology [ edit ] The word Arctic comes from the Greek word ἀρκτικός arktikos \"near the Bear, northern\" [ 4 ] and from the word ἄρκτος arktos meaning \"bear,\" named for either the constellation known as Ursa Major , the \"Great Bear\", which is prominent in the northern portion of the celestial sphere , [ 5 ] [ 6 ] or the constellation Ursa Minor , the \"Little Bear\", which contains the celestial north pole (currently very near Polaris , the current north Pole Star, or North Star). [ 7 ] There are several definitions of what area is contained within the Arctic. The area can be defined as north of the Arctic Circle (about 66° 34'N), the approximate southern limit of the midnight sun and the polar night . Another definition of the Arctic, which is popular with ecologists , is the region in the Northern Hemisphere where the average temperature for the warmest month (July) is below 10 °C (50 °F) ; the northernmost tree line roughly follows the isotherm at the boundary of this region. [ 8 ] [ 9 ] Climate [ edit ] Main articles: Climate of the Arctic and Climate change in the Arctic A snowy landscape of Inari located in Lapland ( Finland ) The climate of the Arctic region is characterized by cold winters and cool summers. Its precipitation mostly comes in the form of snow and is low, with most of the area receiving less than 50 cm (20 in) . High winds often stir up snow, creating the illusion of continuous snowfall. Average winter temperatures can go as low as −40 °C (−40 °F) , and the coldest recorded temperature is approximately −68 °C (−90 °F) . Coastal Arctic climates are moderated by oceanic influences, having generally warmer temperatures and heavier snowfalls than the colder and drier interior areas. The Arctic is affected by current global warming , leading to climate change in the Arctic , including Arctic sea ice decline , diminished ice in the Greenland ice sheet , and Arctic methane emissions as the permafrost thaws. [ 10 ] [ 11 ] The melting of Greenland's ice sheet is linked to polar amplification . [ 12 ] Due to the poleward migration of the planet's isotherms (about 56 km (35 mi) per decade during the past 30 years as a consequence of global warming), the Arctic region (as defined by tree line and temperature) is currently shrinking. [ 13 ] Perhaps the most alarming result of this is Arctic sea ice shrinkage. There is a large variance in predictions of Arctic sea ice loss, with models showing near-complete to complete loss in September from 2035 to sometime around 2067. [ 14 ] [ 15 ] Flora and fauna [ edit ] Arctic vegetation in autumn displays some of the most intense and vivid colors seen on Earth ( Lake Seydozero , Murmansk Oblast, Russia) Arctic life is characterized by adaptation to short growing seasons with long periods of sunlight, and cold, dark, snow-covered winter conditions, with soil depth constrained by permafrost . [ 16 ] In the Arctic Circle, up to 24 hours of daylight is experienced at the summer solstice in June and up to 24 hours of darkness during the winter solstice in December which has an important impact on the ecology of the region. [ 17 ] Plants [ edit ] Arctic poppy in bloom within the Qausuittuq National Park on Bathurst Island Arctic vegetation is composed of plants such as dwarf shrubs , graminoids , herbs , lichens , and mosses , which all grow relatively close to the ground, forming tundra . An example of a dwarf shrub is the bearberry . As one moves northward, the amount of warmth available for plant growth decreases considerably. In the northernmost areas, plants are at their metabolic limits, and small differences in the total amount of summer warmth make large differences in the amount of energy available for maintenance, growth, and reproduction. Colder summer temperatures cause the size, abundance, productivity, and variety of plants to decrease. Trees cannot grow in the Arctic, but in its warmest parts, shrubs are common and can reach 2 m (6 ft 7 in) in height; sedges , mosses and lichens can form thick layers. In the coldest parts of the Arctic, much of the ground is bare; non-vascular plants such as lichens and mosses predominate, along with a few scattered grasses and forbs (like the Ar",
+          "sha256_10": "d2dcb45acf",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reuters.com/fact-check/cherry-picked-antarctic-ice-data-does-not-disprove-climate-change-2025-02-11",
+          "title": "Fact Check: Cherry-picked Antarctic ice data does not disprove climate change",
+          "tier": "A",
+          "text": "## Browse World. # Fact Check: Cherry-picked Antarctic ice data does not disprove climate change. Image 1: Reuters Fact Check logo. Social media posts sharing a graphic comparing sea ice levels in the Antarctic on the same date 45 years apart misrepresent the data to suggest climate change is a hoax. The graphic, opens new tab depicts two authentic maps of the continent from the University of Colorado Boulder’s National Snow and Ice Data Center (NSIDC), one labelled as “Sea Ice Extent, 24 Dec 1979” and the other “Sea Ice Extent, 24 Dec 2024,” with white regions indicating sea ice. However, NSIDC data also show that there was more, opens new tab Antarctic sea ice on the majority of days in 1979 compared with days in 2024. Experts told Reuters the social media posts cherry-pick specific dates that fail to account for the natural variability of Antarctic sea ice, which does not follow a simple, linear pattern of retreat or expansion that tracks with overall climate warming. *   About Reuters, opens new tab.",
+          "sha256_10": "c01d96c78d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.washingtonpost.com/climate-environment/2025/08/21/arctic-melting-slowing-down-climate-change",
+          "title": "Arctic ice melt has slowed despite record heat. Is that a good sign?",
+          "tier": "B",
+          "text": "Similar to the past two decades, Earth's natural cycles may favor more ice growth and slow down melting. Think of the Arctic sea ice trend",
+          "sha256_10": "add52d0eb4",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.woodwellclimate.org/natural-atmospheric-cycle-has-been-stalling-the-loss-of-arctic-sea-ice",
+          "title": "Natural atmospheric cycle has been stalling the loss of Arctic sea ice",
+          "tier": "C",
+          "text": "Natural atmospheric cycle has been stalling the loss of Arctic sea ice - Woodwell Climate Natural atmospheric cycle has been stalling the loss of Arctic sea ice New research on the role of a wind pattern called the “Arctic dipole” suggests the trend may soon reverse Update by Heather Goldstone September 18, 2023 URL copied! The loss of Arctic sea ice has been a conspicuous hallmark of climate change. But the rate of loss slowed after sea ice extent hit a record low in summer 2012, even though global and Arctic warming continued unabated. New research by an international team of scientists explains what’s behind that perplexing trend. The findings indicate that the stall is linked to an atmospheric wind pattern known as the Arctic dipole, and that stronger declines in sea ice extent will likely resume when the dipole reverses itself in its naturally recurring cycle. The many environmental responses to the Arctic dipole are described in a paper published recently in the journal Science . Woodwell Climate’s Dr. Jennifer Francis is among the international cohort of co-authors, led by professor Igor Polyakov of the University of Alaska Fairbanks College of Natural Science and Mathematics, also affiliated with the International Arctic Research Center at UAF. “This is a multidisciplinary view of what’s going on in the Arctic and beyond,” Polyakov said of the new research. “Our analysis covered the atmosphere, ocean, ice, changing continents and changing biology in response to climate change.” The Arctic dipole is a large-scale wind pattern that—depending on its direction—can either drive warmer Atlantic Ocean water into the Arctic, or counter that effect. In the Arctic dipole’s present “positive” regime, which scientists say has been in place since 2007, it is the latter. High pressure is centered over the Canadian sector of the Arctic and produces clockwise winds, while low pressure centered over the Siberian Arctic generates counterclockwise winds. Research area Arctic Risk map by Christina Shintani “This oscillating wind pattern drives upper ocean currents, with year-round effects on regional air temperatures, atmosphere-ice-ocean heat exchanges, sea-ice drift and exports, and ecological consequences,” added Dr. Jennifer Francis, a co-author and Senior Scientist at Woodwell Climate Research Center. In analyzing oceanic responses to the wind pattern since 2007, the researchers found decreased flow from the Atlantic Ocean into the Arctic Ocean through the Fram Strait east of Greenland, along with increased Atlantic flow into the Barents Sea, located north of Norway and western Russia. The authors write that, “Water exchanges between the Nordic seas and the Arctic Ocean are critically important for the state of the Arctic climate system” and that sea ice decline is “a true indicator of climate change.” “We also found that counterclockwise winds from the low-pressure region under the current positive Arctic dipole regime drive freshwater from Siberian rivers into the Canadian sector of the Arctic Ocean,” commented Francis. This westward movement of freshwater from 2007 to 2021 helped slow the overall loss of sea ice in the Arctic compared to 1992 through 2006. The freshwater layer’s depth increased, making it too thick and stable to mix with the heavier saltwater below. The thick layer of freshwater prevents the warmer saltwater from melting sea ice from the bottom. The authors write that the switchgear mechanism regulating inflows of sub-Arctic waters has “profound” impacts on marine life. It can lead to potentially more suitable living conditions for sub-Arctic boreal species near the eastern part of the Eurasian Basin, relative to its western part. A wealth of various data, including direct instrumental measurements, weather observations, and satellite information going back several decades, shows that the Arctic dipole alternates in an approximately 15-year cycle and that the system is probably near the end of the present regime. “We are beyond the peak of the currently positive Arctic dipole regime, and at any moment it could switch back again,” Polyakov said. “This could have significant climatological repercussions, including a potentially faster pace of sea-ice loss across the entire Arctic and sub-Arctic climate systems.” The research was funded by the U.S. National Science Foundation and the U.S. Office of Naval Research. Arctic Risk Latest in Arctic Feature July 13, 2026 Wildfire’s natural balancing mechanism is breaking down Arctic Feature May 25, 2026 Woodwell Climate scientists are tackling the global fire crisis Arctic Tropics In The News March 31, 2026 Chaotic March weather has a surprising secret Read on USA Today Mentions Jennifer A. Francis Update March 26, 2026 Scientists call for enhanced methane monitoring Arctic Carbon A different kind of climate podcast. No jargon, no science lessons, and no crazy heroics. Meet real people whose lives and livelihoods are being impacted by climate change. People who are making a real difference just by doing their jobs . LISTEN NOW ×",
+          "sha256_10": "4357294808",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/930540941927100/posts/1196502158664309",
+          "title": "Arctic Ice Melting Due to Climate Change",
+          "tier": "C",
+          "text": "Neil deGrasse Tyson | The Arctic Ocean could see its first ice-free day as early as 2027 due to rapid sea ice melt driven by Climate change 😳",
+          "sha256_10": "327e6f4285",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://skepticalscience.com/Arctic-sea-ice-melt-natural-or-man-made.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.carbonbrief.org/humans-causing-up-to-two-thirds-arctic-summer-sea-ice-loss-study-confirms",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://nsidc.org/learn/ask-scientist/climate-change-or-variability-what-rules-arctic-sea-ice",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://education.nationalgeographic.org/resource/arctic",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://nsidc.org/learn/parts-cryosphere/arctic-weather-and-climate",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.factcheck.org/2024/06/scicheck-antarctic-ice-loss-is-significant-contrary-to-claims",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Arctic icemelt is a natural cycle",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:42:51.036294+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 26341,
+        "output_tokens": 5471
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 301,
+          "output_tokens": 1272
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5005,
+          "output_tokens": 216
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5220,
+          "output_tokens": 1142
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5100,
+          "output_tokens": 703
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5320,
+          "output_tokens": 1085
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5300,
+          "output_tokens": 794
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 95,
+          "output_tokens": 259
+        }
+      ]
+    }
+  }
+}

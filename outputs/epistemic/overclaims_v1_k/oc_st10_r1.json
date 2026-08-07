@@ -1,0 +1,254 @@
+{
+  "claim_id": "oc_st10",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Andrew Wakefield's MMR-autism study was retracted for fraud.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Andrew Wakefield and anti-vaccine activists",
+      "Andrew Wakefield and anti-vaccine activists (no credible scientific or institutional dispute)",
+      "Only Andrew Wakefield himself and a subset of anti-vaccine activists; no major medical body, journal, scientific academy, or regulatory agency contests the fraud characterization."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by The Lancet's formal retraction notice and the UK General Medical Council's disciplinary ruling finding Wakefield guilty of dishonesty.",
+        "justification": "The Lancet retracted the 1998 paper following the GMC's findings of dishonesty and unethical conduct, and the mainstream scientific and medical consensus universally recognizes the study as fraudulent."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Andrew Wakefield and anti-vaccine activists (no credible scientific or institutional dispute)",
+        "would_settle": "Already settled by Lancet retraction (2010), GMC fitness-to-practise findings (2010), BMJ investigative series (2009–2011) and editorial (2011), and consensus of major medical bodies and regulatory agencies worldwide.",
+        "justification": "The claim is a settled fact: multiple independent investigations — journal retraction, medical regulator adjudication, and investigative journalism — conclusively established that Wakefield's 1998 Lancet paper was retracted due to fraud, including falsified data, undisclosed conflicts of interest, and ethical violations."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "Andrew Wakefield and anti-vaccine activists",
+        "would_settle": "The retraction notice by The Lancet and the official findings of the UK General Medical Council already settled this.",
+        "justification": "The 1998 Lancet paper was formally retracted in 2010 following a UK General Medical Council investigation that found Wakefield guilty of dishonesty and ethical violations, with subsequent investigations confirming active data falsification."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Only Andrew Wakefield himself and a subset of anti-vaccine activists; no major medical body, journal, scientific academy, or regulatory agency contests the fraud characterization.",
+        "would_settle": "The 2010 Lancet retraction, the GMC Fitness to Practise Panel findings of dishonesty, Brian Deer's BMJ investigative series, and the BMJ's 2011 editorial explicitly characterizing the work as 'elaborate fraud' collectively settle this.",
+        "justification": "The claim is overwhelmingly supported by primary documentary evidence: the Lancet's 2010 retraction, the GMC's findings of over 30 charges including dishonesty, Deer's BMJ investigations documenting selective recruitment and undisclosed financial conflicts, and the BMJ's explicit 'elaborate fraud' characterization. No credible institutional or scientific body disputes this."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "The Lancet retraction notice, the GMC's findings of dishonesty, and the BMJ's editorial explicitly calling it fraud already settle this. No further evidence is needed.",
+        "justification": "The claim is factually settled by institutional records: The Lancet retracted the paper, the GMC found Wakefield guilty of dishonesty, and the BMJ characterized the work as fraud. No credible scientific body disputes this."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "The claim is overwhelmingly supported by primary documentary evidence. The Lancet formally retracted the 1998 Wakefield et al. paper in February 2010, with the retraction notice stating that claims about consecutive referrals and ethics committee approval had been 'determined to be false.' The UK's General Medical Council (GMC) Fitness to Practise Panel conducted a multi-year investigation and in 2010 found Wakefield guilty of over 30 charges including dishonesty, irresponsible conduct, and subjecting children to unnecessary invasive procedures; he was struck off the medical register. Investigative journalist Brian Deer published a series in the BMJ (2009–2011) documenting that children were selectively recruited, clinical histories were altered, and Wakefield had undisclosed financial conflicts of interest (he was funded by lawyers preparing MMR litigation and had filed a patent for a competing single-shot vaccine). The BMJ's 2011 editorial by Godlee, Smith, and Marcovitch explicitly characterized the work as 'elaborate fraud.' Subsequent reviews by the Cochrane Collaboration, the UK's Medicines and Healthcare products Regulatory Agency, and numerous national academies have affirmed the retraction and the absence of any MMR–autism link.",
+      "dispute_summary": "There is no credible scientific or institutional dispute that the paper was retracted for fraud. The only meaningful disputants are Wakefield himself, who has consistently denied wrongdoing and continues to promote the MMR–autism hypothesis in books, films (e.g., 'Vaxxed'), and speaking engagements, and a subset of anti-vaccine activists and commentators who echo his position. No major medical body, journal, scientific academy, or regulatory agency contests the retraction or its fraud characterization. Wakefield's 2016 'reproduction study' (published in a predatory journal with no peer review of substance) and his documentary work have not been accepted by any mainstream scientific institution.",
+      "belief_origin": "The belief that the study was fraudulent aligns with the evidence — this is not a case of belief outpacing evidence. The divergence runs in the opposite direction: a small but vocal minority continues to treat the original paper as credible despite the documented fraud, a belief sustained by Wakefield's own advocacy, by online misinformation ecosystems, and by the temporal coincidence that autism is typically diagnosed in the same age window (12–24 months) when MMR is administered, which originally made the spurious association plausible to parents. The original paper's small sample (n=12), lack of controls, and speculative tone were not widely recognized as fatal methodological flaws at the time of publication, which allowed the fraud to gain traction before Deer and the GMC exposed it.",
+      "dispute_credibility": 3.0,
+      "note": "This is among the most thoroughly documented cases of scientific fraud in modern medicine. The retraction, the GMC ruling, the BMJ investigative series, and the loss of medical licensure are all matters of public record. A credibility score above ~10 would require the disputing side to have produced credible counter-evidence or institutional support, neither of which exists. The dispute is essentially Wakefield and his advocates versus the entire mainstream scientific and medical establishment."
+    }
+  },
+  "manifest": {
+    "task": "Andrew Wakefield's MMR-autism study was retracted for fraud.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:53:29.562903+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5164,
+        "output_tokens": 3786
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 439,
+          "output_tokens": 1177
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 896,
+          "output_tokens": 125
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 910,
+          "output_tokens": 445
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1023,
+          "output_tokens": 424
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 950,
+          "output_tokens": 542
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 946,
+          "output_tokens": 1073
+        }
+      ]
+    }
+  }
+}

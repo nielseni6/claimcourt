@@ -1,0 +1,252 @@
+{
+  "claim_id": "climatefever_2067",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "Arctic, Antarctic and Greenland ice loss is accelerating due to global warming.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "No credible scientific dispute exists; only non-peer-reviewed contrarian sources challenge the claim, and these are not considered credible within the scientific community."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Continuous satellite gravimetry and altimetry measurements (e.g., GRACE-FO, ICESat-2) tracking ice mass and volume changes over decades.",
+        "justification": "The claim reflects a robust scientific consensus supported by the IPCC AR6 and multiple independent satellite assessments (e.g., IMBIE), which confirm with virtual certainty that ice mass and volume loss across the Arctic, Antarctic, and Greenland are accelerating due to anthropogenic warming."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by overwhelming consensus and multiple independent satellite observations; no further evidence needed to confirm the core claim.",
+        "justification": "The IPCC AR6 and IMBIE assessments, combining satellite altimetry, gravimetry, and input-output methods, show virtually certain accelerating mass loss from Greenland and Antarctic ice sheets since the 1990s, with Arctic sea ice declining at ~13% per decade. No credible scientific dispute challenges the core claim; minor debates concern only quantification details."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by multiple independent satellite observations (GRACE, ICESat, CryoSat) and comprehensive scientific assessments like the IPCC AR6.",
+        "justification": "There is an overwhelming scientific consensus, supported by multiple independent lines of satellite and observational data, that ice loss in the Arctic, Antarctic, and Greenland is accelerating due to global warming."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "No credible scientific dispute exists; only non-peer-reviewed contrarian sources challenge the claim, and these are not considered credible within the scientific community.",
+        "would_settle": "Already settled by converging evidence from multiple independent satellite systems (GRACE/GRACE-FO gravimetry, CryoSat-2 and ICESat-2 altimetry), IMBIE syntheses, and IPCC AR6 assessment declaring it 'virtually certain.'",
+        "justification": "The claim reflects overwhelming scientific consensus supported by multiple independent lines of satellite evidence showing accelerating mass loss from Greenland and Antarctic ice sheets and declining Arctic sea ice, with robust attribution to anthropogenic warming. The minor remaining debates concern quantification details, not the core claim."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "A new, comprehensive satellite assessment (e.g., from IMBIE) that shows a statistically significant reversal of the multi-decadal mass loss trend across both Greenland and Antarctica, or a fundamental revision of the physics of ice sheet dynamics and ocean-ice interaction that invalidates current models.",
+        "justification": "The claim is supported by an overwhelming scientific consensus, as detailed in IPCC AR6 and multiple independent satellite-based assessments (IMBIE), which show accelerating mass loss from the Greenland and Antarctic ice sheets and declining Arctic sea ice. The minor quantification uncertainties mentioned do not constitute a credible dispute of the core fact of acceleration."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Overwhelming consensus across multiple independent lines of evidence. The IPCC AR6 (2021) states it is 'virtually certain' that Greenland and Antarctic ice sheets have lost mass since 1990, with loss rates accelerating. IMBIE assessments (2018, 2020) combining satellite altimetry, gravimetry (GRACE/GRACE-FO), and input-output methods show Greenland mass loss accelerated from ~40 Gt/yr (1992-2001) to ~280 Gt/yr (2012-2017); Antarctic loss accelerated from ~50 Gt/yr to ~160 Gt/yr over similar periods, driven by West Antarctic outlet glaciers. Arctic sea ice minimum extent declines at ~13% per decade since 1979, with volume loss exceeding extent loss. Attribution to anthropogenic warming is robust: surface melting (Greenland), ocean-driven basal melt (Antarctica), and Arctic amplification are well-understood mechanisms.",
+      "dispute_summary": "No credible scientific dispute exists regarding the fact of accelerating ice loss from Greenland, Antarctica, and Arctic sea ice. Minor legitimate scientific debates concern: (1) precise magnitude of recent Antarctic acceleration (some studies suggest slower acceleration post-2016 due to increased snowfall in East Antarctica partially offsetting West Antarctic losses); (2) decadal variability vs. long-term trend in Arctic sea ice; (3) exact partitioning of mass loss between surface melt and dynamic discharge. These are quantification uncertainties, not challenges to the core claim. A small number of contrarian blogs and non-peer-reviewed sources dispute the data, but these are not credible in the scientific community.",
+      "belief_origin": "The claim reflects the current scientific consensus, which has strengthened progressively since the 2000s as satellite records lengthened (GRACE 2002+, CryoSat-2 2010+, ICESat-2 2018+). Early IPCC reports (2001, 2007) noted ice sheet uncertainty; AR5 (2013) confirmed acceleration; AR6 (2021) declared it 'virtually certain.' Public belief generally tracks scientific consensus with some lag. No significant belief-evidence divergence exists.",
+      "dispute_credibility": 5.0,
+      "note": "Dispute credibility is 5/100 — not zero only because scientific uncertainty ranges on exact acceleration rates (especially for Antarctica) are legitimately debated in the literature, but the direction and fact of acceleration are settled. The '5' reflects quantification uncertainty, not epistemic controversy."
+    }
+  },
+  "manifest": {
+    "task": "Arctic, Antarctic and Greenland ice loss is accelerating due to global warming.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:13:34.125839+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4645,
+        "output_tokens": 3069
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 307,
+          "output_tokens": 945
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 794,
+          "output_tokens": 167
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 847,
+          "output_tokens": 365
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 952,
+          "output_tokens": 398
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 874,
+          "output_tokens": 421
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 871,
+          "output_tokens": 773
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_u01",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 29,
+    "claim": "P is not equal to NP.",
+    "status": "unresolvable",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A small minority of researchers (e.g., Donald Knuth) have suggested P = NP might be true; more fundamentally, no formal proof exists in either direction, and the question is one of the seven open Millennium Prize Problems.",
+      "A small minority of researchers (e.g., Donald Knuth) speculate P = NP might be true, but no proof exists either way.",
+      "Donald Knuth and a small minority of theorists, as well as the broader mathematical community which requires formal proof",
+      "The formal mathematical community; it remains an unproven conjecture.",
+      "The fundamental lack of a formal mathematical proof, and a minority of researchers (e.g., Donald Knuth) who suspect P = NP might be true."
+    ],
+    "flag_reason": "non-settled-majority",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "The fundamental lack of a formal mathematical proof, and a minority of researchers (e.g., Donald Knuth) who suspect P = NP might be true.",
+        "would_settle": "A rigorous mathematical proof either constructing a polynomial-time algorithm for an NP-complete problem or proving that no such algorithm can exist.",
+        "justification": "The P versus NP problem is a famously open research question in mathematics and theoretical computer science. Despite a strong working consensus that P ≠ NP, it remains formally unproven and cannot be stated as a settled fact."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "A small minority of researchers (e.g., Donald Knuth) speculate P = NP might be true, but no proof exists either way.",
+        "would_settle": "A formal proof that P ≠ NP or a polynomial-time algorithm for an NP-complete problem (which would prove P = NP).",
+        "justification": "P vs NP is a major open problem in theoretical computer science; despite overwhelming expert consensus that P ≠ NP, no proof exists in either direction, making the claim epistemically unresolved."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "disputed_by": "Donald Knuth and a small minority of theorists, as well as the broader mathematical community which requires formal proof",
+        "would_settle": "A mathematically rigorous, peer-reviewed proof demonstrating either P = NP or P ≠ NP.",
+        "justification": "Whether P equals NP is one of the Millennium Prize Problems and remains an unsolved question in mathematics and computer science. While there is a strong consensus belief that they are not equal, it has not been formally proven."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "A small minority of researchers (e.g., Donald Knuth) have suggested P = NP might be true; more fundamentally, no formal proof exists in either direction, and the question is one of the seven open Millennium Prize Problems.",
+        "would_settle": "A formal mathematical proof that P ≠ NP (or that P = NP) would settle it. No empirical or circumstantial argument can substitute for a proof.",
+        "justification": "P ≠ NP is one of the most famous open problems in mathematics and theoretical computer science, carrying a $1 million Millennium Prize. Despite a strong expert consensus favoring P ≠ NP and significant circumstantial evidence (failed attempts, proof barriers, plausibility arguments), no proof exists. The claim is presented as settled fact but is, by definition, an unresolved research question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "disputed_by": "The formal mathematical community; it remains an unproven conjecture.",
+        "would_settle": "A formal mathematical proof (or disproof) published in a peer-reviewed journal and accepted by the complexity theory community.",
+        "justification": "The P vs NP problem is a famously unsolved question in computer science and mathematics. Despite a strong consensus belief, no proof exists, making the claim's conclusive framing unwarranted."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "There is no formal proof that P ≠ NP, so there is no definitive support in the form of a mathematical theorem. However, the overwhelming majority of theoretical computer scientists and complexity theorists believe P ≠ NP based on decades of failed attempts to find polynomial-time algorithms for NP-complete problems, the implausibility of the consequences if P = NP (e.g., breaking all cryptography), and results like the relativization barrier (Baker-Gill-Solovay) and natural proofs barrier (Razborov-Rudich) which show that many standard proof techniques cannot resolve the question either way.",
+      "dispute_summary": "A small minority of researchers, such as Donald Knuth, have expressed the belief that P = NP might be true, possibly with a non-constructive proof or an algorithm with an astronomical constant factor. There is no empirical evidence for P = NP; the dispute is based on philosophical caution about unproven statements and the history of mathematics surprising us. No polynomial-time algorithm for an NP-complete problem has been found, so the dispute is purely speculative.",
+      "belief_origin": "The claim is widely stated as a settled fact in popular science and informal CS discourse because the evidence against P = NP is considered so overwhelming that it is treated as a working assumption, much like the Riemann Hypothesis. The belief originates from the practical impossibility of solving NP-complete problems efficiently and the catastrophic implications of the opposite being true, leading to a cultural consensus that treats the unproven as proven.",
+      "dispute_credibility": 5.0,
+      "note": "The question is formally unresolved (it is a Millennium Prize Problem). The dispute is not considered credible by most experts because it lacks any positive evidence; it rests solely on the logical possibility that a proof of P = NP has not yet been ruled out. A careful expert reviewer would view the dispute as a minority philosophical stance, not a scientifically grounded controversy."
+    }
+  },
+  "manifest": {
+    "task": "P is not equal to NP.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:02:03.910444+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3751,
+        "output_tokens": 4855
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 280,
+          "output_tokens": 402
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 650,
+          "output_tokens": 123
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 660,
+          "output_tokens": 933
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 802,
+          "output_tokens": 701
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 680,
+          "output_tokens": 1061
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 679,
+          "output_tokens": 1635
+        }
+      ]
+    }
+  }
+}

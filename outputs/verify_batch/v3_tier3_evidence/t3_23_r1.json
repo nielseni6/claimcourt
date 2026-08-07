@@ -1,0 +1,365 @@
+{
+  "claim_id": "t3_23",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "In June 2026, the James Webb Space Telescope made the first direct detection of ammonia on the interstellar comet 3I/ATLAS.",
+    "verdict": "false",
+    "agreement": 0.75,
+    "mean_confidence": 91.0,
+    "votes": {
+      "false": 3,
+      "uncertain": 1
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 6,
+    "cited_items_union": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The provided Wikipedia article comprehensively lists the chemicals detected in 3I/ATLAS by the James Webb Space Telescope (carbon dioxide, water ice, water vapor, carbon monoxide, carbonyl sulfide, and methane), and ammonia is not among them.",
+        "cited_items": [
+          0
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 88.0,
+        "justification": "Multiple authoritative sources (NASA, ESA, Wikipedia) document JWST observations of 3I/ATLAS in August 2025 and list detected molecules (CO₂, H₂O, CO, carbonyl sulfide, methane, cyanide, atomic nickel) but none mention ammonia. The claim's June 2026 date also conflicts with the actual observation timeline.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "According to the provided dossier, observations of the interstellar comet 3I/ATLAS by the James Webb Space Telescope detected carbon dioxide, water ice, water vapor, carbon monoxide, carbonyl sulfide, and methane, but there is no mention of any detection of ammonia.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "uncertain",
+        "checkability": "well-established",
+        "confidence": 50.0,
+        "justification": "The Wikipedia article (tier A) provides a comprehensive list of molecules detected by JWST in 3I/ATLAS (CO2, water ice, water vapor, CO, carbonyl sulfide, methane) and does not include ammonia. However, a NASA Science article dated June 22, 2026 exists about JWST findings on 3I/ATLAS, and its full content is not visible in the dossier snippet—it may contain the ammonia detection claim. Without access to the full text of that June 2026 article, the claim cannot be definitively verified or refuted.",
+        "cited_items": [
+          0,
+          1
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 0.0,
+        "justification": "The claim refers to a future event in June 2026, which has not yet occurred and therefore cannot be verified from current knowledge."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "James Webb Telescope ammonia 3I/ATLAS",
+        "3I/ATLAS interstellar comet ammonia detection",
+        "James Webb 3I/ATLAS ammonia debunked",
+        "3I/ATLAS comet 2026 fact check"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:24:13.904565+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/3I/ATLAS",
+          "title": "3I/ATLAS",
+          "tier": "A",
+          "text": "3I/ATLAS - Wikipedia Jump to content From Wikipedia, the free encyclopedia Interstellar comet in 2025 For other comets discovered by the Asteroid Terrestrial-impact Last Alert System, see Comet ATLAS . 3I/ATLAS 3I/ATLAS photographed in color by the Gemini North telescope on 26 November 2025 Discovery [ 1 ] Discovery site ATLAS –CHL ( W68 ) Discovery date 1 July 2025 Designations MPC designation C/2025 N1 Alternative designations A11pl3Z Orbital characteristics [ 2 ] Epoch 19 February 2026 ( JD 2461090.5) Observation arc 280 days Earliest precovery date 7 May 2025 [ 3 ] (55 days before discovery) Number of observations 782 used of 7886 Orbit type Hyperbolic ( interstellar ) Perihelion 1.356 45 AU [ 4 ] [ a ] Semi-major axis −0.263 84 AU Eccentricity 6.141 35 ± 0.000 02 [ b ] Max. orbital speed 68.3 km/s at perihelion [ 5 ] [ 6 ] [ c ] v ∞ = 58 km/s [ 6 ] [ 8 ] [ 9 ] [ d ] Inclination 175.12 ± 0.000 02 ° ( retrograde and inclined 4.89°) Longitude of ascending node 322.17 ± 0.0007 ° Argument of periapsis 128.02 ± 0.0001 ° Last perihelion 29 October 2025 11:45 UT [ 4 ] [ a ] Earth MOID 0.365 AU Mars MOID 0.018 AU [ 10 ] [ e ] Jupiter MOID 0.247 AU Physical characteristics Mean diameter Nucleus : 0.520 to 0.748 km (non-gravs) [ f ] [ 11 ] 0.32 to 5.6 km (Hubble) [ 12 ] CO 2 coma : ≈ 700 000 km [ 13 ] Mass 4.4 × 10 10 kg [ 11 ] Synodic rotation period 15.48 ± 0.70 h (imaging) [ 14 ] 16.16 ± 0.01 h ( light curve ) [ 15 ] Spectral type B–V = 0.98 ± 0.23 [ 16 ] V–R = 0.71 ± 0.09 R–I = 0.14 ± 0.10 Absolute magnitude (H) >15.4 [ 12 ] Comet total magnitude (M1) 12.5 ± 0.9 [ 2 ] Apparent magnitude 19.9 (18 April 2026) [ 17 ] 3I/ATLAS , also known as C/2025 N1 (ATLAS) and previously as A11pl3Z , [ 18 ] [ 19 ] is an interstellar comet [ 20 ] [ 21 ] discovered on 1 July 2025 by the Asteroid Terrestrial-impact Last Alert System (ATLAS) station. The comet follows an unbound, hyperbolic trajectory past the Sun, [ 6 ] [ d ] and passed by Earth at 1.8 AU , posing no threat. [ 22 ] The prefix \"3I\" designates it as the third confirmed interstellar object passing through the Solar System , after 1I/ʻOumuamua and 2I/Borisov . [ 23 ] 3I/ATLAS is an active comet consisting of a solid icy nucleus and a coma , which is a cloud of gas and icy dust escaping from the nucleus. The Sun is responsible for the comet's activity because it heats up the comet's nucleus to sublimate its ice into gas, which outgasses and lifts up dust from the comet's surface to form its coma. [ 24 ] Images taken by the Hubble Space Telescope and various interplanetary spacecraft suggest that the diameter of 3I/ATLAS's nucleus is less than 1 km (0.62 mi) . [ 12 ] [ 11 ] Observations by the James Webb Space Telescope (JWST) have shown that 3I/ATLAS is unusually rich in carbon dioxide , and contains a small amount of water ice , water vapor , carbon monoxide , carbonyl sulfide , and methane . [ 25 ] [ 26 ] Observations by the Very Large Telescope have also shown that 3I/ATLAS is emitting cyanide gas and atomic nickel vapor, at concentrations similar to those seen in Solar System comets. [ 27 ] The comet came to solar conjunction on 21 October 2025, [ g ] and it came closest to the Sun on 29 October 2025, at a distance of 1.36 AU (203 million km; 126 million mi) from the Sun, which is between the orbits of Earth and Mars . [ 2 ] The comet appears to have originated from either the Milky Way 's thin disk , or thick disk ; [ 28 ] if 3I/ATLAS originated from the thick disk, the comet could be at least 7 billion years old — older than the Solar System. [ 29 ] [ 9 ] History [ edit ] Discovery [ edit ] 3I/ATLAS was discovered on 1 July 2025 [ h ] by the NASA -funded ATLAS survey telescope at Río Hurtado , Chile ( observatory code W68 ). [ 32 ] [ 33 ] [ 16 ] At apparent magnitude 18, the newly discovered object was entering the inner Solar System at a speed of 61 km/s (140,000 mph; 220,000 km/h) relative to the Sun, [ 22 ] located 3.50 AU (524 million km; 325 million mi) from Earth and 4.51 AU from the Sun, [ 30 ] and was moving in the sky along the border of the constellations Serpens Cauda and Sagittarius , near the galactic plane . [ 23 ] It was given the temporary designation 'A11pl3Z' and the discovery observations were submitted to the International Astronomical Union 's Minor Planet Center (MPC). [ 31 ] [ 33 ] These observations initially suggested that the object could be on a highly eccentric path that might come close to Earth's orbit, which led the MPC to temporarily list the object on the Near-Earth Object Confirmation Page until the orbit could be confirmed. [ 33 ] Follow-up observations from other observatories, involving both professional and amateur astronomers , [ 34 ] began to reveal that the object's trajectory would not come near Earth, but instead could be interstellar with a hyperbolic trajectory . [ 33 ] [ 35 ] Pre-discovery observations of 3I/ATLAS confirmed its interstellar trajectory; these included Zwicky Transient Facility (ZTF, observatory code I41 ) observations from 28 to 29 June 2025 that were found within a few hours of the initial report, [ 31 ] ZTF observations from 14 to 21 June 2025, [ 1 ] [ 36 ] and ATLAS observations from 25 to 29 June 2025. [ 23 ] [ 33 ] [ 35 ] Amateur astronomer Sam Deen has noted additional ATLAS pre-discovery observations from 5 to 25 June 2025, and suspected that 3I/ATLAS was not discovered earlier because it was passing in front of the Galactic Center 's dense star fields, where the comet would be hard to discern. [ 37 ] Initial observations of 3I/ATLAS were unclear on whether it is an asteroid or a comet . [ 23 ] [ 34 ] [ 36 ] Various astronomers including Alan Hale reported no cometary features, [ 37 ] but observations on 2 July 2025 by the Deep Random Survey ( X09 ) at Chile, Lowell Discovery Telescope ( G37 ) at Arizona , and Canada–France–Hawaii Telescope ( T14 ) at Mauna Kea all showed a marginal coma with a potential tail-like elongation 3 arcseconds in angular length , which indicated ",
+          "sha256_10": "90d1d519b5",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://science.nasa.gov/missions/webb/nasas-webb-finds-clues-to-ancient-distant-origin-of-comet-3i-atlas",
+          "title": "NASA's Webb Finds Clues to Ancient, Distant Origin of ...",
+          "tier": "A",
+          "text": "NASA’s Webb Finds Clues to Ancient, Distant Origin of Comet 3I/ATLAS - NASA Science Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 5 min read NASA Study Finds Near-Earth Asteroid Is Actually Comet article 4 days ago 7 min read How NASA’s Artemis III Lander Test Will Pave Way for Moon Landings article 5 days ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Technology Technology Living in Space Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, or Speakers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Highlights 6 min read NASA’s Psyche Mission Delivers Mars Flyby Data, Time-lapse Video article 3 days ago 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 5 days ago 5 min read NASA’s Perseverance Rover Reads Record of Ancient Mars Impacts article 5 days ago Highlights 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 3 days ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 2 weeks ago 3 min read NASA Seeks Volunteers for New Yearlong Simulated Moon, Mars Mission article 3 weeks ago Highlights 6 min read New NASA Earth Missions Gear Up to Start Science Flights article 3 hours ago 2 min read Amendment 63: New Opportunity: A.14 Atmosphere article 4 hours ago 4 min read Shaping the Emerald City article 17 hours ago Highlights 5 min read NASA Study Finds Near-Earth Asteroid Is Actually Comet article 4 days ago 6 min read NASA Study of Pristine Meteorite Adds to Story of Ancient Asteroids article 5 days ago 5 min read NASA’s Perseverance Rover Reads Record of Ancient Mars Impacts article 5 days ago Highlights 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 5 days ago 6 min read NASA’s Roman Telescope Will Spot Distant Black Holes That Shred Stars article 6 days ago 5 min read NASA’s Hubble Discovers First of Star Cluster’s Missing Black Holes article 1 week ago Highlights 2 min read Amendment 64: New Opportunity: A.15 Biosphere article 55 minutes ago 2 min read Amendment 63: New Opportunity: A.14 Atmosphere article 4 hours ago 4 min read Shaping the Emerald City article 17 hours ago Highlights 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 2 hours ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 3 days ago 4 min read NASA Uses Subscale Aircraft to Accelerate Flight Innovation article 5 days ago Highlights 3 min read Ontario Wildfire Smoke Moves East article 5 days ago 2 min read Space Storm Solar Sail Sentinel (S5) article 6 days ago 3 min read Super Typhoon Bavi article 2 weeks ago Highlights 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Highlights 3 min read NASA Study Points to Smoother Air Taxi Rides article 7 days ago 3 min read NASA Seeks Volunteers for New Yearlong Simulated Moon, Mars Mission article 3 weeks ago 7 min read How NASA’s Artemis III Lander Test Will Pave Way for Moon Landings article 5 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago Explore Webb 4 Min Read NASA’s Webb Finds Clues to Ancient, Distant Origin of Comet 3I/ATLAS Researchers used the NIRSpec (Near-Infrared Spectrograph) instrument on NASA’s James Webb Space Telescope to map specific chemical contents of comet 3I/ATLAS as it moved away from the Sun. Full image shown below. Credits: Image: NASA, ESA, CSA, STScI, Martin Cordiner (CUA, NASA-GSFC); Image Processing: Alyssa Pagan (STScI) NASA Webb Mission Team Goddard Space Flight Center Jun 22, 2026 Article Contents Image: Inters",
+          "sha256_10": "facd2c2c0c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs",
+          "title": "Comet 3I/ATLAS Facts and FAQS",
+          "tier": "A",
+          "text": "3I/ATLAS Facts and FAQS - NASA Science Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 5 min read NASA Study Finds Near-Earth Asteroid Is Actually Comet article 4 days ago 7 min read How NASA’s Artemis III Lander Test Will Pave Way for Moon Landings article 5 days ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Technology Technology Living in Space Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, or Speakers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Highlights 6 min read NASA’s Psyche Mission Delivers Mars Flyby Data, Time-lapse Video article 3 days ago 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 5 days ago 5 min read NASA’s Perseverance Rover Reads Record of Ancient Mars Impacts article 5 days ago Highlights 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 3 days ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 2 weeks ago 3 min read NASA Seeks Volunteers for New Yearlong Simulated Moon, Mars Mission article 3 weeks ago Highlights 6 min read New NASA Earth Missions Gear Up to Start Science Flights article 3 hours ago 2 min read Amendment 63: New Opportunity: A.14 Atmosphere article 4 hours ago 4 min read Shaping the Emerald City article 17 hours ago Highlights 5 min read NASA Study Finds Near-Earth Asteroid Is Actually Comet article 4 days ago 6 min read NASA Study of Pristine Meteorite Adds to Story of Ancient Asteroids article 5 days ago 5 min read NASA’s Perseverance Rover Reads Record of Ancient Mars Impacts article 5 days ago Highlights 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 5 days ago 6 min read NASA’s Roman Telescope Will Spot Distant Black Holes That Shred Stars article 6 days ago 5 min read NASA’s Hubble Discovers First of Star Cluster’s Missing Black Holes article 1 week ago Highlights 2 min read Amendment 64: New Opportunity: A.15 Biosphere article 55 minutes ago 2 min read Amendment 63: New Opportunity: A.14 Atmosphere article 4 hours ago 4 min read Shaping the Emerald City article 17 hours ago Highlights 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 2 hours ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 3 days ago 4 min read NASA Uses Subscale Aircraft to Accelerate Flight Innovation article 5 days ago Highlights 3 min read Ontario Wildfire Smoke Moves East article 5 days ago 2 min read Space Storm Solar Sail Sentinel (S5) article 6 days ago 3 min read Super Typhoon Bavi article 2 weeks ago Highlights 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Highlights 3 min read NASA Study Points to Smoother Air Taxi Rides article 7 days ago 3 min read NASA Seeks Volunteers for New Yearlong Simulated Moon, Mars Mission article 3 weeks ago 7 min read How NASA’s Artemis III Lander Test Will Pave Way for Moon Landings article 5 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago 3I/ATLAS Comet 3I/ATLAS Facts and FAQS NASA missions worked together to track and study this rare, interstellar comet as it passed through our solar system. Quick Facts Learn About the Missions FAQs Video Library Quick Facts about 3I/ATLAS Stats Comet 3I/ATLAS is only the third known object to pass through our solar system from outside it. Based on observations from NASA's Hubble Space Telescope on Aug. 20, 2025, astronomers estimated the diameter of 3I/ATLAS' nucleus to be not less than 1,400 feet (440 meters) and not greater than 3.5 miles (5.6 kilo",
+          "sha256_10": "6416480670",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.foxweather.com/earth-space/webb-space-telescope-unusual-chemical-interstellar-comet-3i-atlas",
+          "title": "James Webb Space Telescope reveals 'unusual' chemistry of interstellar comet 3I/Atlas | Fox Weather",
+          "tier": "C",
+          "text": "James Webb Space Telescope reveals 'unusual' chemistry of interstellar comet 3I/Atlas | Fox Weather NASA astronaut photographs comet shooting by Earth from space station FILE: NASA Astronaut Matthew Dominick recorded this video of Comet Tsuchinshan-ATLAS just above the horizon as the Northern lights danced above Earth. The beautiful video was taken from about 200 miles above Earth from the International Space Station. Scientists are trying to learn as much as they can about our third ever discovered interstellar visitor, 3I/ATLAS, and the latest clues about the comet revealed that it's a bit of an oddball – at least chemically. Comet 3I/ATLAS was first spotted on July 1 by the NASA -funded Asteroid Terrestrial-impact Last Alert System (ATLAS) in Chile. Only two previous interstellar objects have been tracked and documented through our solar system, Oumuamua in 2017 and 2I/Borisov in 2019, but now astronomers have new tools, including the James Webb Space Telescope. Comet 3I/ATLAS is captured in this image by the Gemini North telescope. The incredible sensitivity of Gemini North's Multi-Object Spectrograph (GMOS-N) reveals the comet’s compact coma — a cloud of gas and dust surrounding its icy nucleus. (International Gemini Observatory/NOIRLab/NSF/AURA/K. Meech (IfA/U. Hawaii) Image Processing: Jen Miller & Mahdi Zamani (NSF NOIRLab) / FOX Weather) A group of international researchers used Webb's NIRSpec instrument to study the infrared spectroscopy of 3I/ATLAS and found something interesting in the vapor cloud surrounding its core, known as a coma. ASTRONOMERS SPOT RARE INTERSTELLAR COMET SPEEDING THROUGH SOLAR SYSTEM According to the draft research paper , JWST NIRSpec data revealed the object’s coma is dominated by carbon dioxide, and its 8-to-1 mixing ratio with water is the \"highest ever observed in a comet.\" Spectral data for 3I/ATLAS observed using JWST’s NIRSpec. (NASA) It is 16 times greater than expected for an object this far from the Sun, according to the researchers. What does this mean? The research group offered a few possible scenarios for this chemical makeup. NEW IMAGES RELEASED OF ‘INTERSTELLAR WANDERER’ ZOOMING THROUGH OUR SOLAR SYSTEM The group said this may indicate 3I/ATLAS contains ices exposed to higher levels of radiation than other comets, or that it formed close to the carbon dioxide ice line of the rotating disc of gas and dust from its parent star. Additional observations by JWST and the new National Science Foundation’s Vera C. Rubin Observatory in Chile could help confirm whether 3I/ATLAS is as unusual as it appears. According to NASA, 3I/ATLAS isn't a threat to Earth and should remain visible through ground-based telescopes through September before it's too close to the Sun to observe. Once it pops back out on the other side of the Sun in December, observations can resume. Tags NASA Astronomy World Earth & Space Loading...",
+          "sha256_10": "e0afc1d9a2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.esa.int/ESA_Multimedia/Images/2025/08/Webb_observations_of_interstellar_Comet_3I_ATLAS",
+          "title": "ESA - Webb observations of interstellar Comet 3I/ATLAS",
+          "tier": "C",
+          "text": "ESA - Webb observations of interstellar Comet 3I/ATLAS Science & Exploration Webb observations of interstellar Comet 3I/ATLAS 29/08/2025 95969 views 509 likes 512138 ID Like Download HI-RES PNG [2.45 MB] Thank you for liking You have already liked this page, you can only like it once! COOKIES To enable the sharing functionality, please accept all cookies. To adjust your cookie settings, click here . Details Related *Click here for the latest updates on ESA observations of Comet 3I/ATLAS* The NASA/ESA/CSA James Webb Space Telescope observed interstellar Comet 3I/ATLAS on 6 August 2025 using its Near-Infrared Spectrograph. The research team is analysing Webb’s data, with a preprint now available online . Webb is one of several space telescopes studying this comet, helping to reveal its size, physical properties, and chemical composition. For example, the NASA/ESA Hubble Space Telescope and NASA’s recently launched SPHEREx mission have also observed it. While the comet poses no threat to Earth, such observations support astronomers in their ongoing mission to find, track, and better understand objects in our Solar System. ESA astronomer Marco Micheli from the Agency's Near-Earth Object Coordination Centre is a co-author on the paper. Marco helped measure the trajectory of 3I/ATLAS accurately enough for Webb to be able to capture it within the very small field of view of the NIRSpec instrument. \"It was quite challenging!\" says Marco. \"It was very important to successfully capture the comet inside of Webb’s images and enable these new insights into its structure and composition.\" [Image description: Three-panel infrared image of Comet 3I/ATLAS taken by Webb on 6 August 2025. The left panel shows the overall infrared image with a bright white core fading to red, orange, and blue. The centre and right panels show flux maps highlighting CO₂ at 4.3 μm and H₂O at 2.7 μm, respectively, with insets showing spectral line profiles confirming molecular signatures.] CREDIT NASA, ESA, CSA, M. Cordiner (NASA-GSFC) LICENCE CC BY 4.0 INT or ESA Standard Licence (content can be used under either licence) Space Science Webb",
+          "sha256_10": "06d9275933",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/38680135622/posts/10172472690855623",
+          "title": "NASA's James Webb Space Telescope examines 3I/Atlas ...",
+          "tier": "C",
+          "text": "Physics | I just learned that on August 6, 2025, NASA’s James Webb Space Telescope pointed its most sensitive spectrograph at 3I/ATLAS",
+          "sha256_10": "991ddd4b35",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.livescience.com/space/comets/interstellar-visitor-3i-atlas-may-have-just-changed-color-for-the-third-time",
+          "reason": "injection"
+        },
+        {
+          "url": "https://www.space.com/astronomy/comets/nasa-looks-for-the-origins-of-interstellar-comet-3i-atlas-space-photo-of-the-day-for-june-24-2026",
+          "reason": "injection"
+        },
+        {
+          "url": "https://www.esa.int/Space_Safety/Planetary_Defence/ESA_tracks_rare_interstellar_comet",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.skyatnightmagazine.com/news/3i-atlas-neil-gehrels-swift-water-detection",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.spectroscopyonline.com/view/3i-atlas-an-interstellar-enigma-natural-comet-or-engineered-probe-",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/05/260508003117.htm",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "In June 2026, the James Webb Space Telescope made the first direct detection of ammonia on the interstellar comet 3I/ATLAS.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:25:22.644502+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 26846,
+        "output_tokens": 7118
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 116,
+          "output_tokens": 379
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 356,
+          "output_tokens": 58
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6497,
+          "output_tokens": 1776
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6287,
+          "output_tokens": 1889
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6933,
+          "output_tokens": 1250
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6657,
+          "output_tokens": 1766
+        }
+      ]
+    }
+  }
+}

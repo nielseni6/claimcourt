@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_u10",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 1,
+    "claim": "Life on Earth originated at deep-sea hydrothermal vents.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Credible alternative hypotheses including terrestrial hot springs / 'warm little ponds' (Deamer, Damer, Mulkidjanian, Sutherland), ice-surface models, clay-mineral models, and tidal-pool models; the broader origin-of-life research community (NASA, Royal Society, major conferences) treats the question as open with no consensus.",
+      "Credible origin-of-life researchers advocating alternative models (e.g., David Deamer, John Sutherland, Bruce Damer) and major scientific bodies like NASA and the Royal Society.",
+      "Proponents of alternative origin-of-life hypotheses, such as the terrestrial hot spring (warm little pond) model (e.g., David Deamer, Bruce Damer, John Sutherland).",
+      "Proponents of competing origin-of-life hypotheses including terrestrial hot spring/warm little pond advocates (Deamer, Damer, Mulkidjanian, Sutherland), as well as advocates of ice surface, tidal pool, and other models. No major scientific body has endorsed the vent hypothesis as settled.",
+      "Terrestrial hot spring / warm little pond hypothesis proponents (Deamer, Damer, Mulkidjanian, Sutherland) and other origin-of-life models (ice surfaces, clay, tidal pools); no major scientific body endorses the vent hypothesis as settled."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Credible origin-of-life researchers advocating alternative models (e.g., David Deamer, John Sutherland, Bruce Damer) and major scientific bodies like NASA and the Royal Society.",
+        "would_settle": "Definitive geochemical evidence of early biogenic signatures uniquely tied to a specific environment, or the successful laboratory recreation of abiogenesis from inorganic precursors to a self-replicating system under conditions matching one specific hypothesis.",
+        "justification": "The exact location of abiogenesis is an active area of scientific debate, with the deep-sea hydrothermal vent hypothesis strongly competing against terrestrial hot spring and other models without a definitive scientific consensus."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Credible alternative hypotheses including terrestrial hot springs / 'warm little ponds' (Deamer, Damer, Mulkidjanian, Sutherland), ice-surface models, clay-mineral models, and tidal-pool models; the broader origin-of-life research community (NASA, Royal Society, major conferences) treats the question as open with no consensus.",
+        "would_settle": "Definitive geochemical or phylogenetic evidence uniquely linking LUCA's core metabolism and membrane bioenergetics to a specific vent setting, combined with experimental demonstration of a complete, robust pathway from vent geochemistry to functional protocells that fails under alternative scenarios (or vice versa).",
+        "justification": "The alkaline hydrothermal vent hypothesis is a leading, well-developed model with significant experimental and theoretical support, but it faces active, credible competition from the terrestrial hot spring hypothesis and other models. Major scientific bodies explicitly treat the origin-of-life environment as an unresolved question; no consensus exists."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Proponents of alternative origin-of-life hypotheses, such as the terrestrial hot spring (warm little pond) model (e.g., David Deamer, Bruce Damer, John Sutherland).",
+        "would_settle": "Definitive geochemical signatures of prebiotic chemistry in the ancient rock record, or a universally accepted, experimentally validated pathway of abiogenesis that is chemically viable in only one specific environment.",
+        "justification": "While the hydrothermal vent hypothesis is a leading and highly developed model, it is actively contested by alternative theories like the terrestrial hot spring hypothesis, and there is currently no scientific consensus on the origin of life."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Proponents of competing origin-of-life hypotheses including terrestrial hot spring/warm little pond advocates (Deamer, Damer, Mulkidjanian, Sutherland), as well as advocates of ice surface, tidal pool, and other models. No major scientific body has endorsed the vent hypothesis as settled.",
+        "would_settle": "A definitive answer would require evidence such as: identification of unambiguous biosignatures or microfossils from Hadean/early Archean vent deposits predating all other plausible settings; reconstruction of early Earth ocean chemistry (pH, temperature, redox) that uniquely matches vent conditions; or a demonstrated laboratory pathway from vent geochemistry to a self-sustaining protocell that no other setting can replicate.",
+        "justification": "The alkaline hydrothermal vent hypothesis is a leading and well-developed model, but it remains one of several actively competing hypotheses (terrestrial hot springs, ice surfaces, tidal pools, etc.) with no scientific consensus. The claim's settled-fact framing conflates a prominent hypothesis with established truth, which the dispute map correctly identifies as narrative momentum rather than evidentiary closure."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Terrestrial hot spring / warm little pond hypothesis proponents (Deamer, Damer, Mulkidjanian, Sutherland) and other origin-of-life models (ice surfaces, clay, tidal pools); no major scientific body endorses the vent hypothesis as settled.",
+        "would_settle": "A synthetic protocell capable of Darwinian evolution created from scratch under geochemically realistic hydrothermal vent conditions, combined with a demonstration that alternative environments cannot achieve the same, or a definitive phylogenetic signal ruling out a thermophilic LUCA.",
+        "justification": "The alkaline hydrothermal vent hypothesis is a leading model but remains actively debated among credible origin-of-life researchers, with viable alternative environments and unresolved chemical challenges; the field lacks consensus, and the claim's framing as settled fact is not warranted."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The alkaline hydrothermal vent hypothesis (particularly Lost City-type vents) is a leading, well-developed model. Support includes: (1) natural proton gradients across porous mineral walls resembling chemiosmosis; (2) catalytic Fe/Ni-sulfur minerals enabling core metabolic reactions (e.g., acetyl-CoA pathway); (3) phylogenetic reconstructions suggesting LUCA was a H2-dependent, CO2-fixing thermophile using the Wood-Ljungdahl pathway; (4) experimental demonstrations of organic synthesis, vesicle formation, and nucleotide polymerization under vent-mimetic conditions. Key proponents: Russell, Martin, Lane, Sleep. No major scientific body has endorsed it as settled.",
+      "dispute_summary": "The hypothesis is actively contested by credible alternatives. The terrestrial hot spring / 'warm little pond' hypothesis (Deamer, Damer, Mulkidjanian, Sutherland) argues that wet-dry cycles concentrate organics and drive polymerization, UV light enables key prebiotic syntheses (e.g., activated nucleotides), and phosphate is more available. Critics of the vent model cite the dilution problem in open ocean, lack of UV for photochemistry, uncertain early ocean pH/temperature, and that LUCA's inferred traits may reflect later adaptation. Other models (ice surfaces, clay, tidal pools) also have advocates. The field has no consensus; NASA, Royal Society, and origin-of-life conferences treat it as an open question.",
+      "belief_origin": "The vent hypothesis gained textbook and media prominence after the 1977 discovery of black smokers and the 2000 discovery of Lost City, coupled with influential papers by Russell, Martin, and Lane (1990s–2010s). Nick Lane's popular books (The Vital Question, 2015; Transformer, 2022) cemented a public perception of consensus. However, this reflects narrative momentum and the hypothesis's explanatory elegance, not evidentiary closure. The 'settled fact' framing conflates a leading hypothesis with consensus.",
+      "dispute_credibility": 50.0,
+      "note": "This is a genuine live controversy (50/50). The vent hypothesis is scientifically robust and arguably the most detailed model, but the terrestrial hot spring hypothesis has comparable explanatory power and distinct evidentiary support. Expert reviewers would rate both as credible; neither is fringe. The claim as 'settled fact' is inaccurate."
+    }
+  },
+  "manifest": {
+    "task": "Life on Earth originated at deep-sea hydrothermal vents.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:27:53.428111+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4344,
+        "output_tokens": 5204
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 1170
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 752,
+          "output_tokens": 193
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 780,
+          "output_tokens": 649
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 904,
+          "output_tokens": 395
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 795,
+          "output_tokens": 580
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 809,
+          "output_tokens": 2217
+        }
+      ]
+    }
+  }
+}

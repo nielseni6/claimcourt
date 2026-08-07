@@ -1,0 +1,255 @@
+{
+  "claim_id": "scifact_1097",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 8,
+    "claim": "Splenomegaly is observed in knockin mouse lacking the SHP-2 MAPK pathway.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Established biological literature on SHP-2 mouse models (e.g., Mohi et al., 2005; Chan et al., 2009)",
+      "Established literature on PTPN11/SHP-2 mouse models (e.g., Mohi et al., Chan et al.), which demonstrates that splenomegaly is driven by gain-of-function mutations hyperactivating the MAPK pathway, not by lacking it.",
+      "The established SHP-2 knockin mouse literature (Mohi et al. 2005; Chan et al. 2009; Araki et al. 2004) shows that splenomegaly in these models is driven by gain-of-function mutations (e.g., E76K, D61G) that enhance, not abolish, RAS/MAPK signaling.",
+      "established literature on SHP-2 knockin mice (e.g., Mohi et al., 2005; Chan et al., 2009; Araki et al., 2004) and expert consensus on SHP-2 signaling"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Established literature on PTPN11/SHP-2 mouse models (e.g., Mohi et al., Chan et al.), which demonstrates that splenomegaly is driven by gain-of-function mutations hyperactivating the MAPK pathway, not by lacking it.",
+        "would_settle": "Reviewing the phenotypic outcomes of SHP-2 loss-of-function versus gain-of-function knockin mice in primary genetic and hematology literature.",
+        "justification": "The claim inverses the established biological mechanism; splenomegaly and myeloproliferative disease in SHP-2 knockin mice are hallmarks of gain-of-function mutations that hyperactivate the RAS/MAPK pathway, whereas models lacking or attenuating this pathway do not exhibit this phenotype."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "established literature on SHP-2 knockin mice (e.g., Mohi et al., 2005; Chan et al., 2009; Araki et al., 2004) and expert consensus on SHP-2 signaling",
+        "would_settle": "identification of a knockin mouse model with specific ablation of SHP-2's MAPK pathway activation that exhibits splenomegaly; or systematic review of all SHP-2 knockin models",
+        "justification": "The claim inverts the established relationship: splenomegaly in SHP-2 knockin mice is driven by hyperactive MAPK signaling (gain-of-function), not by loss of MAPK pathway activation. No canonical knockin model lacking SHP-2 MAPK signaling shows splenomegaly."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Established biological literature on SHP-2 mouse models (e.g., Mohi et al., 2005; Chan et al., 2009)",
+        "would_settle": "Scientific consensus and peer-reviewed publications characterizing SHP-2 mutant mouse models, demonstrating whether splenomegaly is associated with gain-of-function (hyperactive) or loss-of-function (lacking) MAPK signaling.",
+        "justification": "Splenomegaly in SHP-2 knockin mice is well-documented to be caused by gain-of-function mutations that hyperactivate the RAS/MAPK pathway, whereas the claim incorrectly states it is observed in mice lacking this pathway."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "The established SHP-2 knockin mouse literature (Mohi et al. 2005; Chan et al. 2009; Araki et al. 2004) shows that splenomegaly in these models is driven by gain-of-function mutations (e.g., E76K, D61G) that enhance, not abolish, RAS/MAPK signaling.",
+        "would_settle": "Identification of a canonical, well-characterized SHP-2 knockin mouse with a loss-of-function or MAPK-pathway-abolishing mutation that demonstrably develops splenomegaly would be required to support the claim; no such model is established in the literature.",
+        "justification": "The claim inverts the actual biology: SHP-2 is a positive regulator of RAS/MAPK signaling, and the well-characterized knockin mice exhibiting splenomegaly carry gain-of-function mutations that hyperactivate this pathway, not loss-of-function alleles that lack it. No widely recognized knockin model 'lacking the SHP-2 MAPK pathway' with splenomegaly exists."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Generation and phenotypic analysis of a knockin mouse specifically abrogating SHP-2's MAPK pathway function (e.g., a substrate-binding mutant) would directly test the claim, but existing evidence already contradicts it.",
+        "justification": "Splenomegaly in SHP-2 knockin mice is caused by gain-of-function mutations that hyperactivate MAPK signaling; no knockin model lacking the SHP-2 MAPK pathway exists or shows splenomegaly."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "SHP-2 (PTPN11) knockin mice have been generated and characterized in multiple studies, and several of these models do exhibit splenomegaly. However, the well-characterized knockin models that display splenomegaly — such as the E76K and D61G gain-of-function mutants modeling Noonan syndrome and JMML (Mohi et al., 2005; Chan et al., 2009; Araki et al., 2004) — carry mutations that ENHANCE, not abolish, SHP-2's activation of the RAS/MAPK pathway. These mice develop a myeloproliferative phenotype with splenomegaly driven by hyperactive MAPK/ERK signaling. A specific knockin mouse engineered to lack SHP-2's contribution to MAPK activation (e.g., a substrate-binding or RAS-GAP-interaction mutant) is not a widely established model in the literature, and I cannot confirm a canonical paper matching the exact phrasing of the claim.",
+      "dispute_summary": "The claim's framing is biologically problematic. SHP-2 is generally a positive regulator of RAS/MAPK signaling; loss of SHP-2 function (as in conventional knockouts, which are embryonic lethal) or knockin loss-of-function alleles (e.g., the LEOPARD-syndrome Y279C model) typically leads to attenuated, not eliminated, MAPK signaling and produces phenotypes (e.g., cardiac hypertrophy, short stature) that differ from the myeloproliferative/splenomegaly phenotype. The myeloproliferative disease with splenomegaly in SHP-2 knockin mice is associated with GAIN of MAPK function, not loss. Therefore, the claim as written inverts the direction of the pathway effect that is actually observed in the relevant knockin models.",
+      "belief_origin": "The likely source of confusion is conflation between (a) SHP-2 knockout/conditional deletion studies (where MAPK signaling is reduced in specific lineages) and (b) SHP-2 knockin models (which are predominantly gain-of-function and show splenomegaly with elevated MAPK). The claim may also reflect an oversimplified reading of SHP-2's dual roles — SHP-2 can act as a negative regulator in some contexts (e.g., dephosphorylating certain substrates), but the canonical knockin-splenomegaly phenotype is driven by MAPK hyperactivation, not pathway ablation. Additionally, the term 'knockin' is sometimes loosely used to refer to any targeted allele, blurring distinctions between loss-of-function and gain-of-function models.",
+      "dispute_credibility": 62.0,
+      "note": "The underlying observation that SHP-2 mutant mice can develop splenomegaly is supported, but the specific mechanistic framing in the claim ('lacking the SHP-2 MAPK pathway') is inconsistent with the established biology of the relevant knockin models, which feature MAPK pathway hyperactivation. A careful expert reviewer would flag the claim as either mis-stated or referring to a non-canonical, less-established model. The dispute is not frivolous — it reflects a real mismatch between the claim's wording and the published evidence — but the splenomegaly phenotype itself is genuine in SHP-2 knockin mice, just driven by the opposite direction of MAPK dysregulation than the claim implies."
+    }
+  },
+  "manifest": {
+    "task": "Splenomegaly is observed in knockin mouse lacking the SHP-2 MAPK pathway.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:55:58.046980+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5104,
+        "output_tokens": 7658
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 394,
+          "output_tokens": 2471
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 907,
+          "output_tokens": 902
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 923,
+          "output_tokens": 717
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 992,
+          "output_tokens": 712
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 930,
+          "output_tokens": 2000
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 958,
+          "output_tokens": 856
+        }
+      ]
+    }
+  }
+}

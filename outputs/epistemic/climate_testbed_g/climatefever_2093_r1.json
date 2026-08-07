@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2093",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Through its impacts on the climate, CO2 presents a danger to public health and welfare, and thus qualifies as an air pollutant",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Competitive Enterprise Institute and some free-market think tanks on legal/linguistic grounds, but no major scientific body disputes the health impacts.",
+      "Competitive Enterprise Institute, certain free-market think tanks, and some legal scholars (primarily on statutory interpretation grounds, not scientific grounds)",
+      "Conservative think tanks and some legal scholars who favor a narrower interpretation of the Clean Air Act",
+      "Free-market think tanks (e.g., Competitive Enterprise Institute) and some legal scholars argue the Clean Air Act's 'air pollutant' was intended for locally-acting, directly toxic substances, not trace gases with indirect climate effects; a small minority of climate-skeptical scientists question the magnitude of specific health impacts.",
+      "Originalist legal scholars and policy think tanks disputing the statutory interpretation of the Clean Air Act, alongside a fringe minority of climate skeptics."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Originalist legal scholars and policy think tanks disputing the statutory interpretation of the Clean Air Act, alongside a fringe minority of climate skeptics.",
+        "would_settle": "The claim is already settled; the scientific premise is established by global consensus (IPCC, WHO), and the legal conclusion was definitively resolved by the US Supreme Court in Massachusetts v. EPA.",
+        "justification": "Major scientific and health organizations confirm the climate and health impacts of CO2, and the US Supreme Court has legally settled that it qualifies as an 'air pollutant' under the Clean Air Act."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Competitive Enterprise Institute, certain free-market think tanks, and some legal scholars (primarily on statutory interpretation grounds, not scientific grounds)",
+        "would_settle": "Already settled: Supreme Court ruling in Massachusetts v. EPA (2007) that GHGs fit the Clean Air Act definition of 'air pollutant'; EPA 2009 Endangerment Finding based on IPCC/USGCRP science; upheld in Coalition for Responsible Regulation v. EPA (2014) and subsequent litigation.",
+        "justification": "The Supreme Court authoritatively interpreted the Clean Air Act to include CO2 as an 'air pollutant,' and the EPA's endangerment finding — grounded in the consensus assessments of the IPCC, USGCRP, WHO, and major medical bodies — determined that climate-driven harms to health and welfare satisfy the statutory standard. This legal-scientific determination has been repeatedly upheld in federal court."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "Conservative think tanks and some legal scholars who favor a narrower interpretation of the Clean Air Act",
+        "would_settle": "A Supreme Court reversal of Massachusetts v. EPA or an act of Congress explicitly amending the Clean Air Act to exclude greenhouse gases from the definition of air pollutants.",
+        "justification": "The scientific consensus overwhelmingly confirms that CO2-induced climate change endangers public health and welfare, and the U.S. Supreme Court ruled in Massachusetts v. EPA (2007) that greenhouse gases legally qualify as air pollutants under the Clean Air Act."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Free-market think tanks (e.g., Competitive Enterprise Institute) and some legal scholars argue the Clean Air Act's 'air pollutant' was intended for locally-acting, directly toxic substances, not trace gases with indirect climate effects; a small minority of climate-skeptical scientists question the magnitude of specific health impacts.",
+        "would_settle": "The claim is already settled by the Supreme Court's ruling in Massachusetts v. EPA (2007), the EPA's 2009 Endangerment Finding, and subsequent federal court decisions upholding the classification, combined with the scientific consensus (IPCC AR6, WHO, US National Climate Assessment) on climate-related health and welfare harms.",
+        "justification": "The scientific component—that CO2-driven climate change endangers public health and welfare—is supported by overwhelming consensus across major scientific and medical bodies. The legal component—that CO2 qualifies as an 'air pollutant' under the Clean Air Act—was resolved by the Supreme Court in Massachusetts v. EPA and codified in the EPA's 2009 Endangerment Finding, which has been repeatedly upheld in federal court. Remaining opposition is narrow, advocacy-driven, and has not prevailed in any legal or scientific forum."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Competitive Enterprise Institute and some free-market think tanks on legal/linguistic grounds, but no major scientific body disputes the health impacts.",
+        "would_settle": "A Supreme Court reversal of Massachusetts v. EPA or a successful legislative redefinition of 'air pollutant' in the Clean Air Act.",
+        "justification": "The claim is legally and scientifically settled: the Supreme Court ruled GHGs are air pollutants under the CAA, the EPA's 2009 Endangerment Finding is based on overwhelming scientific evidence of climate-mediated health harms, and this has been upheld in multiple court challenges."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Strong and broad support. The 2009 EPA Endangerment Finding under Section 202(a) of the Clean Air Act formally determined that greenhouse gases (including CO2) threaten public health and welfare, drawing on IPCC AR4 findings, USGCRP reports, and peer-reviewed literature. The Supreme Court in Massachusetts v. EPA (2007) ruled GHGs fall within the Clean Air Act's definition of 'air pollutant.' Subsequent IPCC reports (AR5, AR6), the WHO (declaring climate change 'the single biggest health threat facing humanity' in 2021), the Lancet Countdown on Health and Climate Change, the American Medical Association, the American Public Health Association, and the US National Climate Assessment all document climate-related health and welfare harms (heat mortality, vector-borne disease expansion, food and water insecurity, mental health impacts, infrastructure damage, ecosystem loss). The endangerment finding has been upheld in multiple court challenges (e.g., Coalition for Responsible Regulation v. EPA, 2014, and subsequent litigation).",
+      "dispute_summary": "Credible dispute is narrow and largely legal/linguistic rather than scientific. Critics (e.g., Competitive Enterprise Institute, certain free-market think tanks, some legal scholars) argue that 'air pollutant' in the Clean Air Act was intended to cover locally-acting, directly toxic substances like particulate matter or sulfur dioxide, not a trace gas whose primary harm operates through a global, indirect climate mechanism. The Trump administration proposed repealing the endangerment finding in 2017 (the 'ACE rule'), but this was not finalized and was effectively superseded. A small minority of climate-skeptical scientists dispute the magnitude or attribution of specific health impacts, but no major scientific body contests the core claim that climate change endangers health and welfare. The legal classification remains contested in policy circles but has been consistently upheld by federal courts.",
+      "belief_origin": "The framing of CO2 as an 'air pollutant' is a relatively recent legal construct (2007-2009), arising from Massachusetts v. EPA and the subsequent endangerment finding, rather than from a long-standing regulatory tradition. CO2 is not a 'criteria pollutant' under the NAAQS and is not directly toxic at ambient concentrations in the manner of traditional pollutants. The belief that CO2 qualifies as an air pollutant derives from a Supreme Court interpretation of statutory text combined with the scientific consensus on climate-mediated harms. Conversely, skepticism about the classification often reflects a pre-1970s Clean Air Act-era intuition about what 'pollution' means, rather than engagement with the post-2007 legal and scientific record.",
+      "dispute_credibility": 18.0,
+      "note": "The scientific component (climate change endangers health and welfare) is essentially settled with overwhelming consensus. The legal/regulatory component (CO2 therefore qualifies as an 'air pollutant' under the Clean Air Act) is more contested in framing but has been upheld by the Supreme Court and federal appellate courts. The dispute is real but largely semantic and statutory-interpretation-based, not scientific."
+    }
+  },
+  "manifest": {
+    "task": "Through its impacts on the climate, CO2 presents a danger to public health and welfare, and thus qualifies as an air pollutant",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:45:17.513898+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5241,
+        "output_tokens": 4778
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 452,
+          "output_tokens": 1184
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 896,
+          "output_tokens": 154
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 931,
+          "output_tokens": 689
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1050,
+          "output_tokens": 706
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 962,
+          "output_tokens": 706
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 950,
+          "output_tokens": 1339
+        }
+      ]
+    }
+  }
+}

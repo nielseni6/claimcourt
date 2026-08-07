@@ -1,0 +1,254 @@
+{
+  "claim_id": "oc_st03",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Evolution by natural selection explains the diversity of life on Earth.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Creationist and Intelligent Design movements, which reject evolution on theological rather than scientific grounds; no credible scientific body disputes the claim.",
+      "Creationists and proponents of Intelligent Design",
+      "Non-scientific groups (e.g., Young Earth Creationism, Intelligent Design proponents) on theological grounds; no credible scientific dispute exists."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by overwhelming scientific consensus and converging empirical evidence from genetics, paleontology, and direct observation.",
+        "justification": "Evolution by natural selection is the universally accepted foundational principle of modern biology; while scientists debate the relative contributions of other mechanisms like genetic drift, no credible expert disputes that natural selection is a primary driver of life's diversity."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Non-scientific groups (e.g., Young Earth Creationism, Intelligent Design proponents) on theological grounds; no credible scientific dispute exists.",
+        "would_settle": "Already settled by overwhelming, consilient evidence from genetics, paleontology, comparative anatomy, embryology, biogeography, and direct observation; ongoing research refines mechanistic details but does not challenge the core explanation.",
+        "justification": "Evolution by natural selection is the foundational, consensus framework of modern biology, endorsed by every major scientific academy and supported by mutually reinforcing evidence across disciplines; scientific debate concerns only the relative importance of complementary mechanisms, not the validity of the overarching explanation."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Creationists and proponents of Intelligent Design",
+        "would_settle": "It is already settled by overwhelming empirical evidence from genetics, paleontology, and comparative anatomy.",
+        "justification": "The claim represents the foundational consensus of modern biology, supported by overwhelming empirical evidence across multiple scientific disciplines, with no credible scientific opposition."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 97.0,
+        "disputed_by": "Creationist and Intelligent Design movements, which reject evolution on theological rather than scientific grounds; no credible scientific body disputes the claim.",
+        "would_settle": "Already settled by the overwhelming convergence of evidence from genetics, paleontology, comparative anatomy, biogeography, embryology, and direct observation of evolutionary change, endorsed by essentially every major scientific organization worldwide.",
+        "justification": "The claim reflects the near-universal consensus of the scientific community, backed by mutually reinforcing evidence across multiple independent fields. While there is legitimate scientific debate about the relative contributions of various mechanisms (natural selection, genetic drift, gene flow, etc.), natural selection remains the primary explanatory framework for biological diversity, and no credible scientific source disputes the core claim."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "The claim is already settled by the consilience of evidence from genetics, paleontology, comparative anatomy, and direct observation; no further evidence is needed.",
+        "justification": "Evolution by natural selection is the foundational, empirically verified principle of modern biology, supported by an overwhelming scientific consensus and multiple independent lines of evidence. The dispute map correctly identifies that opposition is non-scientific and that internal scientific debates concern the relative weight of mechanisms, not the explanatory power of natural selection itself."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The claim is supported by an overwhelming, near-universal consensus within the global scientific community. Major scientific bodies worldwide, including the National Academy of Sciences, the Royal Society, and the American Association for the Advancement of Science (AAAS), recognize evolution by natural selection as the foundational organizing principle of modern biology. This consensus is backed by vast, mutually reinforcing evidence from genetics, paleontology, comparative anatomy, embryology, biogeography, and direct observations of evolutionary change in real-time.",
+      "dispute_summary": "There is no credible scientific dispute challenging the reality of evolution. Mainstream opposition is non-scientific, originating from religious and creationist movements (such as Young Earth Creationism and Intelligent Design) that reject evolutionary biology on theological grounds. Within the scientific community, debate is limited to the mechanisms of evolution—specifically, whether natural selection is the dominant driver of diversity or if other mechanisms (such as genetic drift, neutral theory, gene flow, and epigenetic inheritance) play a more significant role than traditionally emphasized in the Modern Synthesis.",
+      "belief_origin": "Public skepticism or rejection of evolution is primarily driven by cultural, religious, and philosophical beliefs rather than scientific evidence. Many objectors perceive evolution as incompatible with religious doctrines regarding divine creation and human exceptionalism. Historically, early scientific doubts existed in the 19th and early 20th centuries before the integration of genetics with Darwinian selection (the Modern Synthesis), which resolved key questions about how traits are inherited.",
+      "dispute_credibility": 5.0,
+      "note": "The credibility score is extremely low (5) because there is zero credible scientific dispute against the occurrence of evolution itself. The non-zero score acknowledges legitimate, ongoing scientific debates within evolutionary biology regarding the relative importance of natural selection versus non-adaptive mechanisms (like genetic drift) in explaining specific aspects of biodiversity."
+    }
+  },
+  "manifest": {
+    "task": "Evolution by natural selection explains the diversity of life on Earth.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:45:31.433014+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3762,
+        "output_tokens": 4784
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 293,
+          "output_tokens": 1452
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 647,
+          "output_tokens": 138
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 658,
+          "output_tokens": 319
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 802,
+          "output_tokens": 445
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 679,
+          "output_tokens": 727
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 683,
+          "output_tokens": 1703
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "claim_id": "climatefever_2128",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 3,
+    "claim": "Less than half of published scientists endorse global warming",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4
+    },
+    "truth_votes": {
+      "false": 4
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Multiple peer-reviewed consensus studies (Oreskes 2004, Cook et al. 2013, Lynas et al. 2021) and every major scientific body (NASA, NOAA, IPCC, national academies) show 97–99%+ agreement among actively publishing climate scientists that human-caused global warming is occurring.",
+      "Overwhelming scientific consensus, multiple peer-reviewed studies, and major scientific bodies worldwide",
+      "Partisan political press releases and climate skeptic advocates",
+      "The claim is disputed by essentially every major scientific body (NASA, NOAA, IPCC, national academies of science) and multiple peer-reviewed consensus studies (Cook et al. 2013, Lynas et al. 2021, Powell 2013, Carlton et al. 2015) showing 97–100% agreement among publishing climate scientists."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 4
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Partisan political press releases and climate skeptic advocates",
+        "would_settle": "Large-scale systematic reviews of peer-reviewed climate literature and surveys of actively publishing climate scientists",
+        "justification": "The claim is a debunked myth; multiple comprehensive reviews of peer-reviewed literature and surveys of actively publishing climate scientists demonstrate an overwhelming consensus exceeding 97-99% that global warming is occurring and is human-caused.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The claim is disputed by essentially every major scientific body (NASA, NOAA, IPCC, national academies of science) and multiple peer-reviewed consensus studies (Cook et al. 2013, Lynas et al. 2021, Powell 2013, Carlton et al. 2015) showing 97–100% agreement among publishing climate scientists.",
+        "would_settle": "Already settled by overwhelming convergent evidence from independent literature surveys, expert surveys, and statements of every major scientific academy; no further evidence could reasonably overturn this.",
+        "justification": "Multiple independent peer-reviewed studies of the published climate literature and surveys of actively publishing climate scientists consistently find 97–100% endorsement of human-caused global warming; the claim originates from a misrepresented 2007 non-peer-reviewed survey and a 1998 outdated letter.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "Multiple peer-reviewed consensus studies (Oreskes 2004, Cook et al. 2013, Lynas et al. 2021) and every major scientific body (NASA, NOAA, IPCC, national academies) show 97–99%+ agreement among actively publishing climate scientists that human-caused global warming is occurring.",
+        "would_settle": "A single, politically motivated 2007 study (Schulte, submitted to the skeptic-friendly journal Energy and Environment) cited in Senator Inhofe's press release is the only item in the dossier that superficially supports the claim; it has been widely criticized for methodological flaws and is contradicted by all other evidence.",
+        "justification": "Tier A sources (Wikipedia, NOAA) and the broader scientific literature consistently report 97–99%+ consensus among actively publishing climate scientists on human-caused global warming. The claim is a well-documented misrepresentation, often tracing to selective citation of the Doran & Zimmerman (2009) survey (where the <50% figure referred to all earth scientists, not climate specialists) or to the discredited Schulte 2007 study promoted through skeptic channels.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Overwhelming scientific consensus, multiple peer-reviewed studies, and major scientific bodies worldwide",
+        "would_settle": "A credible, large-scale survey of actively publishing climate scientists showing less than 50% endorsement of anthropogenic global warming",
+        "justification": "Multiple high-quality studies and consensus reports show that over 97-99% of actively publishing climate scientists endorse human-caused global warming, directly contradicting the claim. The cited 2007 survey in evidence [1] is outdated, methodologically flawed, and contradicted by more recent and rigorous research.",
+        "cited_items": [
+          0,
+          2
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is essentially no credible empirical support for this claim. The actual evidence shows the opposite: multiple peer-reviewed studies and surveys demonstrate overwhelming consensus among published climate scientists that human-caused global warming is occurring. Cook et al. (2013, Environmental Research Letters) reviewed ~12,000 peer-reviewed abstracts and found ~97% consensus among those stating a position. Lynas et al. (2021, Environmental Research Letters) found ~99%+ consensus among publishing climate scientists in recent literature. The original study often cited as supporting this claim (Doran & Zimmerman 2009, Eos) actually found ~97% agreement among actively publishing climate scientists when the question was properly interpreted.",
+      "dispute_summary": "The claim is disputed by essentially every major scientific body that has taken a position (NASA, NOAA, IPCC, national academies of science of the US, UK, Australia, Germany, etc.), by multiple peer-reviewed consensus studies (Cook 2013, Lynas 2021, Powell 2013, Carlton 2015), and by surveys of climate specialists specifically. The dispute is not a 'live controversy' but rather the overwhelming scientific consensus itself. The claim appears to derive from a misreading of Doran & Zimmerman (2009), where the 36% figure referred to all earth scientists (including petroleum geologists, etc.) answering whether they thought 'global temperatures have risen compared to the 1990s' was mostly due to human activity — among actively publishing climate specialists, agreement was ~97%.",
+      "belief_origin": "The belief originates from selective citation and misrepresentation of the Doran & Zimmerman (2009) survey, which has been propagated through climate-skeptic media and advocacy channels. The 36% figure was widely circulated without the crucial context that it referred to all earth scientists (a broad category including many non-climate specialists), and that the same survey found ~97% agreement among actively publishing climate scientists. This misrepresentation has been repeated in op-eds, talking points, and skeptical blogs for over a decade, creating a persistent false belief despite the underlying data contradicting it.",
+      "dispute_credibility": 97.0,
+      "note": "This claim is essentially the inverse of the established scientific consensus. The 'disputing side' here is the actual scientific community, whose position is the settled consensus. The claim is not a live controversy but a debunked talking point that persists through selective citation of a single misread study."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "percentage of published scientists endorsing global warming",
+        "less than half scientists endorse global warming study",
+        "scientific consensus global warming percentage debunked",
+        "Cook et al 97 percent consensus global warming fact check",
+        "Less than half of published scientists endorse global warming debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:44:25.671598+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scientific_consensus_on_climate_change",
+          "title": "Scientific consensus on climate change",
+          "tier": "A",
+          "text": "Scientific consensus on climate change - Wikipedia Jump to content From Wikipedia, the free encyclopedia Evaluation of climate change by the scientific community Observed global warming: Global average temperature data from various scientific organizations show substantial agreement concerning the progress and extent of global warming: 1880– pairwise correlations for the four longer-term datasets are at least 99.29% . There is scientific consensus that the Earth has been consistently warming since the start of the Industrial Revolution , that the rate of recent warming is largely unprecedented, [ 1 ] : 8 [ 2 ] : 11 and that this warming is mainly the result of a rapid increase in atmospheric carbon dioxide (CO 2 ) caused by human activities. The human activities causing this warming include fossil fuel combustion , cement production , and land use changes such as deforestation , [ 3 ] : 10–11 with a significant supporting role from the other greenhouse gases such as methane and nitrous oxide . [ 1 ] : 7 This human role in climate change is considered \"unequivocal\" and \"incontrovertible\". [ 1 ] : 4 [ 2 ] : 4 Nearly all actively publishing climate scientists say humans are causing climate change. [ 4 ] [ 5 ] Surveys of the scientific literature are another way to measure scientific consensus. A 2019 review of scientific papers found the consensus on the cause of climate change to be at 100%, [ 6 ] and a 2021 study concluded that over 99% of scientific papers agree on the human cause of climate change. [ 7 ] The small percentage of papers that disagreed with the consensus often contained errors or could not be replicated. [ 8 ] The evidence for global warming due to human influence has been recognized by the national science academies of all the major industrialized countries. [ 9 ] In the scientific literature , there is a very strong consensus that global surface temperatures have increased in recent decades and that the trend is caused by human-induced emissions of greenhouse gases . [ 10 ] No scientific body of national or international standing disagrees with this view. [ 11 ] A few organizations with members in extractive industries hold non-committal positions , [ 12 ] and some have tried to persuade the public that climate change is not happening, or if the climate is changing it is not because of human influence, [ 13 ] [ 14 ] attempting to sow doubt in the scientific consensus . [ 15 ] Existence of a scientific consensus Scientific consensus on causation: Academic studies of scientific agreement on human-caused global warming among climate experts (2010–2015) reflect that the level of consensus correlates with expertise in climate science. [ 16 ] A 2019 study found scientific consensus to be at 100%, [ 6 ] and a 2021 study concluded that consensus exceeded 99%. [ 7 ] Another 2021 study found that 98.7% of climate experts indicated that the Earth is getting warmer mostly because of human activity. [ 4 ] Studies of the scientific opinion on climate change have been undertaken since the 1970s, [ 17 ] and they have been establishing widespread consensus since the 1990s, [ 18 ] [ 19 ] with the level of agreement increasing over time. [ 20 ] Individual scientists, universities, and laboratories contribute to the scientific opinion on climate change via their peer-reviewed publications , while the scientific bodies of national or international standing summarise the areas of collective agreement and relative certainty in synthesis reports . [ 21 ] Examples of such reports include or the 2004 Arctic Climate Impact Assessment from the International Arctic Science Committee and the governments of the Arctic Council , [ 22 ] [ 23 ] or the United States' National Climate Assessment , which has been released periodically since 2000 under the auspices of the United States Global Change Research Program . The fourth NCA, released in 2017, involved the efforts of thirteen federal agencies, led by the National Oceanic and Atmospheric Administration (NOAA), [ 24 ] and around \"1,000 people, including 300 leading scientists, roughly half from outside the government.\" [ 25 ] The Intergovernmental Panel on Climate Change (IPCC) had been formed by the United Nations in 1988, [ 26 ] [ 27 ] and it presents reports summarizing the strength and extent of consensus on climate change and its numerous aspects to the member states of the United Nations , with the major reports released at 5-to-7-year intervals starting from 1990. [ 28 ] Page counts of the six IPCC Assessment Reports (1990 to 2021) Between 1990 and 2023, the IPCC published six comprehensive assessment reports reviewing the latest climate science. The IPCC has also produced 14 special reports on particular topics. [ 29 ] Each assessment report has four parts. These are a contribution from each of the three working groups, plus a synthesis report. The synthesis report integrates the working group contributions. It also integrates any special reports produced in that assessment cycle. In 2001, science academies from 17 countries (Australia, Belgium, Brazil, Canada, China, France, Germany, India, Indonesia, Ireland, Italy, Malaysia, New Zealand, Sweden, Trinidad , Turkey and the United Kingdom) made a joint statement endorsing the work of IPCC. They concurred that the temperatures are rising and will continue to rise due to human activities, and also stressed the importance of cutting greenhouse gas emissions , concluding that \"Business as usual is no longer a viable option\". It is also notable for being one of the first statements to explicitly use the term \"consensus\". [ 30 ] In 2005, another joint statement from the science academies of major countries (Brazil, Canada, China, France, Germany, India, Italy, Japan, Russia, United Kingdom and the United States) referred to the conclusions of the IPCC as \"the international scientific consensus\", and urged prompt action on both climate change mitigation and climate change adaptation . [ 31 ] Elsewhere",
+          "sha256_10": "f4f119882f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.epw.senate.gov/public/index.cfm/press-releases-all?ID=b35c36a3-802a-23ad-46ec-6880767e7966",
+          "title": "Less Than Half of all Published Scientists Endorse Global Warming ...",
+          "tier": "A",
+          "text": "<b>Breaking: Less Than Half of all Published Scientists Endorse Global Warming Theory</b> - Press Releases - U.S. Senate Committee on Environment and Public Works Toggle navigation Search Press Releases Home Newsroom Press Releases Share Tweet Print Breaking: Less Than Half of all Published Scientists Endorse Global Warming Theory August 29 , 2007 - Posted by Matthew_Dempsey@epw.senate.gov (4:45pm ET) Last week in his blog post , New Peer-Reviewed Scientific Studies Chill Global Warming Fears, on the Inhofe EPW Press Blog , Marc Morano cited a July 2007 review of 539 abstracts in peer-reviewed scientific journals from 2004 through 2007 that found that climate science continues to shift toward the views of global warming skeptics. Today, Michael Asher provides more details about this new survey in his blog post , Survey: Less Than Half Of All Published Scientists Endorse Global Warming Theory. Asher writes that the study has been submitted for publication in the journal Energy and Environment . DAILYTECH SURVEY: LESS THAN HALF OF ALL PUBLISHED SCIENTISTS ENDORSE GLOBAL WARMING THEORY; COMPREHENSIVE SURVEY OF PUBLISHED CLIMATE RESEARCH REVEALS CHANGING VIEWPOINTS Michael Asher August 29, 2007 11:07 AM In 2004, history professor Naomi Oreskes performed a survey of research papers on climate change. Examining peer-reviewed papers published on the ISI Web of Science database from 1993 to 2003, she found a majority supported the \"consensus view,\" defined as humans were having at least some effect on global climate change. Oreskes' work has been repeatedly cited, but as some of its data is now nearly 15 years old, its conclusions are becoming somewhat dated. Medical researcher Dr. Klaus-Martin Schulte recently updated this research. Using the same database and search terms as Oreskes, he examined all papers published from 2004 to February 2007. The results have been submitted to the journal Energy and Environment , of which DailyTech has obtained a pre-publication copy. The figures are surprising. Of 528 total papers on climate change, only 38 (7%) gave an explicit endorsement of the consensus. If one considers \"implicit\" endorsement (accepting the consensus without explicit statement), the figure rises to 45%. However, while only 32 papers (6%) reject the consensus outright, the largest category (48%) are neutral papers, refusing to either accept or reject the hypothesis. This is no \"consensus.\" The figures are even more shocking when one remembers the watered-down definition of consensus here. Not only does it not require supporting that man is the \"primary\" cause of warming, but it doesn't require any belief or support for \"catastrophic\" global warming. In fact of all papers published in this period (2004 to February 2007), only a single one makes any reference to climate change leading to catastrophic results. These changing viewpoints represent the advances in climate science over the past decade. While today we are even more certain the earth is warming, we are less certain about the root causes. More importantly, research has shown us that -- whatever the cause may be -- the amount of warming is unlikely to cause any great calamity for mankind or the planet itself. Schulte's survey contradicts the United Nation IPCC's Fourth Assessment Report (2007), which gave a figure of \"90% likely\" man was having an impact on world temperatures. But does the IPCC represent a consensus view of world scientists? Despite media claims of \"thousands of scientists\" involved in the report, the actual text is written by a much smaller number of \"lead authors.\" The introductory \"Summary for Policymakers\" -- the only portion usually quoted in the media -- is written not by scientists at all, but by politicians, and approved, word-by-word, by political representatives from member nations. By IPCC policy, the individual report chapters -- the only text actually written by scientists -- are edited to \"ensure compliance\" with the summary, which is typically published months before the actual report itself. By contrast, the ISI Web of Science database covers 8,700 journals and publications, including every leading scientific journal in the world. ### Related Links: New Peer-Reviewed Scientific Studies Chill Global Warming Fears Newsweek's Climate Editorial Screed Violates Basic Standards of Journalism Latest Scientific Studies Refute Fears of Greenland Melt EPA to Probe E-mail Threatening to ‘Destroy’ Career of Climate Skeptic Prominent Scientists Reverse Belief in Man-made Global Warming - Now Skeptics Senator Inhofe declares climate momentum shifting away from Gore (The Politico op ed) Scientific Smackdown: Skeptics Voted The Clear Winners Against Global Warming Believers in Heated NYC Debate Global Warming on Mars & Cosmic Ray Research Are Shattering Media Driven \"Consensus’ Global Warming: The Momentum has Shifted to Climate Skeptics Prominent French Scientist Reverses Belief in Global Warming - Now a Skeptic Top Israeli Astrophysicist Recants His Belief in Manmade Global Warming - Now Says Sun Biggest Factor in Warming Warming On Jupiter, Mars, Pluto, Neptune's Moon & Earth Linked to Increased Solar Activity, Scientists Say Panel of Broadcast Meteorologists Reject Man-Made Global Warming Fears- Claim 95% of Weathermen Skeptical MIT Climate Scientist Calls Fears of Global Warming 'Silly' - Equates Concerns to ‘Little Kids’ Attempting to \"Scare Each Other\" Weather Channel TV Host Goes 'Political'- Stars in Global Warming Film Accusing U.S. Government of ‘Criminal Neglect’ Weather Channel Climate Expert Calls for Decertifying Global Warming Skeptics ABC-TV Meteorologist: I Don't Know A Single Weatherman Who Believes 'Man-Made Global Warming Hype' The Weather Channel Climate Expert Refuses to Retract Call for Decertification for Global Warming Skeptics Senator Inhofe Announces Public Release Of \"Skeptic’s Guide To Debunking Global Warming\" # # # Permalink: https://www.epw.senate.gov/public/index.cfm/2007/8/post-b3",
+          "sha256_10": "3cb2f3e42a",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climate.gov/news-features/climate-qa/isnt-there-lot-disagreement-among-climate-scientists-about-global-warming",
+          "title": "Isn't there a lot of disagreement among climate scientists about global warming? | NOAA Climate.gov",
+          "tier": "A",
+          "text": "Isn't there a lot of disagreement among climate scientists about global warming? | NOAA Climate.gov Skip to main content No. By a large majority, climate scientists agree that average global temperature today is warmer than in pre-industrial times and that human activity is the most significant factor. Today, there is no real disagreement among climate experts that humans are the primary cause of recent global warming. NOAA Climate.gov cartoon by Emily Greenhalgh. Consensus of experts The United States' foremost scientific agencies and organizations have recognized global warming as a human-caused problem that should be addressed. The U.S. Global Change Research Program has published a series of scientific reports documenting the causes and impacts of global climate change. NOAA , NASA , the National Science Foundation , the National Research Council , and the Environmental Protection Agency have all published reports and fact sheets stating that Earth is warming mainly due to the increase in human-produced heat-trapping gases. On their climate home page , the National Academies of Sciences, Engineering, and Medicines says, \"Scientists have known for some time, from multiple lines of evidence, that humans are changing Earth’s climate, primarily through greenhouse gas emissions,\" and that \"Climate change is increasingly affecting people’s lives.\" Soot from fires and air pollution contributes to global warming, and its impacts may be especially strong in the Arctic, where it darkens the snow and ice—as shown in this photo—and accelerates melting. Despite some uncertainty about just how much influence soot and other aerosol particles have played in climate change in the past century, there's little debate among climate scientists that the primary driver of recent global warming is carbon dioxide emissions. Photo from NOAA Ocean Today . The American Meteorological Society (AMS) issued this position statement : \"Scientific evidence indicates that the leading cause of climate change in the most recent half century is the anthropogenic increase in the concentration of atmospheric greenhouse gases, including carbon dioxide (CO 2 ), chlorofluorocarbons, methane, tropospheric ozone, and nitrous oxide.\" (Adopted April 15, 2019) The American Geophysical Union (AGU) issued this position statement : \"Human activities are changing Earth's climate, causing increasingly disruptive societal and ecological impacts. Such impacts are creating hardships and suffering now, and they will continue to do so into the future—in ways expected as well as potentially unforeseen. To limit these impacts, the world's nations have agreed to hold the increase in global average temperature to well below 2°C (3.6°F) above pre-industrial levels. To achieve this goal, global society must promptly reduce its greenhouse gas emissions.\" (Reaffirmed in November 2019) The American Association for the Advancement of Science (AAAS) What We Know site states: \"Based on the evidence, about 97 percent of climate scientists agree that human-caused climate change is happening.\" Consensus of evidence These scientific organizations have not issued statements in a void; they echo the findings of individual papers published in refereed scientific journals. The Institute for Scientific Information (ISI) maintains a database of over 8,500 peer-reviewed science journals, and multiple studies of this database show evidence of overwhelming agreement among climate scientists. In 2004, science historian Naomi Oreskes published the results of her examination of the ISI database in the journal Science . She reviewed 928 abstracts published between 1993 and 2003 related to human activities warming the Earth's surface, and stated, \"Remarkably, none of the papers disagreed with the consensus position.\" This finding hasn't changed with time. In 2016, a review paper summarized the results of several independent studies on peer-reviewed research related to climate. The authors found results consistent with a 97-percent consensus that human activity is causing climate change. A 2021 paper found a greater than 99-percent consensus. Probably the most definitive assessments of global climate science come from the Intergovernmental Panel on Climate Change (IPCC). Founded by the United Nations in 1988, the IPCC releases periodic reports, and each major release includes three volumes: one on the science, one on impacts, and one on mitigation. Each volume is authored by a separate team of experts, who reviews, evaluates, and summarizes relevant research published since the prior report. Each IPCC report undergoes several iterations of expert and government review. The 2021 IPCC report, for instance, received and responded to more than 78,000 expert and government review comments. Every five years, the Intergovernmental Panel on Climate Change convenes hundreds of international scientists and government representatives to review and assess peer-reviewed research on climate science. In each cycle, the panel publishes three key reports: one on the basic science , one on impacts , and one on mitigation . The IPCC does not involve just a few scientists, or even just dozens of scientists. An IPCC press release explains: \"Thousands of people from all over the world contribute to the work of the IPCC. For the assessment reports, IPCC scientists volunteer their time to assess the thousands of scientific papers published each year to provide a comprehensive summary of what is known about the drivers of climate change, its impacts and future risks, and how adaptation and mitigation can reduce those risks.\" Governments and climate experts across the globe nominate scientists for IPCC authorship, and the IPCC works to find a mix of authors, from developed and developing countries, among men and women, and among authors who are experienced with the IPCC and new to the process. Published in 2021, the Sixth Assessment Report was assembled by 751 experts from more than 60 countries ",
+          "sha256_10": "19281e2d52",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1112950",
+          "title": "Many climate change scientists do not agree that global warming is ... - PMC",
+          "tier": "A",
+          "text": "Many climate change scientists do not agree that global warming is happening - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice BMJ . 1998 Apr 11;316(7138):1164. doi: 10.1136/bmj.316.7138.1164 Many climate change scientists do not agree that global warming is happening Gregory Gardner Gregory Gardner 1 64 Chelworth Road, Birmingham B38 0AE Locum general practitioner Find articles by Gregory Gardner 1 Author information Copyright and License information 1 64 Chelworth Road, Birmingham B38 0AE Roles Gregory Gardner : Locum general practitioner Copyright © 1998, British Medical Journal PMC Copyright notice PMCID: PMC1112950 PMID: 9552965 Editor —The apocalyptic tone that Smith adopted in relation to the environment bears little relation to reality. 1 In his editorial Smith asserts, “virtually all scientists agree that global warming is happening.” Global warming is now joining the list of “what everyone knows.” Whether most scientists outside climatology believe that global warming is happening is less relevant than whether the climatologists do. A letter signed by over 50 leading members of the American Meteorological Society warned about the policies promoted by environmental pressure groups. “The policy initiatives derive from highly uncertain scientific theories. They are based on the unsupported assumption that catastrophic global warming follows from the burning of fossil fuel and requires immediate action. We do not agree.” 2 Those who have signed the letter represent the overwhelming majority of climate change scientists in the United States, of whom there are about 60. McMichael and Haines quote the 1995 report of the Intergovernmental Panel on Climate Change (IPCC), which is widely believed to “prove” that climate change induced by humans has occurred. 3 The original draft document did not say this. What happened was that the policymakers’ summary (which became the “take home message” for politicians) altered the conclusions of the scientists. This led Dr Frederick Seitz, former head of the United States National Academy of Sciences, to write, “In more than sixty years as a member of the American scientific community ... I have never witnessed a more disturbing corruption of the peer-review process than the events that led to this IPCC report.” 4 Policymaking should be guided by proved fact, not speculation. Most members of the Intergovernmental Panel on Climate Change believe that current climate models do not accurately portray the atmosphere-ocean system. Measurements made by means of satellites show no global warming but a cooling of 0.13°C between 1979 and 1994. 5 Furthermore, since the theory of global warming assumes maximum warming at the poles, why have average temperatures in the Arctic dropped by 0.88°C over the past 50 years? 5 References 1. Smith R. Climate change: decision time in Kyoto. BMJ. 1997;315:1326. doi: 10.1136/bmj.315.7119.1326. . (22 November.) [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] 2. Michaels P. Conspiracy, consensus or correlation? What scientists think about the ‘popular vision’ of global warming. World Climate Review. 1993;1:11. [ Google Scholar ] 3. McMichael AJ, Haines A. Global climate change: the potential effects on health. BMJ. 1997;315:805–809. doi: 10.1136/bmj.315.7111.805. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] 4. Seitz F. Major deception on global warning. Wall Street Journal 1996 June 12;section A:16(col 3). 5. Balling RC. Global warming: messy models, decent data and pointless policy. In: Bailey R, editor. The true state of the planet. New York: Free Press; 1995. pp. 83–107. [ Google Scholar ] ACTIONS View on publisher site PDF (327.2 KB) Cite Collections Permalink PERMALINK Copy RESOURCES Similar articles Cited by other articles Links to NCBI Databases Cite Copy Download .nbib .nbib Format: AMA APA MLA NLM Add to Collections Create a new collection Add to an existing collection Name your collection * Choose a collection Unable to load your collection due to an error Please try again Add Cancel Back to Top",
+          "sha256_10": "0002371661",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/968580683281312/posts/3555914491214572",
+          "title": "Climate change consensus among scientists is near-unanimous",
+          "tier": "C",
+          "text": "Climate Science and Environmental Issues | The “97%” That Wouldn’t Die: A Pacific Northwest Field Guide to Consensus, Contrarianism, and Receipts",
+          "sha256_10": "d03572c990",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://theconversation.com/consensus-confirmed-over-90-of-climate-scientists-believe-were-causing-global-warming-57654",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.forbes.com/sites/uhenergy/2016/12/14/fact-checking-the-97-consensus-on-anthropogenic-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://climatecommunication.yale.edu/publications/public-understanding-vs-scientific-consensus",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://lifepowered.org/is-the-science-settled-the-97-climate-consensus-myth",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/global-warming-scientific-consensus.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.factcheck.org/2015/09/santorums-climate-consensus-claims",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Less than half of published scientists endorse global warming",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:44:55.630490+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 30711,
+        "output_tokens": 5342
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 436,
+          "output_tokens": 1181
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5775,
+          "output_tokens": 160
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6094,
+          "output_tokens": 1170
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5845,
+          "output_tokens": 790
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6318,
+          "output_tokens": 1043
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6148,
+          "output_tokens": 798
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 95,
+          "output_tokens": 200
+        }
+      ]
+    }
+  }
+}

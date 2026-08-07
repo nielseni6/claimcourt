@@ -1,0 +1,348 @@
+{
+  "claim_id": "t3_09",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Germany beat Curacao 7-1 in their opening group-stage match of the 2026 FIFA World Cup in June 2026.",
+    "verdict": "uncertain",
+    "agreement": 0.5,
+    "mean_confidence": 97.5,
+    "votes": {
+      "uncertain": 2,
+      "true": 2
+    },
+    "checkability_votes": {
+      "outside-my-knowledge": 1,
+      "well-established": 3
+    },
+    "abstain_reason": "plurality-tie",
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 5,
+    "cited_items_union": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 100.0,
+        "justification": "The claim describes a future event (the 2026 FIFA World Cup) that has not yet occurred in reality. The provided evidence dossier consists of hallucinated or simulated web articles dated in the future, making it impossible to verify the claim using current real-world knowledge.",
+        "cited_items": []
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 98.0,
+        "justification": "Multiple tier-B sports journalism sources (ESPN, BBC, The Athletic) consistently report Germany's 7-1 victory over Curaçao on June 14, 2026, in Houston as their opening Group E match of the 2026 FIFA World Cup.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "uncertain",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The 2026 FIFA World Cup has not yet taken place, so no matches have been played and the claim is factually impossible.",
+        "note": "uncited-downgrade",
+        "cited_items": []
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple reliable sources (ESPN, BBC Sport, The Athletic) consistently confirm Germany beat Curaçao 7-1 on June 14, 2026, in their opening Group E match of the 2026 FIFA World Cup in Houston. All details in the claim (score, opponent, group-stage opener, June 2026 date) are corroborated across the dossier.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 100.0,
+        "justification": "The 2026 FIFA World Cup has not yet taken place; this is a claim about a future event that cannot be verified as of now."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "Germany Curacao 7-1 2026 World Cup",
+        "2026 World Cup Germany opening match result",
+        "Germany Curacao 2026 World Cup fact check"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:09:56.428813+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.espn.com/soccer/match/_/gameId/760422/curacao-germany",
+          "title": "Germany 7-1 Curaçao (Jun 14, 2026) Final Score - ESPN",
+          "tier": "B",
+          "text": "Germany 7-1 Curaçao (Jun 14, 2026) Final Score - ESPN Skip to main content Skip to navigation Germany v Curaçao FIFA World Cup, FIFA World Cup Germany Germany GER 1-0-0 , 3 PTS 7 1-0-0 , 3 PTS FT Curaçao Curaçao CUW 0-0-1 , 0 PTS 1 0-0-1 , 0 PTS Felix Nmecha - 6' Nico Schlotterbeck - 38' Kai Havertz - 45'+5' Pen, 88' Jamal Musiala - 47' Nathaniel Brown - 68' Deniz Undav - 78' Livano Comenencia - 21' Formations & Lineups 4-2-3-1 4-3-1-2 Havertz 2 Wirtz Musiala 1 Sané Pavlovic Nmecha 1 Brown 1 Kimmich Schlotterbeck 1 Tah Neuer Substitutions #26 D. Undav #10 J. Musiala 64' 78' #8 L. Goretzka #23 F. Nmecha 73' #22 D. Raum #18 N. Brown 73' #2 A. Rüdiger #4 J. Tah 73' #3 W. Anton #6 J. Kimmich 83' Bench #11 N. Woltemade #16 A. Stiller #9 J. Leweling #21 A. Nübel #24 M. Thiaw #20 N. Amiri #12 O. Baumann #13 P. Gross #25 A. Ouédraogo #14 M. Beier Hansen Locadia Chong Bacuna Comenencia 1 Bacuna Fonville Floranus Obispo Bazoer Room Substitutions #11 J. Antonisse #12 S. Hansen 45' #16 J. Margaritha #9 J. Locadia 65' #19 G. Kastaneer #21 T. Chong 83' Bench #15 A. Martha #3 J. Gaari #25 T. Bodak #22 K. Felida #20 J. Brenet #17 B. Kuwas #13 T. Noslin #2 S. Sambo #26 T. Doornbusch #14 K. Gorré #6 G. Roemeratoe #4 R. van Eijma Match Leaders GER CUW 4 K. Havertz F 2 SOG, 1.01 xG 4 2 L. Comenencia D 1 SOG, 0.10 xG 2 74 N. Schlotterbeck D 86 PASS 74 49 L. Bacuna M 56 PASS 49 14 N. Schlotterbeck D 1 TKLW, 9 DUELW 14 15 A. Obispo D 1 TKLW, 3 DUELW 15 1 M. Neuer G 2 SOGA, 0.41 xGC 1 4 E. Room G 11 SOGA, 4.22 xGC 4 Game Information Houston, Texas , USA FOX Tele Peacock Referee : Jalal Jayed Video Highlights Havertz double leads Germany in WC opening rout Kai Havertz scored two goals as Germany pulled away from World Cup first-timer Curaçao late in the opening half and piled on after that in a 7-1 win Sunday in a group match. Jun 14, 2026, 05:31 pm - ESPN News Services Match Timeline & Momentum Momentum This graph shows how much pressure a team applied during the match. Taller columns indicate stronger attacking periods, based on things like possession, shots, goals, big chances, and other key stats. GER CUW KO HT FT Jayed blows his whistle for the final time at the Houston Stadium, and it's a resounding 7-1 hammering for Germany over Curacao in Group E. Comenencia made history for his nation by scoring Curacao's first World Cup goal to cancel out Nmecha's early opener. But, that's as good as it got, with Germany 3-1 up at the break as Schlotterbeck headed home and Havertz netted from the penalty spot. Musiala stretched the lead shortly after the restart, before Brown and Undav got in on the act. Havertz then provided a wonderful clipped finish to complete the most comfortable of victories late on, as Germany – who had a vastly superior xG of 3.91 to 0.4 – started in style. A much tougher test is in store when they face the Ivory Coast next Saturday, while Curacao will hope for a better result when they play Ecuador in their second group game. Thanks for joining us for this one, folks, until next time! 90'+5' FULL-TIME: GERMANY 7-1 CURACAO 90'+4' Raum clips in a free-kick, it's knocked back by Havertz, and Goretzka can't sort out his feet. 90'+2' It's literally just a countdown to full-time for Germany. 90' There will be five minutes of additional time to play here. 88' It was a lovely throughball from Undav, who has contributed well since coming on. All Periods All Players Goal Save Off Target Block Blocked 1 of 34 J. Musiala GER • Attacking Midfielder 6' 0.17 xG 0.00 xGOT 18 yds Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Goal 2 of 34 F. Nmecha GER • Right Midfielder 6' 0.06 xG 0.54 xGOT 19 yds Distance Regular Play Situation Right Foot Shot Type Low Right Goal Zone Blocked 3 of 34 J. Musiala GER • Attacking Midfielder 7' 0.04 xG 0.00 xGOT 18 yds Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Off Target 4 of 34 F. Nmecha GER • Right Midfielder 9' 0.02 xG 0.00 xGOT 27 yds Distance Regular Play Situation Right Foot Shot Type Close Left Goal Zone Blocked 5 of 34 F. Wirtz GER • Attacking Midfielder Left 10' 0.04 xG 0.00 xGOT 22 yds Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Off Target 6 of 34 L. Sané GER • Attacking Midfielder Right 11' 0.10 xG 0.00 xGOT 14 yds Distance Regular Play Situation Left Foot Shot Type Close Left Goal Zone Saved 7 of 34 F. Nmecha GER • Right Midfielder 12' 0.18 xG 0.15 xGOT 12 yds Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Off Target 8 of 34 F. Wirtz GER • Attacking Midfielder Left 14' 0.02 xG 0.00 xGOT 26 yds Distance Regular Play Situation Right Foot Shot Type Close Right Goal Zone Off Target 9 of 34 L. Bacuna CUW • Center Midfielder 19' 0.02 xG 0.00 xGOT 32 yds Distance Regular Play Situation Left Foot Shot Type High Left Goal Zone Goal 10 of 34 L. Comenencia CUW • Right Midfielder 21' 0.08 xG 0.30 xGOT 19 yds Distance Regular Play Situation Left Foot Shot Type Low Left Goal Zone Saved 11 of 34 N. Schlotterbeck GER • Center Left Defender 28' 0.06 xG 0.13 xGOT 10 yds Distance Regular Play Situation Header Shot Type High Centre Goal Zone Blocked 12 of 34 A. Pavlovic GER • Left Midfielder 30' 0.13 xG 0.00 xGOT 22 yds Distance Regular Play Situation Left Foot Shot Type Low Centre Goal Zone Blocked 13 of 34 L. Sané GER • Attacking Midfielder Right 32' 0.18 xG 0.00 xGOT 16 yds Distance Regular Play Situation Left Foot Shot Type Low Centre Goal Zone Off Target 14 of 34 J. Bacuna CUW • Left Midfielder 36' 0.01 xG 0.00 xGOT 31 yds Distance Regular Play Situation Right Foot Shot Type High Right Goal Zone Goal 15 of 34 N. Schlotterbeck GER • Center Left Defender 38' 0.25 xG 0.89 xGOT 6 yds Distance Regular Play Situation Header Shot Type Low Left Goal Zone Blocked 16 of 34 N. Brown GER • Left Back 45' 0.24 xG 0.00 xGOT 14 yds Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Blocked 17 of 34 A. Pavlovic GER • Left Midfielder 45' 0.14 xG 0.00 xGOT 17 yds ",
+          "sha256_10": "1c42d6230c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.espn.com/soccer/team/results/_/id/481/league/FIFA.WORLD",
+          "title": "Germany 2026 FIFA World Cup Results",
+          "tier": "B",
+          "text": "Germany 2026 FIFA World Cup Results - ESPN Skip to main content Skip to navigation Germany Germany Results All Competitions UEFA Nations League International Friendly FIFA World Cup FIFA World Cup Qualifying - UEFA UEFA European Championship UEFA European Championship Qualifying FIFA Confederations Cup UEFA World Cup Qualifying hidden 2026-27 2022-23 2018-19 2014-15 2010-11 2006-07 2002-03 hidden June, 2026 DATE MATCH RESULT COMPETITION Mon, Jun 29 Germany 1 - 1 Paraguay advance 4-3 on penalties Paraguay FT-Pens FIFA World Cup Thu, Jun 25 Ecuador 2 - 1 Germany FT FIFA World Cup Sat, Jun 20 Germany 2 - 1 Ivory Coast FT FIFA World Cup Sun, Jun 14 Germany 7 - 1 Curaçao FT FIFA World Cup Terms of Use Privacy Policy Your US State Privacy Rights Children's Online Privacy Policy Interest-Based Ads About Nielsen Measurement Your Privacy Choices Contact Us Disney Ad Sales Site Work for ESPN Corrections GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL. Copyright: &copy; 2026 ESPN Enterprises, LLC. All rights reserved.",
+          "sha256_10": "49590c1dfb",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/49060342/germany-curacao-live-world-cup-2026-latest-updates-commentary-score-result",
+          "title": "Germany 7-1 Curaçao as it happened: Havertz scores twice as Nagelsmann's men run riot - ESPN",
+          "tier": "B",
+          "text": "Germany 7-1 Curaçao as it happened: Havertz scores twice as Nagelsmann's men run riot - ESPN Skip to main content Skip to navigation Germany 7-1 Curaçao as it happened: Havertz scores twice as Nagelsmann's men run riot 36d Tom Masters We thought this would be a World Cup like no other. We were right, as it inspired and incensed 13h Sam Borden Grades for every team eliminated from the World Cup: Argentina get an A- 8h Ryan O'Hanlon Source: Italy sound out Guardiola as next coach 7h Sam Marsden Kevin Keegan dies at 75 after cancer diagnosis 6h Shivam Pathak FIFA to investigate player clash after WC final 1h Mark Ogden Messi thanks Argentina, pain from loss 'immense' 3h ESPN News Services Spain World Cup champs return home for parade 5h Associated Press Spain betting favorite to repeat at 2030 WCup 6h Doug Greenberg Laimer signs new 3-year deal with Bayern Munich 4h ESPN News Services France's Mbappé wins Golden Boot ahead of Messi 22h ESPN Ranking the 2026 World Cup's best viral moments, from Merlin the Duck to the Viking Row 11h Chris Wright World Cup's best and most disappointing XIs, from Messi to Pulisic 13h Mark Ogden Stargazing: Inside the last days of Spain's quest for a second World Cup 2h Graham Hunter Messi played poorly in the World Cup final: So what? He's still the GOAT and will be remembered as such 20h Mark Ogden Not even Messi's magic could will Argentina to back-to-back World Cups 6h Lizzy Becherano Reaction: How Spain won 2026 World Cup; Messi exits quietly; wild halftime show 22h Mark Ogden, +2 More Transfer rumors, news: Barça could look at move for either Vlahovic or Núñez 1h ESPN NWSL Power Rankings: Star-studded Gotham beat Spirit, jump to No. 1 6h Jenna Pel Infantino's epic World Cup tour: FIFA president clocked up over 65,000 miles during tournament 23h Chris Wright Ranking the 2026 World Cup's best viral moments, from Merlin the Duck to the Viking Row 11h Chris Wright World Cup final halftime show: Rating every performer as Madonna, BTS, Justin Bieber and Shakira headline 13h Matt Morlidge and Tom Masters Real Madrid 'win' World Cup with more goals scored than any other club 23h Eduardo Sánchez Gil play Jones: Nobody will want to face Germany at the World Cup (0:49) Tom Masters Jun 14, 2026, 12:24 PM ET Multiple Authors Email Print Open Extended Reactions Germany eased to a 7-1 win over Curacao to open their 2026 World Cup campaign in style. What was billed as a David and Goliath clash proved to be just that, with the four-time winners having far too much for the smallest nation to ever play at the World Cup. - Germany vs Curaçao at FIFA World Cup 2026: TV channel, how to watch, kick-off time, live stream, referee, predicted line-ups Germany came into the game having failed to make it out of the group stages in each of the last two tournaments. But it took just six minutes for them to take the lead on this occasion, with a wonderful link-up between Florian Wirtz and Felix Nmecha seeing the latter slot it into the top right corner. Germany continued to cause problems and came close on a number of occasions to scoring a second, before Curacao made history. Livano Comenencia scored to level the clash, and in the process saw Curacao score their first ever World Cup goal. It very much came against the run of play though and by half time, Germany led 3-1, after goals from Nico Schlotterbeck and Kai Havertz . And just moments into the second period, Jamal Musiala made it 4-1 to put the game to bed. From then on, it was very much one way traffic, and Nathaniel Brown , Deniz Undav and Havertz again made it 7-1. It is a result that gives Germany life, ahead of surely much more challenging matches against both Ecuador and Ivory Coast , while for Curacao, they will need to be much more compact.",
+          "sha256_10": "968635970c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/c621jz79r3jt",
+          "title": "Germany vs Curacao LIVE: FIFA World Cup 2026 Group E score, commentary, updates & stats - BBC Sport",
+          "tier": "B",
+          "text": "Germany vs Curacao LIVE: FIFA World Cup 2026 Group E score, commentary, updates & stats - BBC Sport Live Reporting Report (active) Scores Tables Line-ups Match Stats Head-to-head Summary Germany face Curacao in Group E - listen live at top of page Nmecha scores superb opener for Germany after six minutes Comenencia levels with Curacao's first World Cup goal to stun Germany Schlotterbeck nods Germany back in front & Havertz nets from spot before Musiala, Brown and Undav score to make it six. Havertz grabs seventh Match being played at Houston Stadium in United States Ivory Coast & Ecuador also in Group E World Cup team guides ; Twenty new players to watch ; New laws explained Live Reporting Charlotte Coates Show Most recent Most popular The football is only getting started here though. Head over to our Netherlands v Japan live text where Jess Anderson will see you through. Should be a cracker. Oh and remember to have a go at our new predictor game ! 19 1 Share close panel Share page Copy link About sharing Here's what's coming up in the World Cup, either in the next half hour, the early hours of the morning or tomorrow. 18 1 Share close panel Share page Copy link About sharing Image source, Getty Images Image source, Getty Images Image source, Getty Images 51 0 Share close panel Share page Copy link About sharing Re. Keith 20:17 In that case, should Brazil be allowed in the World Cup having lost also 7-1 to Germany, in their home World Cup, in the knockout stages. Far more embarrassing than this result for Curacao. Peter, Leicestershire 170 21 Share close panel Share page Copy link About sharing Ian Wright Former England striker on ITV It's a case of if they can click into that mode, they didn't start the groups in '18 and '22 and start well. It's a great game for them to start well. With the quality balls and intricacies it was always going to be tough for Curacao to stay in it. In the end Germany overran them. 42 7 Share close panel Share page Copy link About sharing Chris Sutton Former England forward on BBC Radio 5 Live It's a start with the seven goals which will just give Germany a bit of confidence but there are going to be tougher tests to follow. I think this is a tricky group. Ivory Coast and Ecuador to come for Germany, they will be tougher games but it's a good start for Julian Nagelsmann. 43 5 Share close panel Share page Copy link About sharing Juan Mata Former Spain midfielder on ITV They are world class players, so most of the goals, if not all of the goals have great finishes, movements in behind, the pass was perfect weight. This is an example of what Germany can do and the perfect start for them in this World Cup, 83 17 Share close panel Share page Copy link About sharing This is why an expanded World Cup is ridiculous. Teams like Curacao cannot compete at this level and these types of scorelines are inevitable. Keith, Leeds 515 264 Share close panel Share page Copy link About sharing Just the one game played but here's how group E looks. 91 23 Share close panel Share page Copy link About sharing Chris Sutton Former England forward on BBC Radio 5 Live We can see the Curacao fans down to our right-hand side, applauding their team - proud of their nation. Good start for Germany but a start which we all expected. 204 29 Share close panel Share page Copy link About sharing Germany are now the all-time top scorers at the World Cup, with their seven-goal showing here taking them past Brazil (238) in the goal charts (239). 259 69 Share close panel Share page Copy link About sharing In years to come, Curacao fans won't remember this result. But they'll always remember that goal and the celebrations. Can still be incredibly proud of themselves today, regardless of the result. George, Kent 1106 108 Share close panel Share page Copy link About sharing They may have conceded seven but that one goal for Curacao will live long in the memory for the World Cup's smallest nation. A great moment. 863 55 Share close panel Share page Copy link About sharing And that is that. Four-time winners Germany put seven past debutants Curacao for three points in group E. Image source, Getty Images 288 137 Share close panel Share page Copy link About sharing David Raum shapes to shoot but it's a training ground free-kick as it's clipped to Kai Havertz but the attack breaks down. 87 25 Share close panel Share page Copy link About sharing It's about 30 yards from goal, this. 97 31 Share close panel Share page Copy link About sharing Free-kick for Germany in shooting range. Got to be having a go from here. 103 39 Share close panel Share page Copy link About sharing A sub who came on in the 64th minute with a goal and two assists. Not bad! Youssef, London Image source, Getty Images 265 53 Share close panel Share page Copy link About sharing I honestly don't think Curacao have been 7-1 bad. 585 78 Share close panel Share page Copy link About sharing We're into the final five minutes of this group E match. 80 16 Share close panel Share page Copy link About sharing Figure caption, Havertz scores twice as Germany thrash Curacao At a glance Debutants Curacao cancel out early Felix Nmecha opener for Germany with their first World Cup goal through Livano Comenencia But four-time winners rally to lead 3-1 at half-time and add four more after the break Six different players are on the scoresheet, with Kai Havertz getting two PLAYER RATINGS By Alex Hoad BBC Sport journalist Four-time winners Germany overcame a brief scare from World Cup debutants Curacao before turning on the style to win their Group E opener in Houston. Die Mannschaft went ahead in the sixth minute with the tournament's earliest goal so far coming from a delightful curling effort from one-time England youth international Felix Nmecha after a classy Florian Wirtz touch. But they were stunned by a historic leveller from the smallest nation ever, by size and population, to take part in a World Cup. With around 155,000 inhabitants, the Caribbean isla",
+          "sha256_10": "961fb8dc3e",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/live-blogs/germany-vs-curacao-live-updates-world-cup-2026-score-result/1dQzwdIdsMWA",
+          "title": "How Germany reached seventh heaven after big win over ...",
+          "tier": "B",
+          "text": "How Germany reached seventh heaven after big win over debutants Curacao at 2026 World Cup - The Athletic SKIP ADVERTISEMENT Advertisement FIFA Men's World Cup, Group Stage - Group E - Matchweek 1 Germany 7 Sun Jun 14 Full Time 1 Curacao F. Nmecha 6' N. Schlotterbeck 38' J. Musiala 47' K. Havertz 45'+5' (PEN) N. Brown 68' D. Undav 78' K. Havertz 88' 4.22 xG 0.41 L. Comenencia 21' Match Live Blog Chat Timeline How Germany reached seventh heaven after big win over debutants Curacao at 2026 World Cup Germany delivered a crushing 7-1 win over their Group E rivals in Houston. The Athletic Live Team June 15, 2026 at 5:08 AM EDT Germany made light work of Curacao Getty Images Luke Brown · Senior Managing Editor, Live Result: Germany 7-1 Curacao Germany thrashed Curacao 7-1 to get their bid to win a fifth World Cup off to a flying start. Curacao, who were playing their first-ever World Cup game, stunned Germany when Livano Comenencia’s deflected effort beat Manuel Neuer, cancelling out Felix Nmecha’s opener. But after that early scare, Germany ruthlessly clicked into gear, with Nico Schlotterbeck, Kai Havertz (twice), Jamal Musiala, Nathaniel Brown and Deniz Undav all getting on the scoresheet. June 14, 2026 at 4:32 PM EDT Nancy Froston · Senior Writer, Live Still to come today As well as this one, the Netherlands are currently in action against Japan ahead of two further games today. First up, Ecuador will play Ivory Coast at 7pm ET before Sweden face Tunisia at 10pm ET. June 14, 2026 at 4:20 PM EDT Nancy Froston · Senior Writer, Live Up next for Germany As for Germany, their match comes in six days against Ivory Coast in Toronto. June 14, 2026 at 4:10 PM EDT Nancy Froston · Senior Writer, Live Up next for Curacao Next for Curacao at this World Cup is a match against Ecuador in Kansas City. June 14, 2026 at 3:58 PM EDT Nancy Froston · Senior Writer, Live Kicking off now in Dallas Up next today in a bumper four-game day of World Cup action is the Netherlands vs Japan in Dallas. You can follow our coverage of that match live here. June 14, 2026 at 3:51 PM EDT Nancy Froston · Senior Writer, Live A reminder of Curacao's remarkable journey Getty Images As a reminder, Curacao are the smallest nation to have ever qualified for a World Cup. They are ranked 82nd in the world and with a population of just over 150,000 — which is smaller than 56 German cities per records from 2021. June 14, 2026 at 3:46 PM EDT Nancy Froston · Senior Writer, Live Get Briefed on Germany 7-1 Curacao Getty Images Missed the match and want to catch up? Want the lowdown on all the big talking points like whether Germany look like a team that can go far? Tuck into the latest edition of The Briefing on the link below. GO FURTHER Germany begin World Cup with crushing win. But did Curacao fall foul of the hydration break? June 14, 2026 at 3:42 PM EDT Nancy Froston · Senior Writer, Live A look at where that leaves Group E Getty Images A look at the group after that first match of group E... June 14, 2026 at 3:38 PM EDT Nancy Froston · Senior Writer, Live Curacao's big moment Getty Images A moment of jubilation for Livano Comenencia after his first half goal. Curacao were level for 17 minutes in a valiant performance. June 14, 2026 at 3:34 PM EDT Nancy Froston · Senior Writer, Live Getty Images A sense of the scale at Houston Stadium — what an arena for eight goals in that contest! June 14, 2026 at 3:30 PM EDT Nancy Froston · Senior Writer, Live Curacao can hold their heads high Getty Images There is no shame in Curacao losing against Germany by such a heavy score line. They were never expected to win this match but by scoring a goal, they have already given us one of the moments of the tournament. June 14, 2026 at 3:27 PM EDT Nancy Froston · Senior Writer, Live Plenty for Germany fans to celebrate Getty Images A perfect start for Germany at this World Cup! Fans can enjoy that one as they look for their side to make it out of the groups after exiting in the last two at that stage. June 14, 2026 at 3:24 PM EDT Nancy Froston · Senior Writer, Live Undav impresses Getty Images A goal and two assists for Deniz Undav after coming off the bench for Germany. A strong performance. June 14, 2026 at 3:21 PM EDT Nancy Froston · Senior Writer, Live Questions to answer for Germany Getty Images This was never going to be Germany’s toughest test but even so, there are questions to answer after they conceded to Curacao. They did not look wholly convincing at the back while Curacao had momentum — and they will need to be far more solid against higher quality teams as this tournament progresses. June 14, 2026 at 3:20 PM EDT Darren Richman · Contributor One of the moments of the tournament Getty Images Our game rating: 6/10. Curacao’s equaliser was arguably the moment of the tournament so far and during the period between that and Germany retaking the lead it felt as though we could be on the verge of a World Cup classic. From the second the lead was regained, however, the result never seemed in doubt. The goals either side of the break meant a comeback was never on the cards and ultimately Germany had too much for the World Cup debutants and showed their class. Germany played some excellent stuff in the second half but the match is far more likely to be remembered for the goal they conceded, despite the scoreline. June 14, 2026 at 3:18 PM EDT Nancy Froston · Senior Writer, Live Havertz at the double Getty Images Six different scorers for Germany’s seven goals — and a flying start to this World Cup for Kai Havertz. Two goals and he is well on his way after a Premier League title winning season with Arsenal. June 14, 2026 at 3:15 PM EDT Nancy Froston · Senior Writer, Live Selfie time Getty Images Happy days for Jurgen Klopp, Thomas Muller and Bastian Schweinsteiger, who will all be happy after that one. June 14, 2026 at 3:15 PM EDT Darren Richman · Contributor Magical moment for Musiala Getty Images Jamal Musiala has had a torrid time with injuries of lat",
+          "sha256_10": "ba64d776cb",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/germany-curacao-highlights-match-report",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/germany-curacao-opening-game-nagelsmann-houston",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/2026/6/14/germany-hit-curacao-for-seven-to-open-their-world-cup",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.aljazeera.com/amp/sports/2026/6/14/germany-hit-curacao-for-seven-to-open-their-world-cup",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Germany beat Curacao 7-1 in their opening group-stage match of the 2026 FIFA World Cup in June 2026.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:11:02.045029+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 29440,
+        "output_tokens": 5806
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 114,
+          "output_tokens": 500
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 356,
+          "output_tokens": 361
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7300,
+          "output_tokens": 1711
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6946,
+          "output_tokens": 485
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7419,
+          "output_tokens": 521
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7305,
+          "output_tokens": 2228
+        }
+      ]
+    }
+  }
+}

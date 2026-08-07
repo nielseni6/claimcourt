@@ -1,0 +1,349 @@
+{
+  "claim_id": "t3_15",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "The 2026 FIFA World Cup is hosted solely by the United States.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 98.5,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 6,
+    "cited_items_union": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 100.0,
+        "justification": "The 2026 FIFA World Cup is jointly hosted by the United States, Canada, and Mexico, rather than solely by the United States.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Tier-A sources (Wikipedia's List of FIFA World Cup hosts and the United 2026 bid page) explicitly state the 2026 FIFA World Cup is jointly hosted by three countries: Canada, Mexico, and the United States, not solely by the United States.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 100.0,
+        "justification": "The 2026 FIFA World Cup is a joint tournament hosted by the United States, Canada, and Mexico, rather than solely by the United States.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 99.0,
+        "justification": "Multiple reliable sources (Wikipedia tier A and tier C) confirm that the 2026 FIFA World Cup is hosted jointly by Canada, the United States, and Mexico, not solely by the United States.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The 2026 FIFA World Cup is officially co-hosted by the United States, Canada, and Mexico, as confirmed by FIFA's official announcements and the United 2026 bid."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "2026 FIFA World Cup host countries",
+        "2026 World Cup USA Canada Mexico",
+        "2026 FIFA World Cup sole host United States false"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:16:05.720932+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_hosts",
+          "title": "List of FIFA World Cup hosts",
+          "tier": "A",
+          "text": "List of FIFA World Cup hosts - Wikipedia Jump to content From Wikipedia, the free encyclopedia Countries that hosted the FIFA World Cup Logo of FIFA Nineteen countries have hosted the FIFA World Cup in the competition's twenty-three tournaments since the inaugural World Cup in 1930 . FIFA at first awarded hosting to countries at meetings of its congress. The choice of location was controversial in the earliest tournaments, given the three-week boat journey between South America and Europe, the two centers of strength in football at the time. The decision to hold the first cup in Uruguay, for example, led to only four European nations competing. [ 1 ] The next two World Cups were held in Europe. The decision to hold the second of these, the 1938 FIFA World Cup , in France was controversial, as the South American countries had been led to understand that the World Cup would alternate between the two continents. Argentina and Uruguay thus boycotted the tournament. [ 2 ] The first tournament following World War II , held in Brazil in 1950 , had three teams withdraw because of financial problems or disagreements with the organisation. [ 3 ] In order to avoid any future boycotts or controversy, FIFA stuck to a pattern of alternation between the Americas and Europe, which continued until the 2002 FIFA World Cup in Japan and South Korea, the first to be held in Asia. The system evolved so that the host country is now chosen in a vote by FIFA's Congress. This is done under an exhaustive ballot system. The decision is currently made roughly seven years in advance of the tournament, though the hosts for the 2030 tournament were chosen at the same time as those for the 2034 tournament . The longest time between host selection and tournament was for the 1982 FIFA World Cup , which was awarded to Spain in 1966. Only Mexico (three times), Italy, the United States, France, Germany (West Germany until shortly after the 1990 World Cup) and Brazil have hosted the event at least twice. Mexico City 's Estadio Azteca and Rio de Janeiro's Maracanã are the only venues to have hosted two FIFA World Cup finals. The 2002 FIFA World Cup was the first with more than one host. The 2026 FIFA World Cup is the first to be hosted by more than two countries. To mark the 100th anniversary of the tournament in 2030, there will be three host countries (Morocco, Portugal, and Spain), with three additional countries (Argentina, Paraguay, and Uruguay) hosting celebratory centenary matches. Uruguay in 1930, Italy in 1934, England in 1966, West Germany in 1974, Argentina in 1978 and France in 1998 are the only nations to win the World Cup as hosts. List of host nations [ edit ] Year Host nation(s) Confederation(s) 1930 Uruguay CONMEBOL 1934 Italy UEFA 1938 France 1942 Cancelled due to World War II 1946 1950 Brazil CONMEBOL 1954 Switzerland UEFA 1958 Sweden 1962 Chile CONMEBOL 1966 England UEFA 1970 Mexico CONCACAF 1974 West Germany UEFA 1978 Argentina CONMEBOL 1982 Spain UEFA 1986 Mexico CONCACAF 1990 Italy UEFA 1994 United States CONCACAF 1998 France UEFA 2002 South Korea Japan AFC 2006 Germany UEFA 2010 South Africa CAF 2014 Brazil CONMEBOL 2018 Russia UEFA 2022 Qatar AFC 2026 Canada United States Mexico CONCACAF 2030 Morocco Portugal Spain Anniversary match hosts: Argentina Paraguay Uruguay CAF UEFA CONMEBOL 2034 Saudi Arabia AFC 1930 FIFA World Cup [ edit ] Main article: 1930 FIFA World Cup Bids : [ 4 ] Uruguay Hungary Italy Netherlands Spain Sweden Before the FIFA Congress could vote on the first-ever World Cup host, a series of withdrawals led to the election of Uruguay. The Netherlands withdrew, followed by Sweden withdrawing in favour of Italy. Then Hungary withdrew. Finally, both Italy and Spain withdrew, in favour of the only remaining candidate, Uruguay. The FIFA Congress met in Barcelona , Spain on 18 May 1929 to ratify the decision, and Uruguay was chosen without a vote. [ 4 ] Results: Uruguay The celebration of the first World Cup coincided with the centennial anniversary of the first Constitution of Uruguay . For that reason, the main stadium built in Montevideo for the World Cup was named Estadio Centenario . 1934 FIFA World Cup [ edit ] Main article: 1934 FIFA World Cup Bids : [ 4 ] Italy Sweden Sweden decided to withdraw before the vote, as Italians were lobbying FIFA for superior conditions. [ 5 ] As such decision that Italy would host the 1934 World Cup was ratified by the FIFA Congress in Stockholm , Sweden on 14 May 1932. [ 6 ] The Italian Football Federation accepted the hosting duties on 9 October 1932. [ 4 ] Results: Italy 1938 FIFA World Cup [ edit ] Main article: 1938 FIFA World Cup Bids : [ 4 ] Argentina France Germany Without any nations withdrawing their bids, the FIFA Congress convened in Berlin , Germany on 13 August 1936 to decide the next host. Electing France took only one ballot, as France had more than half of the votes in the first round. [ 4 ] Results: [ 4 ] France , 19 votes Argentina , 3 votes Germany , 1 vote 1942 and 1946 FIFA World Cups (cancelled) [ edit ] Bids for 1942: [ 4 ] Brazil Germany Brazil and Germany bid for the 1942 FIFA World Cup, but FIFA eventually cancelled the tournament entirely due to the outbreak of the World War II in September 1939. 1950 and 1954 FIFA World Cups [ edit ] Main articles: 1950 FIFA World Cup and 1954 FIFA World Cup 1950 bid [ edit ] Bid: [ 4 ] Brazil After the cancellation of the 1946 FIFA World Cup due to the aftermath of World War II, the World Cup returned. The 1950 World Cup was originally scheduled for 1949, but the day after Brazil was selected by the FIFA Congress on 26 July 1946 in Luxembourg City , Luxembourg, the World Cup was rescheduled for 1950. Result: Brazil 1954 bid [ edit ] Bid: [ 4 ] Switzerland The 1954 World Cup hosting duty was decided on 26 July 1946, the same day that Brazil was selected for the 1950 World Cup, in Luxembourg City. On 27 July, the FIFA Congress pushed back the 5th World Cup finals, deciding it should take place i",
+          "sha256_10": "2b7b0022ba",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/United_2026_FIFA_World_Cup_bid",
+          "title": "United 2026 FIFA World Cup bid - Wikipedia",
+          "tier": "A",
+          "text": "United 2026 FIFA World Cup bid - Wikipedia Jump to content From Wikipedia, the free encyclopedia Joint bid to host the FIFA World Cup in 2026 2026 FIFA World Cup bid United 2026 Canada–United States–Mexico 2026 Tournament details Host countries Canada United States Mexico Venues 16 (selected from a proposal of 23) (in 16 host cities) ← 2022 2030 → International football competition United 2026 , also known as the North American 2026 bid , was a successful joint bid led by the United States Soccer Federation , together with the Canadian Soccer Association and the Mexican Football Federation , to host the 2026 FIFA World Cup in Canada , Mexico , and the United States of America . While the soccer federations of Canada, Mexico, and the United States had individually announced plans to field a bid for the 2026 World Cup, the concept of a joint bid among the three North American countries was first proposed in 2016. The joint bid was unveiled on April 10, 2017, under which the tournament would be held at venues in all three countries. A shortlist of 23 candidate cities were named in the official bid, with 17 in the U.S., 3 in Canada, and 3 in Mexico. The final list included eleven U.S. cities that joined two Canadian cities and three Mexican cities, to form the roster of 16 cities that hosted the matches of the World Cup. Although a joint bid, the majority of the matches were held in the United States. The initial bid recommended that the United States would host 60 of the 80 matches. [ 1 ] After the tournament format was modified in March 2023, the match allocation then stood as follows: of the 104 matches, Canada hosted 13 matches, Mexico hosted 13 matches, and the United States hosted 78 matches, including all matches from the quarterfinals onward. On June 13, 2018, at the 68th FIFA Congress in Moscow , Russia, the United bid was selected by 134 votes to Morocco 's 65. [ 2 ] Upon this selection, Canada became the fifth country to host both the men's and women's World Cup , joining Sweden , the United States , Germany , and France . Mexico became the first country to host three men's World Cups, and the United States became the first country to host both the men's and women's World Cup twice each. This was the first World Cup to be hosted in three countries, as well as the first since 2002 and the second overall to be held in multiple countries. Background [ edit ] The three soccer federations of Canada, Mexico, and the U.S. announced interest in submitting a bid for the 2026 FIFA World Cup years before the federations intended to unify their efforts. In July 2012, Canadian Soccer Association president Victor Montagliani confirmed plans for a Canadian bid, saying: \"We have verbally told FIFA that when the bid process begins for the next available World Cup, which would be the 2026 World Cup, that the CSA will be one of the countries putting in a formal proposal\". [ 3 ] At the time the bid was announced, Canada had hosted the men's 1987 Under-16 World Championship and the U-20 World Cups for both men and women ; the country has since hosted the 2014 FIFA U-20 Women's World Cup and the FIFA Women's World Cup in 2015 . In October 2013, Montagliani confirmed Canada's intention to bid for the 2026 tournament [ 4 ] and the Canadian Soccer Association reiterated this in January 2014. [ 5 ] In September 2012, Mexican Football Federation (FMF) President Justino Compeán confirmed plans for a Mexican bid. [ 6 ] In October 2013, Liga MX President said that Mexico was interested in joining forces with the U.S. to co-host a bid for the 2026 World Cup. [ 7 ] On December 9, 2014, FMF confirmed that it was bidding for the 2026 World Cup. [ 8 ] On May 13, 2016, at the FIFA Congress in Mexico City , USSF board member John Motta told ESPN \"whatever happens, we will bid for the 2026 World Cup -- either jointly (with Mexico or Canada) or we will do it alone.\" [ 9 ] The United States hosted the 1994 FIFA World Cup and unsuccessfully bid for the 2022 World Cup , which was won by Qatar in 2010. On April 18, 2015, Brazilian legend Pelé stated that the United States should host the 2026 World Cup. [ 10 ] In December 2016, Victor Montagliani , CONCACAF president announced for the first time a possibility of a joint bid between the United States, Canada, and Mexico to host the 2026 World Cup. [ 11 ] On April 10, 2017, the three bodies announced their intent to submit a joint bid for the 2026 World Cup . [ 12 ] Bid process [ edit ] Main article: 2026 FIFA World Cup Bidding for the 2026 FIFA World Cup was postponed due to the 2015 FIFA corruption case and the subsequent resignation of Sepp Blatter , [ 13 ] then was restarted following the FIFA Council meeting on May 10, 2016, wherein the bidding process would consist of four phases: [ 14 ] May 2016 – May 2017: a new strategy and consultation phase June 2017 – Dec 2017: enhanced phases for bid preparation March 2018 – June 2018: bid evaluation June 2018: final decision [ 15 ] With no rival bid having emerged since April 2017 the CONCACAF member federations of Canada, Mexico, and the United States sent a joint request to FIFA to hasten the bid process. Canada, Mexico, and the United States wanted FIFA to award the bid outside the traditional bidding process at the June 2018 FIFA Congress in Moscow if the CONCACAF-bid meets FIFA requirements. [ 16 ] [ 17 ] However the FIFA Council decided on May 8, 2017, that FIFA would have a full bidding procedure. In order to ensure continental rotation of hosting duties, only the member associations of CAF , CONCACAF , CONMEBOL , and the OFC were invited, as these continental confederations had not hosted the two previous World Cups. [ 18 ] A date of August 11, 2017, was set for submission of an intention to bid. [ 19 ] FIFA soccer tournament hosting experiences [ edit ] Together, Canada, Mexico, and the United States had hosted 14 FIFA events, which was the most of any trio of geographically connected nations. [ 20 ] Canada 1987 U-16 W",
+          "sha256_10": "0b48b6e99d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://saudipedia.com/en/list-of-world-cup-host-countries",
+          "title": "List of World Cup Host Countries",
+          "tier": "C",
+          "text": "List of World Cup Host Countries - Saudipedia List of World Cup Host Countries Lists 1 min Reading time 16/09/2024 Sports copied! The Kingdom of Saudi Arabia will host the twenty-fifth edition of the FIFA World Cup finals in 2034 . Since the tournament's inauguration in 1930, several countries; Italy, France, Brazil, Mexico, and Germany, have hosted it twice. In 2002, for the first time, the tournament was hosted jointly by two countries, South Korea and Japan. Furthermore, the 2026 FIFA World Cup will be hosted by three countries for the first time—the United States, Canada, and Mexico. Similarly, the 2030 FIFA World Cup will take place in three countries, namely Morocco, Spain, and Portugal. Since its inception, the FIFA World Cup has been hosted by multiple countries, including the following: - First edition 1930, Uruguay. - Second edition 1934, Italy. - Third edition 1938, France. - Hiatus due to World War II​​. - Fourth edition 1950, Brazil. - Fifth edition 1954, Switzerland. - Sixth edition 1958, Sweden. - Seventh edition 1962, Chile. - Eighth edition 1966, England. - Ninth edition 1970, Mexico. - Tenth edition 1974, Germany. - Eleventh edition 1978, Argentina. - Twelfth edition 1982, Spain. - Thirteenth edition 1986, Mexico. - Fourteenth edition 1990, Italy. - Fifteenth edition 1994, the United States of America. - Sixteenth edition 1998, France. - Seventeenth edition 2002, South Korea and Japan. - Eighteenth edition 2006, Germany. - Nineteenth edition 2010, South Africa. - Twentieth edition 2014, Brazil. - Twenty-first edition 2018, Russia. - Twenty-second edition 2022, Qatar. - Twenty-third edition 2026, USA, Mexico, and Canada. - Twenty-fourth edition 2030, Morocco, Spain, and Portugal. - Twenty-fifth edition 2034, the Kingdom. Sources The Fédération Internationale de Football Association (FIFA). Ministry of Sport. Related Quiz",
+          "sha256_10": "50cea2b740",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.tiktok.com/@fifaworldcup/video/7664349981935029526",
+          "title": "FIFA World Cup: Everything You Need to Know",
+          "tier": "C",
+          "text": "TikTok - Make Your Day",
+          "sha256_10": "9a1dadd312",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.dcunited.com/news/usa-canada-mexico-launch-joint-bid-2026-world-cup",
+          "title": "USA, Canada & Mexico launch joint bid for 2026 World Cup | DC United",
+          "tier": "C",
+          "text": "USA, Canada & Mexico launch joint bid for 2026 World Cup | DC United Skip to main content U.S. Soccer USA, Canada & Mexico launch joint bid for 2026 World Cup MLSsoccer.com Copy URL Share on Facebook Share on X In an unprecedented show of continental unity, the United States, Canada and Mexico on Monday launched a joint bid to host the 2026 FIFA World Cup. If approved, it would be the first World Cup hosted by three nations and the first jointly hosted World Cup since Korea/Japan 2002. It would also be the first finals held in North America since the US hosted the 1994 tournament. Mexico would host matches for the first time since 1986, and Canada would host men's World Cup matches for the first time in history after hosting the Women's World Cup in 2015. The tournament would primarily be played in the United States, US Soccer president Sunil Gulati said during the announcement event in New York, with the US hosting 60 matches – including all matches after the quarterfinal round – and 10 matches each to be played in Canada and Mexico. \"This is a milestone day for U.S. Soccer and for CONCACAF,\" Gulati said. \"We gave careful consideration to the prospect of bidding for the 2026 FIFA World Cup, and ultimately feel strongly this is the right thing for our region and for our sport. Along with our partners from the Canadian Soccer Association and the Federación Mexicana de Fútbol, we are confident that we will submit an exemplary bid worthy of bringing the FIFA World Cup back to North America. The United States, Mexico and Canada have individually demonstrated their exceptional abilities to host world-class events. \"When our nations come together as one, as we will for 2026, there is no question the United States, Mexico and Canada will deliver an experience that will celebrate the game and serve players, supporters and partners alike.\" U.S. Soccer president Sunil Gulati was joined in the announcement by CONCACAF and Canadian Soccer Association president Victor Montagliani and Federación Mexicana de Fútbol president Decio de Maria. \"For the Federación Mexicana de Fútbol, and the entire Mexican soccer family, it is a source of pride to be candidates, along with the United States and Canada, to host the FIFA World Cup in 2026,\" said de Maria, whose country also hosted the 1970 World Cup. \"We have a unique opportunity to be the first country to host three World Cups. \"As such we are filled with pride and committed to make it the best ever. Mexico has been recognized for being a magnificent host of past FIFA events, such as the 1970 and 1986 World Cups, the 1999 Confederations Cup, the 2011 Under-17 World Cup, and most recently the 2016 FIFA Congress. If we are selected to host, it will be an honor to welcome everyone with open arms.\" \"Canada Soccer is honored to partner with fellow CONCACAF member associations USA and Mexico to bid for the 2026 FIFA World Cup,\" said Montagliani. \"Canada is the only remaining G-8 nation to have not hosted a FIFA World Cup despite our history of success in raising the bar for youth and women's FIFA tournaments. \"We look forward to continuing our successful collaboration with fellow CONCACAF member associations U.S. Soccer and Federación Mexicana de Fútbol under the FIFA Council principles for joint bids and to continue our tradition of hosting record-breaking international events.\" Gulati told reporters that the memorandum of understanding between the three countries called for all of them to receive automatic qualification to the final – the first to be played under an expanded 48-team format – but that the FIFA Council will have final say on that matter. MLSsoccer.com - @MLS U.S. Soccer Copy URL Share on Facebook Share on X Related Stories Paul Arriola and Bill Hamid selected for annual USMNT January Camp WCQ Preview | Honduras v. USA U.S. U-20s eliminated in quarterfinals by Venezuela",
+          "sha256_10": "a317fb9f27",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/TrevorNoah/posts/is-america-the-wrong-country-to-host-the-world-cup-worldcup-worldcup2026/1560317298789502",
+          "title": "Is America the wrong country to host the World Cup ...",
+          "tier": "C",
+          "text": "Is America the wrong country to host the World Cup? #worldcup #WorldCup2026 | Trevor Noah",
+          "sha256_10": "a87fb40bb1",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.fifa.com/en/articles/canada-mexico-usa",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/host-cities",
+          "reason": "circular"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "The 2026 FIFA World Cup is hosted solely by the United States.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:16:14.271296+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 21473,
+        "output_tokens": 1791
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 101,
+          "output_tokens": 260
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 342,
+          "output_tokens": 70
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5355,
+          "output_tokens": 363
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4980,
+          "output_tokens": 129
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5339,
+          "output_tokens": 623
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5356,
+          "output_tokens": 346
+        }
+      ]
+    }
+  }
+}

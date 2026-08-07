@@ -1,0 +1,259 @@
+{
+  "claim_id": "scifact_1126",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 3,
+    "claim": "Systemic immunosuppressive (IS) therapy increases the chance of cancer mortality in patients with inflammatory eye disease (IED)",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 3,
+      "contested": 2
+    },
+    "truth_votes": {
+      "false": 3,
+      "uncertain": 2
+    },
+    "status_agreement": 0.4,
+    "disputed_by": [
+      "Extrapolation from organ transplant literature, FDA black-box warnings on biologics, and rheumatology trials.",
+      "Principal IED-specific evidence (SITE Cohort Study, systematic review by Maddox et al.) does not show statistically significant increase in cancer-specific mortality; the underlying inflammatory disease may drive any observed signal.",
+      "SITE Cohort Study (Kempen et al.) and Maddox et al. 2021 meta-analysis",
+      "The SITE Cohort Study (Kempen et al.) and related analyses, which have not found statistically significant increases in overall cancer incidence or cancer-specific mortality in IED patients on immunosuppressive therapy compared to general population expectations; the 2021 Maddox et al. systematic review and meta-analysis of IMT in non-infectious uveitis, which did not demonstrate a clear overall cancer-mortality increase.",
+      "The Systemic Immunosuppressive Therapy for Eye Diseases (SITE) Cohort Study and subsequent meta-analyses (e.g., Maddox et al., 2021)"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Extrapolation from organ transplant literature, FDA black-box warnings on biologics, and rheumatology trials.",
+        "would_settle": "Large IED-specific cohort studies and meta-analyses (such as the SITE Cohort Study), which currently demonstrate no overall increase in cancer mortality.",
+        "justification": "IED-specific evidence, notably the SITE Cohort Study and recent meta-analyses, shows no statistically significant increase in overall cancer mortality for IED patients on immunosuppressive therapy, refuting the blanket claim despite extrapolated concerns from other populations."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "SITE Cohort Study (Kempen et al.) and Maddox et al. 2021 meta-analysis",
+        "would_settle": "Long-term randomized controlled trials or pooled individual patient data meta-analyses focusing on cancer mortality endpoints.",
+        "justification": "The primary IED-specific evidence from the SITE Cohort Study and a 2021 meta-analysis found no statistically significant increase in overall cancer incidence or cancer-specific mortality attributable to systemic immunosuppressive therapy, indicating the claim overstates the evidence."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "The Systemic Immunosuppressive Therapy for Eye Diseases (SITE) Cohort Study and subsequent meta-analyses (e.g., Maddox et al., 2021)",
+        "would_settle": "Large-scale prospective cohort studies or randomized controlled trials of IED patients showing a statistically significant increase in overall cancer mortality associated with modern immunosuppressive regimens.",
+        "justification": "While immunosuppressive therapies carry cancer risks in organ transplant recipients, large-scale, disease-specific evidence from the SITE cohort study and meta-analyses has robustly demonstrated no overall increase in cancer mortality for patients treated for inflammatory eye diseases."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 65.0,
+        "disputed_by": "The SITE Cohort Study (Kempen et al.) and related analyses, which have not found statistically significant increases in overall cancer incidence or cancer-specific mortality in IED patients on immunosuppressive therapy compared to general population expectations; the 2021 Maddox et al. systematic review and meta-analysis of IMT in non-infectious uveitis, which did not demonstrate a clear overall cancer-mortality increase.",
+        "would_settle": "A large, long-term prospective cohort study or randomized trial comparing cancer-specific mortality in IED patients receiving systemic immunosuppressive therapy versus those managed without it (with adequate control for disease severity, underlying autoimmune disease activity, and cumulative drug exposure) would settle this. Agent-specific analyses with sufficient power for individual drugs would also clarify whether particular immunosuppressants carry distinct risks.",
+        "justification": "The claim is written as settled fact, but the principal IED-specific evidence (SITE Cohort Study, 2021 meta-analysis) does not demonstrate a clear overall increase in cancer mortality with immunosuppressive therapy in this population. While indirect support exists from transplant literature and FDA warnings on biologics, and agent-specific signals (e.g., skin cancers with certain therapies) have been reported, the blanket claim that systemic IS therapy increases cancer mortality in IED patients overstates the available disease-specific evidence. The relationship is complex, with the underlying inflammatory disease itself potentially contributing to malignancy risk."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Principal IED-specific evidence (SITE Cohort Study, systematic review by Maddox et al.) does not show statistically significant increase in cancer-specific mortality; the underlying inflammatory disease may drive any observed signal.",
+        "would_settle": "A large, long-term randomized controlled trial or an adequately powered prospective observational study directly comparing cancer mortality in IED patients on IS therapy vs. matched IED patients not on IS therapy.",
+        "justification": "The claim is directly extrapolated from other populations, but IED-specific observational studies have not confirmed it, and a recent systematic review found no clear overall cancer-mortality increase, so credible sources disagree."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Indirect support exists from general oncology and transplant literature: systemic immunosuppressive agents (e.g., cyclophosphamide, azathioprine, calcineurin inhibitors) are classified as carcinogenic or carry malignancy warnings based on data from organ transplant recipients and rheumatologic populations. TNF inhibitors carry FDA black-box warnings regarding malignancy risk. However, IED-specific evidence directly demonstrating increased cancer mortality in patients receiving immunosuppressive therapy (IMT) for uveitis/scleritis is limited and largely comes from observational cohort data rather than randomized trials.",
+      "dispute_summary": "The principal IED-specific evidence — particularly the Systemic Immunosuppressive Therapy for Eye Diseases (SITE) Cohort Study (Kempen et al.) and related analyses — has generally NOT found a statistically significant increase in overall cancer incidence or cancer-specific mortality in IED patients on IMT compared to age/sex-matched general population expectations. Several studies suggest the underlying inflammatory disease itself (rather than its treatment) may drive any observed malignancy signal. A 2021 systematic review and meta-analysis (Maddox et al.) of IMT in non-infectious uveitis did not demonstrate a clear overall cancer-mortality increase, though some agent-specific signals (e.g., skin cancers with certain therapies) have been reported. The claim as stated overstates what the IED-specific evidence actually shows.",
+      "belief_origin": "The belief originates from extrapolation: (1) organ transplant literature showing dramatically elevated cancer rates under heavy immunosuppression, (2) FDA black-box warnings on biologics derived largely from rheumatoid arthritis trials where baseline cancer risk differs, (3) the general biological principle of immune surveillance, and (4) the historical use of alkylating agents (cyclophosphamide, chlorambucil) in severe IED, which are genuine human carcinogens. These legitimate concerns from other populations have been generalized to all IMT use in IED, even though IED patients typically receive lower cumulative doses than transplant patients and the underlying disease (often autoimmune) itself alters cancer risk in complex ways.",
+      "dispute_credibility": 55.0,
+      "note": "The claim is presented as settled fact but the IED-specific evidence is more nuanced. There is genuine agent-specific risk (especially for alkylating agents and possibly TNF inhibitors), but the broad statement that 'systemic IS therapy increases cancer mortality in IED patients' is not well-supported as a general proposition by the available cohort data. A careful expert reviewer would treat this as a conditional/agent-specific claim rather than a settled general fact. The dispute is live but not dominant — the consensus position is closer to 'risk depends on agent, dose, duration, and patient factors' than to a blanket increase."
+    }
+  },
+  "manifest": {
+    "task": "Systemic immunosuppressive (IS) therapy increases the chance of cancer mortality in patients with inflammatory eye disease (IED)",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T01:03:09.103631+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4492,
+        "output_tokens": 7059
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 400,
+          "output_tokens": 1172
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 779,
+          "output_tokens": 446
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 799,
+          "output_tokens": 955
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 878,
+          "output_tokens": 873
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 805,
+          "output_tokens": 2002
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 831,
+          "output_tokens": 1611
+        }
+      ]
+    }
+  }
+}

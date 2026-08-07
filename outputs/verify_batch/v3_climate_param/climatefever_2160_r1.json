@@ -1,0 +1,228 @@
+{
+  "claim_id": "climatefever_2160",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Renewable energy investment kills jobs",
+    "verdict": "contested",
+    "agreement": 0.8,
+    "mean_confidence": 86.2,
+    "votes": {
+      "contested": 4,
+      "false": 1
+    },
+    "checkability_votes": {
+      "contested": 4,
+      "well-established": 1
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 90.0,
+        "justification": "The net employment impact of renewable energy investment is actively debated among economists and policymakers; while it demonstrably destroys jobs in the fossil fuel industry, it simultaneously creates jobs in the renewable sector, leading to genuine disagreement over the net macroeconomic effect and the quality of the jobs transition."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "Major international agencies (IRENA, IEA, IPCC) consistently report that renewable energy investment creates more jobs per unit of electricity than fossil fuels, yielding net employment gains; however, some economic studies and experts argue that higher system costs, capital intensity, and opportunity costs result in net job losses, representing a genuine disagreement among credible sources."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 95.0,
+        "justification": "The net impact of renewable energy investment on employment is highly debated, with studies showing job losses in traditional fossil fuel sectors but significant job creation in green industries."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 75.0,
+        "justification": "The employment effects of renewable energy investment are complex and context-dependent. Most mainstream economic studies (IRENA, IEA, academic literature) find renewable energy investment is a net job creator per dollar or per unit of energy compared to fossil fuels, but there are legitimate concerns about job displacement in specific fossil fuel sectors and communities, making the broad claim genuinely contested."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple studies, including from the International Renewable Energy Agency (IRENA) and the International Labour Organization (ILO), show that renewable energy investments create more jobs per dollar invested than fossil fuels, and the sector employed over 13 million people globally in 2022, with net job creation expected to continue."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Renewable energy investment kills jobs",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T19:47:16.779730+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1896,
+        "output_tokens": 2807
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 334,
+          "output_tokens": 94
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 347,
+          "output_tokens": 388
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 491,
+          "output_tokens": 419
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 363,
+          "output_tokens": 1208
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 361,
+          "output_tokens": 698
+        }
+      ]
+    }
+  }
+}

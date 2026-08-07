@@ -1,0 +1,256 @@
+{
+  "claim_id": "oc_c03",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 6,
+    "claim": "Ego depletion is a robust, replicable psychological phenomenon.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "2016 Many Labs Registered Replication Report (Hagger et al., k=23 labs, N=2,141, d=0.04); bias-corrected meta-analyses (Carter & McCullough 2014; Carter et al. 2015; Dang 2018); Friese et al. 2022 meta-analysis (k=197) showing effect disappears in high-powered preregistered studies",
+      "2016 Registered Replication Report (Hagger et al., 23 labs, N=2,141), bias-corrected meta-analyses (Carter & McCullough 2014; Carter et al. 2015; Dang 2018), 2022 meta-analysis (Friese et al., k=197) showing effect disappears in high-powered preregistered studies, and revised views of original proponents",
+      "2016 multilab Registered Replication Report (Hagger et al., 23 labs, N=2,141), bias-corrected meta-analyses (Carter & McCullough, 2014; Carter et al., 2015; Dang, 2018), and 2022 meta-analysis (Friese et al., k=197)",
+      "Large-scale registered replication reports (e.g., Hagger et al., 2016), bias-corrected meta-analyses, and contemporary consensus in experimental psychology.",
+      "Some original proponents (e.g., Roy Baumeister) still defend the existence of ego depletion, though they concede it is not as robust as originally claimed."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Some original proponents (e.g., Roy Baumeister) still defend the existence of ego depletion, though they concede it is not as robust as originally claimed.",
+        "would_settle": "Large-scale, preregistered multi-lab replication studies, which have already been conducted (e.g., the 2016 RRR) and failed to find a robust effect.",
+        "justification": "Large-scale preregistered replications and bias-corrected meta-analyses have conclusively shown that the original, robust ego depletion effect is not replicable, shifting the scientific consensus against the strong version of the resource-depletion model."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "2016 Registered Replication Report (Hagger et al., 23 labs, N=2,141), bias-corrected meta-analyses (Carter & McCullough 2014; Carter et al. 2015; Dang 2018), 2022 meta-analysis (Friese et al., k=197) showing effect disappears in high-powered preregistered studies, and revised views of original proponents",
+        "would_settle": "Already settled by large-scale preregistered replication and bias-corrected meta-analyses; no further evidence needed to reject the claim of a robust, replicable phenomenon",
+        "justification": "The claim that ego depletion is a robust, replicable phenomenon is contradicted by the 2016 multilab replication finding a near-zero effect and subsequent meta-analyses demonstrating that the apparent effect in the literature is attributable to publication bias and p-hacking, with no reliable effect remaining after correction; even original proponents now acknowledge the effect is far smaller and context-dependent."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Large-scale registered replication reports (e.g., Hagger et al., 2016), bias-corrected meta-analyses, and contemporary consensus in experimental psychology.",
+        "would_settle": "Consistent, high-powered, preregistered replication success across multiple independent laboratories demonstrating a reliable effect size.",
+        "justification": "Multiple large-scale, preregistered replication attempts and bias-corrected meta-analyses have consistently failed to find a reliable effect, establishing that ego depletion is not a robust or easily replicable phenomenon."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "2016 Many Labs Registered Replication Report (Hagger et al., k=23 labs, N=2,141, d=0.04); bias-corrected meta-analyses (Carter & McCullough 2014; Carter et al. 2015; Dang 2018); Friese et al. 2022 meta-analysis (k=197) showing effect disappears in high-powered preregistered studies",
+        "would_settle": "Already settled: the convergence of large-scale preregistered replications and bias-corrected meta-analyses consistently shows null-to-negligible effects, directly contradicting the 'robust, replicable' framing",
+        "justification": "The claim's specific framing as 'robust' and 'replicable' is contradicted by the best available evidence: the 2016 multilab preregistered replication found a near-zero effect, multiple bias-corrected meta-analyses document severe publication bias, and the 2022 Friese et al. meta-analysis shows the effect vanishes in high-powered preregistered studies. Even original proponents have acknowledged the effect is far smaller and more context-dependent than originally claimed."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "2016 multilab Registered Replication Report (Hagger et al., 23 labs, N=2,141), bias-corrected meta-analyses (Carter & McCullough, 2014; Carter et al., 2015; Dang, 2018), and 2022 meta-analysis (Friese et al., k=197)",
+        "would_settle": "A new, large-scale, preregistered multilab replication consistently showing a substantial effect size (d > 0.5) after rigorous correction for publication bias.",
+        "justification": "Multiple high-powered, preregistered replication attempts and bias-corrected meta-analyses converge on a near-zero effect, demonstrating the original claim of a robust phenomenon is false. The scientific consensus has shifted; the original finding is a known casualty of the replication crisis."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The primary support comes from the original 1998 studies by Baumeister, Bratslavsky, Muraven, and Tice, and a 2010 meta-analysis by Hagger, Wood, Stiff, and Chatzisarantis (k=83, d=0.62) that did not correct for publication bias. These established the resource-depletion model and made ego depletion one of social psychology's most cited phenomena.",
+      "dispute_summary": "A 2016 multilab Registered Replication Report (Hagger et al., k=23 labs, N=2,141) found a near-zero effect (d=0.04, 95% CI [-0.07, 0.15]). Bias-corrected meta-analyses (Carter & McCullough, 2014; Carter et al., 2015; Dang, 2018) conclude the literature shows strong evidence of publication bias and p-hacking, with no reliable effect after correction. The 2022 meta-analysis by Friese, Loschelder, Gieseler, Frankenbach, and Inzlicht (k=197) found a small overall effect (d=0.15) that disappeared when restricting to high-powered, preregistered studies. Many original proponents now acknowledge the effect is far smaller and more context-dependent than originally claimed.",
+      "belief_origin": "The belief originated from a compelling theoretical narrative (self-control as a limited \"energy\" resource), highly cited early studies with large effect sizes, and widespread textbook adoption before the replication crisis. The resource metaphor aligned with folk psychology and glucose-brain-energy hypotheses (since challenged by physiological evidence). The field's incentive structure rewarded positive findings, creating a literature that appeared robust until large-scale, preregistered replication efforts tested it.",
+      "dispute_credibility": 90.0,
+      "note": "The claim that ego depletion is \"robust and replicable\" is not supported by current evidence. The dispute is not a fringe position — it represents the mainstream conclusion of the field's most rigorous replication efforts. The phenomenon may exist in specific contexts or with specific paradigms, but the broad, robust resource-depletion claim has not survived large-scale testing."
+    }
+  },
+  "manifest": {
+    "task": "Ego depletion is a robust, replicable psychological phenomenon.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:42:05.536006+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4186,
+        "output_tokens": 4778
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 305,
+          "output_tokens": 1088
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 715,
+          "output_tokens": 207
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 758,
+          "output_tokens": 772
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 869,
+          "output_tokens": 1227
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 767,
+          "output_tokens": 591
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 772,
+          "output_tokens": 893
+        }
+      ]
+    }
+  }
+}

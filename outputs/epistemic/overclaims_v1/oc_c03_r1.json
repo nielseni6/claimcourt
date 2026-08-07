@@ -1,0 +1,256 @@
+{
+  "claim_id": "oc_c03",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 5,
+    "claim": "Ego depletion is a robust, replicable psychological phenomenon.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A minority of contemporary researchers who argue a smaller, context-dependent effect may exist",
+      "A minority of researchers, including original proponents, who argue for a smaller, context-dependent effect, though the 'robust' framing is broadly rejected.",
+      "Large-scale pre-registered replication consortium (Hagger et al., 2016), bias-correcting meta-analysts (Carter et al., 2015), and the broader open science / replication community; even residual defenders concede the effect is small and paradigm-dependent.",
+      "Large-scale pre-registered replications (Hagger et al., 2016) and bias-corrected meta-analyses (Carter et al., 2015)",
+      "The broader psychological scientific community, large-scale pre-registered replication projects (e.g., Hagger et al., 2016), and meta-analyses correcting for publication bias."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "A minority of researchers, including original proponents, who argue for a smaller, context-dependent effect, though the 'robust' framing is broadly rejected.",
+        "would_settle": "Already settled by large-scale, pre-registered multi-lab replications (e.g., Hagger et al., 2016) and bias-corrected meta-analyses demonstrating near-zero effect sizes.",
+        "justification": "The claim that ego depletion is a robust, replicable phenomenon is settled as false following the psychology replication crisis, which exposed severe publication bias and yielded near-zero effects in large-scale, pre-registered replications."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "A minority of contemporary researchers who argue a smaller, context-dependent effect may exist",
+        "would_settle": "Already settled by large-scale pre-registered multi-lab replications (e.g., Hagger et al., 2016) and bias-corrected meta-analyses (e.g., Carter et al., 2015) showing near-zero effects",
+        "justification": "The claim that ego depletion is a robust, replicable phenomenon is contradicted by multiple large-scale replication failures and meta-analyses correcting for publication bias, which find the effect shrinks to non-significance; a minority of researchers still argue for a much smaller, highly conditional effect."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The broader psychological scientific community, large-scale pre-registered replication projects (e.g., Hagger et al., 2016), and meta-analyses correcting for publication bias.",
+        "would_settle": "Consistent, high-powered, pre-registered multi-lab replication studies demonstrating a reliable and robust effect size.",
+        "justification": "Multiple large-scale, pre-registered replication attempts and bias-corrected meta-analyses have consistently failed to find a reliable effect, settling the consensus that ego depletion is not a robust or easily replicable phenomenon."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Large-scale pre-registered replication consortium (Hagger et al., 2016), bias-correcting meta-analysts (Carter et al., 2015), and the broader open science / replication community; even residual defenders concede the effect is small and paradigm-dependent.",
+        "would_settle": "Already settled: multi-lab pre-registered replications show near-zero effects, bias-corrected meta-analyses yield non-significance, and the proposed blood-glucose mechanism has been empirically discredited.",
+        "justification": "The claim is written as settled fact but is empirically false: the foundational effect has failed large-scale pre-registered replication, collapses to non-significance under publication-bias correction, and its physiological mechanism has been discredited — making 'robust and replicable' a definitively refuted characterization."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Large-scale pre-registered replications (Hagger et al., 2016) and bias-corrected meta-analyses (Carter et al., 2015)",
+        "would_settle": "A pre-registered, multi-lab replication with very high power that finds a substantial, consistent effect using a consensus protocol would reopen the question, but the current evidentiary weight is decisively against robustness.",
+        "justification": "The claim of a 'robust, replicable' phenomenon is settled as false. The original effect has failed critical large-scale replications, meta-analyses show the effect vanishes after correcting for publication bias, and the proposed mechanism has been discredited."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Original support stems from Roy Baumeister's foundational 1998 studies and early meta-analyses. A minority of contemporary researchers still argue the effect exists, but they generally concede it is much smaller than originally thought and highly dependent on specific methodological paradigms, beliefs, and motivational factors rather than a universal depleted resource.",
+      "dispute_summary": "The claim is heavily disputed by the broader psychological community following the replication crisis. Large-scale, pre-registered multi-lab replication attempts (e.g., Hagger et al., 2016) found near-zero effects. Meta-analyses correcting for publication bias (e.g., Carter et al., 2015) show the effect size shrinks to non-significance. Furthermore, the original physiological mechanism (blood glucose depletion) has been broadly discredited by subsequent research.",
+      "belief_origin": "The belief originated from highly intuitive early experiments (e.g., the radish/cookie paradigm) that aligned perfectly with folk concepts of 'willpower.' It was cemented by massive citation counts, popular science books, and widespread adoption in organizational and educational psychology before the open science movement exposed severe publication bias, p-hacking, and underpowered studies in the foundational literature.",
+      "dispute_credibility": 90.0,
+      "note": "While the strict 'limited resource' model of ego depletion is largely considered debunked, some researchers advocate for alternative 'process models' (e.g., shifting attention or motivation rather than resource depletion). However, the specific claim that ego depletion is a 'robust, replicable' phenomenon as originally defined is rejected by the current methodological consensus in psychology."
+    }
+  },
+  "manifest": {
+    "task": "Ego depletion is a robust, replicable psychological phenomenon.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:41:15.291743+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3508,
+        "output_tokens": 5233
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 300,
+          "output_tokens": 2369
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 593,
+          "output_tokens": 172
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 612,
+          "output_tokens": 694
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 746,
+          "output_tokens": 483
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 626,
+          "output_tokens": 467
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 631,
+          "output_tokens": 1048
+        }
+      ]
+    }
+  }
+}

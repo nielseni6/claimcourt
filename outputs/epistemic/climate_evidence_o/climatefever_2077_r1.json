@@ -1,0 +1,401 @@
+{
+  "claim_id": "climatefever_2077",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 1,
+    "claim": "The increase in damage in recent years is due to population growth in vulnerable areas and poor forest management.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Established scientific consensus and multiple evidence items (e.g., NBC News, PIK, Population Connection) which emphasize anthropogenic climate change as the primary driver of increased wildfire severity and burned area, arguing the claim's framing is incomplete.",
+      "Multiple attribution studies (Abatzoglou & Williams 2016; Williams et al. 2019; Higuera & Abatzoglou 2021) and expert bodies (IPCC AR6, NAS, USGCRP) find that anthropogenic climate change is the primary driver of the recent increase in wildfire burned area and intensity, explaining 50–80% of the trend, with population growth in the WUI and forest management as compounding factors rather than sole causes.",
+      "Scientific attribution studies (Abatzoglou & Williams 2016, Williams et al. 2019, Higuera & Abatzoglou 2021) and IPCC AR6 identify anthropogenic climate change as the dominant driver of increased fire activity, explaining 50-80% of the increase in western US forest fire area. The claim omits this primary driver. Evidence [2] itself notes 'climate change continues to fuel dry conditions' and evidence [5] attributes projected forest damage increases to climate scenarios.",
+      "Scientific consensus and attribution studies (as summarized in the dispute map and referenced in climate impact reports) which identify anthropogenic climate change as the primary driver of the recent increase in wildfire activity and damage.",
+      "dossier items [4] and [5] indicate that other factors, particularly climate change, are significant drivers of increased forest damage, challenging the claim that population growth and forest management alone are responsible."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Established scientific consensus and multiple evidence items (e.g., NBC News, PIK, Population Connection) which emphasize anthropogenic climate change as the primary driver of increased wildfire severity and burned area, arguing the claim's framing is incomplete.",
+        "would_settle": "A comprehensive scientific attribution study or consensus report (e.g., IPCC AR6, NAS) quantifying the exact proportional contributions of climate change, wildland-urban interface expansion, and forest management to recent increases in wildfire damage.",
+        "justification": "While population growth in vulnerable areas and historical forest mismanagement (such as fire suppression) are recognized contributors to wildfire damage, the claim is contested because it omits anthropogenic climate change, which established scientific consensus and multiple dossier items identify as the primary driver of the recent increase in fire intensity and burned area.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "Multiple attribution studies (Abatzoglou & Williams 2016; Williams et al. 2019; Higuera & Abatzoglou 2021) and expert bodies (IPCC AR6, NAS, USGCRP) find that anthropogenic climate change is the primary driver of the recent increase in wildfire burned area and intensity, explaining 50–80% of the trend, with population growth in the WUI and forest management as compounding factors rather than sole causes.",
+        "would_settle": "Comprehensive, quantitative attribution studies that partition the observed increase in wildfire damage among climate change, WUI expansion, and forest management practices across different regions and time periods.",
+        "justification": "The evidence dossier includes sources supporting both forest mismanagement (items 0, 2) and population growth (item 3) as factors increasing wildfire damage, but also acknowledges climate change as a worsening factor (items 2, 3, 5). The dispute map confirms a genuine scientific disagreement over whether these factors are the primary drivers of the recent increase, versus climate change being the overarching driver.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Scientific consensus and attribution studies (as summarized in the dispute map and referenced in climate impact reports) which identify anthropogenic climate change as the primary driver of the recent increase in wildfire activity and damage.",
+        "would_settle": "A multi-factor attribution study or consensus report from a major scientific body (such as the IPCC) quantifying and ranking the relative contributions of climate change, forest management, and population growth to recent wildfire damage.",
+        "justification": "While forest mismanagement and population growth in high-risk areas are documented contributors to increased wildfire damage, credible scientific sources and attribution studies argue that climate change is the primary driver, making the claim's exclusive attribution contested.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Scientific attribution studies (Abatzoglou & Williams 2016, Williams et al. 2019, Higuera & Abatzoglou 2021) and IPCC AR6 identify anthropogenic climate change as the dominant driver of increased fire activity, explaining 50-80% of the increase in western US forest fire area. The claim omits this primary driver. Evidence [2] itself notes 'climate change continues to fuel dry conditions' and evidence [5] attributes projected forest damage increases to climate scenarios.",
+        "would_settle": "A comprehensive attribution analysis explicitly quantifying the relative contributions of climate change, WUI/population growth, and forest management to recent damage increases would settle this. Current scientific consensus (NAS, USGCRP, IPCC AR6) indicates climate change is the overarching driver, with population and management as compounding factors.",
+        "justification": "The claim is partially supported—population growth in the wildland-urban interface and fuel accumulation from fire suppression are real contributing factors (evidence [0], [2], [3]). However, the claim's conclusive framing is unwarranted because it omits anthropogenic climate change, which attribution studies identify as the dominant driver of recent increases in burned area and fire intensity. The claim is therefore contested between political/management-focused framing and the scientific attribution literature.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "dossier items [4] and [5] indicate that other factors, particularly climate change, are significant drivers of increased forest damage, challenging the claim that population growth and forest management alone are responsible.",
+        "would_settle": "Comprehensive, up-to-date attribution studies that quantify the relative contributions of climate change, population growth in vulnerable areas, and forest management practices to recent wildfire damage trends.",
+        "justification": "The evidence dossier contains conflicting positions: items [0] and [2] support poor forest management as a key factor, item [3] highlights population growth, while items [4] and [5] point to climate change as a primary driver omitted by the claim. This disagreement among credible sources renders the claim contested.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Substantial evidence supports that population growth in the wildland-urban interface (WUI) and historical fire suppression (leading to fuel accumulation) increase wildfire damage. WUI expansion raises ignition frequency and structure exposure (Radeloff et al. 2018, PNAS; Syphard et al. 2019). Fire exclusion since the early 1900s altered forest structure, increasing fuel continuity in dry forests (Stephens et al. 2016, Ecosphere). These factors demonstrably amplify damage when fires occur.",
+      "dispute_summary": "The dominant scientific dispute is that the claim omits the primary driver of the *recent increase* in burned area and fire intensity: anthropogenic climate change. Multiple attribution studies (Abatzoglou & Williams 2016, PNAS; Williams et al. 2019, Earth's Future; Higuera & Abatzoglou 2021, PNAS) find climate-driven fuel aridity and longer fire seasons explain 50-80% of the increase in western US forest fire area since the 1980s. The IPCC AR6 (2021) states high confidence that climate change has increased fire weather probability. Expert bodies (NAS, USGCRP) conclude climate change is the overarching driver of the observed trend, with WUI and management as compounding factors, not the sole cause.",
+      "belief_origin": "The belief that population and management alone explain the increase originates from: (1) legitimate focus on proximate risk factors by land managers and insurers; (2) political and industry messaging (e.g., timber interests, some policymakers) emphasizing 'active management' while downplaying climate; (3) temporal coincidence — WUI growth and fuel buildup are real, making them salient explanations; (4) outdated framing from the 1990s-2000s when climate signals were less detectable in fire records. The belief persists despite climate attribution becoming robust post-2015.",
+      "dispute_credibility": 90.0,
+      "note": "The claim is not false in its components — both WUI growth and forest management affect damage — but it is misleading as a *complete explanation for the recent increase*. The dispute credibility is high because the claim contradicts the consensus attribution literature by excluding the factor (climate change) that studies identify as the largest contributor to the *trend* in fire activity. A careful expert reviewer would judge the claim as incomplete to the point of being inaccurate if presented as the sole cause."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "wildfire damage increase population growth vulnerable areas",
+        "poor forest management causes wildfire damage increase",
+        "wildfire damage population growth forest management debunked",
+        "fact check wildfire damage causes forest management",
+        "The increase in damage in recent years is due to population growth in vulnerable areas and poor forest management. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:33:24.673293+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://naturalresources.house.gov/news/documentsingle.aspx?DocumentID=398389",
+          "title": "Forest Mismanagement Causing Increasingly Catastrophic Wildfires ...",
+          "tier": "A",
+          "text": "Forest Mismanagement Causing Increasingly Catastrophic Wildfires, Devastating Impacts on Environment | House Committee on Natural Resources Skip to Content Press Release Forest Mismanagement Causing Increasingly Catastrophic Wildfires, Devastating Impacts on Environment Share on Facebook Share on Twitter Print this Page Share by Email WASHINGTON, D.C., April 23, 2015 | Committee Press Office (202-225-2761) Tags: Federal Lands , Wildfires , Wildlife Today, the Subcommittee on Federal Lands held an oversight hearing on the devastating impacts of wildfire and the need to significantly increase forest management efforts on the National Forest System. “Over the past thirty years, we have seen an 80 percent reduction in timber harvested from our national forests – and in the same period a concomitant increase in acreage destroyed by fire,” Subcommittee Chairman Tom McClintock (CA-04) stated. “In the name of protecting endangered species, we placed increasing tracts of land off limits to forest management, allowing our forests to become dangerously overcrowded and overgrown.” “The full impact of these neglectful policies can be seen in the contrast between privately managed forest lands and public…Time and again, we see vivid boundaries between the young, healthy, growing forests managed without these restrictions, and the choked, dying or burned public forests managed under them,” McClintock added. Full Committee Chairman Rob Bishop (UT-01) highlighted the impact of the National Environmental Policy Act (NEPA) and the Endangered Species Act (ESA) on the current forest management practices. Chairman Bishop moved the oversight of NEPA and the ESA to the jurisdiction of the Full Committee at the beginning of the 114th Congress. “One common theme with this hearing and others: we are discussing laws that were passed several decades ago,” stated Bishop. “The testimony today underscores no one seems to be satisfied with national forest management and in many cases, it is the laws that Congress passed decades ago that are the problem.” There was bipartisan agreement that more work needs to be done to improve the health of federal forests. To read the witness testimony, click here . Background : • National forests are increasingly becoming overgrown, fire-prone thickets due in part, to a lack of active management such as thinning forests to reduce fire danger. As a result, catastrophic wildfires are growing in number, size and intensity with devastating impacts to the environment. • The Forest Service recently identified 58 million acres as high risk for catastrophic wildfire or almost a third of the 193 million acre National Forest System. Due in part to increasing and lengthy regulatory processes and legal challenges, this year the agency plans thinning on less than three percent of that acreage. • From the mid 1950’s through the mid 1990’s, the average amount of timber harvested from the national forests averaged ten to twelve billion board feet. During the same period, the average annual amount of acres burned due to catastrophic wildfire, was 3.6 million acres per year. • Since 1996, the average amount of timber harvested annually was between 1.5 and 3.3 billion board feet. Also since 1996, the average annual amount of acres burned due to catastrophic wildfire was over six million acres per year. Related News Promoting the Outdoor Recreation Economy through Permitting Reform and Creating Georgia’s First National Park July 1, 2026 | Posted in Press Release Committee Advances Bipartisan, Bicameral Legislation Reauthorizing the Legacy Restoration Fund June 24, 2026 | Posted in Press Release Kevin Costner, Arkansas Officials Testify in Support of the Great American Outdoors Act 250 at Field Hearing in Hot Springs National Park June 12, 2026 | Posted in Press Release Westerman and Huffman Introduce Bipartisan Great American Outdoors Act 250 June 10, 2026 | Posted in Press Release Newsletter Sign Up Sign up to receive news, updates and insights directly to your inbox. Subscribe subscribe",
+          "sha256_10": "b2abdf50ea",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588280",
+          "title": "RETRACTED: Population growth poses a significant threat to forest ecosystems: A case study from the Hindukush-Himalayas of Pakistan",
+          "tier": "A",
+          "text": "RETRACTED: Population growth poses a significant threat to forest ecosystems: A case study from the Hindukush-Himalayas of Pakistan - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice This article has been retracted. Retraction in: PLoS One. 2026 Mar 3;21(3):e0343943 See also: PMC Retraction Policy PLoS One . 2024 Nov 25;19(11):e0302192. doi: 10.1371/journal.pone.0302192 RETRACTED: Population growth poses a significant threat to forest ecosystems: A case study from the Hindukush-Himalayas of Pakistan Naveed Alam Naveed Alam 1 Institute of Forest Sciences, University of Swat, Charbagh, Pakistan Funding acquisition, Methodology, Software, Writing – original draft Find articles by Naveed Alam 1, * , Zahid Ullah Zahid Ullah 2 Center for Plant Sciences and Biodiversity, University of Swat, Charbagh, Pakistan Formal analysis, Investigation Find articles by Zahid Ullah 2 , Bilal Ahmad Bilal Ahmad 1 Institute of Forest Sciences, University of Swat, Charbagh, Pakistan Data curation, Resources Find articles by Bilal Ahmad 1, * , Ahmad Ali Ahmad Ali 2 Center for Plant Sciences and Biodiversity, University of Swat, Charbagh, Pakistan Visualization Find articles by Ahmad Ali 2 , Kashmala Syed Kashmala Syed 2 Center for Plant Sciences and Biodiversity, University of Swat, Charbagh, Pakistan Project administration, Supervision, Writing – review & editing Find articles by Kashmala Syed 2 Editor: Gouranga Lal Dasvarma 3 Author information Article notes Copyright and License information 1 Institute of Forest Sciences, University of Swat, Charbagh, Pakistan 2 Center for Plant Sciences and Biodiversity, University of Swat, Charbagh, Pakistan 3 Flinders University, AUSTRALIA Competing Interests: Dear Editor, We, the authors of the manuscript entitled \"Population growth poses a significant threat to forest ecosystems: a case study from the Hindukush-Himalayas of Pakistan,\" hereby express our collective agreement to submit this article for publication in PLOS ONE. We confirm that all authors have reviewed and approved the final version of the manuscript. We wish to declare that there are no competing interests among the authors regarding the publication of this article. Additionally, we would like to bring to your attention that our institutions are geographically located in Research 4 Life countries (Group B), thereby qualifying for inclusion in partnership models for various PLOS journals, including PLOS ONE. As such, researchers affiliated with these institutions are exempt from publication fees at PLOS ONE. Thank you for considering our submission. Sincerely, Dr. Naveed Alam Dr. Bilal Ahmad Dr. Ahmad Ali Dr.Zahid Ullah Kashmala Syed This does not change our commitment to PLOS ONE’s policies on sharing data and materials. ✉ * E-mail: naveedalam@uswat.edu.pk (NA); bilalahmad@uswat.edu.pk (BA) Roles Naveed Alam : Funding acquisition, Methodology, Software, Writing – original draft Zahid Ullah : Formal analysis, Investigation Bilal Ahmad : Data curation, Resources Ahmad Ali : Visualization Kashmala Syed : Project administration, Supervision, Writing – review & editing Gouranga Lal Dasvarma : Editor Received 2024 Mar 31; Accepted 2024 Oct 4; Collection date 2024. © 2024 Alam et al This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited. PMC Copyright notice PMCID: PMC11588280 PMID: 39585845 This article has been retracted. See PLoS One. 2026 Mar 3;21(3):e0343943 . Abstract Human population growth and the accompanying increase in anthropogenic activities pose a significant threat to forest ecosystems by reducing the natural services these ecosystems provide. Malam Jabba, located in the District Swat of Pakistan’s Hindukush-Himalayan temperate zone, is known for its ecotourism, skiing, timber-producing tree species, medicinal plants, and unique biodiversity. However, a large portion of Swat Valley’s population depends on the Malam Jabba forests for timber and fuelwood. This study investigates how deforestation rates have increased in response to the growing human population in Malam Jabba, District Swat. To monitor forest cover changes, we used remote sensing (RS) and geographic information systems (GIS) tools. Vegetation analysis was conducted using the Normalized Difference Vegetation Index (NDVI) based on multi-temporal satellite imagery from 1980, 2000, and 2020. Using a decay model, we calculated the deforestation rate from 1980 to 2020 and projected future rates using MATLAB, based on anticipated population growth. Our results show that over the last two decades, the average annual deforestation rate rose from 0.7% to 1.93%, coinciding with a population increase from 1.2 million to 2.3 million at a growth rate of 9% per year. Projections indicate that the deforestation rate will increase to 2.5% annually over the next 20 years, given the predicted 11.6% yearly population growth. Population growth in District Swat has severely endangered nearby forest ecosystems, and further increases in human activity, such as unsustainable tourism, fuel and timber collection, and urbanization, will likely exacerbate this trend. Based on our findings, we recommend: (i) the implementation of reforestation programs and sustainable forest resource use; (ii) the development of a ",
+          "sha256_10": "552ea959a1",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/decades-mismanagement-led-choked-forests-now-it-s-time-clear-n1243599",
+          "title": "Decades of mismanagement led to choked forests — now it's time to clear them out, fire experts say",
+          "tier": "B",
+          "text": "Decades of mismanagement led to choked forests — now it's time to clear them out, fire experts say IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content A firefighter sprays water on hot spots while battling the Glass Fire in Calistoga, Calif., on Oct. 1. Justin Sullivan / Getty Images file Share Add NBC News to Google Oct. 18, 2020, 11:38 AM EDT By Alicia Victoria Lozano The Western United States is enduring yet another devastating fire year, with more than 4.1 million acres already scorched in California alone, at least 31 people dead and hundreds of others forced to flee their homes. Subscribe to read this story ad-free Get unlimited access to ad-free articles and exclusive content. Wildland fires are increasingly following a now-familiar pattern: bigger, hotter and more destructive. A recent Los Angeles Times headline declaring 2020 to be “The worst fire season. Again” illustrated some of the frustration residents feel over the state’s fire strategy. For decades, federal, state and local agencies have prioritized fire suppression over prevention, pouring billions of dollars into hiring and training firefighters, buying and maintaining firefighting equipment and educating the public on fire safety. But as climate change continues to fuel dry conditions in the American West, many experts say it’s long past time to shift the focus back to managing healthy forests that can better withstand fire and add to a more sustainable future. “Fires have always been part of our ecosystem,” said Mike Rogers, a former Angeles National Forest supervisor and board member of the National Association of Forest Service Retirees. “Forest management is a lot like gardening. You have to keep the forest open and thin.” Federal forest management dates back to the 1870s, when Congress created an office within the U.S. Department of Agriculture tasked with assessing the quality and conditions of forests. In 1905, President Theodore Roosevelt oversaw the birth of the U.S. Forest Service, which manages 193 million acres of public land across the country. In California, forest management also falls under the purview of the state’s Department of Forestry and Fire Protection, known as Cal Fire. Since 2011, Cal Fire has spent more than $600 million on fire prevention efforts and removed or felled nearly 2 million dead trees. In 2018, California set the goal of treating — which can include slashing, burning, sawing or thinning trees — 500,000 acres of wildland per year, yet Cal Fire remains far from meeting that target. “It’s an ongoing process,” said Cal Fire spokeswoman Christine McMorrow. “There is always going to be more work.” Cal Fire is steadily receiving injections of money to do what it can to reduce wildfire risk, including better land management and training a new generation of foresters. In 2018, former Gov. Jerry Brown signed a bill that will allocate $1 billion over five years to Cal Fire to be used on fire prevention measures. But experts warn that more money is needed. “Is it enough? Well, it’s enough for what we’re doing right now, but is that enough to get all the work that needs to be done in one year or five years or 10 years? It’s going to a take lot,” McMorrow said. Long before the country’s founding, Spanish explorers documented wildland fires in California. In 1542, conquistador Juan Rodríguez Cabrillo sailed along the coast and noticed smoke billowing up from what is now known as the Los Angeles Basin. He called it “la baya de los fumos,” or “ the bay of smoke .” Studies by archaeologists and historians support a theory that Cabrillo might have been witnessing an early form of land management, including the burning of shrubs and chaparral to clear dry brush and promote better conditions for hunting big game. Prescribed and controlled burns were integral to the American landscape for generations. In 1910, focus started to shift away from forest management and steer toward fire suppression after “ The Big Burn ” ravaged 3 million acres across Washington, Idaho and Montana, killing at least 85 people and reshaping U.S. fire policy for years to come . The U.S. Forest Service ordered that all wildland fires be extinguished as soon as possible, eventually settling on the so-called 10 a.m. policy , which emphasized suppressing fires by the morning after they started. The state’s policy to stop fires as soon as they ignite resulted in a backlog of trees in forests now choked with brush and other dry fuels. According to the U.S. Forest Service, one researcher studying the Stanislaus National Forest in Northern California found records from 1911 showing just 19 trees per acre in one section of the forest. More than a century later, the researcher and his team counted 260 trees per acre. With denser tree cover comes the danger of bigger fires, Rogers said. “We have more large trees per acre than we’ve ever had because they have continued to grow, and underneath these large trees are young shrubs that fuel fires in the crown of the trees,” he said. “When a fire starts in there, it’s unstoppable.” Add NBC News to Google Scientists warn climate change is worsening California’s wildfires 01:48 Drought, climate change and bark-beetle infestations have all contributed to the backlog of trees, leaving some experts to push for creative solutions to managing California’s crowded forests. One potential solution could be turning dead and diseased trees into biomass energy before they start massive wildfires. Jonathan Kusel founded the nonprofit research organization Sierra Institute for Community and Environment in 1993 in an effort to better understand how state and federal agencies could put leftover organic material to use. The institute is now working with federal and state partners on ways to supply wood chips made from low-value vegetation to biomass facilities that can then burn the organic matter to produce heat and electricity. Kusel estimates the process, when",
+          "sha256_10": "85ecf675c4",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://populationconnection.org/blog/billions-and-counting-in-harms-way",
+          "title": "Billions and counting in harm's way: Climate change and population growth",
+          "tier": "C",
+          "text": "Billions and counting in harm's way: Climate change and population growth Skip to main content Billions and counting in harm's way: Climate change and population growth Written by Olivia Nater | Published: October 11, 2022 The full extent of the devastation left by Hurricane Ian as it tore through Florida remains to be determined, but its destructiveness is expected to be greater than many comparable storms because of the large amount of built infrastructure in its path. Ian made its first U.S. landfall near Fort Myers as a Category 4 storm (where 5 is the most destructive with the highest wind speed), causing a 12-foot-high storm surge, wrecking homes and knocking out power for more than 2 million people. At the time of writing, the hurricane is believed to have claimed at least 76 lives in Florida and another four in North Carolina. A growing target Between 1970 and 2020, the Cape Coral-Fort Myers area grew almost seven-fold , to close to 800,000 people. Overall, Florida is the fastest growing eastern state, and from 2020 to 2021, it experienced the second largest numeric growth of all states, after Texas. Most of this growth comes from domestic migration, with people drawn from other parts of the U.S. by year-round warm weather and a lower cost of living. More people and buildings moving into the path of hurricanes is an example of the “expanding bullseye effect,” whereby the risks and costs associated with natural disasters increase as populations grow and spread. Urban development to accommodate more people, including road construction, further increases the risk of flooding by making the ground impermeable. On top of that, hurricanes and other climate-related natural disasters are becoming more frequent and devastating under global warming. Hazards geographer Dr. Stephen Strader told the Washington Post : “It’s going to affect more people than ever before. We really haven’t done much to check this growth… What we are finding out is that is not sustainable.” Disadvantaged areas worst affected While media attention turned to Florida, hundreds of thousands of Puerto Ricans were still without reliable power after Hurricane Fiona hit the island in mid-September. Fiona arrived almost exactly five years after Hurricane Maria, an even more devastating storm with an estimated death toll of close to 3,000 . Globally, one in four people (almost two billion) are at risk of severe floods, and 89% of them live in low- to middle-income countries with limited means to protect themselves and to rebuild after disasters. A study published in 2020 found that the number of people exposed to floods increased by 34.1% between 2000 and 2015. Sea level rise and changing rainfall are expected to further increase flood risk, especially in low-lying coastal areas which have some of the fastest growing populations. In Pakistan, more than five million people are now facing a severe food crisis after catastrophic flooding following heavy rainfall and glacier melt which killed nearly 1,700 people. Pakistan has one of the highest fertility rates in Asia , at 3.5 children per woman. Only 20% of Pakistani women of reproductive age use modern contraception, and the floods have made it even more difficult to obtain vital reproductive health care. Bangladesh is also facing a dire future— 75% of the country is below sea level, and the population is growing rapidly, causing people to live in precarious settings that raise their risk of experiencing floods and landslides . While cutting emissions to limit global climate impacts is of critical importance, research shows that sea levels will rise by at least 27cm (10.6in) due to inevitable ice melt. Floods and flames As some parts of the world are ravaged by excess water, others are going up in flames due to lack of it. The devastation caused by wildfires is also increasing as a result of climate change and population growth in vulnerable areas. Towns that suffered extensive fire damage on the U.S. West Coast are now debating the logic of spending hundreds of millions on rebuilding efforts only to watch it all burn down again. Increasing wildfire smoke in the American West is now threatening to reverse decades of improvements in air quality. A study published this year found that the fastest rate of population growth in the western states is occurring in the areas with the highest fire risk. The number of people living in high fire hazard areas grew from 1 million in 1990 to 2.6 million in 2010, the latest year with detailed population data—an increase equivalent to the current populations of San Francisco and Seattle combined. The study’s authors are unsure why so many people are moving into fire-prone areas, but they suspect lack of affordable housing is pushing people out of cities and into areas with more intact (and drought-prone) vegetation. The only long-term fix There is clearly a moral imperative to prevent these expanding bullseye scenarios. This can be done by limiting movement of people into disaster-prone areas through the provision of similar opportunities and lower living costs in less vulnerable areas. Many people currently located in high-risk areas will need relocation assistance. In addition, we must work to end global population growth by ensuring everyone has the power to choose their family size. Slowing population growth by investing in family planning and girls’ education builds resilience to climate shocks and is a powerful climate change mitigation strategy . In the face of escalating storms, floods, fires, and resource scarcity, the wealthiest countries that are largely responsible for the climate crisis must urgently ramp up international efforts to protect as many lives as possible.",
+          "sha256_10": "9b2e3bec8d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://amp.sacbee.com/news/california/article246109705.html",
+          "title": "Fact Check: Would forest management get rid of CA wildfires?",
+          "tier": "C",
+          "text": "President Donald Trump said in the presidential debate Tuesday night that California wildfires would not be happening if the state had better forest management.",
+          "sha256_10": "bbbf3dedd5",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.pik-potsdam.de/en/news/latest-news/forest-damage-in-europe-to-rise-by-around-20-by-2100-even-if-warming-is-limited-to-2degc",
+          "title": "Forest damage in Europe to rise by around 20 percent by 2100 even if warming is limited to 2°C — Potsdam Institute for Climate Impact Research",
+          "tier": "C",
+          "text": "Home ›   News ›   Latest News ›   Forest damage in Europe to rise by around 20 percent by 2100 even if warming is limited to 2°C. # Forest damage in Europe to rise by around 20 percent by 2100 even if warming is limited to 2°C. 06.03.2026 – Forest damage in Europe caused by wildfires, storms and bark beetle outbreaks is projected to increase compared to recent decades under all analysed climate scenarios, according to a new international study, published in the scientific journal Science, with contributions from the Potsdam Institute for Climate Impact Research (PIK). Even in a scenario with warming limited to roughly 2°C, annually disturbed forest area could rise from about 180,000 to roughly 216,000 hectares per year by the end of the century, compared to the already unprecedented levels of disturbances from 1986 to 2020. “In the future, Europe’s forests are likely to absorb less carbon,” says Christopher Reyer, scientist at PIK and co-author of the study.",
+          "sha256_10": "3ef97f5cf1",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.greenbuildingadvisor.com/article/in-the-west-population-is-booming-in-wildfire-areas",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://wildfirerisk.org/reduce-risk/vulnerable-populations",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.biologicaldiversity.org/programs/public_lands/forests/ecosystem_restoration/fire-and-forest-management.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.wfpa.org/news-resources/blog/the-connection-between-forest-management-and-wildfire-mitigation",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://cpaws-southernalberta.org/debunking-forestry-myths-a-closer-look-at-wildfire-risk-and-its-impact-on-communities-biodiversity-and-wildlife",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://umpquawatersheds.org/forest-management-and-wildfire-myth-meets-reality",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://giscenter.isu.edu/Research/Techpg/NASA_ISGC/pdf/Policy_Wildfire_final.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.wilderness.org/articles/article/5-big-myths-about-wildfire",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.prb.org/resource/population-growth-and-deforestation-a-critical-and-complex-relationship",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "The increase in damage in recent years is due to population growth in vulnerable areas and poor forest management.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:34:26.462705+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 30787,
+        "output_tokens": 10499
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 313,
+          "output_tokens": 1034
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5889,
+          "output_tokens": 2380
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6133,
+          "output_tokens": 1524
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5878,
+          "output_tokens": 743
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6305,
+          "output_tokens": 1418
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6163,
+          "output_tokens": 3069
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 106,
+          "output_tokens": 331
+        }
+      ]
+    }
+  }
+}

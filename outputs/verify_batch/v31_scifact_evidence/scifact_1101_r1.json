@@ -1,0 +1,377 @@
+{
+  "claim_id": "scifact_1101",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Stiff substrates encourage mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 93.8,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 10,
+    "cited_items_union": [
+      2,
+      4
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The provided evidence explicitly states that stiff substrates promote beta-catenin degradation and *inhibit* differentiation, whereas it is compliant (soft) substrates that encourage mesodermal differentiation by accumulating beta-catenin.",
+        "cited_items": [
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The cited study (Przybyla et al., 2016) demonstrates that stiff substrates promote integrin-dependent GSK3/Src activity leading to β-catenin degradation, which inhibits mesodermal differentiation, whereas compliant substrates enhance Wnt-dependent mesoderm differentiation.",
+        "cited_items": [
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "According to the evidence, compliant (soft) substrates encourage mesodermal differentiation, whereas stiff substrates actually inhibit differentiation by promoting integrin-dependent beta-catenin degradation.",
+        "cited_items": [
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Evidence items [2] and [4] (Przybyla et al., Cell Stem Cell, 2016) directly contradict the claim. The paper shows that stiff substrates INHIBIT mesoderm differentiation (via integrin-dependent GSK3/Src activity promoting β-catenin degradation), while compliant (soft) substrates ENHANCE Wnt-dependent mesoderm differentiation by allowing β-catenin accumulation. The claim reverses the actual relationship between substrate stiffness and mesodermal differentiation.",
+        "cited_items": [
+          2,
+          4
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Stiff substrates generally promote osteogenic differentiation, not mesodermal, and are known to stabilize or increase nuclear beta-catenin (e.g., via integrin-mediated mechanotransduction and RhoA/ROCK signaling), not degrade it."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "stiff substrates mesodermal differentiation beta-catenin integrin",
+        "substrate stiffness beta-catenin degradation integrin-dependent",
+        "stiff substrates mesoderm differentiation beta-catenin false",
+        "mechanotransduction beta-catenin integrin mesoderm"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:43:20.278846+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mechanotransduction",
+          "title": "Mechanotransduction - Wikipedia",
+          "tier": "A",
+          "text": "Mechanotransduction - Wikipedia Jump to content From Wikipedia, the free encyclopedia Conversion of mechanical stimulus of a cell into electrochemical activity See also: Mechanosensation In cellular biology , mechanotransduction ( mechano + transduction ) is any of various mechanisms by which cells convert mechanical stimulus into a nerve signal. [ 1 ] [ 2 ] [ 3 ] [ 4 ] This form of sensory transduction is responsible for a number of senses and physiological processes in the body, including proprioception , touch , [ 5 ] balance , and hearing . [ 6 ] [ 7 ] [ 8 ] The basic mechanism of mechanotransduction involves converting mechanical signals into electrical or chemical signals . Some biological machines In this process, a mechanically gated ion channel makes it possible for sound, pressure, or movement to cause a change in the excitability of specialized sensory cells and sensory neurons . [ 9 ] The stimulation of a mechanoreceptor causes mechanically sensitive ion channels to open and produce a transduction current that changes the membrane potential of the cell. [ 10 ] Typically the mechanical stimulus gets filtered in the conveying medium before reaching the site of mechanotransduction. [ 11 ] Cellular responses to mechanotransduction are variable and give rise to a variety of changes and sensations. Broader issues involved include molecular biomechanics . Single-molecule biomechanics studies of proteins and DNA, and mechanochemical coupling in molecular motors have demonstrated the critical importance of molecular mechanics as a new frontier in bioengineering and life sciences. Current findings indicate that the mechanotransduction channel in hair cells complex biological machine . Mechanotransduction also includes the use of chemical energy to do mechanical work. [ 12 ] Cellular mechanotransduction [ edit ] Cells continuously detect and respond to mechanical cues in their individual environments: substrate stiffness, shear stress, tension, and compression. These forces are converted into biochemical signals through mechanotransduction pathways, allowing cells to regulate their behavior: migration, death, structural changes, gene expression, and cell differentiation . [ 13 ] General cellular mechanotransduction pathway [ edit ] The following are the typical steps of a mechanotransduction pathway: [ 13 ] A mechanical force is applied (tension, rigidity, friction, sheer force, etc). A force-sensitive protein (often mechanosensitive channels ) responds to the mechanical force. An electrochemical gradient or change in cell polarity is produced directly or indirectly by the force-sensitive protein. This gradient or polarity produces an effect or output that changes cell behavior. Mechanical sensing structures [ edit ] Cells use the following structures in specialized ways to detect mechanical forces. Ion channels - mechanosensitive channels modulate their activity based on physical pressures. [ 14 ] Extracellular matrix linked proteins - integrins and focal adhesions can transmit forces from the linked extracellular matrix to the cytoskeleton . [ 13 ] Cytoskeleton - actin , microtubules , and intermediate filaments act as force-transmitting networks. [ 13 ] Nucleus - deformations of the nuclear lamina can influence gene expression. [ 15 ] Mechanical forces applied to these structures can activate intracellular signaling pathways, alter cytoskeletal tension, and change gene transcription (see linked sources for specific pathways). Examples of these mechanical sensing structures leading to mechanotransduced behavior changes are listed below. Cellular Mechanotransduction Pathway Examples Mechanical Cue Cellular Sensor Common Cellular Response(s) Substrate stiffness Integrins, cytoskeleton, nucleus Differentiation, [ 13 ] apoptosis , [ 15 ] migration [ 13 ] Sheer stress Ion channels, glycocalyx Endothelial alignment [ 16 ] Compression Cytoskeleton, nucleus Gene regulation [ 15 ] Tension Integrins, cytoskeleton Stress fiber formation, contractility Aberrant cellular mechanotransduction [ edit ] Unusual or altered mechanotransduction has been correlated with changes in cell behavior. As well, changes to the medium on which cells grow (the extracellular matrix) can often regulate cell activity through to mechanotransduction. Thus, these changes to the extracellular matrix can result in unhealthy cell activity. Cancer [ edit ] Cell behavior changes resulting from aberrant mechanotransduction may lead to cancer. Substrate stiffness (more abundant around cancerous tissue) can be transduced into signaling pathways that lead to cell death or migration. [ 13 ] [ 15 ] Apoptosis can be regulated by the stiffness of the extracellular matrix. [ 15 ] Rigidity-sensing complexes regulating where cells grow or travel is partially managed by mechanotransduction. [ 17 ] Alterations to this rigidity-sensing mechanotransduction can promote cancer: loss in rigidity-sensing complexes can, for example, lead to growth on soft tissue without apoptosis. [ 18 ] Cross-linked extracellular matrix proteins in tumors leads to stiffness that has been shown to favor cancer development. [ 19 ] Through mechano-sensitive pathways, this stiffness can lead to metastasis through the stimulation of epithelial-mesenchymal transition (EMT) [ 20 ] which is associated with anoikis avoidance - stimulating cell migration. Fibrosis [ edit ] Mechanotransduction pathways, such as FAK-ERK, have been shown to be involved in fibrosis. [ 21 ] Ear [ edit ] Air pressure changes in the ear canal cause the vibrations of the tympanic membrane and middle ear ossicles . At the end of the ossicular chain, movement of the stapes footplate within the oval window of the cochlea generates a pressure field within the cochlear fluids, imparting a pressure differential across the basilar membrane . A sinusoidal pressure wave results in localized vibrations of the organ of Corti : near the base for high frequencies, near the apex for low frequencies. [ 22 ] Ha",
+          "sha256_10": "a89324a033",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nature.com/articles/srep20395",
+          "title": "Extracellular matrix stiffness dictates Wnt expression through integrin pathway | Scientific Reports",
+          "tier": "B",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S193459091630193X",
+          "title": "Tissue Mechanics Orchestrate Wnt-Dependent Human Embryonic Stem Cell Differentiation",
+          "tier": "C",
+          "text": "The Induction of Mesoderm Differentiation in hESCs Is Enhanced on Compliant…. Image 9: Cell Stem Cell ## Cell Stem Cell. Tissue Mechanics Orchestrate Wnt-Dependent Human Embryonic Stem Cell Differentiation. Embryogenesis is guided by cell-cell and cell-matrix interactions, but it is unclear how these physical cues influence stem cells in culture. We found that, on a hydrogel-based compliant matrix, hESCs accumulate β-catenin at cell-cell adhesions and show enhanced Wnt-dependent mesoderm differentiation. By contrast, on a stiff hydrogel matrix, hESCs show elevated integrin-dependent GSK3 and Src activity that promotes β-catenin degradation and inhibits differentiation. In this chapter, we review the composition of the extracellular matrix and summarize data illustrating its importance in embryogenesis, tissue-specific development, and stem cell differentiation. We discuss how the biophysical and biochemical properties of the extracellular matrix ligate specific transmembrane receptors to activate intracellular signaling that alter cell shape and cytoskeletal dynamics to modulate cell growth and viability, and direct cell migration and cell fate.",
+          "sha256_10": "a221840a1f",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://link.springer.com/article/10.1186/s13287-018-0798-0",
+          "title": "Extracellular matrix stiffness controls osteogenic differentiation of mesenchymal stem cells mediated by integrin α5 | Stem Cell Research & Therapy | Springer Nature Link",
+          "tier": "C",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.cell.com/cell-stem-cell/pdfExtended/S1934-5909(16)30193-X",
+          "title": "Tissue Mechanics Orchestrate Wnt-Dependent Human ...",
+          "tier": "C",
+          "text": "by L Przybyla · 2016 · Cited by 224 — By contrast, on a stiff hy- drogel matrix, hESCs show elevated integrin-depen- dent GSK3 and Src activity that promotes b-catenin degradation",
+          "sha256_10": "76e1ac5889",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.dictionary.com/browse/stiff",
+          "title": "STIFF Definition & Meaning",
+          "tier": "C",
+          "text": "STIFF Definition & Meaning | Dictionary.com Synonyms stiff American [stif] / stɪf / adjective stiffer , comparative stiffest superlative rigid or firm; difficult or impossible to bend or flex. a stiff collar. Synonyms: unyielding , unbending not moving or working easily. The motor was a little stiff from the cold weather. (of a person or animal) not supple; moving with difficulty, as from cold, age, exhaustion, or injury. strong ; forceful ; powerful : The fighter threw a stiff right to his opponent's jaw. stiff winds; The fighter threw a stiff right to his opponent's jaw. strong or potent to the taste or system, as a beverage or medicine. He was cold and wanted a good stiff drink. resolute; firm in purpose; unyielding ; stubborn . Synonyms: unrelenting , pertinacious , obstinate , resolved stubbornly continued. a stiff battle. firm against any tendency to decrease, as stock-market prices. rigidly formal; cold and unfriendly, as people, manners, or proceedings. Synonyms: prim , constrained , reserved lacking ease and grace; awkward . a stiff style of writing. Synonyms: inelegant , graceless excessively regular or formal, as a design; not graceful in form or arrangement. laborious or difficult, as a task. severe or harsh, as a penalty or demand. excessive; unusually high or great. $50 is pretty stiff to pay for that. firm from tension; taut . to keep a stiff rein. relatively firm in consistency, as semisolid matter; thick . a stiff jelly; a stiff batter. dense or compact; not friable. stiff soil. Nautical. (of a vessel) having a high resistance to rolling; stable (opposed to crank ). Scot. and North England. sturdy, stout, or strongly built. Australian Slang. out of luck; unfortunate. noun Slang. a dead body; corpse. a formal or priggish person. a poor tipper; tightwad. a drunk. Slang. a fellow. lucky stiff; poor stiff. a tramp; hobo. a laborer. Slang. a forged check. a promissory note or bill of exchange. a letter or note, especially if secret or smuggled. Slang. a contestant, especially a racehorse, sure to lose. adverb in or to a firm or rigid state. The wet shirt was frozen stiff. completely, intensely, or extremely: We're scared stiff. I'm bored stiff by these lectures. We're scared stiff. verb (used with object) stiffs , present (3rd person singular) stiffed , past participle, past stiffing present participle Slang. to fail or refuse to tip (a waiter, porter, etc.). Slang. to cheat; swindle ; do out of . The company stiffed me out of a week's pay. stiff British / stɪf / adjective not easily bent; rigid; inflexible not working or moving easily or smoothly a stiff handle difficult to accept in its severity or harshness a stiff punishment moving with pain or difficulty; not supple a stiff neck difficult; arduous a stiff climb unrelaxed or awkward; formal firmer than liquid in consistency; thick or viscous powerful; strong a stiff breeze a stiff drink excessively high a stiff price nautical (of a sailing vessel) relatively resistant to heeling or rolling Compare tender 1 lacking grace or attractiveness stubborn or stubbornly maintained a stiff fight obsolete tightly stretched; taut slang unlucky slang intoxicated See lip informal amply provided with \"Collins English Dictionary — Complete & Unabridged\" 2012 Digital Edition © William Collins Sons & Co. Ltd. 1979, 1986 © HarperCollins Publishers 1998, 2000, 2003, 2005, 2006, 2007, 2009, 2012 noun slang a corpse slang anything thought to be a loser or a failure; flop \"Collins English Dictionary — Complete & Unabridged\" 2012 Digital Edition © William Collins Sons & Co. Ltd. 1979, 1986 © HarperCollins Publishers 1998, 2000, 2003, 2005, 2006, 2007, 2009, 2012 adverb completely or utterly bored stiff frozen stiff \"Collins English Dictionary — Complete & Unabridged\" 2012 Digital Edition © William Collins Sons & Co. Ltd. 1979, 1986 © HarperCollins Publishers 1998, 2000, 2003, 2005, 2006, 2007, 2009, 2012 verb slang (intr) to fail the film stiffed slang (tr) to cheat or swindle slang (tr) to kill \"Collins English Dictionary — Complete & Unabridged\" 2012 Digital Edition © William Collins Sons & Co. Ltd. 1979, 1986 © HarperCollins Publishers 1998, 2000, 2003, 2005, 2006, 2007, 2009, 2012 stiff Idioms More idioms and phrases containing stiff bore to death (stiff) keep a stiff upper lip scare out of one's wits (stiff) Synonym Usage See firm 1 . Other Word Forms Derived Forms stiffness noun overstiff adjective semistiff adjective stiffish adjective unstiff adjective overstiffly adverb semistiffly adverb stiffly adverb unstiffly adverb Inflected Forms Adjectives stiffer comparative stiffest superlative Participles stiffing present stiffed past Conjugated Forms Present stiff simple stiffs simple have stiffed perfect has stiffed perfect am stiffing progressive are stiffing progressive is stiffing progressive have been stiffing perfect progressive has been stiffing perfect progressive Past stiffed simple had stiffed perfect was stiffing progressive were stiffing progressive had been stiffing perfect progressive Future will stiff simple will have stiffed perfect will be stiffing progressive will have been stiffing perfect progressive Etymology Origin of stiff First recorded before 1000; Middle English stif, stijf, Old English stīf; cognate with German steif, Old Norse stífr; akin to Latin stīpāre “to crowd, press” ( see steeve 1 ( def. ) , stifle 1 ) Explanation Stiff things don’t bend or move easily. Dead bodies and tree branches are often stiff , and your back might feel stiff if you sit for too long. But to stiff the wait staff is to skip the tip. Bad idea. If a doorknob is stiff, it won't turn smoothly, and if the smile on your face is stiff, it’s frozen and unnatural looking. When a person is stiff, they are artificial and unrelaxed — unless they're \"scared stiff \" or \"bored stiff .\" A regular guy is a working stiff. Another colloquial meaning of stiff is \"to underpay, or to cheat.” Also, a stiff drink has a lot of alcohol. A dead body is sometimes cal",
+          "sha256_10": "fc752f3dd0",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/stiff",
+          "title": "STIFF definition in American English",
+          "tier": "C",
+          "text": "stiff in American English · 1. hard to bend or stretch; rigid; firm; not flexible or pliant · 2. hard to move or operate; not free or limber · 3. stretched ...Read more",
+          "sha256_10": "d6c022482b",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.vocabulary.com/dictionary/stiff",
+          "title": "Stiff - Definition, Meaning & Synonyms | Vocabulary.com",
+          "tier": "C",
+          "text": "Stiff - Definition, Meaning & Synonyms | Vocabulary.com SKIP TO CONTENT stiff /stɪf/ /stɪf/ IPA guide Other forms: stiffer; stiffest; stiffs Stiff things don’t bend or move easily. Dead bodies and tree branches are often stiff , and your back might feel stiff if you sit for too long. But to stiff the wait staff is to skip the tip. Bad idea. If a doorknob is stiff, it won't turn smoothly, and if the smile on your face is stiff, it’s frozen and unnatural looking. When a person is stiff, they are artificial and unrelaxed — unless they're \"scared stiff \" or \"bored stiff .\" A regular guy is a working stiff. Another colloquial meaning of stiff is \"to underpay, or to cheat.” Also, a stiff drink has a lot of alcohol. A dead body is sometimes called a stiff, but it’s rude. Definitions of stiff adjective incapable of or resistant to bending “a palace guardsman stiff as a poker” “ stiff hair” “a stiff neck” synonyms: rigid inflexible resistant to being bent adjective not moving or operating freely “a stiff hinge” synonyms: immobile not capable of movement or of being moved adjective rigidly formal “the letter was stiff and formal” synonyms: buckram , starchy formal being in accord with established forms and conventions and requirements (as e.g. of formal dress) adjective marked by firm determination or resolution; not shakable synonyms: firm , steadfast , steady , unbendable , unfaltering , unshakable , unwavering resolute firm in purpose or belief; characterized by firmness and determination adverb in a stiff manner synonyms: stiffly adjective powerful “a stiff current” “a stiff breeze” synonyms: strong having strength or power greater than average or expected adjective having a strong physiological or chemical effect synonyms: potent , strong effective , effectual , efficacious producing or capable of producing an intended result or having a striking effect fertile capable of reproducing equipotent having equal strength or efficacy multipotent able to many things impactful , powerful having great power or force or potency or effect noun the dead body of a human being synonyms: cadaver , clay , corpse , remains see more see less types: cremains the remains of a dead body after cremation type of: body , dead body a natural object consisting of a dead animal or person noun an ordinary man “a lucky stiff ” “a working stiff ” see more see less type of: adult male , man an adult person who is male (as opposed to a woman) adverb extremely “bored stiff ” “frightened stiff ” adjective very drunk synonyms: cockeyed drunk , inebriated , intoxicated stupefied or excited by a chemical substance (especially alcohol) Pronunciation US /stɪf/ UK /stɪf/ Cite this entry Style: MLA MLA APA Chicago Copy citation DISCLAIMER: These example sentences appear in various news sources and books to reflect the usage of the word ‘stiff' . Views expressed in the examples do not represent the opinion of Vocabulary.com or its editors. Send us feedback Word Family Vocabulary lists containing stiff Engineering - Introductory Learn these terms and build a solid engineering vocabulary. This comprehensive list covers simple machines, electricity, force and momentum, building materials and structural elements, and much more. This list is sure to cement your understanding of engineering. Civil Engineering Steel yourself for this list of civil engineering terms, and learn all about the design and construction of public infrastructure such as bridges and dams. You'll review beams, joints, cables, and other structural elements, as well as hydraulics, resilience, tension, and much more. This list is dynamite! Engineering - Middle School Learn these terms and build a solid engineering vocabulary. This comprehensive list covers simple machines, electricity, force and momentum, building materials and structural elements, and much more. This list is sure to cement your understanding of engineering. MORE VOCABULARY LISTS 2 million people are mastering new words. Master a word Sign up now (it’s free!) Whether you’re a teacher or a learner, Vocabulary.com can put you or your class on the path to systematic vocabulary improvement. Get started",
+          "sha256_10": "2cadb25bab",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/mechanotransduction",
+          "title": "Mechanotransduction - an overview | ScienceDirect Topics",
+          "tier": "C",
+          "text": "Mechanotransduction is defined as the process by which mechanical stimuli are sensed by plasma membrane components and transmitted as signals through the cytoplasm to the nucleus, resulting in alterations in gene expression. This process involves complex networks of proteins that facilitate communication between the cytoplasm and the nucleus, playing a critical role in development and potentially influencing disease mechanisms. Mechanotransduction is the process by which the environment of a cell or tissue can physically affect intracellular processes. Mechanotransduction not only plays a critical role in cell function and viability, but it is also highly impactful in disease states, where extracellular environments are altered and cell confluency within tissues is affected by cell dropout or deposition, thus altering local strains and stresses at the cell surface, and inducing specific cell signaling mechanisms. For example, a key mechanotransducer, transcriptional co-activator with PDZ-binding motif (TAZ), is localized to the nucleus and more highly expressed in corneal endothelial cells with Fuchs’ endothelial corneal dystrophy (FECD), specifically near the site of topographical changes in their ECM known as guttae(Leonard et al., 2023).",
+          "sha256_10": "32b2b8583e",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/topics/immunology-and-microbiology/mechanotransduction",
+          "title": "Mechanotransduction - an overview | ScienceDirect Topics",
+          "tier": "C",
+          "text": "Mechanotransduction is defined as the process by which mechanical forces applied to a cell or tissue are converted into chemical and biological responses. This involves sensors such as ion channels and G-protein-coupled receptors, which rely on their connection to the cytoskeleton for effective transduction of these forces. The process of mechanotransduction refers to cellular mechanisms by which load-bearing cells sense physical forces, transduce the forces into biochemical signals, and generate appropriate responses leading to alterations in cellular structure and function. The signal transduction pathways that are activated in response to mechanical forces include many unique components as well as elements shared by other signaling pathways. There is also evidence that mechanical forces (generated by passive stretch and active tension development of cardiomyocytes) are “sensed” by costameres and FA complexes and transduced into biochemical signals, leading to sarcomeric assembly and altered gene expression.",
+          "sha256_10": "3d32ef5e21",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves a highly specific molecular biology mechanism regarding stem cell differentiation and mechanobiology, which requires verification against scientific literature and cannot be assumed as stable general knowledge."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Stiff substrates encourage mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:43:36.051419+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 22109,
+        "output_tokens": 3229
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 109,
+          "output_tokens": 303
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 149,
+          "output_tokens": 367
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 347,
+          "output_tokens": 76
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5302,
+          "output_tokens": 686
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5248,
+          "output_tokens": 479
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5469,
+          "output_tokens": 646
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5485,
+          "output_tokens": 672
+        }
+      ]
+    }
+  }
+}

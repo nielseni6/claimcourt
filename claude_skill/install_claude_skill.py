@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -56,8 +57,8 @@ def main() -> None:
     content = (Path(__file__).parent / "SKILL.md.template").read_text(encoding="utf-8")
     for token, value in subs.items():
         content = content.replace(token, value)
-    leftover = [t for t in subs if t in content]
-    if leftover:  # template/installer drift guard
+    leftover = sorted(set(re.findall(r"\{\{[A-Z_]+\}\}", content)))
+    if leftover:  # template/installer drift guard (catches tokens this script doesn't know)
         sys.exit(f"internal error: unreplaced tokens {leftover}")
 
     dest = skills / "claimcourt" / "SKILL.md"

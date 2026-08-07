@@ -1,0 +1,258 @@
+{
+  "claim_id": "climatefever_2119",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "Lindzen and Choi find low climate sensitivity",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 2,
+      "true": 2,
+      "uncertain": 1
+    },
+    "status_agreement": 0.2,
+    "disputed_by": [
+      "The broader climate science community, the IPCC, and numerous published methodological critiques (e.g., Trenberth, Dessler, Murphy & Forster).",
+      "Trenberth et al. 2010, Dessler 2010, Murphy & Forster 2010, Chung et al. 2010, Zhou et al. 2013, IPCC AR5/AR6, U.S. National Academies, Royal Society",
+      "Trenberth et al. 2010; Dessler 2010; Murphy & Forster 2010; Chung et al. 2010; Zhou et al. 2013; IPCC AR5 and AR6; U.S. National Academies; Royal Society — all identifying methodological flaws in the lagged regression approach and finding inconsistent results when robust methods are applied to better data (CERES, longer records)."
+    ],
+    "flag_reason": "truth-polar-conflict",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The broader climate science community, the IPCC, and numerous published methodological critiques (e.g., Trenberth, Dessler, Murphy & Forster).",
+        "would_settle": "Re-analysis using corrected methodologies and longer, more robust datasets (e.g., CERES), which has already been done and consistently refutes the L&C result in favor of the consensus range.",
+        "justification": "While it is a bibliographic fact that Lindzen and Choi published papers concluding low sensitivity, the scientific claim that their finding is valid is settled as false due to severe, widely recognized methodological artifacts."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "The claim is settled by the publication record; no further evidence needed.",
+        "justification": "Lindzen and Choi's 2009 and 2011 papers explicitly report a low equilibrium climate sensitivity (~0.5–0.7°C per CO2 doubling), making the claim a matter of publication record. The scientific dispute concerns the validity of their methodology, not the existence of their finding."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Directly reading the published papers by Lindzen and Choi (2009, 2011) confirms that their analysis concluded climate sensitivity is low (approximately 0.5–0.7°C).",
+        "justification": "It is an indisputable historical fact that Lindzen and Choi's papers concluded that climate sensitivity is low, although the scientific validity of this finding has been overwhelmingly rejected by the broader climate science community."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Trenberth et al. 2010; Dessler 2010; Murphy & Forster 2010; Chung et al. 2010; Zhou et al. 2013; IPCC AR5 and AR6; U.S. National Academies; Royal Society — all identifying methodological flaws in the lagged regression approach and finding inconsistent results when robust methods are applied to better data (CERES, longer records).",
+        "would_settle": "Reanalysis using their lagged-regression method on independent satellite datasets (e.g., CERES), with explicit treatment of ocean heat uptake, sensitivity testing across lag choices and data versions, and extension beyond the short tropical ERBE record to global, longer-term observations.",
+        "justification": "Lindzen and Choi did report low climate sensitivity (~0.5–0.7°C) in their 2009 and 2011 papers, but the substantive claim that their finding represents valid evidence for low sensitivity is actively disputed: multiple peer-reviewed critiques identify methodological problems, and subsequent analyses with superior data and methods yield sensitivity estimates consistent with the IPCC AR6 likely range of 2.5–4°C."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Trenberth et al. 2010, Dessler 2010, Murphy & Forster 2010, Chung et al. 2010, Zhou et al. 2013, IPCC AR5/AR6, U.S. National Academies, Royal Society",
+        "would_settle": "Already settled: multiple independent reanalyses using longer, higher-quality satellite records (CERES) and corrected methods yield sensitivity consistent with the 2.5–4°C consensus range, and the specific Lindzen & Choi result has been shown to be a methodological artifact.",
+        "justification": "The claim that Lindzen and Choi's work robustly demonstrates low climate sensitivity is a settled falsehood. Their specific findings have been thoroughly debunked in the peer-reviewed literature due to identified methodological flaws, and subsequent analyses using improved data and methods consistently support the consensus sensitivity range."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Lindzen and Choi (2009, GRL; 2011, APJAS) published analyses of ERBE satellite radiation data using a lagged regression method on tropical observations, reporting an equilibrium climate sensitivity of ~0.5–0.7°C per CO2 doubling. A small number of contrarian researchers and think tanks cite these papers as evidence for low sensitivity.",
+      "dispute_summary": "The broader climate science community, IPCC (AR5, AR6), U.S. National Academies, Royal Society, and numerous published critiques (Trenberth et al. 2010; Dessler 2010; Murphy & Forster 2010; Chung et al. 2010; Zhou et al. 2013) dispute the methodology and conclusions. Key flaws identified: extrapolation from tropics to globe, regression artifacts from monthly data and lag choices, neglect of ocean heat uptake, short record length, and sensitivity to dataset version. When robust methods are applied to the same or better data (CERES, longer records), results are consistent with the consensus range of 2.5–4°C (AR6 likely range).",
+      "belief_origin": "The belief that Lindzen & Choi's low-sensitivity finding is valid originates from climate-skeptic networks, certain think tanks (e.g., Cato, Heartland, GWPF), and media outlets that amplify outlier studies. The papers passed peer review in reputable journals but were subsequently heavily critiqued and largely superseded; the persistence of the claim reflects motivated reasoning and the policy convenience of low sensitivity.",
+      "dispute_credibility": 95.0,
+      "note": "The claim is factually true in the narrow sense that Lindzen and Choi *published* a low-sensitivity estimate, but as a settled fact implying scientific validity it is contradicted by the overwhelming weight of evidence and expert consensus."
+    }
+  },
+  "manifest": {
+    "task": "Lindzen and Choi find low climate sensitivity",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:18:40.776723+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3910,
+        "output_tokens": 8397
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 302,
+          "output_tokens": 1516
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 671,
+          "output_tokens": 215
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 691,
+          "output_tokens": 1193
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 820,
+          "output_tokens": 917
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 713,
+          "output_tokens": 1905
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 713,
+          "output_tokens": 2651
+        }
+      ]
+    }
+  }
+}

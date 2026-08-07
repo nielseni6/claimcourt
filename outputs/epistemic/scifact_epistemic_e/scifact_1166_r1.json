@@ -1,0 +1,257 @@
+{
+  "claim_id": "scifact_1166",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "The H2A-H2B eviction defect is compensated for by other histone chaperone(s).",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Many molecular biologists and chromatin experts who argue compensation is highly incomplete, context-dependent, and that chaperones have specialized non-redundant roles",
+      "Many molecular biologists argue that compensation is highly incomplete and context-dependent, pointing to persistent defects like cryptic transcription and altered nucleosome density that alternative chaperones cannot fully prevent.",
+      "Molecular biologists and biochemists who emphasize the specialized, non-redundant mechanistic niches of individual chaperones and point to persistent pathological phenotypes when primary chaperones are lost.",
+      "Molecular biologists studying chromatin dynamics and transcription fidelity",
+      "Molecular biologists who argue compensation is highly incomplete and context-dependent, citing distinct pathological phenotypes (cryptic transcription, altered nucleosome density) that alternative chaperones cannot rescue, supporting non-redundant specialized roles."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Molecular biologists and biochemists who emphasize the specialized, non-redundant mechanistic niches of individual chaperones and point to persistent pathological phenotypes when primary chaperones are lost.",
+        "would_settle": "High-resolution, quantitative in vivo mapping of nucleosome eviction rates, occupancy, and transcription fidelity across single and combinatorial chaperone knockouts to definitively measure the extent of functional overlap.",
+        "justification": "While genetic interaction screens demonstrate partial redundancy that maintains cell viability, detailed biochemical and genomic profiling reveals that alternative chaperones cannot fully prevent pathological phenotypes, making the completeness and physiological equivalence of this compensation an active debate."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Many molecular biologists and chromatin experts who argue compensation is highly incomplete, context-dependent, and that chaperones have specialized non-redundant roles",
+        "would_settle": "Comprehensive quantitative studies measuring the extent of functional compensation across diverse genomic contexts and conditions, distinguishing between genetic redundancy (viability) and physiological equivalence (prevention of cryptic transcription, nucleosome density defects, transcription stress)",
+        "justification": "Genetic screens show partial compensation allowing cell viability, but detailed biochemical and genomic profiling reveals alternative chaperones cannot fully prevent distinct pathological phenotypes, creating active debate about the degree and nature of redundancy versus specialization."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Molecular biologists studying chromatin dynamics and transcription fidelity",
+        "would_settle": "Definitive genomic and biochemical assays demonstrating whether alternative chaperones can fully restore wild-type nucleosome density and prevent cryptic transcription in the complete absence of primary H2A-H2B eviction chaperones.",
+        "justification": "While genetic redundancy allows for cell viability (partial compensation), molecular evidence shows that alternative chaperones cannot fully prevent specific pathological defects like cryptic transcription, making the claim of 'compensation' highly contested depending on whether one defines it by cell survival or physiological equivalence."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 65.0,
+        "disputed_by": "Molecular biologists who argue compensation is highly incomplete and context-dependent, citing distinct pathological phenotypes (cryptic transcription, altered nucleosome density) that alternative chaperones cannot rescue, supporting non-redundant specialized roles.",
+        "would_settle": "Quantitative genetic and biochemical studies measuring the degree of functional overlap across diverse physiological contexts (transcription, replication, repair) when primary H2A-H2B eviction chaperones like FACT are compromised, combined with genome-wide profiling of nucleosome occupancy and transcription fidelity in combinatorial chaperone mutants.",
+        "justification": "The dispute map reveals genuine expert disagreement: genetic interaction data support partial functional redundancy among H2A-H2B chaperones, but biochemical and genomic studies increasingly show specialized, non-overlapping roles. The unqualified claim of compensation goes beyond what is settled, since even proponents acknowledge only partial rescue of specific phenotypes, while critics argue the compensation fails to prevent core pathological outcomes."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Many molecular biologists argue that compensation is highly incomplete and context-dependent, pointing to persistent defects like cryptic transcription and altered nucleosome density that alternative chaperones cannot fully prevent.",
+        "would_settle": "Comprehensive rescue experiments demonstrating that other chaperones can fully restore wild-type chromatin dynamics and transcription in the absence of primary H2A-H2B eviction chaperones, or conversely, a systematic demonstration that no combination of chaperones can fully compensate for the loss of primary eviction activity.",
+        "justification": "The claim is actively contested: genetic studies show partial redundancy, but detailed functional analyses reveal specialized, non-redundant roles of individual chaperones, and compensation is incomplete, leading to pathological phenotypes."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Genetic and biochemical studies in model organisms (such as Saccharomyces cerevisiae) demonstrate significant functional redundancy among histone chaperones. When primary chaperones responsible for H2A-H2B eviction and deposition (such as the FACT complex) are compromised or mutated, other chaperones (such as Nap1, Spt6, or Asf1) and chromatin remodelers can partially compensate, allowing for cell viability and maintaining basic chromatin transcription and assembly processes.",
+      "dispute_summary": "Many molecular biologists argue that this compensation is highly incomplete and context-dependent. While cells may remain viable due to overlapping backup pathways, the loss of primary H2A-H2B eviction chaperones leads to distinct pathological phenotypes—such as widespread cryptic transcription initiation, altered nucleosome density, and transcription stress—that alternative chaperones cannot fully prevent. This suggests that chaperones have highly specialized, non-redundant roles in vivo rather than acting as interchangeable backups.",
+      "belief_origin": "The concept of compensation arises from genetic interaction screens (e.g., synthetic lethality assays in yeast) showing that deleting multiple chaperone genes simultaneously is far more detrimental than single deletions, pointing to overlapping survival pathways. However, detailed biochemical and genomic profiling has increasingly highlighted the unique, non-overlapping mechanistic niches of individual chaperones, leading to a divergence between genetic 'redundancy' and physiological 'equivalence'.",
+      "dispute_credibility": 40.0,
+      "note": "The dispute is a standard scientific debate regarding the limits of genetic redundancy versus functional specificity in chromatin biology, rather than a rejection of established facts."
+    }
+  },
+  "manifest": {
+    "task": "The H2A-H2B eviction defect is compensated for by other histone chaperone(s).",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T01:02:22.563780+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 2935,
+        "output_tokens": 6510
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 301,
+          "output_tokens": 1244
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 639,
+          "output_tokens": 1224
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 644,
+          "output_tokens": 794
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 0,
+          "output_tokens": 745
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 667,
+          "output_tokens": 983
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 684,
+          "output_tokens": 1520
+        }
+      ]
+    }
+  }
+}

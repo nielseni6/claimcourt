@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2083",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 4,
+    "claim": "Climategate CRU emails suggest conspiracy",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate change skeptics and some commentators who selectively quote the emails",
+      "Climate change skeptics and some political commentators",
+      "Climate change skeptics, bloggers, and political commentators",
+      "Multiple independent investigations including the UK House of Commons Science and Technology Committee, the Independent Climate Change Email Review (Sir Muir Russell), the US EPA, and Penn State University all found no evidence of scientific misconduct, data manipulation, or conspiracy in the CRU emails.",
+      "climate change skeptics and some commentators (interpretations rejected by formal investigations)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate change skeptics, bloggers, and political commentators",
+        "would_settle": "Already settled by multiple independent investigations (e.g., Muir Russell review, UK Parliament, US EPA, Penn State) which found no evidence of misconduct or conspiracy.",
+        "justification": "Multiple independent, authoritative investigations conclusively found no evidence of scientific conspiracy or data manipulation in the emails, rendering the conspiracy narrative a thoroughly debunked myth."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "climate change skeptics and some commentators (interpretations rejected by formal investigations)",
+        "would_settle": "already settled by multiple independent investigations (UK House of Commons Science and Technology Committee, Independent Climate Change Email Review, US EPA, etc.)",
+        "justification": "Multiple independent investigations examined the Climategate emails and found no evidence of conspiracy, data manipulation, or scientific misconduct; the appearance of conspiracy arose from selective quoting and misinterpretation of technical phrases (e.g., 'hide the decline' referred to a known statistical technique for proxy data divergence)."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate change skeptics and some political commentators",
+        "would_settle": "An independent, rigorous investigation finding evidence of actual data manipulation or scientific misconduct, which multiple previous investigations failed to find.",
+        "justification": "Multiple independent international investigations thoroughly reviewed the emails and concluded there was no evidence of a conspiracy, data manipulation, or scientific misconduct."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Multiple independent investigations including the UK House of Commons Science and Technology Committee, the Independent Climate Change Email Review (Sir Muir Russell), the US EPA, and Penn State University all found no evidence of scientific misconduct, data manipulation, or conspiracy in the CRU emails.",
+        "would_settle": "Already settled by multiple independent investigations that examined the emails in full context and found no evidence of conspiracy; the alleged incriminating phrases (e.g., 'hide the decline') refer to standard, documented statistical techniques for handling proxy data divergence, not concealment of a temperature trend.",
+        "justification": "The claim is presented as settled fact but is actually false: at least six independent investigations reviewed the emails and concluded there was no evidence of conspiracy or misconduct, and the selectively quoted phrases were taken out of context from routine methodological discussions."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Climate change skeptics and some commentators who selectively quote the emails",
+        "would_settle": "The claim is already settled by multiple independent formal investigations that found no evidence of conspiracy or scientific misconduct.",
+        "justification": "Multiple independent formal investigations examined the emails and found no evidence of conspiracy or data manipulation; the 'hide the decline' phrase was a known statistical technique taken out of context, and the scientific consensus on climate change does not depend on the CRU."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Multiple independent investigations (UK House of Commons Science and Technology Committee, Independent Climate Change Email Review led by Sir Muir Russell, US Environmental Protection Agency, and others) examined the Climategate emails and found no evidence of scientific misconduct, data manipulation, or conspiracy. The scientific consensus on anthropogenic climate change remains robust and is supported by multiple lines of evidence from institutions worldwide, not dependent on the CRU.",
+      "dispute_summary": "Climate change skeptics and some commentators argue that the emails reveal a pattern of conspiratorial behavior, including efforts to suppress dissenting research, manipulate peer review, and hide data. They point to specific phrases (e.g., 'hide the decline') as evidence of data manipulation. However, these interpretations have been rejected by formal investigations, which found the quoted phrases referred to well-known methodological discussions taken out of context.",
+      "belief_origin": "The belief originated from the unauthorized release of emails in 2009, timed shortly before the Copenhagen climate summit. Selective quoting of technical jargon by bloggers and media outlets created a narrative of conspiracy. The phrase 'hide the decline' was widely misinterpreted; it referred to a known statistical technique for handling proxy data divergence, not hiding a global temperature decline. The initial media storm and political amplification cemented the belief before investigations could conclude.",
+      "dispute_credibility": 5.0,
+      "note": "The dispute relies on out-of-context quotations and has been systematically rejected by formal inquiries. A careful expert reviewer would find the conspiracy claim unsupported by the full record and subsequent investigations."
+    }
+  },
+  "manifest": {
+    "task": "Climategate CRU emails suggest conspiracy",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:58:04.964141+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3561,
+        "output_tokens": 3332
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 282,
+          "output_tokens": 326
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 610,
+          "output_tokens": 129
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 620,
+          "output_tokens": 532
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 763,
+          "output_tokens": 426
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 643,
+          "output_tokens": 582
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 643,
+          "output_tokens": 1337
+        }
+      ]
+    }
+  }
+}

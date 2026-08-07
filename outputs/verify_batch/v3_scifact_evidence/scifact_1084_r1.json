@@ -1,0 +1,357 @@
+{
+  "claim_id": "scifact_1084",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Side effects associated with antidepressants increases risk of stroke.",
+    "verdict": "contested",
+    "agreement": 0.75,
+    "mean_confidence": 85.0,
+    "votes": {
+      "contested": 3,
+      "true": 1
+    },
+    "checkability_votes": {
+      "contested": 3,
+      "well-established": 1
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "true"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 6,
+    "cited_items_union": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "The evidence indicates that while certain antidepressants (like SSRIs) are associated with an increased risk of hemorrhagic stroke in specific populations due to reduced platelet aggregation, they do not increase the risk of ischemic stroke, and other studies show no increased bleeding risk in most stroke survivors, making the blanket claim contested.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "Evidence shows conflicting results: some studies associate SSRIs with increased hemorrhagic stroke risk in specific populations (older adults with TBI, young veterans with PTSD) and meta-analyses, while others find no increased risk for ischemic stroke and indicate SSRIs/SNRIs are safe for most stroke survivors except when combined with dual antiplatelet therapy. Other antidepressant classes show different risk profiles, making the general claim neither clearly true nor false.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple studies and medical reviews show that certain antidepressants, particularly SSRIs, are associated with an increased risk of hemorrhagic stroke due to side effects that reduce platelet aggregation and impair blood clotting.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "The evidence is mixed: multiple studies (items 0, 1, 2) show SSRIs are associated with increased risk of hemorrhagic stroke, while other studies (items 3, 5) show no increased risk for ischemic stroke or general safety in stroke survivors. The claim is also vaguely worded ('side effects associated with antidepressants'), and the absolute risk increase is small. The relationship between antidepressants and stroke risk is not cleanly settled.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple large-scale observational studies and meta-analyses have found a statistically significant association between the use of certain antidepressants, particularly SSRIs, and a modestly increased risk of hemorrhagic and ischemic stroke, though the absolute risk is small."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "antidepressants side effects stroke risk",
+        "SSRIs and stroke risk",
+        "antidepressants stroke risk fact check"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:44:41.201401+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5040609",
+          "title": "Risk of stroke among older Medicare antidepressant users with traumatic brain injury",
+          "tier": "A",
+          "text": "Risk of stroke among older Medicare antidepressant users with traumatic brain injury - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice J Head Trauma Rehabil . Author manuscript; available in PMC: 2018 Jan 1. Published in final edited form as: J Head Trauma Rehabil. 2017 Jan-Feb;32(1):E42–E49. doi: 10.1097/HTR.0000000000000231 Risk of stroke among older Medicare antidepressant users with traumatic brain injury Bilal Khokhar Bilal Khokhar , MA 1 Department of Pharmaceutical Health Services Research, University of Maryland School of Pharmacy, Baltimore, MD (Mr. Khokhar and Dr. Simoni-Wastila); and Department of Epidemiology and Public Health, University of Maryland School of Medicine, Baltimore, MD (Dr. Albrecht) Find articles by Bilal Khokhar 1 , Linda Simoni-Wastila Linda Simoni-Wastila , PhD 1 Department of Pharmaceutical Health Services Research, University of Maryland School of Pharmacy, Baltimore, MD (Mr. Khokhar and Dr. Simoni-Wastila); and Department of Epidemiology and Public Health, University of Maryland School of Medicine, Baltimore, MD (Dr. Albrecht) Find articles by Linda Simoni-Wastila 1 , Jennifer S Albrecht Jennifer S Albrecht , PhD 1 Department of Pharmaceutical Health Services Research, University of Maryland School of Pharmacy, Baltimore, MD (Mr. Khokhar and Dr. Simoni-Wastila); and Department of Epidemiology and Public Health, University of Maryland School of Medicine, Baltimore, MD (Dr. Albrecht) Find articles by Jennifer S Albrecht 1 Author information Copyright and License information 1 Department of Pharmaceutical Health Services Research, University of Maryland School of Pharmacy, Baltimore, MD (Mr. Khokhar and Dr. Simoni-Wastila); and Department of Epidemiology and Public Health, University of Maryland School of Medicine, Baltimore, MD (Dr. Albrecht) ✉ Corresponding Author: Bilal Khokhar, MA, Department of Pharmaceutical Health Services Research, University of Maryland School of Pharmacy, 220 Arch Street, 12th floor, Baltimore, MD 21201, Phone: 410-706-2063, Fax: 410-706-5394, bkhokh1@umaryland.edu PMC Copyright notice PMCID: PMC5040609 NIHMSID: NIHMS749270 PMID: 27022963 The publisher's version of this article is available at J Head Trauma Rehabil Abstract Objective To estimate the risk of stroke associated with new antidepressant use among older adults with traumatic brain injury (TBI). Participants 64,214 Medicare beneficiaries aged ≥65 years meeting inclusion criteria and hospitalized with a TBI during 2006 to 2010. Design New user design. Generalized estimating equations were used to estimate the relative risks (RR) of stroke. Main Measures Primary exposure was new antidepressant use following TBI identified through Medicare Part D claims. The primary outcome was stroke following TBI. Ischemic and hemorrhagic stroke were secondary outcomes. Results 20,859 (32%) beneficiaries used an antidepressant at least once following TBI. Selective serotonin reuptake inhibitors (SSRIs) accounted for the majority of antidepressant use. SSRI use was associated with an increased risk of hemorrhagic stroke (relative risk (RR)= 1.26; 95% confidence interval (CI)= 1.06, 1.50), but not ischemic stroke (RR=1.04; 95% CI= 0.94, 1.15). The SSRIs escitalopram (RR 1.33, 95% CI: 1.02, 1.74) and sertraline (RR=1.46; 95% CI= 1.10, 1.94) were associated with an increase in the risk of hemorrhagic stroke. Conclusion Findings from this study will aid prescribers in choosing appropriate antidepressants to treat depression in older adults with TBI. Keywords: Older adults, Medicare, Traumatic Brain Injury, SSRI, Stroke Traumatic brain injury (TBI) is a major health problem among older adults. 1 , 2 In the United States, more than 50% of TBIs occur in adults aged 50 years and older. 3 Moreover, the rates of TBI hospitalization and mortality among adults over 65 years old are greater than that of the general population. 4 – 6 TBI is associated with an increased risk of stroke. 7 – 9 A large study conducted in the US reported a significant increase in the hazard of stroke among patients with TBI aged 50 and older compared to trauma patients without TBI. 7 A study of Medicare beneficiaries aged 65 and older compared the rates of ischemic and hemorrhagic stroke prior to and following TBI and reported hazard rates for hemorrhagic and ischemic stroke of 6.3 and 1.3, respectively. 9 Among older adults, depression also is common following TBI. 10 – 11 Selective serotonin reuptake inhibitors (SSRIs) are the most commonly prescribed pharmacological treatment for depression in patients with a TBI. 12 – 13 However, SSRIs decrease platelet aggregation, which can increase the risk of hemorrhagic stroke. 14 , 15 SSRIs also may increase the risk of ischemic stroke through vasoconstriction caused by serotoninergic activation. 16 , 17 Consequently, SSRI use may amplify the risk of stroke in individuals with TBI. Thus, the objective of this study was to estimate the risk of stroke among older Medicare beneficiaries with TBI who use SSRIs. We hypothesized that SSRI use would be associated with an increased risk of stroke following TBI among older Medicare beneficiaries. A secondary objective was to assess the risk of stroke associated with other antidepressant use. Methods Data and Sample This study used Medicare administrative claims data from the Centers for Medicare and Medicaid Services (CMS) Chronic Condition Data Warehouse (CCW) that ",
+          "sha256_10": "4710fc9385",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.heart.org/en/news/2020/12/10/certain-antidepressants-might-increase-stroke-risk-for-young-adults-with-ptsd",
+          "title": "Certain antidepressants might increase stroke risk for young adults with PTSD | American Heart Association",
+          "tier": "C",
+          "text": "Certain antidepressants might increase stroke risk for young adults with PTSD | American Heart Association Please note: This article was published more than two years ago, so some information may be outdated. If you have questions about your health, always contact a health care professional. (Hiroshi Watanabe/DigitalVision, Getty Images) Certain types of antidepressants might be better than others for treating PTSD because they carry a lower risk of stroke, according to a new study. The research, published Thursday in the American Heart Association journal Stroke , looked at data from 1.1 million U.S. veterans. It's the largest-ever investigation of post-traumatic stress disorder and antidepressant-associated stroke risk in young adults, according to the study authors. Past research shows young adults with PTSD may be more likely to have a major stroke or a transient ischemic attack, called a TIA, by middle age. Even though strokes are often considered an older person's disease, for adults younger than 45, nearly half of all strokes are hemorrhagic, which occur when a weakened blood vessel ruptures and bleeds into the brain. \"Unfortunately, stroke cases among young adults are on the rise,\" said lead author Allison Gaffey. \"Traditional risk factors for stroke, such as hypertension or high blood pressure, may relate to some of the increase, but it is also important to examine if other underappreciated factors could uniquely impact young adults.\" The study looked at 13 years of data from young and middle-aged veterans who served in the most recent wars in Iraq and Afghanistan. Researchers then zeroed in on the stroke risks, independently and combined, among participants who had PTSD and those who took two types of medications commonly used to treat PTSD – selective serotonin reuptake inhibitors, or SSRIs, and serotonin and norepinephrine reuptake inhibitors, or SNRIs. The results showed taking SSRI medication carried a 45% greater risk of hemorrhagic stroke. A strong association wasn't shown between stroke risk and using SNRI medication or for those who had a diagnosis of PTSD, independent of taking medicine for it. \"These results suggest that SSRI use may be a potent risk factor for developing hemorrhagic stroke at young ages,\" said Gaffey, a clinical psychologist and postdoctoral associate in cardiovascular medicine at Yale School of Medicine in New Haven, Connecticut. \"We know that people with a history of trauma may be more likely to engage in unhealthy lifestyle behaviors, such as smoking, or have other traditional risk factors for stroke, such as obesity. Even when we account for these risk factors and frequency of visits to a health care provider, use of SSRIs remains a primary predictor of hemorrhagic stroke in young people.\" Although the study couldn't answer why SSRIs might increase stroke risk, Gaffey said possible causes could be that the medication can reduce the ability of platelets to clot, can decrease platelet count, and has been associated with bleeding in the stomach. Platelets are specialized disk-shaped cells in the bloodstream and are involved in the formation of blood clots, which play an important role in heart attacks, strokes and peripheral vascular disease. \"Health care providers might consider prescribing other classes of antidepressants, such as SNRIs, or other treatments, such as cognitive behavior therapies, among younger patients who have other risk factors for hemorrhage,\" Gaffey said. \"These (cognitive behavioral) therapies offer excellent but comparatively underused tools for the integrated treatment of PTSD, other mental health conditions, and behavioral risk factors for stroke.\" Overall, clinicians should adopt a personalized, tailored approach for discussing and managing individual risk of stroke with younger patients, she said. Gaffey also called for more in-depth studies that look at stroke risk and SSRI use among non-veterans, including older adults and women. Most of the veterans in the new study were men. Laura Kubzansky, who was not involved in the research, said the study adds a new layer of understanding to an important issue. \"Its findings provide some additional clues as to whether and when apparent effects of PTSD on cardiovascular endpoints may be driven by medication.\" But she said the research was limited because it was observational and didn't prove a cause-and-effect between SSRIs and stroke. \"Because medications are typically provided when psychological distress is most severe, the findings could suggest either the severe psychological distress is the primary driving factor or that the drug itself is the causal factor. Or both could be true,\" said Kubzansky, professor of social and behavioral sciences at Harvard University's T.H. Chan School of Public Health in Cambridge, Massachusetts. \"It's a persistent and particularly challenging question.\" If you have questions or comments about this story, please email [email protected] . American Heart Association News Stories American Heart Association News covers heart disease, stroke and related health issues. Not all views expressed in American Heart Association News stories reflect the official position of the American Heart Association. Statements, conclusions, accuracy and reliability of studies published in American Heart Association scientific journals or presented at American Heart Association scientific meetings are solely those of the study authors and do not necessarily reflect the American Heart Association’s official guidance, policies or positions. Copyright is owned or held by the American Heart Association, Inc., and all rights are reserved. Permission is granted, at no cost and without need for further request, for individuals, media outlets, and non-commercial education and awareness efforts to link to, quote, excerpt from or reprint these stories in any medium as long as no text is altered and proper attribution is made to American Heart Association News. Other uses, includin",
+          "sha256_10": "e25e0feaaf",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.cbsnews.com/news/popular-antidepressants-may-raise-stroke-risk",
+          "title": "Popular antidepressants may raise stroke risk",
+          "tier": "C",
+          "text": "Popular antidepressants may raise stroke risk - CBS News Watch CBS News Commonly prescribed antidepressants called selective serotonin reuptake inhibitors (SSRIs) may raise a pill-taker's risk of suffering a stroke. A new study found the overall risk of a stroke for people taking antidepressants remains low, but the researchers warn that patients at risk for stroke may want to consider an alternative depression treatment. Consuming three alcoholic drinks daily may raise risk for hemorrhagic stroke APA urges psychotherapy as depression treatment before pills \"Overall, these results should not deter anyone from taking an SSRI when it is needed,\" study author Dr. Daniel G. Hackam, an assistant professor of clinical pharmacology, clinical neurological sciences, and epidemiology at Western University in London, Ontario, said in a press release . Popular SSRI drugs include Prozac, Zoloft, Paxil and Lexapro. They work by blocking the reuptake of a brain chemical called serotonin, which affects people's mood and emotional responses. The drugs have long been considered safer than older antidepressants which may cause side effects. Depression: 12 nondrug remedies you should know about 13 photos Hackam and his team reviewed 16 studies with more than 500,000 total participants for the new research, which is published in the Oct. 17 issue of Neurology . They found that people taking SSRIs were 50 percent more likely to have an intracranial hemorrhage than those not taking antidepressants and a 40 percent elevated risk for having an intracerebral hemorrhage. Those are two types of hemorrhagic strokes, which occur when a blood vessel in part of the brain becomes weak and bursts open, cause blood to leak into the brain. The most common type of stroke however is an ischemic stroke, caused by a blood clot that blocks a blood vessel in the brain, which accounts for 85 percent of all strokes . \"Because these types of strokes are very rare, the actual increased risk for the average person is very low,\" Hackam said. According to the study authors, 24.6 of these types of strokes occur per 100,000 people per year. The added stroke risk for antidepressants accounts to one additional stroke per 10,000 people per year. SSRI drugs slow down the rate of blood clot formation, which may explain the link found in the study, WebMD reported. Hackman also told Reuters that people taking SSRIs may also have habits or health issues that put them at a greater stroke risk. \"They can tell us there is a correlation, but that doesn't necessarily mean that there is a causal connection,\" Dr. Jordan Smoller, associate professor of psychiatry at Harvard Medical School who was not involved in the study, told WebMD. Hackam said doctors may want to consider using other types of antidepressants for people at higher risk for stroke, such as those taking blood thinners, people who have already had strokes or those with a history of alcohol abuse. \"We should remember that the conditions people take SSRIs for -- depression and anxiety -- have their own risks in terms of adverse health outcomes, suffering, disability, and even suicide,\" Smoller added. \"So it's not a matter of risk versus no risk.\" View CBS News In CBS News App Open Chrome Safari Continue",
+          "sha256_10": "3afd0987fa",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.ahajournals.org/doi/10.1161/STROKEAHA.121.036661",
+          "title": "Selective Serotonin Reuptake Inhibitors and Risk of ...",
+          "tier": "C",
+          "text": "by R Alqdwah-Fattouh · 2022 · Cited by 17 — Overall, our data suggest that SSRIs are not associated with an increased risk of noncardioembolic ischemic stroke, and as compared with other ...Read more",
+          "sha256_10": "94e5f80123",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0149291825002206",
+          "title": "A Nationwide Cohort Study on Antidepressant Use and ...",
+          "tier": "C",
+          "text": "by LH Wu · 2025 · Cited by 1 — One study found that SSRI users had a lower stroke risk than TCA users (HR, 0.67; 95% CI, 0.47–0.96), whereas a previous study showed no significant difference ...Read more",
+          "sha256_10": "7e5c4b58c1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://newsroom.heart.org/news/2-common-types-of-antidepressants-were-safe-for-most-stroke-survivors",
+          "title": "2 common types of antidepressants were safe for most ...",
+          "tier": "C",
+          "text": "2 common types of antidepressants were safe for most stroke survivors | American Heart Association Categories: Scientific Conferences & Meetings , Stroke News & Brain Health | Published: February 01, 2024 Facebook Twitter LinkedIn Email Print Research Highlights: Among most ischemic (clot-caused) stroke survivors including those taking anticoagulant medications, use of antidepressants in the SSRI or SNRI class did not increase the risk of hemorrhagic (bleeds) stroke or other serious bleeding events. However, patients taking anti-depressants in combination with dual anti-platelet therapy or DAPT had an increased risk of bleeding. In addition, antidepressants from other classes increased the risk of serious bleeding events by 15% in comparison to antidepressants in the SSRI or SNRI classes. Embargoed until 4 a.m. CT/5 a.m. ET, Thursday, Feb. 1, 2024 DALLAS, Feb. 1, 2024 — Most stroke survivors were able to safely take two types of common antidepressants, according to a preliminary study to be presented at the American Stroke Association’s International Stroke Conference 2024 . The meeting will be held in Phoenix, Feb. 7-9, and is a world premier meeting for researchers and clinicians dedicated to the science of stroke and brain health. Among people with ischemic (clot-caused) stroke, those who began taking an antidepressant known as an SSRI (selective serotonin reuptake inhibitor) and/or an SNRI (serotonin and norepinephrine reuptake inhibitor) for the common conditions of post-stroke depression and anxiety, did not have an increased risk of hemorrhagic (bleeds) stroke or other serious bleeding. This included people taking anticoagulation medications. There was, however, an increased risk of hemorrhagic stroke among stroke patients taking two anti-platelet medications, also called dual anti-platelet therapy or DAPT. “Mental health conditions, such as depression and anxiety, are very common yet treatable conditions that may develop after a stroke. Our results should reassure clinicians that for most stroke survivors, it is safe to prescribe SSRI and/or SNRI antidepressants early after stroke to treat post-stroke depression and anxiety, which may help optimize their patients’ recovery,” said study lead author Kent P. Simmonds, D.O., Ph.D., a third-year physical medicine and rehabilitation resident at the University of Texas Southwestern Medical Center in Dallas. “However, caution is needed when considering the risk-benefit profile for stroke patients receiving dual anti-platelet therapy because we did find an increased risk of bleeding among this group.” According to the American Heart Association’s Heart Disease and Stroke Statistics 2024 Update , when considered separately from other cardiovascular diseases, stroke ranks fifth among all causes of death, behind diseases of the heart, cancer, COVID-19 and unintentional injuries/accidents. Approximately one-third of stroke survivors develop poststroke depression . If left untreated, depression may affect quality of life and reduce the chances for optimal poststroke recovery such as returning to their usual daily living activities without assistance. The most common classes of antidepressants are SSRIs or SNRIs, and they are widely used and effective for treating anxiety and depression. However, they may not be prescribed at all or early enough after a stroke, when the risk of depression or anxiety is particularly high, due to concerns that they may increase the risk of a hemorrhagic stroke or other serious types of bleeding. Researchers looked at the frequency of serious bleeding among hundreds of thousands of stroke survivors who took different types of SSRI and/or SNRI antidepressants (such as sertraline, fluoxetine, citalopram, venlalfaxine). Serious bleeding was defined as bleeding in the brain, digestive tract; and shock, which occurs when bleeding prevents blood from reaching the body’s tissues. Researchers also investigated serious bleeding among stroke survivors who took antidepressants combined with different types of blood-thinning medications that are used to prevent future blood clots. These blood-thinning medications may include either anticoagulants or antiplatelet medications. Anticoagulants are prescribed as a single medication and include medications such as warfarin, apixaban and rivaroxaban. Antiplatelet medications may be prescribed as either a single medication (commonly aspirin) or two types of antiplatelet medications can be used in dual antiplatelet therapy. DAPT includes aspirin plus another antiplatelet medication called a P2Y 12 inhibitor (such as clopidogrel, prasugrel or ticagrelor). The study found: SSRI and SNRIs were generally safe to start during the important early stages of recovery as patients taking these medications were not more likely to develop serious bleeding compared to stroke survivors who did not take an antidepressant. This included ischemic stroke patients who are also taking anti-coagulation therapy. An increased risk of serious bleeding occurred when SSRIs or SNRIs were taken in combination with DAPT treatments (aspirin and blood thinners). However, the overall risk remained low as serious bleeding events were rare. Among ischemic stroke patients on antidepressant medications, there was a 15% increase in the risk of serious bleeding when taking medications from classes such as mirtazapine, bupropion and tricyclics compared to SSRI/SNRIs. “Maximizing rehabilitation early after a stroke is essential because recovery is somewhat time-dependent, and most functional gains occur during the first few months after a stroke,” Simmonds said. “Fortunately, dual antiplatelet therapy is often administered for 14, 30 or 90 days, so, when indicated, clinicians may not need to withhold antidepressant medications for prolonged periods of time. Future research should investigate the risk of bleeding associated with the use of anti-depressant and anxiety medications among patients with hemorrhagic or bleeding st",
+          "sha256_10": "129cfe7701",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves medical research and the association between a class of drugs (antidepressants) and a health risk (stroke), which requires verification against scientific literature and clinical studies."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Side effects associated with antidepressants increases risk of stroke.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:45:05.583191+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 22125,
+        "output_tokens": 4421
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 97,
+          "output_tokens": 358
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 138,
+          "output_tokens": 163
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 337,
+          "output_tokens": 74
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5370,
+          "output_tokens": 736
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5252,
+          "output_tokens": 634
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5456,
+          "output_tokens": 1226
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5475,
+          "output_tokens": 1230
+        }
+      ]
+    }
+  }
+}

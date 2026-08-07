@@ -1,0 +1,231 @@
+{
+  "claim_id": "fever_3e25d26d4aa8287684e021100b07572c",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "The Wallace is inaccurate historically.",
+    "verdict": "uncertain",
+    "agreement": 0.4,
+    "mean_confidence": 90.0,
+    "votes": {
+      "true": 2,
+      "uncertain": 2,
+      "contested": 1
+    },
+    "checkability_votes": {
+      "well-established": 2,
+      "unverifiable": 2,
+      "contested": 1
+    },
+    "abstain_reason": "plurality-tie",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Historians and literary scholars universally recognize Blind Harry's 15th-century epic poem 'The Wallace' as a highly romanticized and heavily fictionalized account, making it historically inaccurate as a factual record of William Wallace's life."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 85.0,
+        "justification": "The claim is vague: 'The Wallace' could refer to the 1995 film 'Braveheart', the 15th-century poem by Blind Harry, or other works, and 'inaccurate historically' is an imprecise, degree-based assessment without specified criteria, making it impossible to verify as a single factual proposition."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 98.0,
+        "justification": "Historians universally agree that 'The Wallace', a 15th-century epic poem by Blind Harry, is highly inaccurate historically, containing numerous chronological errors, fabrications, and legendary exaggerations about William Wallace."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 95.0,
+        "justification": "The claim lacks essential context — 'The Wallace' could refer to many things (a monument, a film, a book, William Wallace himself, etc.), making it impossible to evaluate without knowing what specific subject is being assessed."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "The film 'Braveheart' (often referred to by its protagonist, William Wallace) is widely criticized by historians for numerous major inaccuracies (e.g., the Battle of Stirling Bridge missing the bridge, anachronistic kilts, and fabricated romances), but the claim 'is inaccurate historically' is a blanket statement. While the consensus is that it is not a faithful historical account, the degree of acceptable artistic license in a historical epic is a matter of genuine debate between filmmakers and historians, making the absolute claim contested."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "The Wallace is inaccurate historically.",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T18:46:35.380283+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1892,
+        "output_tokens": 2564
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 333,
+          "output_tokens": 136
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 345,
+          "output_tokens": 496
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 491,
+          "output_tokens": 151
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 363,
+          "output_tokens": 709
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 360,
+          "output_tokens": 1072
+        }
+      ]
+    }
+  }
+}

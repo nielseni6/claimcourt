@@ -1,0 +1,259 @@
+{
+  "claim_id": "scifact_1069",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 7,
+    "claim": "Scapular stabilizer exercises are more effective than general exercise therapy in reducing pain and improving function of the shoulder.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "false": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "High-quality systematic reviews and clinical trials in physical therapy",
+      "High-quality systematic reviews and clinical trials showing no clinically meaningful long-term differences between scapular stabilization and general exercise therapy.",
+      "High-quality systematic reviews and clinical trials; major physiotherapy reviews (e.g., Cochrane reviews, clinical practice guidelines)",
+      "High-quality systematic reviews and major physiotherapy clinical guidelines",
+      "Multiple high-quality systematic reviews and clinical trials finding no clinically meaningful differences between scapular stabilizer exercises and general exercise therapy in long-term pain reduction or functional improvement; major physiotherapy evidence syntheses concluding general exercise is equally effective."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "High-quality systematic reviews and major physiotherapy clinical guidelines",
+        "would_settle": "A definitive consensus from large-scale, long-term RCTs, though current high-quality meta-analyses already demonstrate no clinically meaningful superiority.",
+        "justification": "Major systematic reviews and clinical guidelines consistently conclude that scapular stabilization exercises are not clinically superior to general exercise therapy for long-term shoulder pain reduction and functional improvement, rendering the blanket claim of superiority false."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "High-quality systematic reviews and clinical trials; major physiotherapy reviews (e.g., Cochrane reviews, clinical practice guidelines)",
+        "would_settle": "Large, long-term RCTs with standardized protocols comparing scapular stabilizer exercises vs. general exercise therapy across homogeneous shoulder pathology subgroups, with blinded outcome assessment",
+        "justification": "The claim is contested because credible systematic reviews and trials disagree on whether scapular stabilizer exercises provide clinically meaningful superiority over general exercise therapy, with evidence suggesting equivalence in long-term outcomes but possible short-term benefits for specific subgroups."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "High-quality systematic reviews and clinical trials in physical therapy",
+        "would_settle": "A definitive, large-scale randomized controlled trial or an updated high-quality meta-analysis demonstrating a clinically meaningful, long-term superior benefit of scapular stabilization over general shoulder exercises.",
+        "justification": "Multiple high-quality systematic reviews and clinical trials have concluded that scapular-stabilizing exercises do not provide superior long-term pain reduction or functional improvement compared to general shoulder exercise therapy."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Multiple high-quality systematic reviews and clinical trials finding no clinically meaningful differences between scapular stabilizer exercises and general exercise therapy in long-term pain reduction or functional improvement; major physiotherapy evidence syntheses concluding general exercise is equally effective.",
+        "would_settle": "Large, well-powered RCTs with adequate long-term follow-up across defined shoulder conditions (e.g., subacromial impingement, rotator cuff tendinopathy, adhesive capsulitis), or a Cochrane-level meta-analysis stratifying by diagnosis, time horizon, and outcome measure, would clarify whether any specific population or timeframe shows genuine superiority.",
+        "justification": "The claim is stated as a universal settled fact, but the evidence landscape shows genuine disagreement: some trials and reviews report short-term or population-specific advantages for scapular stabilizer exercises, while substantial high-quality reviews find no clinically meaningful difference. The broad, unqualified framing of the claim is not supported by the current evidence base."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "High-quality systematic reviews and clinical trials showing no clinically meaningful long-term differences between scapular stabilization and general exercise therapy.",
+        "would_settle": "A large, multi-center randomized controlled trial with long-term follow-up, pre-registered outcomes, and consistent replication across diverse populations.",
+        "justification": "While some RCTs suggest short-term benefits for specific conditions, a substantial body of high-quality evidence finds no clinically meaningful superiority of scapular stabilization over general exercise, indicating active expert disagreement."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Proponents of scapular stabilization exercises (SSE) point to specific randomized controlled trials and some systematic reviews—particularly those focusing on subacromial impingement syndrome or patients with diagnosed scapular dyskinesis—showing that targeted exercises (focusing on the serratus anterior and trapezius muscles) can lead to greater short-term improvements in pain, scapular kinematics, and localized shoulder function compared to general shoulder exercises.",
+      "dispute_summary": "A substantial body of high-quality systematic reviews and clinical trials disputes the claim of superiority. These studies find no clinically meaningful differences in long-term pain reduction or functional improvement when comparing scapular-stabilizing exercises to general exercise therapy (such as progressive rotator cuff strengthening or general shoulder loading). Major physiotherapy reviews conclude that general exercise is equally effective and that highly specific biomechanical targeting is not required for successful rehabilitation.",
+      "belief_origin": "",
+      "dispute_credibility": 60.0,
+      "note": "While scapular stabilization exercises are undoubtedly effective, the claim that they are *more* effective than general exercise therapy is highly contested. Current consensus in physical therapy emphasizes general progressive loading over highly specific biomechanical correction."
+    }
+  },
+  "manifest": {
+    "task": "Scapular stabilizer exercises are more effective than general exercise therapy in reducing pain and improving function of the shoulder.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:44:07.937103+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3193,
+        "output_tokens": 5855
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 303,
+          "output_tokens": 1666
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 546,
+          "output_tokens": 579
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 551,
+          "output_tokens": 1038
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 644,
+          "output_tokens": 505
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 573,
+          "output_tokens": 521
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 576,
+          "output_tokens": 1546
+        }
+      ]
+    }
+  }
+}

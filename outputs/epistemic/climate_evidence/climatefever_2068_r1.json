@@ -1,0 +1,391 @@
+{
+  "claim_id": "climatefever_2068",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Global warming responsible for record 2019 July warmth in Alaska.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "true": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Attribution science frames global warming as significantly increasing the probability and severity of the 2019 Alaska heatwave (probabilistic amplification), not as the sole deterministic cause; the immediate driver was a persistent high-pressure ridge and low sea ice.",
+      "Climatologists and meteorologists who emphasize that a persistent high-pressure atmospheric ridge (blocking pattern) was the immediate physical driver of the heatwave.",
+      "No credible source disputes the role of global warming; the dispute map clarifies it was an amplifier, not the sole cause, which does not contradict the claim.",
+      "Nuance regarding proximate vs. underlying causes (meteorologists note a high-pressure ridge was the immediate trigger, while global warming is the underlying amplifier).",
+      "The immediate, proximal driver of the July 2019 Alaska heat was a persistent high-pressure ridge (blocking pattern) combined with record-low sea ice; scientific consensus cautions against attributing any single weather event entirely to global warming, framing climate change instead as an amplifier of natural meteorological variability."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Nuance regarding proximate vs. underlying causes (meteorologists note a high-pressure ridge was the immediate trigger, while global warming is the underlying amplifier).",
+        "would_settle": "Explicit clarification that while global warming is not the sole meteorological trigger, it is the established underlying driver responsible for the event's unprecedented severity and likelihood.",
+        "justification": "Reliable government and climate sources confirm that while a persistent high-pressure ridge was the immediate meteorological trigger, human-caused climate change is the underlying driver responsible for the unprecedented baseline warming and severity of Alaska's 2019 heatwave.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Attribution science frames global warming as significantly increasing the probability and severity of the 2019 Alaska heatwave (probabilistic amplification), not as the sole deterministic cause; the immediate driver was a persistent high-pressure ridge and low sea ice.",
+        "would_settle": "A formal event attribution study quantifying the fraction of attributable risk or probability ratio for the July 2019 Alaska heatwave, distinguishing forced climate change contribution from natural variability.",
+        "justification": "Tier A sources (NOAA, USDA) confirm Alaska's long-term warming trend and that 2019 heat was consistent with climate change, but explicitly note the heatwave's proximate cause was a meteorological blocking pattern and that El Niño's role was unclear. The dispute map confirms scientific consensus treats global warming as an amplifier, not exclusive cause, making the claim's deterministic framing 'responsible for' contested.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Climatologists and meteorologists who emphasize that a persistent high-pressure atmospheric ridge (blocking pattern) was the immediate physical driver of the heatwave.",
+        "would_settle": "A formal, peer-reviewed attribution study quantifying the exact contribution of anthropogenic climate change versus natural meteorological variability for this specific event.",
+        "justification": "While reliable sources agree that human-caused climate change significantly amplified the severity and likelihood of the July 2019 heatwave, framing global warming as the sole 'responsible' cause is contested because a natural high-pressure atmospheric ridge was the immediate meteorological driver.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 62.0,
+        "disputed_by": "The immediate, proximal driver of the July 2019 Alaska heat was a persistent high-pressure ridge (blocking pattern) combined with record-low sea ice; scientific consensus cautions against attributing any single weather event entirely to global warming, framing climate change instead as an amplifier of natural meteorological variability.",
+        "would_settle": "A formal probabilistic attribution analysis (e.g., World Weather Attribution or BAMS-published study) quantifying the change in likelihood and intensity of the July 2019 Alaska heatwave attributable to anthropogenic forcing versus natural variability.",
+        "justification": "Tier-A evidence (NOAA, USDA) confirms climate change was a significant contributing backdrop—Alaska has warmed 2–3× the global rate and 75% of its warming is attributable to greenhouse gases—but the same sources identify the immediate cause as a persistent dome of high pressure, not global warming alone. The claim's strong 'responsible for' framing overstates the causal role of global warming as the sole driver.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "No credible source disputes the role of global warming; the dispute map clarifies it was an amplifier, not the sole cause, which does not contradict the claim.",
+        "would_settle": "A formal attribution study quantifying the exact fraction of temperature increase attributable to anthropogenic forcing for this specific event.",
+        "justification": "The claim is settled as true. NOAA (source 0) explicitly states the heatwave occurred 'against the backdrop of human-caused climate change' and notes Alaska is warming twice as fast as the global average. The USDA (source 1) confirms rising temperatures drive impactful heatwaves and cites the 2019 event as an example. While the immediate cause was a high-pressure dome, the evidence firmly establishes global warming as a responsible factor.",
+        "cited_items": [
+          0,
+          1
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Peer-reviewed attribution analyses, including those published in the Bulletin of the American Meteorological Society (BAMS) and reports by NOAA, conclude that anthropogenic climate change significantly increased the likelihood and severity of Alaska's record-breaking July 2019 warmth. Long-term Arctic amplification and rising baseline temperatures have made such extreme heat events much more frequent and intense than they would be in a pre-industrial climate.",
+      "dispute_summary": "Meteorologists and climatologists do not dispute that climate change played a role, but they clarify that it was not the sole cause. The immediate, proximal driver of the July 2019 heat was a persistent high-pressure atmospheric ridge (blocking pattern) over the region, combined with unusually low sea ice extent. Scientific consensus cautions against attributing any single weather event entirely to global warming, framing it instead as an amplifier of natural meteorological variability.",
+      "belief_origin": "The perception of global warming as the sole, direct cause of the heatwave stems from simplified media reporting of attribution science. While researchers calculate how much more *probable* or *severe* an event became due to climate change (probabilistic attribution), public and media narratives often translate this into direct, exclusive causation.",
+      "dispute_credibility": 30.0,
+      "note": "The dispute is not a denial of climate change, but rather a scientific distinction between proximal meteorological triggers (natural variability) and underlying thermodynamic enhancement (global warming)."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "2019 July Alaska record warmth global warming",
+        "Alaska July 2019 heatwave natural variability",
+        "Global warming caused 2019 July Alaska heat fact check",
+        "Global warming responsible for record 2019 July warmth in Alaska. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T15:13:29.640462+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.climate.gov/news-features/event-tracker/high-temperatures-smash-all-time-records-alaska-early-july-2019",
+          "title": "High temperatures smash all-time records in Alaska in early July 2019 | NOAA Climate.gov",
+          "tier": "A",
+          "text": "High temperatures smash all-time records in Alaska in early July 2019 | NOAA Climate.gov Skip to main content Experiencing a summer heat wave with temperatures in the nineties is probably pretty normal for most people. But now imagine you live in Alaska. Not so normal anymore, is it? Alaska has just come to the end of a period of warmth that re-wrote the record books for multiple cities and communities across the state. And crazy enough, it was one of several jaw dropping climate events taking place across our largest state. This animated gif shows the build-up of extremely high daytime high temperatures across Alaska from July 4–8, 2019. Temperatures cooler than 65°F are shades of blue; those warmer than 65°F are yellow, orange, and red. NOAA Climate.gov image, based on RTMA data. How hot? ALASKA hot. Starting on the Fourth of July and lasting multiple days, temperatures across Alaska were 20 to 30 degrees above average in some locations. On July 4, all-time high temperature records were set in Kenai, Palmer, King Salmon, and Anchorage International Airport. The airport reached an astounding, for Alaska, 90°F, breaking the previous all-time record by 5°F! The average temperature in Anchorage during summer is normally in the mid-sixties. Anchorage, Talkeetna (which saw a July record daily high of 93°F), and King Salmon also observed their warmest week on record. And the anomalous Arctic heat has not been short-lived. Through July 10, Juneau saw the high temperature reach at least 70°F for a record 17 consecutive days. In Anchorage, the highs have reached 80°F for a record six consecutive days, doubling the previous record. And three of those days broke or tied the previous all-time record! The average high temperature from June 27 through July 8 was nearly 81°F, 5.5°F higher than the previous 12-day record. There’s out of the ordinary, and then there is what has been happening in Alaska. What was going on in the atmosphere? A large dome of high pressure sat over the region for more than a week, keeping clouds away and allowing for much warmer than average temperatures to persist. Over Anchorage, the average height of the 500mb pressure level in the atmosphere set a July record, and tied the July record in Fairbanks, according to Rick Thoman of Alaska Center for Climate Assessment and Policy. (Atmospheric pressure generally declines with altitude. A pressure level is the height above the surface at which the air pressure has fallen off to a given threshold, for example, 500 mb.) A dome of high pressure squatted over Alaska July 4–8, 2019, keeping temperatures high and skies cloud-free. The 500-millibar pressure level—the altitude at which the air has thinned enough to drop the pressure to 500 millibars—was more than a hundred meters taller than average during the period. NOAA Climate.gov image, based on NCAR/NCEP Reanalysis data provided by ESRL Physical Sciences Division. In a historical context, Alaska has a tendency for warmer than average conditions during the summer when El Niño conditions are present in the equatorial Pacific. However, this year’s El Niño has been weak, making any connection to the current Alaskan heatwave an open question. Of course, this heatwave is also occurring against the backdrop of human-caused climate change. And Alaska has often been on the forefront of impacts from climate change. In fact, since the 1950s, Alaska has been warming twice as fast as the global average, according to the Fourth National Climate Assessment . Since the late 1970s, the statewide annual average temperature has being increasing a rate of 0.7°F per decade. And starting in the 1990s, record-high temperature have occurred three times as often as record lows. Simply put, record-breaking high temperatures across Alaska are not uncommon nowadays. You said this was one of several extreme events going on in Alaska? What are the others? Where to begin? June was the second warmest on record for Alaska. The hot temperatures were accompanied by dry conditions, creating the perfect set-up for wildfires. Alaskan wildfires have burned well 1.6 million acres in 2019 through July 14, according to the Alaska Interagency Coordinate Center . Nearly 1,000,000 acres have burned just since July 3. Numerous large fires billowed smoke across Alaska on July 8, 2019. Both Fairbanks, in central Alaska, and Anchorage, on the southern coast, were under the pall, creating unhealthy air quality. NOAA Climate.gov image, based on NOAA/NASA satellite data provided by Worldview. The smoke from those wildfires has drifted towards the major population centers and choked the air across southern western and interior Alaska, leading to the first ever dense smoke advisory for Anchorage and some of the worst air quality in the world in Anchorage and Fairbanks. The smoke has made it difficult for the many people to cool off: air conditioning is rare, and opening the windows is a nonstarter. Meanwhile, the well above average air temperatures have also coincided with, and were likely influenced by, well above average ocean temperatures around the state as well as record-low sea ice in the Bering and Chukchi seas. Overall, the total amount of sea ice in the Arctic is currently running neck and neck with 2012, the year which ended up with the lowest ice extent in the satellite record. Climate change impacts and Alaskan resilience These drastic changes to the environment in Alaska, tied to human-caused climate change, have cascading effects throughout the Arctic. The lack of sea ice can lead to increased storm surges, coastal flooding and erosion. The changing shorelines have already forced some communities to relocate. Warm summers and ice-free seas can negatively impact marine mammals, fish, and crabs. For example, warm summers negatively impact the survival rates of young fish species like walleye pollock. Such conditions in the past have led to lowered catch limits for pollock—the nation’s largest commercial fishery. The fish",
+          "sha256_10": "bd668aa2dd",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climatehubs.usda.gov/hubs/northwest/topic/alaska-and-changing-climate",
+          "title": "Alaska and a Changing Climate | USDA Climate Hubs",
+          "tier": "A",
+          "text": "Alaska and a Changing Climate | USDA Climate Hubs Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Northwest Climate Hub About Topics Climate Impacts Actions & Resources Newsletter Alaska and a Changing Climate Reading time: 10 minutes Alaska is at the forefront of climate change. Because of its northern latitude and seasonal changes in sea ice, the state is warming at two to three times the rate of the global average . Rising temperatures can be tied to most of the effects of climate change in Alaska. Reduced ice coverage, including shrinking glaciers, retreating sea ice, and thawing permafrost, are all serious impacts of rapid warming. Meanwhile, much of Alaska has seen increases in precipitation, with more of that precipitation falling as rain than snow. However, portions of the Cook Inlet and eastern Interior Alaska are experiencing a long-term decrease in precipitation . These changes to temperature, precipitation, and ice have a diverse range of effects, including extreme droughts, reduced snowpack, changes in sea level, ocean warming and acidification, large wildfires, and more impactful heatwaves. Rising Temperatures Past 50-year change in annual average temperature from NOAA/NCEI climate division data. Credit: Alaska Center for Climate Assessment and Policy. Increases in average annual temperatures since 1971 have ranged from 2.2°F in central Southeast Alaska to 6.0°F on the North Slope. In addition, 2016 and 2019 were the two hottest years on record. For the period 1950–2017, 75% of the annual average warming in Alaska can be attributed to greenhouse gas emissions . Alaska’s statewide annual average surface air temperature is projected to increase by 8.1°F to 14.2°F by the end of the century, relative to the 1981–2010 period. Heatwaves have grown increasingly impactful throughout the state. For example, in 2019, extreme heat in Southern and Interior Alaska led to record high temperatures in Kenai, Palmer, and Anchorage, and uncharacteristic events such as large fish kills and extensive fires. One fire associated with the 2019 heat wave was the 170,000-acre Swan Lake Fire on the Kenai Peninsula, which led to the most expensive fire suppression effort in Alaska’s history. Wildfires are a natural disturbance in boreal forest and, more unusually, tundra ecosystems in Alaska. However, rapidly warming temperatures and extended dry periods in spring and summer increase the risk of large, severe wildfires that can threaten lives, infrastructure, and resources. Warmer, drier summers have increased the frequency of large fires over the last 20 years, including reburns of recently burned areas. By 2050, burned area is projected to increase 24 to 169% in Alaska . To learn more, visit our Climate Change and Wildfire in Alaska page. Changes to Precipitation Overall, precipitation across Alaska has been increasing slightly, but trends vary considerably by location. Precipitation has very slightly decreased in portions of Interior and Southern Alaska, whereas precipitation has increased by 35 to 45% since 1973 in parts of the North Slope. More precipitation is beginning to fall as rain rather than snow , as temperatures continue to rise. Percent change in annual average precipitation for the period 1974–2023 in Alaska. Although portions of Southern and Interior Alaska have seen reduced precipitation, much of Alaska has experienced increases in precipitation. Credit: Alaska Center for Climate Assessment and Policy Snowpack is changing . Snowpack is the seasonal accumulation of snowfall that typically melts in late spring and summer, releasing water into streams, rivers, lakes, and reservoirs over time. The snowfall season is expected to decrease across Alaska , with snowpack decreasing by 20–90% in Southern and Western Alaska due to increasing temperatures. However, some high-elevation or very cold parts of Alaska could see few changes, or even increases in snowfall, because temperatures remain below freezing for much of the year. Across much of the state, snow is melting earlier , exposing vulnerable plants and permafrost to earlier spring drying and warming. Changes in snowpack can also alter runoff timing , which can impact the water available for drinking, hydropower, and irrigation. In freshwater environments, rising temperatures can cause snowpack runoff to occur earlier which can lead to reduced summer stream flows in snowpack-fed waterways. Likewise, snowpack runoff maintains low temperatures in lakes and streams. If snowpack runoff occurs earlier, stream and lake temperatures could increase in summer months, leading to lower levels of oxygen in water (hypoxia), which could make it difficult for fish and other aquatic species to survive. Instances of extreme precipitation are also increasing throughout Alaska . For example, a succession of extreme precipitation hit Alaska in 2022. In some parts of Southern and Southeast Alaska, the July to September period was the wettest on record. In September, Western Alaska experienced heavy rains and flooding associated with ex-typhoon Merbok . The year 2022 had the third wettest summer in the past 73 years. In 2021, heavy precipitation occurred in Northwest Alaska , raising the water level of the Noatak River to the level of local homes and infrastructure. In 2020, following three years of drought, Southeast Alaska experienced a period of heavy precipitation, causing several dangerous landslides to the region . Frequent heavy rain can accelerate permafrost thaw , erode riverbanks, and damage waste disposal sites, roads, airways, and buildings of coastal and riverine communities. Extreme precipitation events have occurred throughout Alaska with increasing frequency. Above are examples from December 202",
+          "sha256_10": "8ea70d55ce",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climatesignals.org/headlines/high-temperatures-smash-all-time-records-alaska-early-july-2019",
+          "title": "High temperatures smash all-time records in Alaska in early July 2019",
+          "tier": "C",
+          "text": "High temperatures smash all-time records in Alaska in early July 2019 | Climate Signals Skip to main content Climate Change Impacts Explained in Real Time Headline Publication Date July 16, 2019 | Climate.gov High temperatures smash all-time records in Alaska in early July 2019  United States July 8 temperatures cooler than 65°F are shades of blue; those warmer than 65°F are yellow, orange, and red. Credit: NOAA Climate.gov image, based on RTMA data. Starting on the Fourth of July and lasting multiple days, temperatures across Alaska were 20 to 30 degrees above average in some locations. On July 4, all-time high temperature records were set in Kenai, Palmer, King Salmon, and Anchorage International Airport. The airport reached an astounding, for Alaska, 90°F, breaking the previous all-time record by 5°F! The average temperature in Anchorage during summer is normally in the mid-sixties. Anchorage, Talkeetna (which saw a July record daily high of 93°F), and King Salmon also observed their warmest week on record. And the anomalous Arctic heat has not been short-lived. Through July 10, Juneau saw the high temperature reach at least 70°F for a record 17 consecutive days. In Anchorage, the highs have reached 80°F for a record six consecutive days, doubling the previous record. And three of those days broke or tied the previous all-time record! The average high temperature from June 27 through July 8 was nearly 81°F, 5.5°F higher than the previous 12-day record. There’s out of the ordinary, and then there is what has been happening in Alaska. ... These drastic changes to the environment in Alaska, tied to human-caused climate change, have cascading effects throughout the Arctic. The lack of sea ice can lead to increased storm surges, coastal flooding and erosion. The changing shorelines have already forced some communities to relocate. Warm summers and ice-free seas can negatively impact marine mammals, fish, and crabs. For example, warm summers negatively impact the survival rates of young fish species like walleye pollock. Such conditions in the past have led to lowered catch limits for pollock—the nation’s largest commercial fishery. The fish prefer a large summer cold pool of water at the bottom of the Bering Sea. Warm summers shrink this cold pool, jeopardizing young pollock's ability to survive through the following winter. The lack of ice allows the ocean and atmosphere to interact more, which can exacerbate ocean acidification; this drop in ocean pH due to the absorption of carbon dioxide which can affect marine mammal habitats, and the growth and survival of fish and crabs. A warming climate also is likely to increase the number and size of wildfires across the state, degrading air quality and increasing smoke inhalation, both threats to human health. The cost of a warming climate for Alaska is projected to be between $3 to $6 billion between 2008 and 2030, according to the National Climate Assessment. Full Article Related Content Headline Feb 7, 2024 | Climate Nexus Hot News Heat And Smoke Are Worse Together Than Apart Science Source Feb 14, 2018 | Science Advances Unprecedented climate events: Historical changes, aspirational targets, and national commitments Noah S. Diffenbaugh, Deepti Singh, and Justin S. Mankin Science Source Jan 19, 2022 | American Meteorological Society Sixfold Increase in Historical Northern Hemisphere Concurrent Large Heatwaves Driven by Warming and Changing Atmospheric Circulations Cassandra D. W. Rogers , Kai Kornhuber , Sarah E. Perkins-Kirkpatrick et al Science Source Oct 1, 2017 | American Meteorological Society Diverse Characteristics of U.S. Summer Heat Waves Bradfield Lyon and Anthony G. Barnston Resource Hub Climate Signals All Signals Earth Systems Heat Drought Fires Hurricanes Floods Resource Hub Events Headlines Climate Science Real Time Data About Us Cookies Policy Privacy Policy Related Sites Site built by 89up",
+          "sha256_10": "bbc02f5c2c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/NOAAClimateGov/posts/extreme-heat-in-alaska-in-early-july-2019-smashed-all-time-records-and-contribut/2462243973870293",
+          "title": "Extreme heat in Alaska in early July 2019 smashed all-time records and ...",
+          "tier": "C",
+          "text": "Extreme heat in Alaska in early July... - NOAA Climate.Gov",
+          "sha256_10": "f950bcdecd",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://alaskaclimate.substack.com/p/july-2025-arctic-and-alaska-climate",
+          "title": "July 2025 Arctic and Alaska Climate Summary",
+          "tier": "C",
+          "text": "July 2025 Arctic and Alaska Climate Summary Alaska and Arctic Climate Newsletter Subscribe Sign in July 2025 Arctic and Alaska Climate Summary Air and Ocean Temperatures and Precipitation Rick Thoman Aug 07, 2025 10 2 3 Share This post focuses on temperatures and precipitation during July. I posted about July 2025 wildfire, sea ice and Greenland ice sheet area melt here . July has, climatologically speaking, the highest average air temperature of any month of the year for virtually all land areas in the Arctic as well as over the pack ice. The only exceptions being some island where the August average temperature is slightly higher than July. July precipitation for the Arctic is only the third highest, lower than August and September, though with differences in the timing of peak precipitation between the Atlantic (September) and Pacific (August) sides of the Arctic. Arctic Air Temperatures July temperatures for the Arctic (land and seas north of 60°N) overall were pretty typical for recent years but with a lot of regional variability. Figure 1 shows temperature departures from the 1991-2020 average based on the ERA5 reanalysis. As always in mid-summer, air temperatures over the ice pack are usually close to freezing as heat goes into melting the surface snow and ice, so significant departures from normal are rare and usually indicate unusually low concentration sea ice. Overall, 67 percent of the Arctic had above normal temperatures in July. For land areas it was slightly lower at 63 percent above normal. The Nordic Arctic was especially warm. For Norway this was the third warmest July on record, and across the region the duration of the warmth was remarkable. Mika Rantanen with the Finnish Meteorological Institute (FMI) reported on BluesSky that the heat wave that began in early July “…is probably not only the longest heatwave in Lapland, but also the longest heatwave ever observed in Finland.” A noteworthy extreme temperature was reported on July 22, when Habarova, in the northern Sahka Republic, Russia, on the lower Lena River (northwest of Tiksi), reported a high temperature of 32.1°C. This may be the highest temperature on record in the Arctic north of 72°N. Fig. 1 July 2025 average temperature departure (°C) from 1991-2020 baseline normal. Data from ERA5 courtesy of ECMWF/Copernicus. The July average temperature time series since 1950 for the Arctic is shown in Fig. 2. This was the sixth highest July average temperature and very close to the rapidly increasing average. Over Arctic lands, the July average temperatures was the lowest since 2022 and the 11th highest since 1950, though still warmer than every July prior to 1991. Fig. 2 Time series of Arctic July average temperature 1950 to 2025. Time varying average estimated via piecewise linear regression. Data from ERA5 courtesy of ECMWF/Copernicus. Sea surface temperatures Summer ocean surface temperatures in the Arctic are strongly controlled by the presence or absence of sea ice. Figure 3 shows the sea ice temperatures difference from the 1991-2020 baseline average. Areas where the July average sea ice concentration exceeded 15 percent area masked. The Kara Sea stands out as especially warm relative to average, as does the Norwegian Sea. Interestingly, the Barents Sea (north of the European Arctic) was not especially warm except around Svalbard. On the Pacific side of the Arctic, the eastern Bering Sea was also cooler than average. Fig. 3 July average sea surface temperature departure from the 1991-2020 baseline normal. Areas with July average sea ice concentration greater than 15 percent in National Snow and Ice Data Center analysis are masked via hatching. OISSTv2.1 data courtesy NOAA/PSL/ESRL. Arctic Precipitation Precipitation is always much more variable than temperature, but overall for the Arctic this was the lowest July average precipitation since 2009. Per Fig. 4, this was the result of below normal precipitation between 70°N and 80°from the Laptev Sea eastward to the Canadian Arctic Islands as well as the Norwegian Sea and northern Nordic Arctic. Fig. 4 July 2025 total precipitation as a percent of the 1991-2020 normal. Data from ERA5 courtesy of ECMWF/Copernicus. Because so much of the significantly drier than average area was over high latitude oceans, it’s unsurprising that precipitation over Arctic land areas was the lowest only since 2022. Alaska Temperatures July temperatures overall were near to a bit above normal in most Alaska, though nothing really of note. Figure 5a shows the ERA5-based departures (°F) from the 1991-2020 baseline, which are largely, though not entirely, in line with site specific observations, shown in Fig. 5b. Reliable temperature extremes at low and moderate elevations (below 3300 feet/1000 meters MSL) ranged from 93F (33.9C) at Dahl Creek near Kobuk on the 5th to 26F (-3.3C) at Imnaviat Creek in the Brooks Range. Fig. 5a July 2025 average temperature departure (°F) from 1991-2020 baseline. Data from ERA5 courtesy of ECMWF/Copernicus. Fig. 5b July 2025 temperature departures (°F) from 1991-2020 normal. Data from NWS, FAA, Alaska Fire Service. NOAA published normals used where available, otherwise adjusted 1981-2010 PRISM normals used, courtesy B. Brettschneider. The most notable event during July was the heatwave early in the month in northwest Alaska. As shown in Fig. 6, temperatures in the upper 80s and lower 90s (above 30°C) were widespread at low elevations from the northern Interior westward into Northwest Arctic Borough. On the North Slope, temperatures were also widely in the 80s except on the Beaufort Sea coast. Between the Yukon River and Brooks Range there are hardly any long-term climate sites, so we can’t be dogmatic, but temperatures in the lower 90s are not unprecedented. For example, in the Kobuk and Noatak valleys during the June 1991 heatwave, the cooperative observer at Ambler reported two days with highs in the 90s, including 93F (33.9C) on June 22, while the cooperative",
+          "sha256_10": "45153b8e3d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.quora.com/It-was-90-degrees-on-July-4th-in-Anchorage-Alaska-Does-this-prove-that-global-warming-is-not-a-myth",
+          "title": "It was 90 degrees on July 4th in Anchorage, Alaska. Does this prove ...",
+          "tier": "C",
+          "text": "It was 90 degrees on July 4th in Anchorage, Alaska. Does this prove that global warming is not a myth?",
+          "sha256_10": "e38f43c647",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://insideclimatenews.org/news/11072019/arctic-wildfires-alaska-climate-change-heat-wave-2019-university-funding",
+          "title": "Alaska Chokes on Wildfires as Heat Waves Dry Out the Arctic",
+          "tier": "C",
+          "text": "Global warming has been thawing tundra and drying vast stretches of the far-northern boreal forests, and it also has spurred more",
+          "sha256_10": "24e5a0c307",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.merriam-webster.com/dictionary/global",
+          "title": "GLOBAL Definition & Meaning",
+          "tier": "C",
+          "text": "**:** of, relating to, or involving the entire world **:** worldwide. a global system of communication. **:** of or relating to a spherical celestial body (such as the moon). For the Moon, the early formation of global crust was accompanied and succeeded for several hundred million years by a massive influx of projectiles …—James W. **:** of, relating to, or applying to a whole (such as a mathematical function or a computer program) **:** universal. a global search of a file. **:** having the shape of a globe **:** spherical. ## Synonyms of *global*. ## Examples of *global* in a Sentence. Opinions expressed in the examples do not represent those of Merriam-Webster or its editors. **:** of, relating to, or applying to the whole of something (as a computer program). **:** having the shape of a globe. **:** of, relating to, or involving the entire world. **:** of, relating to, or involving the globe of the eye.",
+          "sha256_10": "48225be525",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.globalworldwide.com",
+          "title": "Home — Global Worldwide",
+          "tier": "C",
+          "text": "Global Worldwide Scroll hidden:login CONTACT US",
+          "sha256_10": "19aac63846",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.climaterealityproject.org/blog/how-climate-crisis-affecting-alaska",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.dictionary.com/browse/global",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Global warming responsible for record 2019 July warmth in Alaska.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T15:13:59.721955+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 31929,
+        "output_tokens": 7697
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 296,
+          "output_tokens": 1158
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6107,
+          "output_tokens": 189
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6368,
+          "output_tokens": 2136
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6125,
+          "output_tokens": 1528
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6547,
+          "output_tokens": 1208
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6387,
+          "output_tokens": 1210
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 99,
+          "output_tokens": 268
+        }
+      ]
+    }
+  }
+}

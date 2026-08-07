@@ -10,14 +10,16 @@ Local LangGraph pipeline: diverse-family models draft answers, different-family
 critics review each draft (anonymized, order-shuffled), authors revise in a
 capped loop, and a 5-judge jury votes. Claim-verification mode has the judge
 panel assess factual claims true/false/uncertain. All calls go through
-OpenRouter using the key resolved from the pipeline's own config (Hermes .env;
-`key_file_wins` protects against stray env vars).
+OpenRouter using the key resolved from the pipeline's own config: environment
+variable, then the project `.env`, then the Hermes `.env`.
 
 ## Spend policy (IMPORTANT)
 
 - **Cheap run** (`--no-revision`, ~11 calls, cents) and **claim verification**
-  (~5 calls/claim): run without asking when the trigger conditions are met.
-- **Full run** (revise loop, ~15–26 calls, can exceed $1): ASK the user first,
+  (~5–12 calls/claim depending on evidence routing, still cents): run without
+  asking when the trigger conditions are met.
+- **Full run** (revise loop, ~14–17 calls at the shipped `max_revisions: 1`,
+  more if it is raised; can exceed $1 on long tasks): ASK the user first,
   stating approximate cost. Only run after an explicit yes.
 
 ## Compose a self-contained brief (IMPORTANT)

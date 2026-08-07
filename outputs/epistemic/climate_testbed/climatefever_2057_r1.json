@@ -1,0 +1,259 @@
+{
+  "claim_id": "climatefever_2057",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "The increase in atmospheric methane, a greenhouse gas, in the latter part of the 20th century was explained as coming from expansion of grazing and rice cultivation, but the cause was found to be leaking gas pipelines in the Soviet Union which are now being properly managed and maintained.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "false": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Atmospheric scientists, the Intergovernmental Panel on Climate Change (IPCC), the Global Carbon Project, and satellite monitoring organizations",
+      "IPCC AR6 and Saunois et al. 2020 Global Methane Budget (which identify multiple major sources including agriculture); recent satellite studies (TROPOMI, GHGSat) documenting persistent super-emitter plumes from Russian gas infrastructure through 2021–2024, contradicting the 'now properly managed' claim",
+      "IPCC AR6, Global Methane Budget (Saunois et al. 2020), recent satellite studies (TROPOMI, GHGSat) documenting persistent super-emitter plumes from Russian gas infrastructure through 2021–2024",
+      "IPCC AR6, Global Methane Budget (Saunois et al.), and recent satellite observations (e.g., TROPOMI, GHGSat)",
+      "IPCC AR6, Saunois et al. 2020 Global Methane Budget, recent satellite observations (TROPOMI, GHGSat) showing persistent super-emitter plumes from Russian gas infrastructure through 2021–2024"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC AR6, Global Methane Budget (Saunois et al.), and recent satellite observations (e.g., TROPOMI, GHGSat)",
+        "would_settle": "Global methane source attribution budgets and continuous satellite monitoring of Russian gas infrastructure emissions.",
+        "justification": "The claim is false because agricultural sources remain major, ongoing contributors to global methane emissions, and recent satellite data definitively contradicts the assertion that Russian gas pipelines are now properly managed, revealing persistent massive leaks."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "IPCC AR6, Global Methane Budget (Saunois et al. 2020), recent satellite studies (TROPOMI, GHGSat) documenting persistent super-emitter plumes from Russian gas infrastructure through 2021–2024",
+        "would_settle": "Comprehensive, verified emission inventories with isotopic and satellite constraints showing source partitioning over time, plus evidence of sustained reductions in Russian pipeline emissions under enforceable regulation",
+        "justification": "The claim presents a single-cause narrative for a complex, multi-source methane trend and asserts without evidence that Soviet-era pipeline leaks are now properly managed; credible sources show ongoing debate over source attribution and recent satellite data contradict the management claim."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Atmospheric scientists, the Intergovernmental Panel on Climate Change (IPCC), the Global Carbon Project, and satellite monitoring organizations",
+        "would_settle": "A consensus among atmospheric scientists confirming that Soviet pipeline leaks were the sole driver of late 20th-century methane increases and that modern Russian gas infrastructure has successfully eliminated these leaks.",
+        "justification": "The claim is scientifically false; global methane trends are driven by a mix of agricultural, wetland, and fossil fuel sources, and satellite data consistently shows that Russian gas infrastructure remains a major source of massive, unmitigated methane leaks."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "IPCC AR6 and Saunois et al. 2020 Global Methane Budget (which identify multiple major sources including agriculture); recent satellite studies (TROPOMI, GHGSat) documenting persistent super-emitter plumes from Russian gas infrastructure through 2021–2024, contradicting the 'now properly managed' claim",
+        "would_settle": "A comprehensive, globally reconciled isotopic and satellite-based methane source attribution that definitively partitions contributions from fossil fuels vs. agriculture, combined with verified ground-truth assessments of Russian gas infrastructure maintenance and emissions",
+        "justification": "The claim compresses an active, multi-source attribution debate into a single-cause narrative. While fossil fuel (including Russian pipeline) emissions are a significant and historically undercounted methane source, agricultural sources (rice, livestock) remain major contributors in current budgets, and recent satellite evidence shows Russian gas infrastructure continues to emit large plumes, contradicting the assertion that leaks are 'now being properly managed.'"
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "IPCC AR6, Saunois et al. 2020 Global Methane Budget, recent satellite observations (TROPOMI, GHGSat) showing persistent super-emitter plumes from Russian gas infrastructure through 2021–2024",
+        "would_settle": "A definitive isotopic mass-balance study that closes the global methane budget with high spatiotemporal resolution, combined with verified, sustained elimination of super-emitter events from Russian pipeline infrastructure and a corresponding, unambiguous decline in atmospheric methane growth attributable to that specific source.",
+        "justification": "The claim presents a single-cause explanation for a complex, multi-source atmospheric trend as if it were a settled replacement for agricultural sources, which is not supported by consensus science. The assertion that Russian pipelines are 'now being properly managed' is directly contradicted by recent satellite evidence of ongoing large-scale leaks."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Atmospheric methane did rise substantially from the 1970s through the 1990s, and fossil fuel infrastructure (including natural gas systems) is a recognized and significant source. Peer-reviewed work — notably isotopic analyses (e.g., Schwietzke et al. 2016; Hausmann et al. 2022) and satellite observations from instruments such as TROPOMI and GHGSat — has identified large methane plumes associated with Russian/Soviet-era gas extraction and pipeline infrastructure, particularly in West Siberia and the Yamal region. These studies have argued that fugitive emissions from gas operations were historically undercounted in bottom-up inventories and that fossil-sourced methane explains a larger share of the atmospheric budget than earlier estimates suggested.",
+      "dispute_summary": "The claim as written is an oversimplification that is not accepted as settled science. (1) Methane source attribution remains an active area of research; wetlands, livestock, rice, landfills, biomass burning, and fossil fuels all contribute, and their relative shares are debated. (2) The 'Soviet pipeline' hypothesis is one proposed explanation, not a confirmed replacement for agricultural sources — rice and ruminants remain major contributors in most global budgets (e.g., IPCC AR6, Saunois et al. 2020 Global Methane Budget). (3) The assertion that these pipelines are 'now being properly managed and maintained' is contradicted by recent satellite evidence: large persistent super-emitter plumes from Russian gas infrastructure have been documented through 2021–2024, and Russia has no comprehensive methane regulation comparable to EU or US rules. (4) The methane trend itself is more complex than stated — growth slowed/plateaued around 2000–2006 and resumed rising after 2007, which a single-cause narrative does not easily explain.",
+      "belief_origin": "The narrative likely crystallized from a few high-profile papers and media coverage that framed isotopic and satellite findings as having 'solved' the methane mystery by pointing to Russian gas leaks. This compressed a nuanced, ongoing source-attribution debate into a tidy before/after story. The 'now properly managed' coda appears to be an optimistic extrapolation rather than an evidence-based conclusion, possibly reflecting older assumptions about post-Soviet infrastructure modernization that have not been borne out by recent remote-sensing data.",
+      "dispute_credibility": 65.0,
+      "note": "The methane rise and the contribution of Russian gas infrastructure are both real and supported. But the claim overstates certainty: methane has multiple co-equal sources, the Soviet-pipeline explanation is one hypothesis among several rather than a confirmed replacement for agricultural causes, and current management of Russian gas infrastructure is demonstrably inadequate by recent satellite evidence. Treat as a partially supported but materially overstated claim."
+    }
+  },
+  "manifest": {
+    "task": "The increase in atmospheric methane, a greenhouse gas, in the latter part of the 20th century was explained as coming from expansion of grazing and rice cultivation, but the cause was found to be leaking gas pipelines in the Soviet Union which are now being properly managed and maintained.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:59:06.802976+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5132,
+        "output_tokens": 4609
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 482,
+          "output_tokens": 1473
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 872,
+          "output_tokens": 209
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 900,
+          "output_tokens": 898
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1022,
+          "output_tokens": 509
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 925,
+          "output_tokens": 492
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 931,
+          "output_tokens": 1028
+        }
+      ]
+    }
+  }
+}

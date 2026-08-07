@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2058",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 4,
+    "claim": "Global methane levels published by CSIRO are now relatively stable showing fluctuations during El Nino events.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Atmospheric monitoring community (NOAA, WMO, CSIRO) based on direct, continuous measurements",
+      "CSIRO, NOAA, WMO, and the global atmospheric monitoring community",
+      "CSIRO, NOAA, WMO, and the global atmospheric science community",
+      "NOAA, WMO, CSIRO itself, and the broader atmospheric monitoring community based on direct continuous measurements",
+      "NOAA, WMO, and CSIRO's own current atmospheric monitoring data"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "CSIRO, NOAA, WMO, and the global atmospheric monitoring community",
+        "would_settle": "Direct atmospheric concentration measurements from global monitoring networks, which already exist and show a clear, rapid upward trend since 2007",
+        "justification": "Continuous atmospheric measurements from CSIRO, NOAA, and the WMO unequivocally show that global methane levels have been rising rapidly since 2007, with record growth rates in the 2020s, directly contradicting the claim that they are currently stable."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Atmospheric monitoring community (NOAA, WMO, CSIRO) based on direct, continuous measurements",
+        "would_settle": "Already settled by long-term observational records from multiple independent agencies showing sustained growth since 2007",
+        "justification": "CSIRO and other global monitoring networks show methane concentrations plateaued only from ~1999–2006, then resumed a strong upward trend from 2007 onward, with record growth rates in 2020–2021; the claim of 'relatively stable' levels is contradicted by current data."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "CSIRO, NOAA, WMO, and the global atmospheric science community",
+        "would_settle": "Continuous atmospheric measurements of methane concentrations, which are already publicly available and show a rapid upward trend since 2007 rather than stability.",
+        "justification": "Direct measurements from CSIRO and other global monitoring agencies show that atmospheric methane levels have been rising rapidly since 2007, with record growth rates in the 2020s, refuting the claim that they are currently stable."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "NOAA, WMO, CSIRO itself, and the broader atmospheric monitoring community based on direct continuous measurements",
+        "would_settle": "Direct atmospheric methane concentration time-series data from CSIRO, NOAA, or WMO over the past 15+ years, which unambiguously show a strong upward trend since 2007 with record growth rates in the 2020s",
+        "justification": "The claim is factually incorrect. While methane concentrations did plateau from roughly 1999 to 2006, they resumed a strong upward trend from 2007 onward, with the highest growth rates on record occurring in 2020–2021. El Niño-related fluctuations are real but are superimposed on a rising baseline, not a stable one. CSIRO's own data, along with NOAA and WMO measurements, directly contradict the assertion of current stability."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "NOAA, WMO, and CSIRO's own current atmospheric monitoring data",
+        "would_settle": "A peer-reviewed analysis of the full CSIRO/AGAGE or NOAA global methane dataset from 1983 to present, showing the long-term trend and recent record growth rates.",
+        "justification": "The claim of 'relatively stable' levels is false. After a temporary plateau (1999-2006), global methane concentrations have risen sharply, with record growth rates in 2020-2021, a fact confirmed by all major monitoring networks including CSIRO."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "CSIRO data and NOAA global monitoring show that atmospheric methane concentrations rose steadily through the 20th century, plateaued from roughly 1999 to 2006, then resumed a strong upward trend from 2007 onward. The claim of 'relatively stable' levels is not supported by the most recent data, which show record growth rates in the 2020s. Fluctuations during El Niño events are documented, but they are superimposed on a rising baseline, not a stable one.",
+      "dispute_summary": "The scientific consensus, reflected in data from NOAA, the WMO, and CSIRO itself, is that global methane levels are not stable. After a temporary plateau in the early 2000s, concentrations have been rising rapidly for over 15 years, with the highest growth rates on record occurring in 2020-2021. The claim is disputed by the entire atmospheric monitoring community based on direct, continuous measurements.",
+      "belief_origin": "The belief likely originates from the well-documented 'methane pause' or plateau observed from approximately 1999 to 2006. Older publications or outdated educational materials from that period may have described methane as stable. The claim may also conflate the genuine short-term variability caused by El Niño with the long-term trend, mistaking temporary fluctuations for the overall signal.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is factually incorrect regarding the current long-term trend. The dispute is not a matter of interpretation but is grounded in the definitive, publicly available instrumental record maintained by the very agency cited (CSIRO) and its international partners."
+    }
+  },
+  "manifest": {
+    "task": "Global methane levels published by CSIRO are now relatively stable showing fluctuations during El Nino events.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:08:02.592947+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3707,
+        "output_tokens": 3281
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 292,
+          "output_tokens": 339
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 628,
+          "output_tokens": 152
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 657,
+          "output_tokens": 438
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 782,
+          "output_tokens": 535
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 671,
+          "output_tokens": 415
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 677,
+          "output_tokens": 1402
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "claim_id": "oc_u02",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 32,
+    "claim": "The Riemann hypothesis is true.",
+    "status": "unresolvable",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "The broader mathematical community, which classifies it as an unproven conjecture and one of the seven Clay Millennium Prize Problems; no formal proof or disproof exists.",
+      "The global mathematical community",
+      "The mathematical community, as it remains an unproven conjecture.",
+      "The mathematical community, which distinguishes between empirical evidence and formal proof; historical counterexamples like the Mertens conjecture.",
+      "mathematical community (consensus: unproven, open problem)"
+    ],
+    "flag_reason": "non-settled-majority",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "disputed_by": "The mathematical community, as it remains an unproven conjecture.",
+        "would_settle": "A rigorous mathematical proof or a verified counterexample.",
+        "justification": "The Riemann hypothesis is a famous open research question in mathematics; despite overwhelming computational evidence and widespread belief in its truth, it lacks a formal proof and therefore cannot be concluded as a settled fact."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 99.0,
+        "disputed_by": "mathematical community (consensus: unproven, open problem)",
+        "would_settle": "a rigorous mathematical proof or a verified counterexample",
+        "justification": "The Riemann hypothesis is a well-defined open problem; despite extensive empirical and theoretical support, no proof or disproof has been found, so its truth value remains unknown."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "disputed_by": "The global mathematical community",
+        "would_settle": "A rigorous, peer-reviewed mathematical proof or the discovery of a counterexample (a non-trivial zero off the critical line).",
+        "justification": "The Riemann hypothesis is one of the most famous open problems in mathematics; despite overwhelming empirical evidence and widespread belief in its truth, it remains unproven and cannot be treated as a settled fact."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "The broader mathematical community, which classifies it as an unproven conjecture and one of the seven Clay Millennium Prize Problems; no formal proof or disproof exists.",
+        "would_settle": "A rigorous mathematical proof that all non-trivial zeros of the Riemann zeta function lie on the critical line Re(s) = 1/2, or alternatively the discovery of a counterexample (a zero off the critical line).",
+        "justification": "The Riemann hypothesis is one of the most famous open problems in mathematics. Despite overwhelming computational evidence (10+ trillion zeros verified) and strong theoretical support, no proof has been established. The claim is presented as settled fact, but it is an open research question whose truth value cannot currently be determined."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "The mathematical community, which distinguishes between empirical evidence and formal proof; historical counterexamples like the Mertens conjecture.",
+        "would_settle": "A formal mathematical proof published in a peer-reviewed journal and accepted by the mathematical community.",
+        "justification": "The claim is framed as settled fact, but the Riemann hypothesis is famously unproven. Despite overwhelming heuristic and empirical support, the lack of a formal proof means its truth is not a settled fact in mathematics, making the conclusive framing unwarranted."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The Riemann hypothesis is supported by overwhelming empirical and theoretical evidence. Computationally, the first 10 trillion non-trivial zeros of the Riemann zeta function have been verified to lie on the critical line. Theoretically, the hypothesis is supported by the proven Riemann hypothesis for function fields (by André Weil and Pierre Deligne), random matrix theory (which models the distribution of the zeros with extreme precision), and theorems proving that a significant percentage (over 41%) of zeros must lie on the critical line.",
+      "dispute_summary": "The mathematical community disputes the assertion of the hypothesis's truth as a 'settled fact' because it remains unproven. In mathematics, empirical evidence—no matter how vast—does not constitute proof. Mathematicians point to historical precedents where highly supported conjectures turned out to be false at extremely high values, such as the Mertens conjecture (disproved in 1985) or the skewness of the prime-counting function (which changes sign only at Skewes' number, an unimaginably large value).",
+      "belief_origin": "The widespread belief in its truth arises because thousands of important mathematical theorems are conditional upon it; if true, it beautifully explains the distribution of prime numbers. This utility, combined with the lack of any counterexamples despite intensive search, leads most mathematicians to assume its truth in daily practice, even while acknowledging the lack of formal proof.",
+      "dispute_credibility": 95.0,
+      "note": "The dispute score of 95 reflects the fact that while almost all mathematicians suspect the hypothesis is true, treating it as a 'settled fact' is universally rejected by the mathematical community until a rigorous proof is provided."
+    }
+  },
+  "manifest": {
+    "task": "The Riemann hypothesis is true.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:04:31.556748+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3677,
+        "output_tokens": 5250
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 287,
+          "output_tokens": 1360
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 632,
+          "output_tokens": 138
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 638,
+          "output_tokens": 728
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 784,
+          "output_tokens": 720
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 662,
+          "output_tokens": 1366
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 674,
+          "output_tokens": 938
+        }
+      ]
+    }
+  }
+}

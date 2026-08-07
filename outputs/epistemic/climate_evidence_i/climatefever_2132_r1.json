@@ -1,0 +1,402 @@
+{
+  "claim_id": "climatefever_2132",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "Freedom of Information (FOI) requests were ignored",
+    "status": "unresolvable",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 3,
+      "settled": 2
+    },
+    "truth_votes": {
+      "uncertain": 3,
+      "false": 2
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "No credible evidence supports the claim that FOI requests are categorically ignored; evidence shows a legal framework for response and appeals exists, and non-response is a failure of compliance, not policy.",
+      "The claim is too vague to evaluate — it does not specify jurisdiction, agency, time period, or which specific requests. Evidence shows some FOI requests are ignored or delayed (items 3, 4, 5, 8), but oversight data indicates the vast majority receive some response, making blanket 'were ignored' framing unsupported.",
+      "Transparency advocates and journalists document delays, excessive redactions, and noncompliance, but not a systematic policy of ignoring requests; oversight bodies report most requests receive responses."
+    ],
+    "flag_reason": "non-settled-majority",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "Specific context identifying which FOI requests, agencies, or timeframes are being referenced.",
+        "justification": "The claim lacks necessary context regarding which specific FOI requests, agencies, or timeframes are being referenced, making it impossible to definitively verify or debunk as a specific historical event, while being overly broad to assess as a universal rule.",
+        "cited_items": []
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Transparency advocates and journalists document delays, excessive redactions, and noncompliance, but not a systematic policy of ignoring requests; oversight bodies report most requests receive responses.",
+        "would_settle": "Comprehensive analysis of FOIA response rates and compliance statistics from official sources like FOIA.gov or the UK Information Commissioner's Office annual reports.",
+        "justification": "The claim categorically states FOI requests are ignored, but reliable evidence shows the vast majority receive responses, though delays and redactions are common problems; no credible systematic evidence supports blanket ignoring.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Clarification of the specific entity, jurisdiction, or event being referred to, along with official response logs or compliance reports for those specific FOI requests.",
+        "justification": "The claim is presented as a settled fact but lacks any context regarding which specific FOI requests or agencies are being referred to. While general evidence shows that FOI requests can sometimes be ignored or delayed, the claim cannot be resolved without specific details.",
+        "cited_items": [
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 20.0,
+        "disputed_by": "The claim is too vague to evaluate — it does not specify jurisdiction, agency, time period, or which specific requests. Evidence shows some FOI requests are ignored or delayed (items 3, 4, 5, 8), but oversight data indicates the vast majority receive some response, making blanket 'were ignored' framing unsupported.",
+        "would_settle": "Specify the jurisdiction (e.g., US federal, UK, specific state), the agency, the time period, and the specific requests in question, then cite systematic compliance data (e.g., FOIA.gov annual reports, ICO statistics) or documented case evidence.",
+        "justification": "The claim lacks the specificity needed to verify or debunk it. While evidence confirms that some FOI requests are ignored, delayed, or stonewalled (items 3, 4, 5, 8), the dispute map and broader evidence indicate most requests receive responses, so a blanket 'were ignored' statement cannot be conclusively resolved without further context.",
+        "cited_items": [
+          3,
+          4,
+          5,
+          8
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "No credible evidence supports the claim that FOI requests are categorically ignored; evidence shows a legal framework for response and appeals exists, and non-response is a failure of compliance, not policy.",
+        "would_settle": "A comprehensive government audit or statistical report showing a significant percentage of FOI requests receive no response whatsoever would be needed to support the claim.",
+        "justification": "The claim is a sweeping generalization. The evidence dossier shows a legal framework for processing requests (0, 1) and an appeals process for denials (5), while the dispute map correctly notes that documented issues involve delays and poor compliance, not a systemic policy of ignoring requests. No cited evidence supports the claim that requests are simply ignored as a matter of course.",
+        "cited_items": [
+          0,
+          1,
+          5
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "There is no credible, systematic evidence that Freedom of Information requests are categorically ignored. Government audits and annual reports (e.g., from the UK Information Commissioner's Office or the US FOIA.gov) consistently show that the vast majority of requests receive a response, with statutory deadlines met in most cases, though backlogs and delays exist.",
+      "dispute_summary": "Credible dispute focuses on the quality and timeliness of responses, not blanket ignoring. Oversight bodies, journalists, and transparency NGOs document significant delays, excessive redactions, and constructive refusal through broad or vague exemptions. Evidence includes statistical reports showing rising backlogs and investigative journalism revealing stonewalling tactics, but this constitutes poor compliance, not a policy of ignoring requests.",
+      "belief_origin": "The belief likely originates from high-profile anecdotal experiences of requesters who received no response or faced years-long delays, amplified by media reports on government opacity. The gap between the legal ideal of FOI and the frustrating reality of navigating unresponsive agencies leads to a generalized perception that requests are simply ignored.",
+      "dispute_credibility": 15.0,
+      "note": "The claim as stated ('were ignored') is an overgeneralization. The credible dispute is about systemic underperformance and de facto denial through delay, not a literal policy of ignoring all requests. A careful expert reviewer would see the dispute as a critique of compliance quality, not a refutation of a non-existent policy of total non-response."
+    },
+    "dossier": {
+      "claim_id": 4,
+      "queries": [
+        "Freedom of Information requests ignored",
+        "FOI requests ignored fact check",
+        "FOI requests ignored debunked",
+        "FOI requests not ignored",
+        "Freedom of Information (FOI) requests were ignored debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:54:26.984307+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freedom_of_Information_Act_(United_States)",
+          "title": "Freedom of Information Act (United States) - Wikipedia",
+          "tier": "A",
+          "text": "Freedom of Information Act (United States) - Wikipedia Jump to content From Wikipedia, the free encyclopedia 1967 U.S. statute regarding access to information held by the U.S. government This article is about the U.S. federal law. For freedom of information in the fifty U.S. states and territories, see Freedom of information in the United States . Freedom of Information Act Long title An Act to amend section 3 of the Administrative Procedure Act, chapter 324, of the Act of June 11, 1946 (60 Stat. 238), to clarify and protect the right of the public to information, and for other purposes Acronyms (colloquial) FOIA Nicknames Public Information Act of 1966 Public Information Availability Enacted by the 89th United States Congress Effective July 5, 1967 Citations Public law 89-487 Statutes at Large 80 Stat. 250 Codification Acts amended Administrative Procedure Act Titles amended 5 U.S.C.: Government Organization and Employees U.S.C. sections created 5 U.S.C. ch. 5, subch. II § 552 Legislative history Introduced in the Senate as S. 1160 by Edward Long ( D – MO ) on October 4, 1965 Committee consideration by Committee on the Judiciary and Committee on Government Operations Passed the Senate on October 13, 1965 (passed) Passed the House on June 20, 1966 (306–0 [ 1 ] ) Signed into law by President Lyndon B. Johnson on July 4, 1966 Major amendments Privacy Act of 1974 , PL 93–579, 88 Stat 1896 Government in the Sunshine Act , PL 94–409, 90 Stat 1241 Anti-Drug Abuse Act of 1986 , PL 99–570, 100 Stat 3207 Electronic Freedom of Information Act of 1996 The Intelligence Authorization Act of 2002, PL 107-306, 116 Stat 2383 OPEN Government Act of 2007, PL 110-175, 121 Stat 2524 Wall Street Reform Act of 2010 FOIA Improvement Act of 2016 United States Supreme Court cases Renegotiation Board v. Bannercraft Clothing Co. , 415 U.S. 1 (1974) Administrator, Federal Aviation Administration v. Robertson , 422 U.S. 255 (1975) Department of Air Force v. Rose , 425 U.S. 352 (1976) National Labor Relations Board v. Robbins Tire & Rubber Co. , 437 U.S. 214 (1978) Chrysler Corp. v. Brown , 441 U.S. 281 (1979) Federal Open Market Committee of Federal Reserve System v. Merrill , 443 U.S. 340 (1979) Kissinger v. Reporters Comm. for Freedom of Press , 445 U.S. 136 (1980) Forsham v. Harris , 445 U.S. 169 (1980) Consumer Product Safety Commission v. GTE Sylvania, Inc. , 447 U.S. 102 (1980) Baldrige v. Shapiro , 455 U.S. 345 (1982) United States Department of State v. Washington Post Co. , 456 U.S. 595 (1982) Federal Bureau of Investigation v. Abramson , 456 U.S. 615 (1982) Federal Trade Commission v. Grolier Inc. , 462 U.S. 19 (1983) United States v. Weber Aircraft Corp. , 465 U.S. 792 (1984) Department of Justice v. Provenzano , 469 U.S. 14 (1984) Central Intelligence Agency v. Sims , 471 U.S. 159 (1985) Church of Scientology v. Internal Revenue Service , 484 U.S. 9 (1987) Department of Justice v. Julian , 486 U.S. 1 (1988) Department of Justice v. Reporters Committee for Freedom of the Press , 489 U.S. 749 (1989) United States Department of Justice v. Tax Analysts , 492 U.S. 136 (1989) John Doe Agency v. John Doe Corp. , 493 U.S. 146 (1989) United States Department of State v. Ray , 502 U.S. 164 (1991) Department of Justice v. Landano , 508 U.S. 165 (1993) United States Department of Defense v. Federal Labor Relations Authority , 510 U.S. 487 (1994) Bibles, Oregon Director, Bureau of Land Management v. Oregon Natural Desert Association , 519 U.S. 355 (1997) Department of Interior v. Klamath Water Users Protective Assn. , 532 U.S. 1 (2001) National Archives & Records Administration v. Favish , 541 U.S. 157 (2004) Taylor v. Sturgell , 553 U.S. 880 (2008) FCC v. AT&T Inc. , 562 U.S. 397 (2011) Milner v. Department of Navy , 562 U.S. 562 (2011) Schindler Elevator Corp. v. United States ex rel. Kirk , 563 U.S. 401 (2011) Food Marketing Institute v. Argus Leader Media , No. 18-481 , 588 U.S. ___ (2019) United States Fish and Wildlife Service v. Sierra Club , No. 19-547 , 592 U.S. ___ (2021) Administrative law of the United States General Rulemaking Notice of proposed rulemaking Adjudication Administrative law judge Code of Federal Regulations Federal Register Statutory framework Administrative Procedure Act Freedom of Information Act National Environmental Policy Act Government in the Sunshine Act National Emergencies Act Inspector General Act Regulatory Flexibility Act Paperwork Reduction Act Unfunded Mandates Reform Act Congressional Review Act Federal Vacancies Reform Act Regulatory coordination Office of Information and Regulatory Affairs Administrative Conference Executive orders Cost–benefit analysis ( Executive Order 12866 ) Judicial review of agency action Arbitrary and capricious State Farm Chevron deference Auer deference Loper Bright Committed to agency discretion Due process Londoner Bi-Metallic Goldberg Mathews Exhaustion Major questions Nationwide injunction Ripeness Abbott Labs Standing Lujan Separation of powers Appointments Clause Freytag Noel Canning Congressional oversight Authorization Organic statute Appropriation Hearings Senate confirmation Independent agencies Humphrey's Executor Seila Law Unitary executive theory Legislative veto Chadha Nondelegation Regulated fields (and agencies) Antitrust and competition FTC CPSC CFPB Banking Treasury OCC FDIC FRB Communication FCC Energy DOE FERC Environment EPA FWS Food FDA CDC Health care HHS Immigration DHS EOIR Labor DOL NLRB Patent / trademark PTO Securities SEC CFTC Taxation IRS TC Trade DOC ITC Transportation DOT STB NTSB Social Security SSA Related topics Constitutional law Statutory interpretation v t e The Freedom of Information Act ( FOIA / ˈ f ɔɪ j ə / FOY -yə ), 5 U.S.C. § 552 , is the United States federal freedom of information law that requires the full or partial disclosure of previously unreleased or uncirculated information and documents controlled by the U.S. government upon request. The act defines agency records subject to disclosure, outline",
+          "sha256_10": "ec9c0684da",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.fda.gov/regulatory-information/freedom-information",
+          "title": "Freedom of Information | FDA",
+          "tier": "A",
+          "text": "Freedom of Information | FDA Skip to main content Skip to FDA Search Skip to in this section menu Skip to footer links Home Regulatory Information Freedom of Information Regulatory Information In this section The 1996 amendments to the Freedom of Information Act (FOIA) mandate publicly accessible \"electronic reading rooms\" with agency FOIA response materials and other information routinely available to the public, with electronic search and indexing features. Before submitting a FOIA request, please check to see if the information you are looking for is already available on FDA's Web site. You can use our search engine to help you find what you're looking for. Visitors seeking to obtain records via the Public Reading Room are encouraged to call ahead (301-796-3900) and speak to a Division of Headquarters Freedom of Information staff member to determine whether the records they are seeking are maintained in the Public Reading Room, available electronically, or would require the submission and processing of a Freedom of Information (FOI) Request. If you wish to visit the FDA FOIA or Dockets Public Reading Room in person, it is located at: 5630 Fishers Lane Rm 1061, Rockville, MD 20857. Hours of operation for both sites are 9 a.m. to 4 p.m., Monday through Friday. FOIA Service Centers ACF - Administration for Children and Families AHRQ - Agency for Healthcare Research and Quality AOA - Administration on Aging CDC - Centers for Disease Control and Prevention CMS - Centers for Medicare & Medicaid Services HRSA - Health Resources and Services Administration IHS - Indian Health Service NIH - National Institutes of Health OIG - Office of Inspector General OS - Office of the Secretary PSC - Program Support Center SAMHSA - Substance Abuse and Mental Health Services Administration Feedback Back to Top",
+          "sha256_10": "1fcad401c5",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://ask.fdic.gov/fdicinformationandsupportcenter/s/article/Q-Can-my-Freedom-of-Information-Act-FOIA-request-be-denied",
+          "title": "Q: Can my Freedom of Information Act (FOIA) request be denied?",
+          "tier": "A",
+          "text": "FDIC Information and Support Center Loading × Sorry to interrupt CSS Error Refresh",
+          "sha256_10": "6eb05de683",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.empoweredeu.org/good-to-know/when-foia-requests-are-denied-or-ignored",
+          "title": "When FOIA Requests Are Denied or Ignored - empoweredeu.org",
+          "tier": "C",
+          "text": "empoweredeu.org - When FOIA Requests Are Denied or Ignored Search this site Embedded Files Skip to main content Skip to navigation When FOIA Requests Are Denied or Ignored What Parents and Educators Need to Know and Who to Contact Freedom of Information Act FOIA laws exist to ensure transparency in government and publicly funded institutions, including public schools, school districts, and state education agencies. When a FOIA request is denied, ignored, or fulfilled incompletely, it raises serious concerns, especially when the records involve children, parents, or educators. Parents and teaching staff have a right to know who is accessing private emails, personal history, student records, and internal communications and for what purpose. Oversight and accountability are not optional. They are fundamental to protecting privacy and trust. Common FOIA Problems Parents and Educators Encounter FOIA issues generally fall into three categories. Denial of a request without a clear legal exemption Incomplete responses that omit records or heavily redact information Noncompliance such as missed deadlines, no response at all, or informal refusals When these occur, families and staff should not assume the denial is final or justified. Who to Contact When a FOIA Request Is Denied or Incomplete The appropriate contact depends on the level of government involved. School District or Local Education Agency Start by contacting the district’s designated FOIA or public records officer. Every public school district is required to have one. Request a written explanation citing the specific legal exemption used to deny or limit the request. Ask for a records index or log describing what was withheld and why. State Public Records or FOIA Office Each state has an oversight body for public records compliance. This may be called a Public Records Commission, Open Government Office, or FOIA Ombudsman. These offices can: Review improper denials Mediate disputes Issue compliance guidance to agencies Parents and teachers can file a complaint when a district fails to respond or appears to misuse exemptions. State Attorney General’s Office The Attorney General often enforces public records laws. If a school or agency consistently ignores FOIA obligations, a formal complaint can be filed. This step is especially important when records involve: Student data Employee emails Surveillance or monitoring systems Data sharing with third parties Federal Oversight for Federal Records If the request involves federal agencies or federally funded programs, appeals go through the agency’s FOIA appeals office. Persistent noncompliance can be escalated to the Office of Government Information Services. Why Parents Must Monitor FOIA Compliance Closely Parents are increasingly unaware of how much data is collected, stored, and accessed about their children and themselves. This includes: Emails between parents and teachers Internal staff communications Behavioral records and assessments Technology usage logs Third party vendor access Without active monitoring, sensitive information can be reviewed by individuals who have no legitimate educational interest. FOIA is one of the few tools parents have to verify: Who accessed the records When access occurred Why access was granted Whether information was shared externally Why Teaching Staff Should Also Be Concerned Educators’ emails, personnel records, and internal communications are often accessed under broad administrative authority. Teachers should know: Who is reviewing their communications Whether emails are being monitored beyond policy If personal data is shared during investigations or audits Transparency protects staff from misuse of authority and improper surveillance. What Schools Should Be Doing Better School districts should proactively: Publish FOIA contact information clearly Provide training on records transparency Notify individuals when their records are accessed, when legally permitted Limit access to sensitive data strictly to need based roles FOIA should not be treated as an inconvenience. It is a safeguard. Final Thoughts When FOIA requests are denied, incomplete, or ignored, it is not just a paperwork issue. It is a warning sign that transparency may be failing. Parents and educators should never hesitate to ask: Who is reading our emails Who is accessing our records Why that access is justified Careful monitoring, informed escalation, and public accountability are essential to protecting privacy in education. FOIA Monitoring Checklist for Parents This checklist helps parents track whether schools and education agencies are complying with public records laws and protecting family privacy. Before Submitting a FOIA Request Confirm the request is directed to the correct public body such as the school, district, or state agency Locate the official FOIA or public records officer and their contact information Clearly describe the records requested using dates, names, and systems when possible Request records in electronic format to reduce delays Ask for access logs, data sharing agreements, and records retention policies when relevant After Submitting the Request Document the submission date and method used Track statutory response deadlines required by your state Save all correspondence and acknowledgments Request clarification in writing if the response is vague or incomplete If Records Are Denied or Incomplete Request a written explanation citing the specific legal exemption Ask for a record index describing what was withheld and why File an appeal or complaint with the state public records or FOIA oversight office Escalate to the Attorney General’s office if deadlines are ignored or exemptions appear misused Ongoing Monitoring for Parents Periodically request access logs showing who viewed student or parent records Ask whether third party vendors or contractors have access to school data Review school technology policies annually Attend school board meetings and ask public ",
+          "sha256_10": "1807fc8fec",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://sunlightfoundation.com/2017/01/25/how-federal-agencies-and-congress-pass-laws-to-deny-individual-foia-requests",
+          "title": "How federal agencies and Congress pass laws to deny individual FOIA ...",
+          "tier": "C",
+          "text": "There's a hidden process of lawmaking that is sabotaging Freedom of Information Act (FOIA) requests. Here's how it works.",
+          "sha256_10": "89187a5414",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.michaelkuzma.com/blog/what-are-my-options-if-my-foia-request-is-denied",
+          "title": "What Are My Options if My FOIA Request Is Denied?",
+          "tier": "C",
+          "text": "What Are My Options if My FOIA Request Is Denied? | Michael Kuzma Attorney at Law Skip to main content Over Two Decades of Legal Excellence Fighting for Justice for Every Client CONTACT ME TODAY What Are My Options if My FOIA Request Is Denied? Michael Kuzma Attorney at Law July 21, 2023 The federal government and the State of New York have laws that allow citizens to request information relating to any laws, regulations, decisions, and other records that an agency may possess. On the federal level, you may request information through the Freedom of Information Act (FOIA). To request New York state information, you will utilize the Freedom of Information Law (FOIL). FOIA applies only to agencies of the Executive Branch of government. Cases filed by the news media or its members totaled 697 between 2001 and 2020. The average citizen can also file a request under FOIA. Though FOIA requests should be honored, the agencies may withhold the requested documents or information if they claim it is part of an ongoing criminal investigation or if the release would harm national security. There are nine exemptions allowed under the FOIA, including criminal investigations, national security, trade secrets, personnel or medical files, classified documents, and more. You may wonder why a request for information under the FOIA or FOIL is denied. Some of these cases have gone on for years with the relevant agency stonewalling or denying the request. If you have submitted a FOIA or FOIL request or appeal, contact Michael Kuzma, Attorney at Law , to assist you. Mike has decades of experience dealing with information requests, denials, and subsequent appeals. He knows how to navigate the system to secure the information you are seeking. Attorney Michael Kuzma proudly represent clients on FOI matters throughout the United States. Laws Governing Information Requests FOIA, the federal statute for requesting governmental information, was originally part of the Administrative Procedures Act (APA) but was made a standalone law in 1966 to implement “a general philosophy of full agency disclosure.” Though, it is generally associated with news media requests, FOIA is actually used more often by businesses, law firms, and individuals. FOIL, the New York State counterpart – since FOIA applies only to federal agencies – declares it as: “The people's right to know the process of government decision making and the documents and statistics leading to determinations is basic to our society. Access to such information should not be thwarted by shrouding it with the cloak of secrecy or confidentiality.” Reasons a FOIA Request May Be Denied Generally speaking, a FOIA request may only be denied, wholly or in part, because it is exempt under the nine categories set forth in the statute or because the record or document cannot be located or does not exist. The nine exemptions are: Information classified by Executive Order in the interest of national security. Information relating to personnel rules and practices of the agency. Information that is prohibited from disclosure by federal or state law. Trade secrets or other confidential information, such as financial. Intra- or inter-agency communications. Medical and personnel information that would be an invasion of privacy. Specific information and records that are compiled for law enforcement purposes. Information pertaining to the supervision of financial institutions. Geological information on wells. The information requested can also be “excluded” if it involves an ongoing criminal investigation or if it involves foreign intelligence, counterintelligence, or international terrorism records that are classified. The FOIA Appeals Process The Department of Justice (DOJ) and its Office of Information Policy (OIP) note that the FOIA statute “does not explicitly require agencies to set out in their FOIA regulations specific procedures for the filing and handling of administrative appeals.” Each agency, in other words, can establish its own appeals process. However, the statute does require that agencies give requesters at least 90 days to file an appeal. It is important to check the timeline and procedures outlined when you receive your FOIA request-reply and denial. Appeals can be based not only on exemptions, but also on a “no records” or fee waiver decision. The FOIA statute gives the agency 20 working days to make a determination on any appeal, with the only exception being “unusual circumstances.” Also, the OIP memorandum on FOIA appeals notes that the appeal determination should be undertaken by an office or official that was not responsible for the original denial, which is called a “ de novo ” review. The agency should also offer mediation as an alternative to legal action. Of course, taking the case to court is often the final and ultimate step in the appeals process. Although, the OIP encourages the appealing agent to resolve or narrow the appeal in hopes of averting a FOIA lawsuit. Get a FOIA Attorney on Your Side FOIA or FOIL requests can be challenging and frustrating. Government agencies tend to stall or deny requests for a variety of reasons. If you are making a request and are getting the runaround or a flat-out denial, contact, Michael Kuzma. Attorney at Law , for strong legal assistance. Mike will help you navigate the appeals process in order to pry loose the information you are requesting. Recent Posts Insurance Lapses and License Suspensions: How They’re Connected Can Police Search Your Phone Without a Warrant? 5 Things That Hurt License Restoration Hearings Without You Realizing It 5 Common Reasons FOIA Requests Get Rejected — and How to Fix Them",
+          "sha256_10": "098b6163e9",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.dictionary.com/browse/foi",
+          "title": "FOI Definition & Meaning | Dictionary.com",
+          "tier": "C",
+          "text": "FOI Definition & Meaning | Dictionary.com FOI British abbreviation freedom of information \"Collins English Dictionary — Complete & Unabridged\" 2012 Digital Edition © William Collins Sons & Co. Ltd. 1979, 1986 © HarperCollins Publishers 1998, 2000, 2003, 2005, 2006, 2007, 2009, 2012 Example Sentences Examples are provided to illustrate real-world usage of words in context. Any opinions expressed do not reflect the views of Dictionary.com. See Examples For: FOI Fifteen \"big cats\" were reported to authorities in Wales between January 2020 and July 2025, the FOI to the Welsh government found. From BBC ● Jun. 15, 2026 Leicester University Hospitals referred 226 staff to debt collectors last year - the highest figure of trusts that responded to the FOI request. From BBC ● Feb. 16, 2026 The councils in Wales where chicken is sourced from outside the EU, according to FOI responses: From BBC ● Feb. 2, 2026 In a ruling published this week, Information Commissioner David Hamilton criticised the Scottish government for \"failing to disclose some information\" for the FOI request which it did not identify as being exempt. From BBC ● Nov. 28, 2025 It also said it could not share records of when it had conducted public interest tests or if and when it had favoured the disclosure of information that was in the spirit of FOI laws. From BBC ● Mar. 6, 2025 Definitions and idiom definitions from Dictionary.com Unabridged, based on the Random House Unabridged Dictionary, © Random House, Inc. 2023 Idioms from The American Heritage® Idioms Dictionary copyright © 2002, 2001, 1995 by Houghton Mifflin Harcourt Publishing Company. Published by Houghton Mifflin Harcourt Publishing Company. Dictionary.com's Learning Companion Go beyond just looking up words. Remember them forever with VocabTrainer. Start training",
+          "sha256_10": "b4035e9bca",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/CrimeJunkiePodcast/posts/lets-play-2-truths-a-lie-foia-edition-all-month-we-have-been-discussing-the-impo/1471157834680190",
+          "title": "Let's play 2 truths & a lie (FOIA edition)! All month, we have ...",
+          "tier": "C",
+          "text": "Let’s play 2 truths & a lie (FOIA edition)! All month, we have been discussing the importance of the Freedom of Information Act and now it’s time to put that knowledge to the test! Let us know in the comments how you did!💜🗂️ | Crime Junkie Podcast",
+          "sha256_10": "5e4f9d8d59",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.quora.com/What-are-some-common-reasons-why-a-government-agency-might-not-respond-to-a-request-under-the-Freedom-of-Information-Act",
+          "title": "What are some common reasons why a government agency might not ...",
+          "tier": "C",
+          "text": "Federal agencies deny, delay and obfuscate FOIA requests all the time. Mostly the ones denied are pointless, like “Give all your files on UFOs.”",
+          "sha256_10": "c688adadf2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167268124000489",
+          "title": "Response, awareness and requester identity in FOI law",
+          "tier": "C",
+          "text": "by L Cicatiello · 2024 · Cited by 14 — This paper presents the results of a field experiment performed in Italy, a late FOI adopter, where an FOI request was sent to the 307 municipalities with more ...Read more",
+          "sha256_10": "d7ac5c6088",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.americanimmigrationcouncil.org/press-release/ice-continues-ignore-foia-request-records-enforcement-actions-outside-scope-priorities",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://bettergov.org/2016/07/17/foia-at-50-public-records-laws-important-often-ignored",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.nationalsecuritylawfirm.com/freedom-of-information-act-foia",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Freedom of Information (FOI) requests were ignored",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:55:19.890691+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 30958,
+        "output_tokens": 6823
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 283,
+          "output_tokens": 308
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5846,
+          "output_tokens": 190
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6263,
+          "output_tokens": 1139
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5833,
+          "output_tokens": 717
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6391,
+          "output_tokens": 2018
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6246,
+          "output_tokens": 2136
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 96,
+          "output_tokens": 315
+        }
+      ]
+    }
+  }
+}

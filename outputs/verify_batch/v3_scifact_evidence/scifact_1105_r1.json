@@ -1,0 +1,371 @@
+{
+  "claim_id": "scifact_1105",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Students who perform poorly in the early years of medical school are at increased risk for professional misconduct later in their careers.",
+    "verdict": "true",
+    "agreement": 1.0,
+    "mean_confidence": 91.8,
+    "votes": {
+      "true": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "true"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 9,
+    "cited_items_union": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple peer-reviewed studies, including a landmark NEJM case-control study and a BMJ study, confirm that poor academic performance in the early years of medical school is an independent risk factor associated with an increased likelihood of later disciplinary action by medical boards.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "The NEJM 2005 case-control study (tier A) found that poor grades in the first two years of medical school were associated with later disciplinary action by medical boards (population attributable risk 7%), though the association was weaker than for unprofessional behavior. The BMJ 2010 study also identified early medical school performance as an independent risk factor for subsequent professional misconduct.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Studies have shown that poor academic performance (such as poor grades in the first two years of medical school) and early performance issues are independent risk factors associated with subsequent disciplinary action and professional misconduct later in a physician's career.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "The landmark Papadakis et al. 2005 NEJM case-control study (Evidence 0, 5) found that poor grades in the first two years of medical school were associated with later disciplinary action by medical boards (7% population attributable risk), though the association was weaker than for unprofessional behavior. The BMJ 2010 study by Yates (Evidence 1) also identified early medical school performance as an independent risk factor for subsequent professional misconduct.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          5
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple longitudinal studies, including a prominent 2015 study in The BMJ, have found a significant association between unprofessional behavior in medical school (including poor academic performance) and a higher risk of subsequent disciplinary action by medical boards."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "medical school early performance predicts professional misconduct",
+        "link between medical school grades and future disciplinary action",
+        "medical students poor performance professional misconduct debunked"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:41:31.619922+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16371633",
+          "title": "Disciplinary action by medical boards and prior behavior in medical school",
+          "tier": "A",
+          "text": "Disciplinary action by medical boards and prior behavior in medical school - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Background: Evidence supporting professionalism as a critical measure of competence in medical education is limited. In this case-control study, we investigated the association of disciplinary action against practicing physicians with prior unprofessional behavior in medical school. We also examined the specific types of behavior that are most predictive of disciplinary action against practicing physicians with unprofessional behavior in medical school. Methods: The study included 235 graduates of three medical schools who were disciplined by one of 40 state medical boards between 1990 and 2003 (case physicians). The 469 control physicians were matched with the case physicians according to medical school and graduation year. Predictor variables from medical school included the presence or absence of narratives describing unprofessional behavior, grades, standardized-test scores, and demographic characteristics. Narratives were assigned an overall rating for unprofessional behavior. Those that met the threshold for unprofessional behavior were further classified among eight types of behavior and assigned a severity rating (moderate to severe). Results: Disciplinary action by a medical board was strongly associated with prior unprofessional behavior in medical school (odds ratio, 3.0; 95 percent confidence interval, 1.9 to 4.8), for a population attributable risk of disciplinary action of 26 percent. The types of unprofessional behavior most strongly linked with disciplinary action were severe irresponsibility (odds ratio, 8.5; 95 percent confidence interval, 1.8 to 40.1) and severely diminished capacity for self-improvement (odds ratio, 3.1; 95 percent confidence interval, 1.2 to 8.2). Disciplinary action by a medical board was also associated with low scores on the Medical College Admission Test and poor grades in the first two years of medical school (1 percent and 7 percent population attributable risk, respectively), but the association with these variables was less strong than that with unprofessional behavior. Conclusions: In this case-control study, disciplinary action among practicing physicians by medical boards was strongly associated with unprofessional behavior in medical school. Students with the strongest association were those who were described as irresponsible or as having diminished ability to improve their behavior. Professionalism should have a central role in medical academics and throughout one's medical career. Copyright 2005 Massachusetts Medical Society. PubMed Disclaimer Comment in Professional behavior--a learner's permit for licensure. Kirk LM, Blank LL. Kirk LM, et al. N Engl J Med. 2005 Dec 22;353(25):2709-11. doi: 10.1056/NEJMe058275. N Engl J Med. 2005. PMID: 16371638 No abstract available. Unprofessional behavior among medical students. Glass AR. Glass AR. N Engl J Med. 2006 Apr 27;354(17):1851-3; author reply 1851-3. doi: 10.1056/NEJMc060089. N Engl J Med. 2006. PMID: 16641406 No abstract available. Unprofessional behavior among medical students. Rackoff WR. Rackoff WR. N Engl J Med. 2006 Apr 27;354(17):1851-3; author reply 1851-3. N Engl J Med. 2006. PMID: 16642592 No abstract available. Unprofessional behavior among medical students. Lowenfels AB. Lowenfels AB. N Engl J Med. 2006 Apr 27;354(17):1851-3; author reply 1851-3. N Engl J Med. 2006. PMID: 16642593 No abstract available. Unprofessional behavior among medical students. Rockey DC. Rockey DC. N Engl J Med. 2006 Apr 27;354(17):1851-3; author reply 1851-3. N Engl J Med. 2006. PMID: 16642594 No abstract available. Publicatio",
+          "sha256_10": "26bfe18823",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.bmj.com/content/340/bmj.c2040",
+          "title": "Risk factors at medical school for subsequent professional ...",
+          "tier": "C",
+          "text": "by J Yates · 2010 · Cited by 128 — ... early performance at medical school were independent risk factors for subsequent professional misconduct. Notes. Cite this as: BMJ 2010;340 ...Read more",
+          "sha256_10": "fea519704c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2666920X26000627",
+          "title": "An exploratory longitudinal learning analytics study",
+          "tier": "C",
+          "text": "by C Cai · 2026 — Early unprofessional behavior in medical school has been linked to future professionalism issues in clinical practice. However, the longitudinal dynamics and ...Read more",
+          "sha256_10": "53aed34634",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.newswise.com/articles/unprofessional-behavior-in-medical-school-an-early-warning",
+          "title": "Unprofessional Behavior in Medical School an Early Warning? | Newswise",
+          "tier": "C",
+          "text": "Unprofessional Behavior in Medical School an Early Warning? | Newswise Unprofessional Behavior in Medical School an Early Warning? 22-Dec-2005 at 9:20 AM EST , by Michigan Medicine - University of Michigan contact patient services ♡ Newswise — Physicians disciplined by state medical boards during their professional medical careers were three times more likely than their colleagues to have exhibited unprofessional behavior while in medical school, according to a new study. Study findings are reported in the Dec. 22 issue of the New England Journal of Medicine . The researchers looked for early warning signs during medical school that were associated with a higher risk for disciplinary action when the students became practicing physicians. Behavior for which physicians were disciplined included use of drugs or alcohol, unprofessional conduct, conviction for a crime, and negligence. Unprofessional behavior in medical school was the strongest risk factor for later disciplinary action by a state medical board. In contrast, more traditional measures of academic success, such as performance on the Medical College Admission Test and early medical school grades, were much weaker risk factors for later disciplinary action, according to the study. \"When medical schools increase their attentiveness to the measurement of professional behavior, it helps to assure the competency of graduates. It also helps fulfill a commitment to our patients, who are increasingly insisting that physicians have not only intellectual and technical competency, but interpersonal and professional competency as well,\" says co-author David Stern, M.D., Ph.D., who is an associate professor of internal medicine and medical education at the University of Michigan Medical School. This is the first national study that links performance during medical school with later disciplinary action. \"Likely, there will be many more studies that identify behaviors in medical school and link them to behaviors among practicing physicians. It helps to demonstrate the value of working with students to make sure we graduate physicians who won't be likely to lose their licenses down the line,\" Stern says. The study included 235 graduates since 1970 of three geographically diverse medical schools representing both public and private institutions \" University of Michigan Medical School in Ann Arbor, University of California, San Francisco School of Medicine, and Jefferson Medical College of Thomas Jefferson University in Philadelphia \" who were disciplined by one of 40 state medical boards between 1990 and 2003. They were matched with 469 control physicians according to medical school and graduation year. The study looked at a broad range of unprofessional behaviors among medical students. The strongest association with disciplinary action was seen in students who were irresponsible in attendance or patient care. These students were nearly nine times more likely than their colleagues to be disciplined when they became practicing physicians. \"Professionalism can and must be taught in medical school,\" notes the study authors. As part of this, the study recommends that medical school admissions and graduation standards should be reviewed to make sure they contain explicit language about professional behavior and that professionalism should be an important part of the curriculum. It also recommends that standardized methods should be implemented for both assessing the personal qualities of medical school applicants and predicting their performance. Stern notes that the study results are not necessarily predictive of future doctors' behavior, although it can help identify those medical students who are at risk and offer remediation while still in school. \"Since this is a retrospective study, it looks back as long ago as 30 years. In the last 10 years or so, many schools \" especially Michigan \" have taken a serious look at professional behavior and work to ensure that graduates are professionally competent,\" he says. Maxine A. Papadakis, M.D., professor of clinical medicine at the University of California, San Francisco and associate dean of student affairs at UCSF School of Medicine, led the research team. In addition to Stern, other co-authors included Timothy R. Knettler, MBA, of the Federation of State Medical Boards, Arianne Teherani, Ph.D., and Mary A. Banach, Ph.D., MPH, of UCSF; Susan L. Rattner, M.D., of Jefferson Medical College; Jon Veloski, MS, of JMC; and Carol S. Hodgson, Ph.D., of the University of Colorado at Denver and Denver Health Sciences Center. This study was supported in part by a grant from the Edward J. Stemmler, M.D. Medical Education Research Fund of the National Board of Medical Examiners. Stern, who is also a Senior Research Scientist at the Center for Human Growth and Development and Staff Physician at the Veterans Affairs Ann Arbor Healthcare System, is the editor of Measuring Medical Professionalism, Oxford University Press, 2005, a theory-to-practice text focused on ways to evaluate professional behavior in physicians. Request an Expert MEDIA CONTACT Register for reporter access to contact details CITATIONS New England Journal of Medicine (22-Dec-2005) TYPE OF ARTICLE Research Results SECTION MEDICINE KEYWORDS Medical Professionalism Medical Education COMMENTS | COMMENTING POLICY × Connecting Research and Experts with Journalists Unlock Your Access to Newswise Research News including Embargoed News and Expert Pitches 9 AM Daily Wire (click to select custom wire) 0:00 Eastern Standard Time 1:00 Eastern Standard Time 2:00 Eastern Standard Time 3:00 Eastern Standard Time 4:00 Eastern Standard Time 5:00 Eastern Standard Time 6:00 Eastern Standard Time 7:00 Eastern Standard Time 8:00 Eastern Standard Time 9:00 Eastern Standard Time 10:00 Eastern Standard Time 11:00 Eastern Standard Time 12:00 Eastern Standard Time 13:00 Eastern Standard Time 14:00 Eastern Standard Time 15:00 Eastern Standard Time 16:00 Eastern Standard Time 17:",
+          "sha256_10": "97c0b4cbcf",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://meridian.allenpress.com/jmr/article/92/1/11/462144/Disciplinary-Action-by-Medical-Boards-and-Prior",
+          "title": "Disciplinary Action by Medical Boards and Prior Behavior in Medical School",
+          "tier": "C",
+          "text": "Disciplinary action by a medical board was strongly associated with prior unprofessional behavior in medical school (odds ratio, 3.0; 95 percent",
+          "sha256_10": "04479d639c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMsa052596",
+          "title": "Disciplinary Action by Medical Boards and Prior Behavior in Medical School",
+          "tier": "C",
+          "text": "by MA Papadakis · 2005 · Cited by 1090 — Disciplinary action by a medical board was strongly associated with prior unprofessional behavior in medical school",
+          "sha256_10": "afbe7d6b8b",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.quora.com/Misconduct-allegations-are-quite-common-among-medical-students-due-in-part-to-the-rigorous-pressures-that-theyre-under-when-completing-their-education-Is-this-a-justifiable-reason-for-it-why-are-they-still-allowed",
+          "title": "Misconduct allegations are quite common among medical ...",
+          "tier": "C",
+          "text": "Misconduct allegations are quite common among medical students, due in part to the rigorous pressures that they're under when completing their education.",
+          "sha256_10": "8544013cd1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.aamc.org/news/viewpoints/rude-awakening",
+          "title": "A rude awakening",
+          "tier": "C",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://medstudenthandbook.hms.harvard.edu/403-prb-student-disciplinary-actions",
+          "title": "4.03 PRB Student Disciplinary Actions | Medical Education",
+          "tier": "C",
+          "text": "As stated elsewhere in the Student Handbook, because students are expected to show good judgment and use common sense at all times, not all kinds of misconduct",
+          "sha256_10": "f18adf314c",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "Verifying this claim requires consulting medical education literature and empirical studies regarding the correlation between medical school performance and subsequent professional misconduct."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Students who perform poorly in the early years of medical school are at increased risk for professional misconduct later in their careers.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:41:51.772911+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 16076,
+        "output_tokens": 3834
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 109,
+          "output_tokens": 190
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 151,
+          "output_tokens": 225
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 350,
+          "output_tokens": 78
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 3885,
+          "output_tokens": 812
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 3710,
+          "output_tokens": 580
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 3984,
+          "output_tokens": 1250
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 3887,
+          "output_tokens": 699
+        }
+      ]
+    }
+  }
+}

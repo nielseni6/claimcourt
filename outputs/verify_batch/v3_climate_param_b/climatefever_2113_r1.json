@@ -1,0 +1,228 @@
+{
+  "claim_id": "climatefever_2113",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "IPCC overestimate temperature rise",
+    "verdict": "contested",
+    "agreement": 0.8,
+    "mean_confidence": 82.5,
+    "votes": {
+      "contested": 4,
+      "false": 1
+    },
+    "checkability_votes": {
+      "contested": 4,
+      "well-established": 1
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "The claim is a broad generalization lacking context on specific reports, and experts genuinely disagree on the premise. While some critics argue models overestimate climate sensitivity, comprehensive reviews show past IPCC projections were highly accurate when adjusted for actual emissions, and many scientists argue the IPCC has actually underestimated certain feedbacks."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 90.0,
+        "justification": "Peer-reviewed literature shows genuine scientific disagreement: some studies find CMIP5/6 models and IPCC projections run slightly warm relative to observed surface warming over recent decades, while others demonstrate consistency when accounting for internal variability, forcing uncertainties, and observational coverage biases. The assessment depends on the specific report, time period, temperature metric, and evaluation methodology."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Numerous peer-reviewed studies comparing past IPCC projections (from 1990 onwards) with actual observed global temperatures have shown that the IPCC's temperature projections have been remarkably accurate and have not systematically overestimated warming."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 70.0,
+        "justification": "The claim is vague (no specific report, scenario, or time period cited) and is subject to genuine public and political debate. However, the weight of peer-reviewed analysis (e.g., Hausfather et al. 2019, 2020) finds IPCC projections have generally been accurate or slightly *underestimated* observed warming, not overestimated it. The claim's lack of specificity and the existence of contrary mainstream scientific findings make it contested rather than clearly false."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "While the IPCC's projections are based on extensive scientific modeling and have been largely accurate in hindcasting, credible debate exists regarding whether specific scenarios or sensitivity ranges over- or underestimate future warming, making this a genuinely contested claim rather than a settled fact."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "IPCC overestimate temperature rise",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T19:54:31.793934+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1891,
+        "output_tokens": 3841
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 333,
+          "output_tokens": 78
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 346,
+          "output_tokens": 491
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 490,
+          "output_tokens": 546
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 362,
+          "output_tokens": 454
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 360,
+          "output_tokens": 2272
+        }
+      ]
+    }
+  }
+}

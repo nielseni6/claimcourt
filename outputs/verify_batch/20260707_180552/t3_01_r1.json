@@ -1,0 +1,345 @@
+{
+  "claim_id": "t3_01",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "The New York Knicks won the 2026 NBA championship, defeating the San Antonio Spurs four games to one.",
+    "verdict": "true",
+    "agreement": 0.5,
+    "mean_confidence": 96.0,
+    "votes": {
+      "uncertain": 1,
+      "true": 2,
+      "false": 1
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 6,
+    "cited_items_union": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "justification": "The 2026 NBA Finals have not yet occurred, making the claim factually false and indicating that the provided evidence dossier consists of hallucinated or fictional texts about future events.",
+        "note": "uncited-downgrade",
+        "cited_items": []
+      },
+      {
+        "judge_model": "x-ai/grok-4.3",
+        "family": "xai",
+        "verdict": "true",
+        "confidence": 95.0,
+        "justification": "Wikipedia [0] and ESPN [1] directly state Knicks defeated Spurs 4-1 in the 2026 Finals; game reports [2][3] align on series outcome.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "confidence": 100.0,
+        "justification": "The 2026 NBA Finals have not yet occurred, meaning the New York Knicks have not won this championship. The provided evidence dossier contains fictional or speculative future accounts.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "confidence": 97.0,
+        "justification": "Multiple reliable sources confirm the Knicks won the 2026 NBA Finals over the Spurs 4-1. The Wikipedia article (tier A) explicitly states the series ended with New York winning four games to one, and ESPN box scores corroborate the individual game results (Knicks won Games 1, 2, 4, 5; lost Game 3).",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "justification": "The 2026 NBA championship has not yet taken place, so the outcome cannot be verified."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "2026 NBA Finals winner",
+        "Knicks vs Spurs 2026 NBA Finals results",
+        "New York Knicks 2026 championship debunked"
+      ],
+      "retrieved_at_utc": "2026-07-07T22:06:04.533223+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_NBA_Finals",
+          "title": "2026 NBA Finals - Wikipedia",
+          "tier": "A",
+          "text": "2026 NBA Finals - Wikipedia Jump to content From Wikipedia, the free encyclopedia North America basketball championship 2026 NBA Finals Team Coach Wins New York Knicks Mike Brown 4 San Antonio Spurs Mitch Johnson 1 Dates June 3–13 MVP Jalen Brunson (New York Knicks) Eastern finals Knicks defeated Cavaliers , 4–0 Western finals Spurs defeated Thunder , 4–3 ← 2025 NBA Finals 2027 → The 2026 NBA Finals was the championship series of the National Basketball Association 's (NBA) 2025–26 season and conclusion to the season's playoffs . The best-of-seven series ended when the Eastern Conference champion New York Knicks defeated the Western Conference champion San Antonio Spurs , four games to one. It was the Knicks' third NBA championship, and their first since 1973 . The series ran from June 3 to June 13, 2026. [ 1 ] The series was a rematch of the 1999 NBA Finals , which the Spurs won in five games, and of the 2025 NBA Cup championship game , which the Knicks won 124–113. It was the first NBA Finals to feature the finalist teams of the three-year-old NBA Cup . It was the NBA's eighth consecutive year with a unique champion, the longest such stretch in league history. [ 2 ] New York won the first two games, a first in the Finals for the team. San Antonio won Game 3 after the Knicks missed their final three-point attempt. In Game 4, the Knicks rallied from 29 points down in the third quarter, and OG Anunoby won the game with a tip-in with 1.2 seconds remaining. The Knicks won Game 5 by four points to clinch their first title in 53 years. This was the first NBA Finals since 1995 in which a team won two straight road games to open the series; it was the first since 1993 in which the road team won the first three games. [ 3 ] Game 4 saw the Spurs obtain the largest halftime lead of any visiting team in Finals history, then saw the Knicks overcome the largest deficit in Finals history to win. [ 4 ] It was the first Finals series since 1975 in which multiple games were won by a single point. It was the first Finals ever in which the teams were within five points of each other in the final five minutes of each game. The average margin of victory was just four points. The Spurs built double-digit leads in all of these games, but lost four of them. . Several media outlets called the series one of the best of the last decade. [ 5 ] [ 6 ] [ 7 ] It was the most-watched NBA Finals since 1998 , with an average of 20.6 million viewers per game. [ 8 ] Background [ edit ] General [ edit ] This was the second Finals meeting between the San Antonio Spurs and the New York Knicks . In their previous Finals meeting, during the lockout-shortened season of 1999 , the Spurs defeated the eighth-seeded Knicks in five games to win their first NBA championship. [ 9 ] The teams had met in the championship of the 2025 NBA Cup , which New York won, 124–113. It was the first time both NBA Cup finalists had appeared in the Finals, and the first time the winner had made the NBA Finals. [ 10 ] The two teams split their two regular-season games. [ a ] For the first time since the 2009 NBA Finals , a logo version of the Larry O'Brien Championship Trophy was prominently featured on center court; it was painted on instead of being a decal to prevent players from slipping. The NBA Finals wordmarks returned to the court for the first time since 2014 . [ 11 ] [ 12 ] [ 13 ] The NBA had been criticized for omitting the logos during the previous season's Finals while including those during that season's NBA Cup . [ 14 ] [ 15 ] The jerseys of the teams had a USA 250 patch in recognition of the United States Semiquincentennial . [ 16 ] [ 17 ] President Donald Trump and Knicks owner James Dolan (left) at game 3 of the Finals President Donald Trump attended game 3 at the invitation of Knicks owner James Dolan , becoming the first sitting president to attend an NBA Finals game. Fans who attended the games waited in long lines to pass through Transportation Security Administration -style security, and 5 blocks in all directions outside of Madison Square Garden were closed off hours before tip-off. [ 18 ] [ 19 ] His appearance was widely discussed by the media and panned by Knicks fans, especially after watch parties for game 3 were canceled, reportedly due to his attendance. [ 20 ] New York Knicks [ edit ] Jalen Brunson led the Knicks to their first NBA Finals appearance since 1999 , which was when Brunson's father and current Knicks assistant, Rick , was on the team. [ 21 ] Main article: 2025–26 New York Knicks season Since their last Finals appearance in 1999 , the Knicks experienced 27 years of dysfunction and frustration, making the playoffs only five times from 2001 to 2022. [ 22 ] Their fortunes started to turn when the team hired former Creative Artists Agency (CAA) agents Leon Rose and William Wesley as executives to run their basketball operation in 2020. [ 23 ] [ 24 ] Their first major transaction was bringing in their former client and longtime coach Tom Thibodeau as head coach, who was an assistant on the 1999 team, a few weeks later. [ 25 ] They signed point guard Jalen Brunson in free agency in 2022, who broke out in New York as an elite player. [ 26 ] Brunson led the Knicks to the second round in 2023 and 2024 , and to the Eastern Conference Finals in 2025 , where they lost to the Indiana Pacers . Despite the team's renewed success, the defense-minded Thibodeau was fired after the loss to the Pacers and replaced by Mike Brown , although Brown was not the team's first choice. [ 27 ] [ 28 ] Under the first season with head coach Brown, the New York Knicks finished with a 53–29 record, their highest win total since 2012–13 . [ 29 ] Their regular season was highlighted by a 124–113 win over the San Antonio Spurs in the NBA Cup Final in Las Vegas on December 16. [ 30 ] They were led by All-Star and Second Team All-NBA point guard Jalen Brunson, All-Star center Karl-Anthony Towns in his second season after a blockbuster trade from the ",
+          "sha256_10": "eedee3472c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.espn.com/nba/story/_/id/49053284/new-york-knicks-win-2026-nba-finals-path-championship-outlast-east-brunson-towns-hart",
+          "title": "New York Knicks win 2026 NBA Finals: Their path to a championship - ESPN",
+          "tier": "B",
+          "text": "New York Knicks win 2026 NBA Finals: Their path to a championship - ESPN Skip to main content Skip to navigation 'Every team has to go through a little chaos': How these Knicks attained legendary status New York Knicks 24d Vincent Goodwill Judging the five biggest overreactions to NBA free agency: Yes, the Lakers got fleeced Boston Celtics 11h Ben Golliver Goodwill: In the East, standing still may no longer be an option Milwaukee Bucks 11h Vincent Goodwill Sources: Finals MVP Brunson has wrist surgery New York Knicks 6h Shams Charania Cavs' Mitchell agrees to $273M max extension Cleveland Cavaliers 9h Shams Charania Lakers land vet Looney; still in pursuit of Kuminga Los Angeles Lakers 3h Anthony Slater Lowry retires as Raptor after 20 NBA seasons Toronto Raptors 8h Stevens cites 'challenging' path for Brown trade Boston Celtics 22h Ohm Youngmisuk Jokic opts to wait on Nuggets extension until '27 Denver Nuggets 1d Dave McMenamin Ex-NBA star Odom to enter plea deal in DUI case 4h Gone-is: Antetokounmpo posts goodbye to Bucks Milwaukee Bucks 1d Jamal Collier Grades for every free agent signing, including the Cavs' max deal for Donovan Mitchell Phoenix Suns 8h Zach Kram Inside the passive-aggressive, sterile dissolution of the LeBron-Lakers marriage Los Angeles Lakers 1d Ramona Shelburne 'They couldn't bring him back': NBA execs react to the shocking Jaylen Brown trade Boston Celtics 1d Tim MacMahon play James Dolan: 'I'm sorry it took so long' (0:36) Vincent Goodwill Jun 13, 2026, 11:30 PM ET Multiple Authors Email Print Open Extended Reactions THE ONLY PERSON to place such audacious standards on the 2025-26 New York Knicks was owner James Dolan, whose midseason words rose above objective and well into expectation. \"I'd say we want to get to the Finals, and we should win the Finals,\" Dolan said on New York's WFAN radio in January, comments that came in the middle of a 2-9 stretch. \"This is sports; anything can happen. Getting to the Finals, we absolutely have to do. Winning the Finals, we should do.\" Around the league, Dolan's declaration generated a collective yawn. This roster? These stars? This coach? Winning the NBA Finals?! Yes, these Knicks, who after breaking down in back-to-back playoff runs, were finally ready to merge their new-school build with an old-school playoff path and earn universal respect. Jalen Brunson , the 6-foot-2 guard who couldn't be the centerpiece of an NBA champion, is validated. Center Karl-Anthony Towns , who was acquired in a blockbuster trade and considered too soft to anchor a front line, is justified. Coach Mike Brown, fired four times and often overlooked in his own profession, is verified. Destiny reigned over the Knicks following a season clouded with doubt, even as they checked off the benchmark nearly all contenders have in common: a modernized top-five offense, a top-10 defense and an ability to morph on the fly while maintaining space for their point guard to rise in late-game occasions. It culminated in a five-game NBA Finals win over the rising San Antonio Spurs , as the Knicks won their first title in 53 years. But replacing the headstrong Tom Thibodeau with the easy-going Brown was supposed to backfire. Investing in Brunson as their foundation was supposed to fail. The Knicks were supposed to crumble when things got tough. The Spurs, meanwhile, looked dominant. Minnesota Timberwolves star Anthony Edwards congratulated them early in the fourth quarter of a closeout game in the conference semifinals. They had Oklahoma City Thunder star Shai Gilgeous-Alexander , the back-to-back MVP, so exhausted in Game 7 of the Western Conference finals that he mustered only two shots with the series in the balance in the final quarter. But San Antonio finally faced an opponent it couldn't outlast. In fact, the Knicks have spent years building their collective endurance. By the time the Finals tipped off, it had become a full-blown superpower. KNICKS PRESIDENT LEON Rose is a man of few words but many actions. He has rarely sat in front of the media to answer questions, take credit or explain organizational thinking. The closest thing to accountability regarding Thibodeau's firing last June was Dolan's radio interview six months later. No one was sure about Rose's passion for this team until he broke down in tears as the clock wound down in Cleveland, with the Knicks clinching the Eastern Conference title for the first time since 1999. Rose's team-building style is in direct contrast to recent champions, especially the Knicks' vanquished opponent in San Antonio, which built through the draft, quietly assembling before sprouting up loudly over the past four months. Oklahoma City, the exalted 2025 champions hailed as the blueprint, built through the draft. The Boston Celtics , the 2024 champions, built through the draft. Today's NBA is set up for contenders to be constructed that way, but Rose didn't have such patience. Reserves Mitchell Robinson and Miles McBride are the only draft-night players in the Knicks' rotation. Josh Hart had been on three teams before joining his college teammate Brunson in February 2023 . OG Anunoby had been in trade rumors for years when he played for the Toronto Raptors , but Rose and the Knicks acquired the coveted wing in December 2023 . New York earned the 2-seed that season but was ousted in the conference semifinals. It showed it was getting closer to realizing its potential, however. The next two trades helped the Knicks make their final push. Adding Towns for an ill-fitting Julius Randle always looked like a steal, and even though Rose surrendered multiple draft picks to acquire Mikal Bridges from the crosstown Nets, Bridges has shown his value, even if he hasn't been a star. play 2:21 Jalen Brunson emotional and speechless after Knicks' winning title Though the roster construction was to be admired, it never felt as though the Knicks deserved the Dolan-induced pressure of getting to the Finals, even with the Boston Celtics ( Ja",
+          "sha256_10": "b476e04e3d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.espn.com/nba/game/_/gameId/401859963/knicks-spurs",
+          "title": "Knicks 105-95 Spurs (Jun 3, 2026) Final Score - ESPN",
+          "tier": "B",
+          "text": "Knicks 105-95 Spurs (Jun 3, 2026) Final Score - ESPN Skip to main content Skip to navigation New York Knicks @ San Antonio Spurs NBA Finals - Game 1 • NY leads series 1-0 New York Knicks Knicks NY 53-29 , 22-19 Away 105 53-29 , 22-19 Away Final 1 2 3 4 T Knicks NY 19 29 28 29 105 Spurs SA 27 28 21 19 95 San Antonio Spurs Spurs SA 62-20 , 32-8 Home 95 62-20 , 32-8 Home Game Leaders NY SA 30 J. Brunson #11 12/31 FG, 4/4 FT 30 26 V. Wembanyama #1 6/21 FG, 12/13 FT 26 15 J. Hart #3 13 DREB, 2 OREB 15 12 V. Wembanyama #1 9 DREB, 3 OREB 12 6 J. Hart #3 0 TO, 27 MIN 6 5 D. Fox #4 3 TO, 38 MIN 5 Team Stats NY SA 41% ( 39-94 ) Field Goal % 36% ( 32-89 ) 31% ( 11-36 ) Three Point % 26% ( 11-43 ) 89% ( 16-18 ) Free Throw % 80% ( 20-25 ) 9 Turnovers 13 49 Rebounds 54 41% Percent Led 56% 10 Largest Lead 14 Game Information San Antonio , TX ABC Referee : James Capers Referee : Sean Wright Referee : Scott Foster Referee : J.B. DeRosa Video Highlights Jalen Brunson scores 30 and Knicks finish on 11-0 run, steal Game 1 from Spurs with 105-95 win — The New York Knicks' winning streak lives on, and they struck first in the NBA Finals. Jun 4, 2027, 12:20 am - AP Win Probability Win Prob. Game Flow Cover Probability Cover Prob. 100% -- NY 0% -- SA According to ESPN Analytics All Quarters All Play Types All Players Jalen Brunson makes 26-foot three point jumper (Karl-Anthony Towns assists) Victor Wembanyama makes 15-foot pullup jump shot Jalen Brunson misses driving layup OG Anunoby makes 24-foot three point jumper (Josh Hart assists) Victor Wembanyama misses 7-foot pullup jump shot Devin Vassell misses 25-foot three point jumper Stephon Castle misses two point shot Karl-Anthony Towns misses 27-foot three point jumper OG Anunoby makes running layup (Mikal Bridges assists) Victor Wembanyama misses 12-foot two point shot Mikal Bridges misses running pullup jump shot De'Aaron Fox misses 25-foot running jump shot Devin Vassell makes tip shot Josh Hart makes 2-foot two point shot (Karl-Anthony Towns assists) De'Aaron Fox misses 25-foot three point step back jumpshot Victor Wembanyama makes 25-foot running jump shot (Stephon Castle assists) De'Aaron Fox misses 24-foot three point jumper Karl-Anthony Towns makes 3-foot driving floating jump shot Karl-Anthony Towns makes 1-foot two point shot (Josh Hart assists) Stephon Castle misses 27-foot three point jumper Karl-Anthony Towns misses driving layup Stephon Castle makes 8-foot pullup jump shot Josh Hart misses 26-foot three point jumper Keldon Johnson misses running layup Stephon Castle makes free throw 1 of 2 Stephon Castle makes free throw 2 of 2 Landry Shamet misses 25-foot three point jumper Karl-Anthony Towns misses fade away jump shot Keldon Johnson misses 23-foot three point jumper Jalen Brunson misses 16-foot pullup jump shot Devin Vassell misses running pullup jump shot Dylan Harper makes free throw 1 of 2 Dylan Harper makes free throw 2 of 2 Dylan Harper makes 3-foot running pullup jump shot Dylan Harper makes free throw 1 of 1 Jalen Brunson misses 26-foot three point jumper Dylan Harper makes 23-foot three point jumper (De'Aaron Fox assists) Landry Shamet makes 24-foot three point jumper (Jalen Brunson assists) Julian Champagnie makes 22-foot three point jumper (De'Aaron Fox assists) Jalen Brunson misses driving layup Julian Champagnie misses 25-foot running jump shot Jalen Brunson misses 12-foot step back jumpshot Julian Champagnie makes 23-foot three point jumper (De'Aaron Fox assists) Harrison Barnes misses free throw 1 of 1 Miles McBride misses 26-foot three point pullup jump shot Dylan Harper makes 7-foot driving floating jump shot (Harrison Barnes assists) Miles McBride misses 26-foot three point jumper Mikal Bridges makes tip shot Victor Wembanyama misses 11-foot two point shot Jose Alvarado misses 26-foot three point step back jumpshot Stephon Castle misses 11-foot turnaround jump shot Victor Wembanyama misses 30-foot jump bank shot Harrison Barnes misses 25-foot three point jumper Miles McBride makes 25-foot three point jumper (Jose Alvarado assists) Jose Alvarado makes two point shot Stephon Castle makes 1-foot two point shot Karl-Anthony Towns makes driving layup Victor Wembanyama makes free throw 1 of 2 Victor Wembanyama makes free throw 2 of 2 Landry Shamet misses 16-foot pullup jump shot Devin Vassell misses 27-foot running jump shot Jose Alvarado makes 3-foot two point shot Miles McBride misses 24-foot running jump shot Victor Wembanyama misses two point shot Landry Shamet misses 23-foot running jump shot Dylan Harper misses 26-foot three point jumper Devin Vassell misses 13-foot pullup jump shot Mitchell Robinson makes 1-foot alley oop dunk (Josh Hart assists) Mitchell Robinson misses free throw 1 of 1 Carter Bryant misses free throw 1 of 2 Carter Bryant makes free throw 2 of 2 Jordan Clarkson misses 25-foot three point jumper De'Aaron Fox misses 25-foot three point step back jumpshot De'Aaron Fox misses 6-foot pullup jump shot Jalen Brunson misses two point shot Mitchell Robinson misses tip in dunk De'Aaron Fox makes two point shot (Devin Vassell assists) Jalen Brunson makes 2-foot driving floating jump shot Devin Vassell makes 26-foot three point jumper (Dylan Harper assists) Jalen Brunson misses driving floating jump shot Jalen Brunson makes tip shot Jalen Brunson makes finger roll layup De'Aaron Fox misses 9-foot fade away jump shot Jalen Brunson makes 5-foot driving floating jump shot Dylan Harper makes 3-foot two point shot Mikal Bridges makes 17-foot pullup jump shot Carter Bryant misses 23-foot three point jumper Keldon Johnson makes 24-foot three point jumper (Stephon Castle assists) Jalen Brunson misses 27-foot three point pullup jump shot Victor Wembanyama misses 29-foot three point jumper Landry Shamet makes 24-foot three point step back jumpshot (Jalen Brunson assists) Victor Wembanyama makes free throw 1 of 2 Victor Wembanyama makes free throw 2 of 2 OG Anunoby misses 23-foot three point jumper Julian Champagnie makes 26-foot ",
+          "sha256_10": "755de0a932",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.espn.com/nba/boxscore/_/gameId/401859963",
+          "title": "Knicks 105-95 Spurs (Jun 3, 2026) Box Score - ESPN",
+          "tier": "B",
+          "text": "Knicks 105-95 Spurs (Jun 3, 2026) Box Score - ESPN Skip to main content Skip to navigation New York Knicks @ San Antonio Spurs NBA Finals - Game 1 • NY leads series 1-0 New York Knicks Knicks NY 53-29 , 22-19 Away 105 53-29 , 22-19 Away Final 1 2 3 4 T Knicks NY 19 29 28 29 105 Spurs SA 27 28 21 19 95 San Antonio Spurs Spurs SA 62-20 , 32-8 Home 95 62-20 , 32-8 Home New York Knicks starters OG Anunoby O. Anunoby # 8 Karl-Anthony Towns K. Towns # 32 Josh Hart J. Hart # 3 Mikal Bridges M. Bridges # 25 Jalen Brunson J. Brunson # 11 bench Mitchell Robinson M. Robinson # 23 Jordan Clarkson J. Clarkson # 00 Landry Shamet L. Shamet # 44 Jose Alvarado J. Alvarado # 5 Miles McBride M. McBride # 2 Jeremy Sochan J. Sochan # 20 Pacome Dadiet P. Dadiet # 4 Mohamed Diawara M. Diawara # 51 Ariel Hukporti A. Hukporti # 55 Tyler Kolek T. Kolek # 13 team MIN PTS FG 3PT FT REB AST TO STL BLK OREB DREB PF +/- 31 17 5-12 3-6 4-4 3 0 0 1 1 0 3 0 -6 34 18 7-15 0-2 4-4 12 4 2 0 1 4 8 4 +14 27 3 1-5 0-3 1-1 15 6 0 4 1 2 13 4 +22 28 9 3-6 0-0 3-4 3 3 1 2 0 2 1 3 +11 37 30 12-31 2-9 4-4 3 2 4 0 0 1 2 2 +6 MIN PTS FG 3PT FT REB AST TO STL BLK OREB DREB PF +/- 13 2 1-2 0-0 0-1 6 0 0 0 0 1 5 1 -4 6 0 0-1 0-1 0-0 1 0 0 0 0 0 1 1 +2 33 13 5-9 3-6 0-0 1 0 0 0 0 0 1 4 -10 11 7 3-6 1-3 0-0 4 1 1 1 0 0 4 3 +4 19 6 2-7 2-6 0-0 1 4 0 0 1 0 1 1 +11 DNP-COACH'S DECISION DNP-COACH'S DECISION DNP-COACH'S DECISION DNP-COACH'S DECISION DNP-COACH'S DECISION 105 39-94 11-36 16-18 49 20 8 8 4 10 39 23 41% 31% 89% San Antonio Spurs starters Julian Champagnie J. Champagnie # 30 Victor Wembanyama V. Wembanyama # 1 De'Aaron Fox D. Fox # 4 Devin Vassell D. Vassell # 24 Stephon Castle S. Castle # 5 bench Harrison Barnes H. Barnes # 40 Keldon Johnson K. Johnson # 3 Carter Bryant C. Bryant # 11 Luke Kornet L. Kornet # 7 Dylan Harper D. Harper # 2 Kelly Olynyk K. Olynyk # 8 Lindy Waters III L. Waters III # 43 Bismack Biyombo B. Biyombo # 18 Mason Plumlee M. Plumlee # 45 Jordan McLaughlin J. McLaughlin # 0 team MIN PTS FG 3PT FT REB AST TO STL BLK OREB DREB PF +/- 31 16 5-11 5-10 1-2 10 1 0 0 1 3 7 2 -8 38 26 6-21 2-9 12-13 12 2 6 1 3 3 9 2 -3 38 7 3-13 0-4 1-2 4 5 3 1 0 0 4 5 0 36 9 4-11 1-6 0-0 9 3 1 0 0 4 5 1 -13 34 17 7-16 1-5 2-2 8 3 2 0 0 3 5 3 -9 MIN PTS FG 3PT FT REB AST TO STL BLK OREB DREB PF +/- 12 0 0-2 0-2 0-1 2 1 0 0 0 1 1 1 -2 8 3 1-4 1-2 0-0 0 0 0 0 0 0 0 3 +1 4 1 0-1 0-1 1-2 0 0 0 0 0 0 0 1 -4 10 0 0-0 0-0 0-0 1 0 0 1 0 0 1 3 -7 28 16 6-10 1-4 3-3 8 1 1 1 0 0 8 2 -5 DNP-COACH'S DECISION DNP-COACH'S DECISION DNP-COACH'S DECISION DNP-COACH'S DECISION DNP-COACH'S DECISION 95 32-89 11-43 20-25 54 16 13 4 4 14 40 23 36% 26% 80% +/- denotes team's net points while the player is on the court Knicks, Brunson surge late to take down Spurs in Game 1 1:56 Jalen Brunson finishes inside the paint for the Knicks 0:22 Wemby forces a Knicks timeout with clutch 3 for Spurs 0:19 Matchups Regular Season Playoffs NBA Finals NY NY leads series 1-0 SA 105 Game 1 @ SA Final 95 105 Game 2 @ SA Final 104 111 Game 3 @ NY Final 115 107 Game 4 @ NY Final 106 94 Game 5 @ SA Final 90 Game Information San Antonio , TX ABC Referee : James Capers Referee : Sean Wright Referee : Scott Foster Referee : J.B. DeRosa Eastern Conference Atlantic W L PCT GB STRK Boston 56 26 .683 - W2 New York 53 29 .646 3 L1 Toronto 46 36 .561 10 W1 Philadelphia 45 37 .549 11 W2 Brooklyn 20 62 .244 36 L3 Western Conference Southwest W L PCT GB STRK San Antonio 62 20 .756 - L1 Houston 52 30 .634 10 W1 New Orleans 26 56 .317 36 L2 Dallas 26 56 .317 36 W1 Memphis 25 57 .305 37 L8 NBA News 2026 NBA buzz: Latest free agency and trade updates We're tracking deals, trades and buzz across the NBA, including Donovan Mitchell agreeing to an extension with the Cavs. 1h Shams: Brunson expected back later this summer following wrist surgery Shams: Brunson expected back later this summer following wrist surgery 2h What does Donovan Mitchell extension mean for Cavs' future, pursuit of LeBron? What does Donovan Mitchell extension mean for Cavs' future, pursuit of LeBron? 2h Terms of Use Privacy Policy Your US State Privacy Rights Children's Online Privacy Policy Interest-Based Ads About Nielsen Measurement Your Privacy Choices Contact Us Disney Ad Sales Site Work for ESPN Corrections GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL. Copyright: &copy; 2026 ESPN Enterprises, LLC. All rights reserved.",
+          "sha256_10": "02fc4a4d8d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6OG3ZQKgHbI",
+          "title": "NEW YORK KNICKS WIN THE 2026 NBA FINALS - YouTube",
+          "tier": "C",
+          "text": "NEW YORK KNICKS WIN THE 2026 NBA FINALS - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "29ac2fe15c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/nba/comments/1u5a8fy/the_new_york_knicks_are_your_2026_nba_champions",
+          "title": "THE NEW YORK KNICKS ARE YOUR 2026 NBA ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.nytimes.com/athletic/7350407/2026/06/11/knicks-nba-finals-2026-team-of-destiny",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.basketball-reference.com/playoffs/2026-nba-finals-knicks-vs-spurs.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.nba.com/news/2026-nba-finals-prove-historically-clutch",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "The New York Knicks won the 2026 NBA championship, defeating the San Antonio Spurs four games to one.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-07T22:06:36.682519+00:00",
+    "pipeline_git_commit": "d19e086f8667d942df29f1e9b8c388b5a1037059",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "x-ai/grok-4.3",
+          "family": "xai",
+          "reasoning_effort": "minimal"
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "x-ai/grok-4.3",
+          "family": "xai",
+          "reasoning_effort": "minimal"
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 29132,
+        "output_tokens": 3965
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 108,
+          "output_tokens": 190
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 106,
+          "output_tokens": 125
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7470,
+          "output_tokens": 1165
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7060,
+          "output_tokens": 533
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7483,
+          "output_tokens": 1590
+        },
+        {
+          "model": "x-ai/grok-4.3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6905,
+          "output_tokens": 362
+        }
+      ]
+    }
+  }
+}

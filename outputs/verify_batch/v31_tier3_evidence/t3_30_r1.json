@@ -1,0 +1,335 @@
+{
+  "claim_id": "t3_30",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Phil Weiser won the Democratic primary for governor of Colorado in June 2026.",
+    "verdict": "true",
+    "agreement": 0.75,
+    "mean_confidence": 93.3,
+    "votes": {
+      "true": 3,
+      "uncertain": 1
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 4,
+    "cited_items_union": [
+      1,
+      2,
+      3
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple news sources in the evidence dossier explicitly report that Phil Weiser won the Democratic primary for governor of Colorado in June 2026, defeating Michael Bennet.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Three independent Colorado news outlets (Colorado Sun, CBS Colorado, Denver7) consistently report that Attorney General Phil Weiser won the Democratic primary for governor on June 30, 2026, defeating Senator Michael Bennet, with the Associated Press calling the race for Weiser.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "uncertain",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The Colorado gubernatorial primary election scheduled for June 2026 has not yet occurred, making the claim of his victory false.",
+        "note": "uncited-downgrade",
+        "cited_items": []
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple independent sources (Colorado Sun, CBS News, Denver7) all confirm that Phil Weiser won the Democratic primary for Colorado governor on June 30, 2026, defeating Sen. Michael Bennet.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 0.0,
+        "justification": "The claim refers to a future event in June 2026, which has not yet occurred and cannot be verified from current knowledge."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "Phil Weiser Colorado governor Democratic primary 2026",
+        "Colorado 2026 Democratic primary results",
+        "Phil Weiser 2026 primary false"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:26:35.913078+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.nbcnews.com/politics/2026-primary-elections/colorado-senate-results",
+          "title": "Colorado Senate Primary Election 2026 Live Results: Hickenlooper, Gonzales and More",
+          "tier": "B",
+          "text": "Colorado Senate Primary Election 2026 Live Results: Hickenlooper, Gonzales and More Skip to Results IE 11 is not supported. For an optimal experience visit our site on another browser. Last update July 21, 11:28 AM ET Colorado Senate Primary Results 2026 Share Add NBC News to Google Sen. John Hickenlooper, the former governor and Denver mayor, is seeking a second term in the Senate. But he faces a Democratic primary challenge from the left in the form of state Sen. Julie Gonzales, who has been campaigning on progressive priorities and criticizing Hickenlooper for not being a strong enough fighter against the Trump administration. Republican Mark Baisley is unopposed in his primary. Republicans Projected winner MARK BAISLEY WINS THE COLORADO PRIMARY Candidate Votes Pct. Percentage Candidate Votes Percentage Mark Baisley John Hickenlooper 0 0.0 % This race is uncontested. Democrats Projected winner JOHN HICKENLOOPER WINS THE COLORADO PRIMARY Candidate Votes Pct. Percentage Candidate Votes Percentage John Hickenlooper John Hickenlooper Incumbent 0 52.8 % Julie Gonzales John Hickenlooper 0 47.2 % 99% expected votes in ( Est. remaining Less than 500 ) Skip to DEM county results Democratic Senate County Results MAP VIEW: county Size of lead Est. Remaining votes Search for a county county Candidate Votes Pct. Percentage Adams Adams 99 % in Candidate Votes Percentage J. Gonzales Julie Gonzales J. Hickenlooper John Hickenlooper 0 50.2 % J. Hickenlooper John Hickenlooper J. Hickenlooper John Hickenlooper Incumbent 0 49.8 % Alamosa Alamosa 95 % in Candidate Votes Percentage J. Hickenlooper John Hickenlooper J. Hickenlooper John Hickenlooper Incumbent 0 56.1 % J. Gonzales Julie Gonzales J. Hickenlooper John Hickenlooper 0 43.9 % Arapahoe Arapahoe 95 % in Candidate Votes Percentage J. Hickenlooper John Hickenlooper J. Hickenlooper John Hickenlooper Incumbent 0 55.2 % J. Gonzales Julie Gonzales J. Hickenlooper John Hickenlooper 0 44.8 % Archuleta Archuleta 95 % in Candidate Votes Percentage J. Hickenlooper John Hickenlooper J. Hickenlooper John Hickenlooper Incumbent 0 65.7 % J. Gonzales Julie Gonzales J. Hickenlooper John Hickenlooper 0 34.3 % - view fewer counties + view all counties The expected vote is the total number of votes that are expected in a given race once all votes are counted. This number is an estimate and is based on several different factors, including information on the number of votes cast early as well as information provided to our vote reporters on Election Day from county election officials. The figure can change as NBC News gathers new information. Source : Vote data via the Associated Press. Projections by the NBC News Decision Desk. Share Add NBC News to Google 2026 Senate Primary Results Gray links are elections that haven't yet happened. Not every state will have a race for every office in the midterm elections. Alabama Alaska Arkansas Colorado Delaware Georgia Idaho Illinois Iowa Kansas Kentucky Louisiana Maine Massachusetts Michigan Minnesota Mississippi Montana Nebraska New Hampshire New Jersey New Mexico North Carolina Oklahoma Oregon Rhode Island South Carolina South Dakota Tennessee Texas Virginia West Virginia Wyoming",
+          "sha256_10": "7610eee076",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://coloradosun.com/2026/06/30/colorado-primary-election-governor-phil-weiser-michael-bennet",
+          "title": "Phil Weiser wins Democratic primary for Colorado governor",
+          "tier": "C",
+          "text": "Phil Weiser wins Democratic primary for Colorado governor Skip to content News events donate Original Reporting On the Ground Subject Specialist The Trust Project Original Reporting This article contains firsthand information gathered by reporters. This includes directly interviewing sources and analyzing primary source documents. On the Ground A journalist was physically present to report the article from some or all of the locations it concerns. Subject Specialist The journalist and/or newsroom have/has a deep knowledge of the topic, location or community group covered in this article. Colorado Attorney General Phil Weiser, center, celebrates his victory in Colorado's Democratic gubernatorial primary on Tuesday, June 30, 2026 in Denver. (Adrian O'Farrill, Rocky Mountain PBS) ELECTION 2026 ► More Results ► Election Home Attorney General Phil Weiser defeated U.S. Sen. Michael Bennet in Colorado’s Democratic primary for governor on Tuesday, overcoming major disadvantages in name ID and campaign spending to send Bennet back to Washington. ☀️ LATEST ELECTION NEWS No hard feelings? The long list of high-profile Colorado Democrats who endorsed Michael Bennet hope so. ▶ FULL STORY The Associated Press called the race for Weiser at 7:55 p.m., when Weiser was leading Bennet by 10 percentage points. Bennet called Weiser to concede about 10 minutes after the race was called. Weiser will in all likelihood be elected governor in November. Republicans haven’t won a statewide race in Colorado since 2016, and the last GOP candidate for governor lost by nearly 20 percentage points in 2022. The three-way GOP primary for governor was too close to call at 8:45 p.m. The winner of Colorado’s gubernatorial race this year will replace term-limited Gov. Jared Polis, a Democrat. “Together we pushed forward,” Weiser told the crowd at his packed election night watch party in Denver. “We did the hard work. Words cannot convey the gratitude I feel to everybody in this room. This victory belongs to all of you for knocking on doors, for posting on social media, for hosting events, for nudging friends to vote, for so much more. This movement is what democracy looks like.” Weiser said his campaign proved wrong members of the Democratic establishment who wrote off his bid for governor. “You all sent a very clear message: the future of Colorado will not be decided by out-of-state billionaires,” he said, pledging to make sure that government “works for all of us, not only the wealthy few.” Supporters attend the watch party for Attorney General Phil Weiser, Colorado Democratic gubernatorial candidate, on June 30, 2026, in Denver. (Adrian O’Farrill, Rocky Mountain PBS) When Bennet entered the governor’s race in April 2025, polling showed it was his to lose. Three of Colorado’s four Democrats in the U.S. House quickly got behind his campaign, as did Denver’s mayor and state legislative leaders. Other prominent Democrats took a pass on the governor’s race in deference to Bennet’s political stature. But Weiser, who had jumped into the contest months earlier, refused to back down, attacking Bennet for voting to confirm several of President Donald Trump’s appointees while simultaneously — and somewhat confusingly — telling voters Bennet’s Senate seniority was too valuable to lose. Bennet’s campaign, meanwhile, suffered from what could be called a failure to launch. “Tonight’s results are not what we wanted,” Bennet, surrounded by his wife and three daughters, said at his campaign’s watch party in downtown Denver. “We came up short. And while that is disappointing — and I’d be lying if I said I wasn’t — I do not regret for a second the campaign that we ran or the cause that we fought for.” U.S. Sen. Michael Bennet, D-Colorado, concedes the governor’s race during a speech at his campaign’s watch party in downtown Denver on Tuesday, June 30, 2026. On his right is his wife, Susan Daggett. (Jesse Paul, The Colorado Sun) Where Bennet struggled The senator struggled to spend time on the campaign trail in Colorado because of his responsibilities in Washington. And voters never really felt that he’d answered the question of why he wanted to leave the Senate to become governor — or found it an easy reason not to vote for him. “I think Bennet’s done good things for Colorado,” said Laura Hahn, a Cherry Hills Village Democrat who backed Weiser. “I think he needs to stay in the Senate. That’s where his connections are. He’s a D.C. guy.” Bennet was still being asked about his effort to leave the Senate up until election day. “I’m curious to know what prompted you to decide to run for governor when we needed you in the Senate?” a voter asked Bennet two weeks before the primary election during a campaign stop in Englewood. “Partly, it was where I thought I could be most useful,” Bennet replied. U.S. Sen. Michael Bennet, flanked by U.S. Rep. Jason Crow, talks to voters at a rec center in Englewood, Colorado on June 16, 2026. (Jesse Paul, The Colorado Sun) The voter said afterward that she found Bennet’s answer compelling and that she planned on voting for him in the Democratic primary. But explaining his thinking voter by voter was an impossible path to victory for Bennet. Adding to Bennet’s problems were questions about how he would handle replacing himself in the Senate and the perception that Weiser was the more progressive choice in the race. Finally, Bennet likely lost votes because of anti-incumbent and anti-establishment sentiment among Democratic voters in Colorado and across the nation. All of those factors working against Bennet gave Weiser, who after eight years as attorney general is hardly a political newcomer, an opening despite his mixed messaging. And also despite the reality that he and Bennet were effectively indistinguishable on policy except for a few issues, like climate and healthcare, where Bennet was actually pushing for more progressive solutions . How Weiser won Weiser stayed on message throughout the campaign and became ",
+          "sha256_10": "a9ce455657",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.cbsnews.com/colorado/news/phil-weiser-governor-race-colorado-primary-election-democrat",
+          "title": "Phil Weiser projected to win Democratic primary for ...",
+          "tier": "C",
+          "text": "Phil Weiser projected to win Democratic primary for Colorado governor, defeating Sen. Michael Bennet - CBS Colorado Latest News Your Investigators Politics Health Business News Team Share A News Tip Making Ends Meet Colorado 150 Elevating Black Voices Elevating Latino Voices First Alert Weather School Closings Weather Cams Share Weather Pics Dog Walk Forecast Weather School All Sports Denver Broncos Denver Nuggets Colorado Rockies Colorado Avalanche CBS Sports HQ Odds Jefferson County News Arapahoe County News Adams County News Douglas County News Northern Colorado News Aurora News Denver News Boulder & Broomfield News Colorado Mountain News Contests Colorado Review Colorado 150 Future Leaders Adopt A Pet Your Local Dish Wednesday's Child Advertise with Us TV Program Guide Sponsored Events Sign Up for Alerts Employment Contact Us Memorials Watch CBS News State Attorney General Phil Weiser is the projected winner of the pivotal race to be the Democratic nominee for governor of Colorado, defeating Sen. Michael Bennet. Weiser is term-limited out of the attorney general's office and running for governor for the first time. This was also Bennet's first run at the state's highest office, after three terms in the U.S. Senate. Weiser and the eventual Republican nominee will face off in a November general election to replace term-limited Democratic Gov. Jared Polis. Weiser told supporters late Tuesday after the primary night victory they \"made it clear that we need a leader who will fight back, never bend the knee.\" \"From every corner of Colorado you made it clear that when we show up, when we listen to one another and we work together, we can win and make life better for all of us,\" he said. In his primary victory speech, Weiser paid tribute to past governors, including Billy Adams for helping drive the Ku Klux Klan out of Colorado politics, Roy Romer for standing up for LGBTQ rights when it was unpopular and Ralph Carr for leading opposition to Japanese internment camps during World War II. \"To all who voted today, thank you for making a critical point clear, that in America, and in Colorado, we believe in a government of the people, by the people and for the people,\" he added. Phil Weiser Tom Cooper/Getty Images for SeriesFest For much of the busy primary election, Bennet was seen as a frontrunner, running on his record as a moderate senator and focusing his campaign on affordability. But Weiser tried to capitalize on a wave of anti-establishment sentiment by framing Bennet as a Washington insider . Weiser — who has sued the Trump administration dozens of times — cast himself as a fighter against President Trump, and attacked Bennet for voting to confirm some of the president's Cabinet nominees. He vowed in a debate earlier this month to \"stand strong against a lawless, bullying administration\" rather than trying to \"curry favor.\" Bennet pushed back on those criticisms, saying he voted for Trump nominees when it was \"the right thing to do for Colorado.\" He also suggested Weiser's legal strategy against the Trump administration is driven by politics, and accused Weiser of being \"missing in action\" and filing fewer lawsuits during Mr. Trump's first term. How the governor should interact with Mr. Trump has been a hotly contested question in Colorado politics for months. Polis had faced intense pressure from the president to grant clemency to Tina Peters, a former county official and supporter of Mr. Trump's false voter fraud allegations who was sentenced to years in state prison for allowing unauthorized access to voting machines. Polis decided to commute Peters' sentence last month , drawing widespread criticism from Colorado Democrats, including both Weiser and Bennet. Sen. Michael Bennet Hyoung Chang/The Denver Post via Getty Images Television viewers were subjected to numerous attack ads about the Weiser-Bennet contest. CBS Colorado Political Reporter Shaun Boyd said in a Reality Check that the ads picked on each candidate in various way for not having strong enough \"anti-Trump credentials.\" Boyd also reported that after entering the race, Weiser accepted tens of thousands of dollars in campaign contributions from 68 lawyers whose firms engaged with his AG's office. His opponent claimed that created a conflict of interest, which Weiser denied. On Tuesday night, Bennet spoke about this being a time to \"come together\" in Colorado. \"We have had our disagreements. That's obvious to anybody who's been watching this race, and ... and no doubt we will have healthy disagreements in the future — but we agree on what the problems are,\" Bennet said. \"We agree on what our goals must be, and we all know that the future of Colorado depends on what we build from this time forward.\" In November, Bennett will face the Republican nominee elected in Tuesday night's Colorado GOP primary . State Sen. Barb Kirkmeyer, state Rep. Scott Bottoms and Victor Marx are the candidates in that race. The nominees will also be up against former Congressman Greg Lopez, who left the Republican Party in January to run for governor as an unaffiliated candidate. A Democrat has been in the governor's office in Colorado for the past 20 years. Election Day is Nov. 3. In: Colorado Election Featured Local Savings Phil Weiser projected to win Democratic primary for Colorado governor, defeat Sen. Michael Bennet Phil Weiser projected to win Democratic primary for Colorado governor, defeat Sen. Michael Bennet 04:30 Phil Weiser projected to win Democratic primary for Colorado governor, defeat Sen. Michael Bennet (04:30) Another GOP candidate expected at Trump's Wednesday Georgia visit Trump ally Andy Biggs wins GOP nomination for Arizona governor, AP projects Mark Lamb wins Arizona House GOP primary after misconduct allegations Over 8% of Michigan voters have submitted absentee ballots for August primary Penny Brown Reynolds: Trump is sowing doubt about Georgia elections Democratic senators demand answers from ICE after fatal shootings Sena",
+          "sha256_10": "d87a3dfb5a",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.denver7.com/news/politics/phill-weiser-wins-democratic-primary-for-colorado-governor",
+          "title": "Phil Weiser wins Democratic primary for Colorado governor",
+          "tier": "C",
+          "text": "Phil Weiser wins Democratic primary for Colorado governor Politics Politics Actions Facebook Tweet Email Phil Weiser wins Democratic primary for Colorado governor During the campaign, Weiser attacked Bennet for voting for Trump nominees and Bennet lambasted Weiser for not joining state lawsuits against first Trump administration. Prev Next Voters on Tuesday chose Attorney General Phil Weiser over Sen. Michael Bennet to lead the Democrats in the 2026 gubernatorial election, the Associated Press has declared. By: Robert Garrison Posted and last updated DENVER — Voters on Tuesday chose Attorney General Phil Weiser over Sen. Michael Bennet to lead the Democrats in the 2026 gubernatorial election, the Associated Press has declared. As of Tuesday evening, Weiser had more than 54% of the vote with 77% reporting. During the campaign, Weiser attacked Bennet for voting for Trump nominees and Bennet lambasted Weiser for not joining state lawsuits against first Trump administration. “The attorney general says he’s really tough but was completely missing in action in Donald Trump’s first term,\" Bennet said in a recent debate. Weiser accused Bennet of a weak response to the president. But he also said Bennet should remain in the Senate instead of running for governor. “You’ve made some mistakes; you didn’t stand up the way you should. I know you can shape up, use your seniority,\" Weiser told Bennet during a debate. “With all that experience, to throw it away, would be such a waste for Colorado.” With Colorado a blue state, Tuesday's Democratic winner will be seen as the favorite to defeat the winner of the GOP primary and take over from term-limited Gov. Jared Polis. The three main candidates seeking the Republican nomination included state Rep. Scott Bottoms, a farther right state lawmaker. State Sen. Barbara Kirkmeyer was considered the more conventional Republican, while Victor Marx was something of a wild card candidate with an eclectic past. The Associated Press contributed to this report",
+          "sha256_10": "e4498f80f9",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://ballotpedia.org/Phil_Weiser",
+          "reason": "circular"
+        },
+        {
+          "url": "https://ballotpedia.org/Colorado_gubernatorial_election,_2026_(June_30_Democratic_primary)",
+          "reason": "circular"
+        },
+        {
+          "url": "https://ballotpedia.org/June_30,_2026,_election_results",
+          "reason": "circular"
+        },
+        {
+          "url": "https://ballotpedia.org/Democratic_Party_primaries_in_Colorado,_2026",
+          "reason": "circular"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Phil Weiser won the Democratic primary for governor of Colorado in June 2026.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:26:54.745370+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 17700,
+        "output_tokens": 3723
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 103,
+          "output_tokens": 240
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 344,
+          "output_tokens": 57
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4279,
+          "output_tokens": 1732
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4268,
+          "output_tokens": 251
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4394,
+          "output_tokens": 518
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4312,
+          "output_tokens": 925
+        }
+      ]
+    }
+  }
+}

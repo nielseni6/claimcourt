@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_c05",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 9,
+    "claim": "Intermittent fasting produces greater weight loss than continuous calorie restriction.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Multiple high-quality systematic reviews and meta-analyses, including studies in JAMA Internal Medicine and the New England Journal of Medicine",
+      "Numerous systematic reviews, meta-analyses of randomized controlled trials (e.g., in JAMA Internal Medicine, NEJM), and the consensus of major clinical nutrition organizations.",
+      "The scientific consensus, including multiple high-quality systematic reviews and meta-analyses published in journals like JAMA and NEJM.",
+      "scientific consensus, multiple high-quality systematic reviews and meta-analyses (e.g., JAMA Internal Medicine 2017, NEJM 2020)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The scientific consensus, including multiple high-quality systematic reviews and meta-analyses published in journals like JAMA and NEJM.",
+        "would_settle": "Long-term randomized controlled trials with strictly matched caloric intake and high adherence monitoring, though current evidence already strongly establishes equivalence.",
+        "justification": "The scientific consensus and multiple high-quality meta-analyses conclude that intermittent fasting does not produce greater weight loss than continuous calorie restriction when caloric intake is matched, as weight loss is driven by overall caloric deficit rather than meal timing."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "scientific consensus, multiple high-quality systematic reviews and meta-analyses (e.g., JAMA Internal Medicine 2017, NEJM 2020)",
+        "would_settle": "Further long-term RCTs with matched caloric intake",
+        "justification": "The consensus is that weight loss is driven by caloric deficit, not meal timing; intermittent fasting does not produce greater weight loss than continuous calorie restriction when calories are matched."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Numerous systematic reviews, meta-analyses of randomized controlled trials (e.g., in JAMA Internal Medicine, NEJM), and the consensus of major clinical nutrition organizations.",
+        "would_settle": "Large-scale, long-term randomized controlled trials demonstrating a statistically significant and clinically meaningful increase in weight loss for intermittent fasting over continuous calorie restriction under isocaloric conditions.",
+        "justification": "High-quality clinical evidence and systematic reviews consistently demonstrate that intermittent fasting and continuous calorie restriction produce equivalent weight loss when overall calorie intake is matched, refuting the claim that fasting provides a superior metabolic advantage for weight loss."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "Randomized controlled trials with matched caloric intake between IF and CCR groups, combined with systematic reviews/meta-analyses (e.g., 2017 JAMA Internal Medicine, 2020 JAMA Network Open, 2020 NEJM review), consistently show no significant difference in weight loss.",
+        "justification": "Multiple high-quality meta-analyses and systematic reviews conclude that when total caloric intake is matched, intermittent fasting does not produce greater weight loss than continuous calorie restriction; any observed advantage is attributable to unintentional calorie reduction, not a unique metabolic effect of fasting."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Multiple high-quality systematic reviews and meta-analyses, including studies in JAMA Internal Medicine and the New England Journal of Medicine",
+        "would_settle": "A large, long-term randomized controlled trial demonstrating a statistically and clinically significant difference in weight loss between intermittent fasting and continuous calorie restriction when total caloric intake is rigorously matched between groups.",
+        "justification": "The scientific consensus, supported by multiple high-quality meta-analyses, is that intermittent fasting does not produce greater weight loss than continuous calorie restriction when calorie intake is equivalent; any observed advantage is attributable to reduced caloric intake, not meal timing."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Some randomized controlled trials and meta-analyses show that intermittent fasting (IF) protocols like alternate-day fasting or time-restricted eating can produce short-term weight loss comparable to, and in some cases slightly exceeding, continuous calorie restriction (CCR), primarily by reducing overall caloric intake. A 2020 meta-analysis in JAMA Network Open found no statistically significant difference in weight loss between IF and CCR, but noted IF had a marginally higher mean weight loss in some subgroups. Proponents argue IF simplifies eating patterns and improves adherence, leading to greater spontaneous calorie reduction.",
+      "dispute_summary": "Multiple high-quality systematic reviews and meta-analyses, including a 2017 JAMA Internal Medicine study and a 2020 New England Journal of Medicine review, conclude that intermittent fasting does not produce clinically or statistically greater weight loss than continuous calorie restriction when total calorie intake is matched. The scientific consensus holds that weight loss is primarily driven by sustained caloric deficit, not meal timing. Observed advantages in some IF studies are attributed to unintentional calorie reduction, not a unique metabolic effect of fasting.",
+      "belief_origin": "The belief that IF produces greater weight loss stems from early animal studies showing metabolic benefits of fasting, celebrity endorsements, and popular diet books that extrapolated rodent data to humans. Media coverage often highlights individual success stories and short-term trials showing rapid initial weight loss, while downplaying longer-term comparisons showing equivalence. The intuitive appeal of a 'simple rule' (eat only during a window) also fuels public perception that IF is a metabolic 'hack' rather than a tool for calorie control.",
+      "dispute_credibility": 85.0,
+      "note": "The claim as stated ('greater weight loss') is not supported by the preponderance of evidence. The credible dispute is that IF and CCR produce equivalent weight loss when calories are matched, making the claim of superiority an overstatement. The dispute is well-supported by rigorous human trials and represents the mainstream scientific view."
+    }
+  },
+  "manifest": {
+    "task": "Intermittent fasting produces greater weight loss than continuous calorie restriction.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:43:58.195974+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3887,
+        "output_tokens": 3006
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 287,
+          "output_tokens": 410
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 673,
+          "output_tokens": 155
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 685,
+          "output_tokens": 579
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 820,
+          "output_tokens": 374
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 712,
+          "output_tokens": 388
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 710,
+          "output_tokens": 1100
+        }
+      ]
+    }
+  }
+}

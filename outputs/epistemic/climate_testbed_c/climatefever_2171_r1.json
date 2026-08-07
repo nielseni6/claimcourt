@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2171",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 5,
+    "claim": "UAH atmospheric temperatures prove climate models and/or surface temperature data sets are wrong",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "IPCC, NASA, NOAA, Remote Sensing Systems (RSS), and the broader climate science community",
+      "IPCC, NASA, NOAA, and independent researchers (e.g., Mears, Wentz, Schabel)",
+      "IPCC, NASA, NOAA, independent researchers (Mears, Wentz, Schabel), and the RSS satellite dataset",
+      "The broader climate science community, including the IPCC, NASA, NOAA, and independent researchers (e.g., Mears, Wentz, Schabel), who have documented processing errors in UAH, shown that the RSS satellite dataset aligns more closely with surface data and models, and demonstrated that the UAH-surface discrepancy falls within expected uncertainty bounds when structural uncertainties and internal variability are properly accounted for.",
+      "The broader climate science community, including the IPCC, NASA, NOAA, and independent researchers who maintain the RSS satellite dataset."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "The broader climate science community, including the IPCC, NASA, NOAA, and independent researchers who maintain the RSS satellite dataset.",
+        "would_settle": "Independent verification of satellite data processing algorithms and intercomparison with other datasets (like RSS) and surface records, which has already been done and shown UAH to be an outlier due to historical processing errors.",
+        "justification": "The claim is settled as false because independent researchers have repeatedly identified and corrected processing errors in the UAH dataset that artificially suppressed its warming trend, and other satellite datasets (such as RSS) align closely with surface data and climate models."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC, NASA, NOAA, and independent researchers (e.g., Mears, Wentz, Schabel)",
+        "would_settle": "Already settled by the convergence of RSS satellite data with surface records, the identification and correction of systematic errors in UAH (diurnal drift, orbital decay), and model evaluations using simulated satellite sampling that show discrepancies fall within expected uncertainty bounds.",
+        "justification": "The claim that UAH data 'proves' models or surface datasets wrong is contradicted by the broader scientific consensus; UAH's lower trend stems from known processing errors that have been corrected, while the independent RSS dataset aligns with surface data and models, and physical differences between atmospheric layers explain residual gaps."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC, NASA, NOAA, Remote Sensing Systems (RSS), and the broader climate science community",
+        "would_settle": "A consensus among atmospheric physicists that the UAH dataset is free of structural biases and that its discrepancies with surface data cannot be explained by physical differences or known observational uncertainties.",
+        "justification": "The claim that UAH satellite data 'proves' models or surface datasets are wrong is settled as false; the scientific consensus views the discrepancy as a result of known structural uncertainties, historical processing errors in the UAH dataset, and physical differences between the troposphere and the surface, especially since other satellite datasets like RSS align well with models."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The broader climate science community, including the IPCC, NASA, NOAA, and independent researchers (e.g., Mears, Wentz, Schabel), who have documented processing errors in UAH, shown that the RSS satellite dataset aligns more closely with surface data and models, and demonstrated that the UAH-surface discrepancy falls within expected uncertainty bounds when structural uncertainties and internal variability are properly accounted for.",
+        "would_settle": "Already settled: independent reanalyses correcting UAH processing errors, comparison with the RSS satellite dataset, and model evaluations accounting for satellite sampling biases and internal variability (e.g., ENSO) all show the apparent UAH-surface-model discrepancy is within expected uncertainty ranges and does not constitute proof of model or surface dataset error.",
+        "justification": "The claim is false because UAH does not 'prove' anything is wrong: UAH has documented processing errors that artificially suppressed its trend, the independent RSS satellite dataset shows warming consistent with surface records and models, and the remaining UAH-surface gap falls within structural uncertainty bounds. Presenting a minority, error-contaminated dataset as conclusive proof against a robust multi-source evidence base misrepresents the epistemic state of the science."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC, NASA, NOAA, independent researchers (Mears, Wentz, Schabel), and the RSS satellite dataset",
+        "would_settle": "A formal reconciliation study showing that, after correcting for known UAH processing errors and accounting for structural model uncertainties, the remaining discrepancy is statistically significant and not attributable to measurement differences between atmospheric layers.",
+        "justification": "The claim that UAH data 'proves' models or surface data wrong is a settled falsehood. Independent corrections to UAH's processing errors and the existence of the RSS satellite dataset, which aligns with models and surface data, demonstrate the discrepancy is an artifact of a specific, error-prone dataset, not a refutation of climate science."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "The primary support for this claim is that the UAH (University of Alabama in Huntsville) satellite-derived lower troposphere temperature dataset consistently shows a lower long-term warming trend (approx. 0.13–0.15 °C/decade) compared to global surface temperature datasets (approx. 0.18–0.20 °C/decade) and the mean projections of CMIP climate models. Proponents, including the dataset's creators (John Christy and Roy Spencer), argue this persistent gap indicates that climate models overestimate climate sensitivity and that surface datasets may be compromised by biases such as the urban heat island effect.",
+      "dispute_summary": "The broader climate science community (including the IPCC, NASA, NOAA, and independent researchers) strongly disputes the claim that UAH 'proves' models or surface data wrong. Evidence against the claim includes: (1) Independent researchers (e.g., Mears, Wentz, Schabel) have repeatedly identified and corrected mathematical and processing errors in UAH (e.g., diurnal drift, orbital decay) that artificially suppressed its warming trend. (2) The other major satellite dataset, RSS (Remote Sensing Systems), shows a higher tropospheric warming trend that aligns much more closely with surface data and models. (3) Surface and lower troposphere temperatures measure different physical layers that respond differently to internal variability (like ENSO) and forcings. (4) When models are evaluated using simulated satellite sampling and accounting for structural uncertainties, the apparent discrepancy largely falls within expected uncertainty bounds.",
+      "belief_origin": "The belief originates from the highly publicized 'tropospheric cooling paradox' of the 1990s, when early versions of the UAH dataset erroneously showed the troposphere cooling while the surface warmed. Although independent scientists later proved these early UAH versions contained significant processing errors (which, when corrected, revealed a warming trend), the narrative that 'satellites disprove surface warming and climate models' became entrenched in climate-skeptic messaging. It is sustained today by cherry-picking the UAH dataset while ignoring the RSS dataset, the history of UAH corrections, and the physical nuances of atmospheric lapse rates.",
+      "dispute_credibility": 95.0,
+      "note": "The use of the word 'prove' is scientifically invalid in this context. All temperature datasets (surface, UAH, RSS) have structural uncertainties. The consensus view is that no single dataset invalidates the others, and the weight of evidence—including the RSS satellite record, radiosonde (weather balloon) data, and surface records—supports the reality of the warming trends projected by models."
+    }
+  },
+  "manifest": {
+    "task": "UAH atmospheric temperatures prove climate models and/or surface temperature data sets are wrong",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:11:28.192132+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4545,
+        "output_tokens": 6921
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 303,
+          "output_tokens": 3036
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 803,
+          "output_tokens": 178
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 811,
+          "output_tokens": 562
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 954,
+          "output_tokens": 671
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 842,
+          "output_tokens": 1450
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 832,
+          "output_tokens": 1024
+        }
+      ]
+    }
+  }
+}

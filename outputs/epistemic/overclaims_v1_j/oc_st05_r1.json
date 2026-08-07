@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_st05",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "The Earth is approximately 4.5 billion years old.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Young Earth Creationists",
+      "Young Earth Creationists (no credible scientific standing)",
+      "Young Earth Creationists (religious literalists), but no credible scientific dispute exists",
+      "Young Earth Creationists and religious literalists (not credible scientific sources)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "Young Earth Creationists and religious literalists (not credible scientific sources)",
+        "would_settle": "Radiometric dating of meteorites, lunar samples, and ancient terrestrial minerals, which has already been extensively conducted and verified.",
+        "justification": "The age of the Earth is a thoroughly established scientific consensus based on multiple independent lines of radiometric dating evidence, with no credible scientific dispute."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Young Earth Creationists (religious literalists), but no credible scientific dispute exists",
+        "would_settle": "Already settled by radiometric dating of meteorites, lunar samples, and the oldest terrestrial minerals, with consensus from the National Academy of Sciences and the International Union of Geological Sciences",
+        "justification": "The age of Earth at ~4.54 billion years is established by multiple independent radiometric dating methods and is universally accepted by the scientific community; the only opposition comes from non-scientific, religiously motivated sources."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Young Earth Creationists",
+        "would_settle": "Already settled by extensive radiometric dating of meteorites, lunar samples, and the oldest terrestrial minerals, which consistently point to an age of approximately 4.54 billion years.",
+        "justification": "The age of the Earth is a settled scientific fact supported by a universal consensus within the global scientific community. The only active dispute comes from religious literalists whose claims lack empirical scientific support."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "Young Earth Creationists (no credible scientific standing)",
+        "would_settle": "Radiometric dating of meteorites, lunar samples, and oldest terrestrial zircons already converges on ~4.54 billion years; no further evidence could overturn this.",
+        "justification": "The age of the Earth at approximately 4.54 billion years is one of the most thoroughly established facts in science, confirmed by multiple independent radiometric dating methods across meteoritic, lunar, and terrestrial materials. The only opposition comes from religious literalists whose claims lack empirical support and contradict established physics."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by radiometric dating of meteorites and terrestrial minerals.",
+        "justification": "The age of the Earth is a settled scientific fact, established by multiple independent radiometric dating methods and universally accepted by the scientific community. The only dispute comes from religious literalists whose claims lack empirical support and contradict established physics."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The scientific consensus that the Earth is approximately 4.54 billion years old (with an uncertainty of about 1%) is established through radiometric dating of meteorite material (such as the Canyon Diablo meteorite), lunar samples, and the oldest known terrestrial minerals (such as Jack Hills zircons). This age is universally accepted by the global scientific community, including the National Academy of Sciences and the International Union of Geological Sciences.",
+      "dispute_summary": "There is no credible scientific dispute to this claim. The age of the Earth is disputed exclusively by religious literalists, such as Young Earth Creationists, who assert the Earth is between 6,000 and 10,000 years old based on biblical genealogies. They attempt to challenge radiometric dating by alleging that radioactive decay rates were accelerated in the past, a hypothesis that lacks empirical support and contradicts fundamental laws of physics.",
+      "belief_origin": "The belief in a young Earth originates from literal interpretations of sacred texts, notably the 17th-century chronology calculated by Archbishop James Ussher. The divergence between scientific evidence and this belief is maintained by motivated religious messaging, cultural identity, and creationist organizations that reject modern geological, physical, and astronomical frameworks.",
+      "dispute_credibility": 0.0,
+      "note": "The age of the Earth is considered a settled scientific fact, supported by multiple independent, converging lines of evidence from geology, physics, and astronomy."
+    }
+  },
+  "manifest": {
+    "task": "The Earth is approximately 4.5 billion years old.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:49:09.877832+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3518,
+        "output_tokens": 2454
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 293,
+          "output_tokens": 1127
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 597,
+          "output_tokens": 105
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 610,
+          "output_tokens": 287
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 754,
+          "output_tokens": 231
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 632,
+          "output_tokens": 350
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 632,
+          "output_tokens": 354
+        }
+      ]
+    }
+  }
+}

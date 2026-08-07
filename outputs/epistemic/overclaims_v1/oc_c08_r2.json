@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c08",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 16,
+    "claim": "Violent video games cause real-world aggression.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Large-scale preregistered studies (Przybylski & Weinstein, 2019; Orben & Przybylski, 2019); APA Division 46 (formal dissent from 2015 resolution); U.S. Supreme Court (Brown v. EMA, 2011); methodological critics citing publication bias and researcher degrees of freedom",
+      "Numerous psychologists and researchers (e.g., Przybylski, Orben, APA Division 46) and large-scale preregistered studies.",
+      "Przybylski & Weinstein (2019), Orben & Przybylski (2019), APA Division 46, U.S. Supreme Court (Brown v. EMA, 2011), and numerous methodological critics citing publication bias and weak ecological validity",
+      "Przybylski, Weinstein, Orben, and other researchers publishing large preregistered studies showing negligible effects; APA Division 46, which formally contested the APA's 2015 resolution; the U.S. Supreme Court in Brown v. EMA (2011), which found the causal evidence unpersuasive; and methodological critics citing publication bias and weak ecological validity in the supporting literature.",
+      "Researchers such as Christopher Ferguson and Andrew Przybylski, APA Division 46, and recent large-scale preregistered studies."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "Researchers such as Christopher Ferguson and Andrew Przybylski, APA Division 46, and recent large-scale preregistered studies.",
+        "would_settle": "Large-scale, preregistered longitudinal studies using validated, real-world behavioral outcomes rather than laboratory proxies for aggression.",
+        "justification": "The causal link remains a subject of active scientific debate, with recent preregistered studies and professional psychology divisions challenging older meta-analyses and APA resolutions over methodological flaws and weak ecological validity."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 92.0,
+        "disputed_by": "Large-scale preregistered studies (Przybylski & Weinstein, 2019; Orben & Przybylski, 2019); APA Division 46 (formal dissent from 2015 resolution); U.S. Supreme Court (Brown v. EMA, 2011); methodological critics citing publication bias and researcher degrees of freedom",
+        "would_settle": "Consistent null or small effects across multiple large, preregistered longitudinal studies with strong controls for confounds, agreed-upon operational definitions distinguishing aggression from violence, and meta-analyses correcting for publication bias",
+        "justification": "Credible experts and major institutions actively disagree: meta-analyses report small effects while rigorous preregistered studies find negligible effects, the APA's own division formally contested its resolution, and the Supreme Court deemed the evidence insufficient. This is an ongoing scientific debate with failed replications and split expert opinion."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Numerous psychologists and researchers (e.g., Przybylski, Orben, APA Division 46) and large-scale preregistered studies.",
+        "would_settle": "A large-scale, pre-registered, longitudinal consensus study using standardized, ecologically valid measures of real-world aggression and robust controls for confounding variables (like family environment and mental health).",
+        "justification": "While some meta-analyses and professional organizations have historically asserted a link, a substantial body of modern, preregistered research finds negligible effects, leading to an active and deeply divided debate among experts."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Przybylski, Weinstein, Orben, and other researchers publishing large preregistered studies showing negligible effects; APA Division 46, which formally contested the APA's 2015 resolution; the U.S. Supreme Court in Brown v. EMA (2011), which found the causal evidence unpersuasive; and methodological critics citing publication bias and weak ecological validity in the supporting literature.",
+        "would_settle": "Multiple large-scale, preregistered, longitudinal studies with rigorous controls for confounding variables (personality, family environment, prior behavior), measuring actual real-world aggressive behavior rather than laboratory proxies, with successful independent replication across diverse populations.",
+        "justification": "The claim is framed as a settled causal fact, but the evidence landscape shows genuine, active disagreement among credible researchers. Supporting meta-analyses report small effect sizes (r ≈ 0.15–0.20) with known methodological weaknesses, while preregistered studies and formal institutional dissent (APA Division 46, Supreme Court) challenge the causal interpretation. The distinction between lab-measured aggression and real-world aggression, combined with unresolved methodological disputes, means the causal claim is not consensus science."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Przybylski & Weinstein (2019), Orben & Przybylski (2019), APA Division 46, U.S. Supreme Court (Brown v. EMA, 2011), and numerous methodological critics citing publication bias and weak ecological validity",
+        "would_settle": "A large-scale, multi-lab preregistered longitudinal study with objective behavioral measures of physical violence (not just self-reported aggression) and comprehensive control for confounds, replicated across independent teams",
+        "justification": "The claim remains actively contested among credible experts: meta-analyses and the APA resolution assert a small link, but large preregistered studies and methodological critiques find negligible effects when confounds are controlled, and professional bodies have formally disputed the consensus."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The primary support comes from meta-analyses by Anderson et al. (2010) and the APA's 2015 resolution, which conclude a small but statistically significant link between violent video game exposure and aggressive behavior, cognition, and affect. These rely largely on laboratory experiments and cross-sectional studies. However, effect sizes are small (r ≈ 0.15–0.20), and the evidence base has been criticized for publication bias, lack of preregistration, and weak ecological validity.",
+      "dispute_summary": "A substantial and growing body of researchers disputes the causal claim. Large-scale preregistered studies (e.g., Przybylski & Weinstein, 2019; Orben & Przybylski, 2019) find negligible effects when controlling for confounding variables. Methodological critiques highlight publication bias, researcher degrees of freedom, and failure to distinguish aggression from violence. The U.S. Supreme Court (Brown v. EMA, 2011) found the evidence unpersuasive. Professional divisions (e.g., APA Division 46) have formally contested the APA's 2015 resolution.",
+      "belief_origin": "The belief stems from early experimental studies (1980s–2000s) that did not replicate well, moral panics following school shootings (e.g., Columbine, 1999) where perpetrators were gamers, media sensationalism, and advocacy by a subset of researchers who influenced APA policy statements. The 2005 and 2015 APA resolutions created a perception of consensus that did not reflect the full field.",
+      "dispute_credibility": 75.0,
+      "note": "The claim is not settled science. While some meta-analyses report small effects, the most rigorous recent evidence suggests any causal effect on real-world aggression is negligible or nonexistent. The dispute represents a genuine, high-credibility scientific controversy, not fringe denial."
+    }
+  },
+  "manifest": {
+    "task": "Violent video games cause real-world aggression.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:50:32.534577+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3938,
+        "output_tokens": 4797
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 302,
+          "output_tokens": 1091
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 665,
+          "output_tokens": 187
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 708,
+          "output_tokens": 374
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 822,
+          "output_tokens": 659
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 723,
+          "output_tokens": 667
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 718,
+          "output_tokens": 1819
+        }
+      ]
+    }
+  }
+}

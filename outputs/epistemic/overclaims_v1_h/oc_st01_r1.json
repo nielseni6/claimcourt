@@ -1,0 +1,237 @@
+{
+  "claim_id": "oc_st01",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "Human activity is the dominant cause of global warming since 1950.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 4
+    },
+    "truth_votes": {
+      "true": 4
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A small number of contrarian scientists and think tanks (e.g., NIPCC), though not credibly within the mainstream scientific community.",
+      "A tiny minority of contrarian scientists and politically motivated think tanks",
+      "A very small minority of contrarian scientists and fossil-fuel-funded think tanks (e.g., NIPCC) argue natural forcings or lower climate sensitivity play a larger role, but these views have been repeatedly rejected in the peer-reviewed literature."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 4
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "A small number of contrarian scientists and think tanks (e.g., NIPCC), though not credibly within the mainstream scientific community.",
+        "would_settle": "Already settled by extensive observational data, climate modeling, and attribution studies synthesized in IPCC reports.",
+        "justification": "The claim represents a robust scientific consensus supported by overwhelming empirical evidence and multiple independent lines of inquiry, with no credible scientific dispute remaining."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "A tiny minority of contrarian scientists and politically motivated think tanks",
+        "would_settle": "It is already settled by overwhelming empirical evidence, climate modeling, and near-unanimous scientific consensus.",
+        "justification": "The scientific consensus, represented by the IPCC and major global scientific academies, is unequivocal that human greenhouse gas emissions are the dominant cause of observed warming since 1950."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "A very small minority of contrarian scientists and fossil-fuel-funded think tanks (e.g., NIPCC) argue natural forcings or lower climate sensitivity play a larger role, but these views have been repeatedly rejected in the peer-reviewed literature.",
+        "would_settle": "Attribution studies combining climate model fingerprinting with observed temperature records, stratospheric cooling patterns, and ocean heat content already settle this; further such studies would only reinforce the conclusion.",
+        "justification": "The IPCC AR6 and virtually all peer-reviewed attribution studies conclude it is unequivocal that human activity is the dominant cause of warming since 1950, with natural forcings unable to explain the observed pattern. The scientific consensus exceeds 97%, and dissenting arguments have been thoroughly examined and rejected."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "The claim is already settled by multiple converging lines of evidence; no further evidence is needed.",
+        "justification": "The scientific consensus, as represented by the IPCC and numerous attribution studies, is unequivocal that human activity is the dominant cause of warming since 1950. The described 'dispute' is not a credible scientific controversy but a fringe view rejected by the peer-reviewed literature."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "The claim is overwhelmingly supported by the scientific community. The Intergovernmental Panel on Climate Change (IPCC) Sixth Assessment Report (2021) states it is 'unequivocal that human influence has warmed the atmosphere, ocean and land,' with human activities responsible for approximately 1.07°C of the observed 1.09°C warming since 1850-1900. Multiple attribution studies using climate models and fingerprinting techniques demonstrate that natural forcings (solar, volcanic) cannot explain the observed warming since 1950, while the observed pattern is consistent with greenhouse gas increases from fossil fuel burning, deforestation, and industrial processes.",
+      "dispute_summary": "Credible dispute of the claim as stated is virtually nonexistent within the scientific community. A small number of contrarian scientists and think tanks (e.g., the Nongovernmental International Panel on Climate Change, some retired physicists) argue that natural variability, solar activity, or cosmic rays play a larger role, or that climate sensitivity to CO2 is lower than mainstream estimates. These arguments have been repeatedly examined and rejected in the peer-reviewed literature due to lack of empirical support and failure to account for observed stratospheric cooling and other human fingerprints.",
+      "belief_origin": "The divergence between public belief and scientific consensus stems from organized disinformation campaigns, often funded by fossil fuel interests, that amplify the views of a tiny minority of dissenting scientists. Media false-balance reporting in the 1990s-2000s gave equal weight to both sides, creating an impression of ongoing scientific debate. Political polarization and identity-protective cognition further entrench skepticism, particularly in the United States, where climate change became a partisan issue.",
+      "dispute_credibility": 2.0,
+      "note": "The dispute credibility is rated very low because the contrarian position lacks robust, reproducible evidence, has been systematically refuted by multiple independent lines of inquiry, and is not supported by any major scientific institution or national academy of sciences worldwide."
+    }
+  },
+  "manifest": {
+    "task": "Human activity is the dominant cause of global warming since 1950.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:41:59.013168+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 3283,
+        "output_tokens": 1608
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 287,
+          "output_tokens": 414
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 693,
+          "output_tokens": 119
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 718,
+          "output_tokens": 328
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 846,
+          "output_tokens": 345
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 739,
+          "output_tokens": 402
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "claim_id": "climatefever_2081",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 4,
+    "claim": "Heat waves have been decreasing since the 1930s in the U.S. and globally.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Evidence 0, Evidence 1, Evidence 5",
+      "Scientific consensus and peer-reviewed climate research (Evidence 0, 1, 2, 4, 5)",
+      "The claim is contradicted by the overwhelming body of peer-reviewed climate science. Tier A sources (Smith et al. 2013 in Clim Change; the 2025 PubMed scoping review) and a Tier B Nature Communications paper all document increasing trends in heat wave frequency, duration, and intensity both in the U.S. and globally. The only source supporting the claim is a Tier C advocacy publication (Heartland Institute's 'Climate at a Glance') with a known ideological bias against climate change attribution.",
+      "The claim is supported only by a Tier C source (Climate at a Glance) that cherry-picks the 1930s Dust Bowl peak; it is contradicted by Tier A peer-reviewed literature and the broader climate science consensus (IPCC).",
+      "The entire body of climate science, as summarized by the IPCC and peer-reviewed research, which shows global heat wave frequency and intensity are increasing."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Scientific consensus and peer-reviewed climate research (Evidence 0, 1, 2, 4, 5)",
+        "would_settle": "N/A (already settled by overwhelming scientific consensus and observational data)",
+        "justification": "The overwhelming scientific consensus and multiple peer-reviewed studies confirm that heat waves have increased in frequency, intensity, and duration globally and in the U.S. since the mid-20th century, rendering the claim false despite the extreme regional heat of the 1930s Dust Bowl.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The claim is supported only by a Tier C source (Climate at a Glance) that cherry-picks the 1930s Dust Bowl peak; it is contradicted by Tier A peer-reviewed literature and the broader climate science consensus (IPCC).",
+        "would_settle": "Already settled by existing Tier A evidence showing increasing heat wave trends in the U.S. since 1979 and globally.",
+        "justification": "Tier A studies (Evidence 0 and 1) demonstrate that heat wave frequency and intensity have increased in the U.S. since 1979 and globally in recent decades, directly contradicting the claim of a decrease since the 1930s. The 1930s Dust Bowl was a regional anomaly; long-term trends show clear increases.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Evidence 0, Evidence 1, Evidence 5",
+        "would_settle": "None",
+        "justification": "While the 1930s Dust Bowl era was an extreme regional anomaly in the U.S., high-tier scientific evidence confirms that global heatwaves have significantly increased in frequency and intensity, and U.S. heatwaves have also risen in recent decades.",
+        "cited_items": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "The claim is contradicted by the overwhelming body of peer-reviewed climate science. Tier A sources (Smith et al. 2013 in Clim Change; the 2025 PubMed scoping review) and a Tier B Nature Communications paper all document increasing trends in heat wave frequency, duration, and intensity both in the U.S. and globally. The only source supporting the claim is a Tier C advocacy publication (Heartland Institute's 'Climate at a Glance') with a known ideological bias against climate change attribution.",
+        "would_settle": "Multiple converging lines of evidence from peer-reviewed literature (Smith et al. 2013; Hansen et al. 2012; IPCC SREX; the 2025 scoping review; Nature Communications 2020) using different methodologies, indices, and time periods all show increasing heat wave trends. The 1930s Dust Bowl was a regional U.S. phenomenon, not a global one, and conflating all-time state records with heat wave frequency/duration is a category error.",
+        "justification": "The claim is a debunked myth that cherry-picks the 1930s U.S. Dust Bowl era and conflates all-time state temperature records with heat wave frequency/duration. Reliable scientific evidence (Tier A and B sources) consistently shows heat waves have increased in frequency, intensity, and duration both in the U.S. and globally since the mid-20th century, with extreme outliers (>3σ) covering 10% of land area in 2006–2011 vs. 1% in 1951–1980.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The entire body of climate science, as summarized by the IPCC and peer-reviewed research, which shows global heat wave frequency and intensity are increasing.",
+        "would_settle": "A direct comparison of global heat wave frequency and intensity trends from the 1930s to the present using a consistent, peer-reviewed global dataset.",
+        "justification": "The claim is false. Evidence [0] and [1] show increasing heat wave trends in the U.S. and globally in recent decades. Evidence [3]'s counter-claim is from a low-tier advocacy source and misinterprets U.S. all-time records versus global trends, a point refuted by fact-check [5].",
+        "cited_items": [
+          0,
+          1,
+          5
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "There is no credible scientific support for the claim that heat waves have been decreasing since the 1930s globally. The overwhelming consensus, based on observational data and climate models, is that the frequency, duration, and intensity of heat waves have increased globally since the mid-20th century, a trend attributed to anthropogenic climate change. Major reports from the Intergovernmental Panel on Climate Change (IPCC) and meteorological agencies confirm this increase.",
+      "dispute_summary": "The claim is credibly disputed by the entire body of climate science. The dispute is based on extensive, peer-reviewed research using global temperature records and attribution studies. The U.S. experienced an exceptionally hot period during the Dust Bowl era in the 1930s, which can create a misleading local and temporal comparison. However, even in the U.S., the long-term trend shows a clear increase in heat waves since the 1960s, and the global trend is unequivocally upward.",
+      "belief_origin": "The belief likely originates from a narrow focus on the record-breaking heat in the U.S. during the 1930s Dust Bowl. When a chart of U.S. annual maximum temperatures is viewed in isolation, the 1930s appear as a peak, followed by a mid-century dip and a later rise. This can be cherry-picked to falsely imply a long-term decrease. This ignores that the 1930s heat was a regional phenomenon, while recent warming is global, and that the metric of 'all-time high temperature records' is different from the frequency and duration of heat waves, which have demonstrably increased.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is a common piece of climate misinformation. It conflates a single regional historical event (the 1930s U.S. Dust Bowl) with a global, long-term trend. The scientific consensus is that the dispute against this claim is itself the settled fact."
+    },
+    "dossier": {
+      "claim_id": 4,
+      "queries": [
+        "US heat wave trends since 1930s",
+        "global heat wave frequency trends",
+        "heat waves decreasing since 1930s fact check",
+        "heat waves decreasing globally debunked",
+        "Heat waves have been decreasing since the 1930s in the U.S. and globally. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:16:23.492611+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3711804",
+          "title": "Heat waves in the United States: definitions, patterns and trends - PMC",
+          "tier": "A",
+          "text": "Heat waves in the United States: definitions, patterns and trends - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Clim Change . Author manuscript; available in PMC: 2014 Jun 1. Published in final edited form as: Clim Change. 2013 Jun;118(3-4):811–825. doi: 10.1007/s10584-012-0659-2 Heat waves in the United States: definitions, patterns and trends Tiffany T Smith Tiffany T Smith 1 Department of Earth and Planetary Sciences, Johns Hopkins University, Baltimore, USA Find articles by Tiffany T Smith 1, ✉ , Benjamin F Zaitchik Benjamin F Zaitchik 2 Department of Earth and Planetary Sciences, Johns Hopkins University, Baltimore, USA Find articles by Benjamin F Zaitchik 2 , Julia M Gohlke Julia M Gohlke 3 Department of Environmental Health Sciences, University of Alabama at Birmingham, Birmingham, USA Find articles by Julia M Gohlke 3 Author information Copyright and License information 1 Department of Earth and Planetary Sciences, Johns Hopkins University, Baltimore, USA 2 Department of Earth and Planetary Sciences, Johns Hopkins University, Baltimore, USA 3 Department of Environmental Health Sciences, University of Alabama at Birmingham, Birmingham, USA ✉ Corresponding author. © Springer Science+Business Media Dordrecht 2012 PMC Copyright notice PMCID: PMC3711804 NIHMSID: NIHMS429066 PMID: 23869115 The publisher's version of this article is available at Clim Change Abstract High temperatures and heat waves are related but not synonymous concepts. Heat waves, generally understood to be acute periods of extreme warmth, are relevant to a wide range of stakeholders because of the impacts that these events have on human health and activities and on natural environments. Perhaps because of the diversity of communities engaged in heat wave monitoring and research, there is no single, standard definition of a heat wave. Experts differ in which threshold values (absolute versus relative), duration and ancillary variables to incorporate into heat wave definitions. While there is value in this diversity of perspectives, the lack of a unified index can cause confusion when discussing patterns, trends, and impacts. Here, we use data from the North American Land Data Assimilation System to examine patterns and trends in 15 previously published heat wave indices for the period 1979–2011 across the Continental United States. Over this period the Southeast region saw the highest number of heat wave days for the majority of indices considered. Positive trends (increases in number of heat wave days per year) were greatest in the Southeast and Great Plains regions, where more than 12 % of the land area experienced significant increases in the number of heat wave days per year for the majority of heat wave indices. Significant negative trends were relatively rare, but were found in portions of the Southwest, Northwest, and Great Plains. 1 Introduction As mean global temperatures rise ( IPCC 2007 ), there has been increased attention to the frequency of heat extremes and their social and environmental impacts. In 2012 alone, the Intergovernmental Panel on Climate Change (IPCC) issued the full text of their Special Report on Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation (SREX), the Natural Resources Defense Council (NRDC) released the report “Killer Summer Heat: Projected Death Toll from Rising Temperatures in America Due to Climate Change”, and Climate Communications released the report, “Heat Waves and Climate Change.” These studies provide assessments of recent patterns and trends in heat extremes. They also address the complexities involved in evaluating and projecting the frequency and intensity of heat extremes in a changing climate. The occurrence of multiple high profile extreme heat waves in recent years (e.g., Chicago in 1995, Europe in 2003, Russia in 2010) has highlighted the importance of understanding and projecting patterns in extreme heat anomalies. With respect to recent trends, the IPCC SREX cites the work of Trenberth et al. (2007) and Alexander et al. (2006) , who found that 70–75 % of global land area with data coverage saw a statistically significant increase in minimum temperatures (T min ), while 40–50 % of global land area experienced an increase in maximum temperatures (T max ) over the period 1951–2003. However, Alexander et al. (2006) shows that some regions departed from these trends, two of which were the eastern United States and central North America. In these regions, negative trends in T min and T max were observed, supporting Pan et al. (2004) who termed the phrase “warming hole” over this region. In parallel, a number of studies have looked specifically at trends in heat wave events rather than in temperature means (e.g., Meehl and Tebaldi 2004 ; Hansen et al. 2012 ). The recent work in Hansen et al. (2012) describes that future (warmer) climates will experience the emergence of a new category of extreme outliers (>3σ over the mean). During the baseline period of 1951–1980, heat wave events classified as >3σ over the mean, covered only 1 % of landmass. However, in recent years (2006–2011) the average landmass coverage of these extreme outliers has been 10 %. Model results from Meehl and Tebaldi (2004) show that heat waves will become more intense, more frequent and longer lasting in the second half of the 21st century. Trends in T min and T max are related, but n",
+          "sha256_10": "5e89c2e5a6",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41033624",
+          "title": "Global heatwaves: A scoping review on the trend, ...",
+          "tier": "A",
+          "text": "Global heatwaves: A scoping review on the trend, characteristics, impacts on air pollution and health - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract With the global climate change, heatwave events have become severe challenges to ecological system and human health. This study presents an integrated analysis and summary on the typical heatwave events since 2000, and elucidates the definitions and classifications of heatwaves, global trends in frequency and intensity, regional characteristics and their impacts on air pollution and human health. It reveals that the global frequency and intensity of heatwave events show an increasing trend. During heatwave events, temperature, humidity, solar radiation, and atmospheric circulation factors exert notable influences on ozone (O 3 ), nitrogen-containing pollutants, and secondary particulate matter. O 3 concentrations exhibit a positive correlation with temperature during heatwaves, however, the rate of increase slows down or is even suppressed under extreme high temperatures (O 3 suppression). Heatwaves promoted the generation of nitrogen-containing pollutants, particularly reactive nitrogen through localized diffusion control, high temperatures, wildfires, and intense solar radiation. Secondary organic aerosol (SOA) formation relies on the photochemical oxidation and heterogeneous-phase reaction, with the contribution of isoprene weakening and that of terpenes enhancing under high temperatures. Heatwaves influence nitrate and sulfate in different ways: the former tends to exist in gas phase due to high temperature, while the latter is influenced by the combined effects of temperature and humidity. During heatwaves, high temperatures and O 3 exert extensive negative effects on human health resulting in risks of cardiovascular and respiratory diseases, heatstroke and neurological abnormalities. Global society and local governments should pay more attention to the vulnerable populations such as the children, elders, pregnant women and low-income groups. More protective measures or policies related to extreme heatwaves should be formulated, such as establishing a high-temperature warning system, increasing green areas, providing high-temperature subsidies and relief funds. Keywords: Countermeasures; Health impacts; Heatwave types; Heatwaves definition; O(3) and nitrogen-containing pollutants; Vulnerable populations. Copyright © 2025 Elsevier Inc. All rights reserved. PubMed Disclaimer Conflict of interest statement Declaration of competing interest The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper. Publication types Scoping Review Actions Search in PubMed Search in MeSH Add to Search MeSH terms Air Pollutants / analysis Actions Search in PubMed Search in MeSH Add to Search Air Pollution* Actions Search in PubMed Search in MeSH Add to Search Climate Change Actions Search in PubMed Search in MeSH Add to Search Extreme Heat* / adverse effects Actions Search in PubMed Search in MeSH Add to Search Hot Temperature* Actions Search in PubMed Search in MeSH Add to Search Humans Actions Search in PubMed Search in MeSH Add to Search Ozone / analysis Actions Search in PubMed Search in MeSH Add to Search Substances Ozone Actions Search in PubMed Search in MeSH Add to Search Air Pollutants Actions Search in PubMed Search in MeSH Add to Search LinkOut - more resources Full Text Sources Elsevier Science Medical MedlinePlus Health Information Full text links [x] Elsevier Science [x] Cite Copy Download .nbib .nbib Format: AMA APA MLA NLM Send To Clipboard Email Save My Bibliography Collection",
+          "sha256_10": "5e64d7711f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nature.com/articles/s41467-020-16970-7",
+          "title": "Increasing trends in regional heatwaves | Nature Communications",
+          "tier": "B",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://climateataglance.com/climate-at-a-glance-u-s-heatwaves",
+          "title": "U.S. Heatwaves - Climate at a Glance",
+          "tier": "C",
+          "text": "U.S. Heatwaves U.S. Heatwaves View this page as a printable PDF here: Climate at a Glance U.S. Heat Waves Key Takeaways: In recent decades in the United States, data indicate heat waves have been far less frequent and severe than they were in the 1930s. The all-time high temperature records set in most states occurred in the first half of the twentieth century . The most accurate nationwide temperature station network, implemented in 2005, shows no sustained increase in daily high temperatures in the United States since at least 2005. Short Summary: Heatwaves have always been a natural part of the American climate. Global warming will not put an end to heatwaves. However, global warming is not making heatwaves worse, if at all. That is because the lion’s share of the Earth’s modest warming occurs during winter, at night, and closer to the poles. As Figure 1 shows, there has been no sustained increase in daily high temperatures since at least 2005, when the National Oceanic and Atmospheric Administration launched its most accurate temperature station network, the Climate Reference Network. 1,2 Figure 1. Contiguous U.S. High Temperature Anomalies Figure 1: High surface temperature anomalies in the United States, January 2005 to January 2025. U.S. Climate Reference Network, “Average Surface Temperature, January 2005 to February 2025 ,” ncie.noaa.gov, National Climatic Data Center, National Oceanic and Atmospheric Administration, accessed March 11, 2025. https://www.ncei.noaa.gov/access/monitoring/national-temperature-index/time-series/anom-tmax/1/0 Further, the data illustrated in Figure 2 show extended periods of very high temperatures were much more common in the 1930s than they have been in the present decade. Moreover, recent heat wave frequency and intensity remain in line with the historical norm. Objective data show the all-time high temperature records set in most states occurred in the first half of the twentieth century, decades before anyone was talking about human-caused climate change. 3 Figure 2. Heat Wave Index for the Contiguous United States, 1895–2020 Figure 2. Annual values of the U.S. Heat Wave Index, from 1895 to 2020 for the contiguous 48 states. The index defines a heat wave as a period lasting at least four days with an average temperature that would only be expected to occur once every 10 years, based on the historical record. Source: Environmental Protection Agency, “Climate Change Indicators: Heat Waves,” accessed August 14, 2021, https://www.epa.gov/climate-indicators/climate-change-indicators-heat-waves#%20. Data Source: K. Kunkel, Figure 2.3 in “Weather and Climate Extremes in a Changing Climate,” U.S. Climate Change Science Program: Synthesis and Assessment Product 3.3, originally published in 2008, updated in 2021, accessed August 14, 2021, www.globalchange.gov/browse/reports/sap-33-weather-and-climate-extremes-changing-climate Further, the percentage of very hot days per year shows occasional higher frequency during the early 1900s of days greater than 95°F and 100°F – and no trend in days greater than 105°F, as seen in Figure 3 below. 4 Figure 3. A nnual mean number of days with a daily maximum temperature ≥95°, ≥100° and ≥105° for the U.S. , 1895–2023 Figure 3: The annual mean number of days with a daily maximum temperature ≥95°, ≥100° and ≥105° each at 828 NOAA USHCN stations with at least 100 years of daily temperature readings between 1895 and 2023. Graph by Chris Martz from NOAA data at https://www.ncei.noaa.gov/pub/data/ushcn/v2.5/ The data indicate the frequency of 95° days over the period 1961-2020 was approximately 18% lower than it was during the 60-year period 1901-60. The conclusion from the data is that U.S. heat waves are not increasing in frequency or intensity. References: U.S. Climate Reference Network, National Oceanic and Atmospheric Administration’s (NOAA) National Centers for Environmental Information, accessed August 17, 2021, https://www.ncdc.noaa.gov/crn U.S. Climate Reference Network, “Maximum Surface Temperature, January 2005 to January 2025,” Source: U.S. Climate Reference Network, “Maximum Surface Temperature, January 2005 to February 2025 ,” ncie.noaa.gov, National Climatic Data Center, National Oceanic and Atmospheric Administration, last accessed March 19, 2025. https://www.ncei.noaa.gov/access/monitoring/national-temperature-index/time-series/anom-tmax/1/0 Patrick Michaels, “Newly Found Weather Records Show 1930s as Being Far Worse than the Present for Extreme Weather,” World Climate Report, reposted to Watts Up with That, wattsupwiththat.com, July 14, 2012, https://bit.ly/3k8OIIN Annual mean number of days with a daily maximum temperature ≥95°, ≥100° and ≥105° each at 828 long-term NOAA USHCN stations with at least 100 years of daily temperature readings between 1895 and 2023. Graph by Chris Martz Graph by Chris Martz from NOAA data at https://www.ncei.noaa.gov/pub/data/ushcn/v2.5/ on March 4, 2025 https://x.com/ChrisMartzWX/status/1897067861656379670 Email: think@heartland.org Photo: Heatwaves are a natural part of our summer climate. Image licensed from 123rf.com Share Total 0 Shares Share 0 Tweet 0 Pin it 0 Share 0 View this page as a printable PDF here: Climate at a Glance U.S. Heat Waves Key Takeaways: In recent decades in the United States, data indicate heat waves have been far less frequent and severe than they were in the 1930s. The all-time high temperature records set in most states occurred in the first half of the twentieth century . The most accurate nationwide temperature station network, implemented in 2005, shows no sustained increase in daily high temperatures in the United States since at least 2005. Short Summary: Heatwaves have always been a natural part of the American climate. Global warming will not put an end to heatwaves. However, global warming is not making heatwaves worse, if at all. That is because the lion’s share of the Earth’s modest warming occurs during winter, at night, and closer to the p",
+          "sha256_10": "921c16876a",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024EF004430",
+          "title": "Changes in Global Heatwave Risk and Its Drivers Over One ...",
+          "tier": "C",
+          "text": "by C Wang · 2024 · Cited by 44 — The HWF trend reaches 0.14 event/yr in South America and northern Africa, concentrated in drylands regions, while the HWC trend is higher in the ...Read more",
+          "sha256_10": "6930c03c0f",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://factcheck.afp.com/doc.afp.com.32H34V8",
+          "title": "Posts showing US heat records lack climate change context | Fact Check",
+          "tier": "C",
+          "text": "* Updated on August 25, 2022 at 15:08. Thousands of Facebook users have shared a map of historic heat records across the United States, suggesting it is evidence against human-driven global warming since many of the records date to the 1930s or earlier. \"Only two states have had a record temperature in the last 20 years,\" claims a Facebook post on August 8, as parts of the United States suffered a drought. As the post, and others on Facebook and on Twitter noted, many of the records dated to the 1930s. Screen shot taken on August 25 of an August 8 Facebook post with an NOAA graphic showing US heat records. However, NOAA said that those records do not disprove the impact of human-caused climate change on heat in the United States. NOAA reported on August 8 that this year saw the third-hottest July on record in the United States - after July 1936 and July 2012.",
+          "sha256_10": "6662e8a2bb",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/carbonbrief/posts/following-record-breaking-heatwaves-in-europe-and-amid-widespread-media-coverage/1511214787689673",
+          "title": "“Heatwaves caused by fall in pollution.” The article was shared on social ...",
+          "tier": "C",
+          "text": "Carbon Brief - Following record-breaking heatwaves in...",
+          "sha256_10": "bddb38c4f8",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bbBHrcJmBi4",
+          "title": "Climate scientists say heatwave misinformation is fuelling ...",
+          "tier": "C",
+          "text": "Climate scientists say heatwave misinformation is fuelling online harassment - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "dbad5a018c",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://everythingclimate.com/u-s-heat-waves",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/factcheck/2024/07/11/1930s-extreme-heat-records-dont-disprove-global-warming-fact-check/74333850007",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.poynter.org/fact-checking/2023/was-united-states-warmer-1936",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.cbsnews.com/amp/news/heat-waves-july-virtually-impossible-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://annielab.org/2026/07/21/misleading-claim-misuses-us-heat-wave-index-to-downplay-worsening-heat-waves",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.scienceunderattack.com/blog/2026/7/20/no-evidence-that-weather-extremes-becoming-more-frequent-or-intense-1-heat-waves-194",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://clintel.org/weather-extremes-heat-waves",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Heat waves have been decreasing since the 1930s in the U.S. and globally.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:17:01.094870+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 28139,
+        "output_tokens": 6150
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 292,
+          "output_tokens": 402
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5285,
+          "output_tokens": 180
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5673,
+          "output_tokens": 1543
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5394,
+          "output_tokens": 903
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5758,
+          "output_tokens": 1151
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5631,
+          "output_tokens": 1636
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 106,
+          "output_tokens": 335
+        }
+      ]
+    }
+  }
+}

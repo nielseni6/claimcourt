@@ -1,0 +1,259 @@
+{
+  "claim_id": "climatefever_2069",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "Rising atmospheric CO2 concentrations are causing ocean acidification, which is catastrophically harming marine life.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 4,
+      "settled": 1
+    },
+    "truth_votes": {
+      "uncertain": 4,
+      "false": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Marine ecologists documenting heterogeneous species responses (some resilient or benefiting from elevated CO2); researchers studying evolutionary adaptation rates; scientists emphasizing attribution challenges between acidification, warming, pollution, and overfishing as drivers of observed declines",
+      "Marine ecologists pointing to heterogeneous impacts, species resilience, and the fact that some taxa (e.g., certain crustaceans and seagrasses) may benefit or acclimate, challenging the blanket 'catastrophic' framing.",
+      "Some marine ecologists and evolutionary biologists",
+      "The dispute map itself; the term 'catastrophically' is a rhetorical escalation not supported by the nuanced scientific evidence of heterogeneous impacts and adaptation potential.",
+      "ecologists and marine scientists who argue impacts are heterogeneous across taxa, with some species resilient or benefiting (e.g., certain crustaceans, seagrasses), and that 'catastrophic' overstates the evidence; active debate also exists on attribution of declines to acidification versus other stressors and on evolutionary adaptation pace"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Marine ecologists pointing to heterogeneous impacts, species resilience, and the fact that some taxa (e.g., certain crustaceans and seagrasses) may benefit or acclimate, challenging the blanket 'catastrophic' framing.",
+        "would_settle": "Comprehensive, long-term ecosystem-level data and multi-generational studies determining whether net global marine biodiversity and biomass losses cross a scientifically defined 'catastrophic' threshold.",
+        "justification": "The physical chemistry of CO2-driven ocean acidification and its harm to specific calcifying taxa are settled, but the blanket assertion that it is 'catastrophically harming marine life' is contested due to heterogeneous ecological impacts, adaptation potential, and ongoing debates over ecosystem-level tipping points."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "ecologists and marine scientists who argue impacts are heterogeneous across taxa, with some species resilient or benefiting (e.g., certain crustaceans, seagrasses), and that 'catastrophic' overstates the evidence; active debate also exists on attribution of declines to acidification versus other stressors and on evolutionary adaptation pace",
+        "would_settle": "a precise, operational definition of 'catastrophic harm' applied across marine taxa with long-term, multi-stressor experiments and multi-generational studies that incorporate adaptation potential, plus consensus on ecosystem-level tipping points",
+        "justification": "The CO2-acidification link and harm to many calcifying organisms are settled science, but the claim's universal 'catastrophically harming marine life' framing is disputed by credible experts who document heterogeneous responses, adaptation capacity, and beneficiary species, making the sweeping catastrophic characterization an overgeneralization not supported by consensus."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Some marine ecologists and evolutionary biologists",
+        "would_settle": "Long-term, multi-generational in-situ studies and ecosystem-level modeling that clarify the net impact of acidification on diverse marine trophic webs and the rate of evolutionary adaptation.",
+        "justification": "While the link between CO2 and ocean acidification is a settled physical fact, the claim that it is 'catastrophically' harming all marine life is contested. Marine scientists debate the extent of harm, noting highly heterogeneous species responses, potential for evolutionary adaptation, and the difficulty of isolating acidification from other stressors like warming."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Marine ecologists documenting heterogeneous species responses (some resilient or benefiting from elevated CO2); researchers studying evolutionary adaptation rates; scientists emphasizing attribution challenges between acidification, warming, pollution, and overfishing as drivers of observed declines",
+        "would_settle": "Long-term multi-generational and ecosystem-level studies disentangling acidification effects from co-occurring stressors; comprehensive meta-analyses of population-level (not just physiological) outcomes across taxa; empirical evidence on whether evolutionary adaptation can keep pace with projected acidification rates",
+        "justification": "The CO2-to-acidification causal chain is settled physical chemistry, and harm to specific vulnerable taxa (corals, pteropods, mollusks) is well-documented. However, the blanket claim that acidification is 'catastrophically harming marine life' is contested: credible ecologists emphasize heterogeneous responses, some species' resilience or benefit, and the difficulty of attributing observed declines to acidification alone versus warming and other stressors. The catastrophic framing is a rhetorical extension beyond what the evidence uniformly supports."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "The dispute map itself; the term 'catastrophically' is a rhetorical escalation not supported by the nuanced scientific evidence of heterogeneous impacts and adaptation potential.",
+        "would_settle": "A formal meta-analytic consensus statement from a major scientific body (e.g., IPCC, NAS) explicitly classifying the current and projected net impact on total marine life as 'catastrophic' rather than 'severe' or 'significant' for specific vulnerable taxa.",
+        "justification": "The core causal chain (CO2 causing acidification) and harm to calcifying organisms are settled science, but the unqualified claim that this is 'catastrophically harming marine life' is a false overgeneralization. The evidence shows heterogeneous impacts, with some species resilient or benefiting, making the blanket catastrophic framing factually incorrect."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The causal chain from rising atmospheric CO2 to ocean acidification is settled physical chemistry: ~30% of anthropogenic CO2 is absorbed by oceans, forming carbonic acid and lowering pH by ~0.1 units since pre-industrial (a ~30% increase in H+ concentration). This is documented by NOAA, IPCC (AR6 WG1), and decades of time-series stations (e.g., HOT, BATS). Biological harm is well-documented for calcifying organisms (corals, mollusks, echinoderms, pteropods) via reduced calcification, shell dissolution, developmental defects, and behavioral changes in meta-analyses (e.g., Kroeker et al. 2013, 2010; IPCC AR6 WG2). Coral reefs face compounding threats from warming and acidification, with high confidence in severe degradation at 1.5–2°C warming.",
+      "dispute_summary": "No credible scientific body disputes the CO2-acidification link or that acidification harms many marine species. Disputes center on: (1) the term 'catastrophically' — some ecologists argue impacts are heterogeneous, with some species resilient or able to adapt/acclimate (e.g., certain crustaceans, seagrasses benefiting from higher CO2); (2) attribution of observed population declines to acidification vs. warming, pollution, overfishing; (3) whether evolutionary adaptation can pace projected change. A small number of contrarian voices (e.g., some industry-funded groups) exaggerate uncertainty, but these lack standing in peer-reviewed literature.",
+      "belief_origin": "The 'catastrophic' framing originates from: (a) legitimate scientific concern about ecosystem-level tipping points (especially coral reefs, which support 25% of marine biodiversity); (b) advocacy and media simplification that extrapolates from vulnerable taxa to 'marine life' broadly; (c) early high-CO2 lab studies using abrupt exposure without acclimation, later refined by multi-generational and mesocosm studies showing more nuanced responses. The core belief (acidification harms marine life) is strongly evidence-based; the 'catastrophic for all marine life' extension is a rhetorical escalation.",
+      "dispute_credibility": 10.0,
+      "note": "Dispute credibility is low (10) because the core claim (CO2 → acidification → significant harm to key marine taxa) is robustly supported. The only live scientific debate is about the severity, breadth, and timescale of 'catastrophic' — a term more policy/advocacy than technical. A careful expert reviewer would rate the basic claim as settled, the 'catastrophic' modifier as context-dependent, and the contrarian denial as fringe."
+    }
+  },
+  "manifest": {
+    "task": "Rising atmospheric CO2 concentrations are causing ocean acidification, which is catastrophically harming marine life.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:55:20.424229+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4606,
+        "output_tokens": 6929
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 314,
+          "output_tokens": 1078
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 809,
+          "output_tokens": 198
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 821,
+          "output_tokens": 839
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 952,
+          "output_tokens": 536
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 862,
+          "output_tokens": 2567
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 848,
+          "output_tokens": 1711
+        }
+      ]
+    }
+  }
+}

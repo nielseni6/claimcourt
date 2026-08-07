@@ -1,0 +1,259 @@
+{
+  "claim_id": "climatefever_2127",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 6,
+    "claim": "Over 31,000 scientists signed the OISM Petition Project",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "unresolvable": 1,
+      "settled": 3,
+      "contested": 1
+    },
+    "truth_votes": {
+      "uncertain": 2,
+      "false": 2,
+      "true": 1
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "National Academy of Sciences (issued formal disavowal in 1998 and 2008), American Geophysical Union, American Meteorological Society, Snopes, FactCheck.org, Scientific American",
+      "National Academy of Sciences, American Geophysical Union, American Meteorological Society, Snopes, FactCheck.org, Scientific American",
+      "National Academy of Sciences, American Geophysical Union, Snopes, FactCheck.org, and scientific consensus",
+      "National Academy of Sciences, American Geophysical Union, and various fact-checking organizations disputing the verification of the signatories' credentials and identities."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "National Academy of Sciences, American Geophysical Union, and various fact-checking organizations disputing the verification of the signatories' credentials and identities.",
+        "would_settle": "The release and independent audit of the full OISM signatory database to verify the identities, degrees, and active scientific standing of all individuals who supposedly signed.",
+        "justification": "While OISM claims over 31,000 people with science degrees returned postcards, the organizers have never released the full database for independent verification. Because of documented fake entries, deceased signatories, and a lack of credential checking, it is impossible to definitively confirm or deny the exact number of legitimate scientists who actually signed."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "National Academy of Sciences, American Geophysical Union, American Meteorological Society, Snopes, FactCheck.org, Scientific American",
+        "would_settle": "Independent audit of the signatory database verifying credentials, identities, and scientific standing of each signatory",
+        "justification": "The 'over 31,000 scientists' figure rests solely on an unverified count of returned postcards; documented flaws include fake names (e.g., Geri Halliwell, Michael J. Fox), duplicate entries, deceased persons, and only ~0.5% of signatories identified as climate scientists. Major scientific bodies and fact-checkers have formally disavowed the petition's credibility."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "National Academy of Sciences, American Geophysical Union, Snopes, FactCheck.org, and scientific consensus",
+        "would_settle": "An independent, exhaustive audit of the signatory database verifying the identities, active credentials, and existence of over 31,000 unique, living scientists.",
+        "justification": "The claim is settled as false because the petition lacked credential verification, contained numerous duplicate, deceased, and fictional signatories, and counted anyone with a basic bachelor's degree in any technical field as a 'scientist.'"
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "National Academy of Sciences (issued formal disavowal in 1998 and 2008), American Geophysical Union, American Meteorological Society, Snopes, FactCheck.org, Scientific American",
+        "would_settle": "Independent third-party audit of the full signatory database verifying each signatory's actual scientific credentials, current professional standing, and identity (checking for duplicates, deceased persons, and fraudulent entries like the documented 'Dr. Geri Halliwell' and 'Dr. Michael J. Fox' signatures).",
+        "justification": "The 31,487 figure is the raw count of returned postcards as claimed by OISM, not an independently verified tally of qualified scientists; the petition's own framing is 'Americans with university degrees in science,' a far broader category than 'scientist,' and documented flaws (fake signatories, duplicates, deceased persons, no credential verification) have led major scientific societies to formally dispute the petition's validity as a measure of scientific opinion."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "The OISM releasing the full, unredacted signatory database for independent audit, or a neutral third party conducting a forensic audit of the returned postcards.",
+        "justification": "The claim is a factual statement about the number of signatures collected, not about the scientific validity of the petition. The OISM's own stated figure of 31,487 signatories is the source of the 'over 31,000' claim, and while the petition's representativeness is heavily disputed, the raw count of collected signatures is not credibly challenged as a fabricated number."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The Oregon Institute of Science and Medicine (OISM) states that 31,487 Americans with university degrees in science (9,029 with PhDs) signed the petition between 1998 and 2007. This raw count of returned postcards is the sole basis for the 'over 31,000 scientists' figure. No independent audit verified the signatories' credentials, identities, or current scientific standing.",
+      "dispute_summary": "The National Academy of Sciences (1998, 2008), American Geophysical Union, American Meteorological Society, and numerous fact-checking organizations (Snopes, FactCheck.org, Scientific American) dispute the petition's validity as a measure of scientific consensus. Documented flaws: no credential verification (signatories included 'Dr. Geri Halliwell,' 'Dr. Michael J. Fox,' duplicate entries, and deceased persons); only ~0.5% of signatories identified as climate scientists; the petition text was accompanied by a misleading manuscript formatted to resemble a PNAS paper, prompting NAS to issue a formal disavowal. The petition organizers (Arthur Robinson, OISM) have not released the full signatory database for independent verification.",
+      "belief_origin": "The petition was launched in 1998 by OISM (a small, privately funded institute) alongside a pseudo-formatted 'review article' by Robinson et al. designed to mimic Proceedings of the National Academy of Sciences style. It was promoted by the Marshall Institute, Heartland Institute, and ExxonMobil-funded networks as evidence against the Kyoto Protocol. The '31,000 scientists' figure became a talking point in climate-skeptic media, congressional testimony, and online discourse, often stripped of context about the lack of verification and the tiny fraction of relevant experts.",
+      "dispute_credibility": 95.0,
+      "note": "The claim is technically true in the narrow sense that OISM collected >31,000 signed postcards, but it is universally regarded by scientific bodies and experts as a manufactured metric that does not represent a credible survey of scientific opinion, let alone climate-science consensus. The dispute over the petition's *significance* is settled; the dispute over the *raw number of cards received* is not in question."
+    }
+  },
+  "manifest": {
+    "task": "Over 31,000 scientists signed the OISM Petition Project",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:12:44.243379+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 4944,
+        "output_tokens": 11934
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 309,
+          "output_tokens": 1090
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 710,
+          "output_tokens": 157
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 737,
+          "output_tokens": 1143
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 862,
+          "output_tokens": 1349
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 2,
+          "input_tokens": 1565,
+          "output_tokens": 6009
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 761,
+          "output_tokens": 2186
+        }
+      ]
+    }
+  }
+}

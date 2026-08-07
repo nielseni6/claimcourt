@@ -1,0 +1,258 @@
+{
+  "claim_id": "scifact_1091",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 1,
+    "claim": "Sn is present on mature DCs during inflammation in vivo.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Lineage-tracing and single-cell transcriptomics studies (Gautier et al., Immunity 2012; See et al., Immunity 2017) showing Sn+ cells cluster with macrophages/monocytes, not DCs; functional assays demonstrating Sn+ cells in lymph node/spleen are macrophages; major immunology societies (IUIS, ECI) classifying Sn as a macrophage marker",
+      "Lineage-tracing and single-cell transcriptomics studies (Gautier et al., Immunity 2012; See et al., Immunity 2017) showing Sn+ cells cluster with macrophages/monocytes; major immunology societies (IUIS, ECI) classifying Sn as a macrophage marker; functional studies of subcapsular sinus and marginal zone Sn+ cells identifying them as macrophages.",
+      "Modern immunology consensus, lineage-tracing studies (e.g., Gautier et al., 2012), and single-cell transcriptomics.",
+      "Modern lineage-tracing and single-cell transcriptomics studies (e.g., Gautier et al., See et al.) and major immunology societies (IUIS, ECI), which classify Sn (CD169) as a macrophage marker.",
+      "lineage-tracing and single-cell transcriptomics studies (e.g., Gautier et al., Immunity 2012; See et al., Immunity 2017) and consensus immunology society classifications (IUIS, ECI)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Modern lineage-tracing and single-cell transcriptomics studies (e.g., Gautier et al., See et al.) and major immunology societies (IUIS, ECI), which classify Sn (CD169) as a macrophage marker.",
+        "would_settle": "Single-cell transcriptomics and fate-mapping/lineage-tracing to definitively distinguish dendritic cells from monocyte-derived macrophages in inflamed tissues (which has already been done).",
+        "justification": "Modern immunology consensus, driven by lineage-tracing and single-cell transcriptomics, classifies Sn (CD169) as a macrophage-lineage marker. The belief that Sn is present on mature 'inflammatory DCs' stems from historical misclassification of monocyte-derived macrophages as dendritic cells before modern transcriptional definitions existed."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Lineage-tracing and single-cell transcriptomics studies (Gautier et al., Immunity 2012; See et al., Immunity 2017) showing Sn+ cells cluster with macrophages/monocytes, not DCs; functional assays demonstrating Sn+ cells in lymph node/spleen are macrophages; major immunology societies (IUIS, ECI) classifying Sn as a macrophage marker",
+        "would_settle": "Already settled by lineage-tracing and scRNA-seq evidence; further confirmation would come from conditional knockout studies demonstrating Sn expression is restricted to macrophage lineage in vivo during inflammation",
+        "justification": "The claim overgeneralizes narrow exceptions (type I IFN-driven Sn on pDCs/cDCs in specific viral infections) as a general feature of mature DCs; strong consensus from lineage tracing, scRNA-seq, and major societies establishes Sn as a macrophage-lineage marker, with Sn+ cells in inflammation clustering with macrophages/monocytes, not DCs."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Modern immunology consensus, lineage-tracing studies (e.g., Gautier et al., 2012), and single-cell transcriptomics.",
+        "would_settle": "Definitive lineage-tracing studies (using DC-specific drivers like Zbtb46) combined with single-cell RNA-sequencing to show whether Sn-expressing cells in inflamed tissues map to the DC or macrophage lineage.",
+        "justification": "While historically debated due to limited marker panels, modern lineage-tracing and single-cell genomics have established a strong consensus that Sn (CD169) is a macrophage-lineage marker, and its expression on mature dendritic cells in vivo is restricted to rare, specific viral contexts rather than being a general feature of inflammation."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 65.0,
+        "disputed_by": "Lineage-tracing and single-cell transcriptomics studies (Gautier et al., Immunity 2012; See et al., Immunity 2017) showing Sn+ cells cluster with macrophages/monocytes; major immunology societies (IUIS, ECI) classifying Sn as a macrophage marker; functional studies of subcapsular sinus and marginal zone Sn+ cells identifying them as macrophages.",
+        "would_settle": "Comprehensive single-cell RNA-seq with simultaneous surface phenotyping (CITE-seq) of inflamed tissues across multiple inflammatory conditions, combined with definitive lineage-tracing using DC-specific (e.g., Clec9a-Cre, Itgax-Cre) versus macrophage-specific (e.g., Csf1r-Cre) reporters, would resolve whether Sn+ cells with DC transcriptional signatures exist in vivo or whether all Sn+ cells are macrophage-lineage.",
+        "justification": "The claim is overgeneralized. Strong consensus from modern lineage-tracing and transcriptomic studies holds that Sn (CD169/Siglec-1) is a macrophage-lineage marker, not a general DC marker. However, credible evidence exists for narrow exceptions: type I IFN-driven viral infections can induce Sn on pDCs and some cDCs in vivo, and Sn+ DCs appear in certain autoimmune settings (e.g., lupus nephritis models). Because the claim is stated as a general feature of mature DCs during inflammation but is only supported in specific contexts, and because the field has not fully reconciled these exceptions with the macrophage-lineage consensus, the claim remains genuinely contested rather than settled."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "lineage-tracing and single-cell transcriptomics studies (e.g., Gautier et al., Immunity 2012; See et al., Immunity 2017) and consensus immunology society classifications (IUIS, ECI)",
+        "would_settle": "Already settled by lineage-tracing and transcriptomic data showing Sn+ cells in inflamed tissues are macrophages, not dendritic cells.",
+        "justification": "Sn (CD169) is a canonical macrophage marker; rigorous lineage-tracing and single-cell RNA-seq demonstrate that Sn+ cells in inflamed tissues cluster with macrophages, not DCs, and standard DC maturation markers do not co-segregate with Sn."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Limited and context-dependent. A few studies report Sn (sialoadhesin/Siglec-1/CD169) expression on dendritic cell subsets under specific inflammatory conditions: (1) In vitro, GM-CSF/IL-4-differentiated monocyte-derived DCs can express Sn after TLR stimulation or viral exposure. (2) In vivo, some viral infections (e.g., HIV, influenza) induce Sn on plasmacytoid DCs (pDCs) and conventional DCs (cDCs) in lymphoid tissues. (3) In autoimmune settings (e.g., lupus models), Sn+ DCs appear in inflamed kidneys. However, these represent specialized subsets or activation states, not a general feature of mature DCs during inflammation.",
+      "dispute_summary": "Strong consensus that Sn is a macrophage-lineage marker, not a DC marker. Credible dispute comes from: (1) Lineage-tracing and single-cell transcriptomics showing Sn+ cells in inflamed tissues cluster with macrophages/monocytes, not cDCs or pDCs (e.g., Gautier et al., Immunity 2012; See et al., Immunity 2017). (2) Standard DC maturation markers (MHC-IIhi, CD80/86hi, CCR7+) do not co-segregate with Sn in steady-state or most inflammatory models. (3) Functional assays: Sn+ cells in lymph node subcapsular sinus and splenic marginal zone are macrophages that capture antigen for DC cross-presentation, not DCs themselves. Major immunology societies (IUIS, ECI) classify Sn as a macrophage marker.",
+      "belief_origin": "Belief originates from: (a) Early flow cytometry studies (1990s–2000s) using limited marker panels where Sn+ MHC-II+ cells in inflamed tissues were labeled 'DCs' before DC/macrophage transcriptional definitions existed. (b) In vitro monocyte-to-DC differentiation cultures (GM-CSF/IL-4) where Sn is transiently expressed, leading to assumption it occurs in vivo. (c) Viral immunology literature where type I IFN strongly induces Sn on pDCs and some cDCs, creating a true but narrow exception that was overgeneralized. (d) Persistent use of Sn as an 'inflammatory DC' marker in some subfields despite lineage-tracing evidence.",
+      "dispute_credibility": 85.0,
+      "note": "The claim is false as a general statement. Sn is present on macrophages and some monocyte-derived cells during inflammation; its presence on bona fide mature DCs (cDC1, cDC2, pDC) is restricted to specific viral/IFN-driven contexts and does not define DC maturation. A careful expert would consider the dispute settled: Sn is not a marker of mature DCs in vivo."
+    }
+  },
+  "manifest": {
+    "task": "Sn is present on mature DCs during inflammation in vivo.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:45:06.053533+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4667,
+        "output_tokens": 8301
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 1306
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 828,
+          "output_tokens": 1419
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 851,
+          "output_tokens": 1311
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 920,
+          "output_tokens": 1842
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 867,
+          "output_tokens": 1206
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 897,
+          "output_tokens": 1217
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "claim_id": "climatefever_2187",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Scientific analysis of past climates shows that greenhouse gasses, principally CO2, have controlled most ancient climate changes.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "true": 3,
+      "uncertain": 1,
+      "false": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "A small minority of contrarian scientists and climate skeptics who argue for solar/cosmic ray dominance or misunderstand the role of CO2 as an amplifying feedback versus an initial radiative forcing.",
+      "Mainstream paleoclimatologists and critics who argue the claim oversimplifies by not distinguishing between forcing and feedback across different timescales; Milankovitch cycles initiate glacial-interglacial cycles, while plate tectonics and solar evolution drive long-term trends.",
+      "Mainstream paleoclimatology acknowledges that while CO2 is a critical amplifier and long-term control, it is not the principal initial driver of most ancient climate changes, which are often triggered by orbital variations, solar changes, or tectonics.",
+      "Minority contrarian views (e.g., Shaviv, Veizer) arguing cosmic rays/solar activity dominate; nuance that on orbital (Milankovitch) timescales, orbital forcing initiates changes with CO2 acting as amplifying feedback rather than sole driver."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "A small minority of contrarian scientists and climate skeptics who argue for solar/cosmic ray dominance or misunderstand the role of CO2 as an amplifying feedback versus an initial radiative forcing.",
+        "would_settle": "Broad consensus among paleoclimatologists and major scientific bodies (e.g., Royal Society, IPCC) that CO2 acts as the primary 'control knob' for Earth's long-term climate state.",
+        "justification": "The scientific consensus, supported by multiple high-tier sources and major institutions, establishes that greenhouse gases (principally CO2) act as the primary control knob for Earth's long-term climate, driving or amplifying most major ancient climate changes.",
+        "cited_items": [
+          0,
+          3,
+          4,
+          7
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Mainstream paleoclimatologists and critics who argue the claim oversimplifies by not distinguishing between forcing and feedback across different timescales; Milankovitch cycles initiate glacial-interglacial cycles, while plate tectonics and solar evolution drive long-term trends.",
+        "would_settle": "A more precise claim specifying timescales (e.g., 'CO2 is the primary control knob for climate on million-year timescales') and distinguishing radiative forcing from feedback would settle the dispute.",
+        "justification": "While CO2 is a dominant long-term climate driver, the claim that it 'controlled most ancient climate changes' oversimplifies the roles of orbital forcing, tectonics, and solar luminosity, leading to genuine scientific disagreement about its accuracy.",
+        "cited_items": [
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Scientific consensus and paleoclimate reconstructions show that greenhouse gases, particularly CO2, have acted as the primary control knob or dominant amplifying feedback driving most major climate changes throughout Earth's history.",
+        "cited_items": [
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 82.0,
+        "disputed_by": "Minority contrarian views (e.g., Shaviv, Veizer) arguing cosmic rays/solar activity dominate; nuance that on orbital (Milankovitch) timescales, orbital forcing initiates changes with CO2 acting as amplifying feedback rather than sole driver.",
+        "would_settle": "A comprehensive review paper from a major scientific body (e.g., IPCC AR6 Chapter 5 on paleoclimate) explicitly addressing the relative roles of CO2 vs. other forcings across all geological timescales.",
+        "justification": "The Tier A PMC/PNAS paper directly states that CO2 'has controlled or strongly amplified Phanerozoic climate variations,' and the broader evidence (items 3, 4) corroborates that greenhouse gases were the main driver of long-term climate change over tens of millions of years. The qualifier 'most' in the claim accommodates the well-understood nuance that orbital forcing initiates glacial-interglacial cycles while CO2 acts as the dominant feedback/amplifier, and that tectonics/solar luminosity set boundary conditions on very long timescales.",
+        "cited_items": [
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Mainstream paleoclimatology acknowledges that while CO2 is a critical amplifier and long-term control, it is not the principal initial driver of most ancient climate changes, which are often triggered by orbital variations, solar changes, or tectonics.",
+        "would_settle": "A comprehensive review article from a major scientific body explicitly stating that CO2 has been the primary driver of the majority of ancient climate changes, rather than a critical feedback or a driver only on the longest timescales.",
+        "justification": "The claim that CO2 has 'controlled most ancient climate changes' is an oversimplification. Evidence [4] and the dispute map clarify that on orbital timescales, climate changes are initiated by Milankovitch cycles, with CO2 acting as an amplifying feedback, not the primary driver. While CO2 is a dominant control on very long timescales, the claim's absolute framing is not supported by the nuanced scientific consensus.",
+        "cited_items": [
+          4
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Mainstream paleoclimatology and major scientific bodies, such as the IPCC, support the view that carbon dioxide is the primary long-term \"control knob\" of Earth's climate. Over geological timescales (hundreds of millions of years), major transitions between greenhouse and icehouse states, as well as abrupt warming events like the Paleocene-Eocene Thermal Maximum (PETM), are strongly coupled with changes in atmospheric CO2. Even during glacial-interglacial cycles, where orbital changes initiate the cycle, CO2 feedbacks are required to explain the global scale and magnitude of the temperature shifts.",
+      "dispute_summary": "Mainstream scientists and critics alike point out that the claim oversimplifies paleoclimate dynamics. On orbital timescales (tens of thousands of years), climate changes are initiated by Milankovitch cycles (changes in Earth's orbit and tilt), with CO2 acting as an amplifying feedback rather than the primary driver. On longer timescales, plate tectonics, solar luminosity changes, and volcanic activity are the ultimate drivers of climate states. A small minority of contrarian scientists (e.g., Shaviv, Veizer) have argued that cosmic rays or solar activity played a more dominant role than CO2, though their methodologies have been heavily criticized by the wider scientific community.",
+      "belief_origin": "The public dispute often stems from a misunderstanding of the distinction between radiative forcing (an initial driver) and feedback (an amplifying mechanism). In ice core records, CO2 increases historically lagged behind initial temperature rises driven by orbital changes. Climate skeptics seized on this lag to argue that CO2 does not cause warming, ignoring the physics showing that orbital forcing alone is insufficient to cause global ice ages without the amplifying feedback of CO2.",
+      "dispute_credibility": 30.0,
+      "note": "The score of 30 reflects that while the fringe denial of CO2's greenhouse effect is scientifically invalid, legitimate scientific nuance exists regarding the claim: CO2 is often the primary feedback/amplifier rather than the initiating 'control' for many ancient climate cycles, which are triggered by orbital or tectonic forces."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "CO2 controlled ancient climate changes",
+        "greenhouse gases primary driver of paleoclimate changes",
+        "CO2 not primary driver of ancient climate changes debunked",
+        "CO2 lag behind temperature in ice ages",
+        "Scientific analysis of past climates shows that greenhouse gasses, principally CO2, have controlled most ancient climate changes. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:01:53.376931+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2818962",
+          "title": "Atmospheric CO2 concentrations during ancient greenhouse climates were similar to those predicted for A.D. 2100 - PMC",
+          "tier": "A",
+          "text": "Atmospheric CO2 concentrations during ancient greenhouse climates were similar to those predicted for A.D. 2100 - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Proc Natl Acad Sci U S A . 2009 Dec 28;107(2):576–580. doi: 10.1073/pnas.0902323106 Atmospheric CO 2 concentrations during ancient greenhouse climates were similar to those predicted for A.D. 2100 D O Breecker D O Breecker 1 MSC03-2040, Department of Earth and Planetary Sciences, University of New Mexico, Albuquerque, NM 87131 Find articles by D O Breecker 1, 1, 2 , Z D Sharp Z D Sharp 1 MSC03-2040, Department of Earth and Planetary Sciences, University of New Mexico, Albuquerque, NM 87131 Find articles by Z D Sharp 1 , L D McFadden L D McFadden 1 MSC03-2040, Department of Earth and Planetary Sciences, University of New Mexico, Albuquerque, NM 87131 Find articles by L D McFadden 1 Author information Article notes Copyright and License information 1 MSC03-2040, Department of Earth and Planetary Sciences, University of New Mexico, Albuquerque, NM 87131 2 To whom correspondence should be addressed. E-mail: breecker@jsg.utexas.edu . Edited by Thure E. Cerling, University of Utah, Salt Lake City, UT, and approved October 22, 2009 (received for review March 5, 2009) Author contributions: D.O.B., Z.D.S., and L.D.M. designed research; D.O.B. performed research; D.O.B. and Z.D.S. analyzed data; and D.O.B. wrote the paper. 1 Present address: Department of Geological Sciences, University of Texas, Austin, TX 78712 Issue date 2010 Jan 12. PMC Copyright notice PMCID: PMC2818962 PMID: 20080721 See commentary \" Fossil soils constrain ancient climate sensitivity \" on page 517. Abstract Quantifying atmospheric CO 2 concentrations ([CO 2 ] atm ) during Earth’s ancient greenhouse episodes is essential for accurately predicting the response of future climate to elevated CO 2 levels. Empirical estimates of [CO 2 ] atm during Paleozoic and Mesozoic greenhouse climates are based primarily on the carbon isotope composition of calcium carbonate in fossil soils. We report that greenhouse [CO 2 ] atm have been significantly overestimated because previously assumed soil CO 2 concentrations during carbonate formation are too high. More accurate [CO 2 ] atm , resulting from better constraints on soil CO 2 , indicate that large (1,000s of ppmV) fluctuations in [CO 2 ] atm did not characterize ancient climates and that past greenhouse climates were accompanied by concentrations similar to those projected for A.D. 2100. Keywords: paleosol barometer, carbon isotopes, pedogenic carbonate, Phanerozoic, climate sensitivity The anthropogenically driven rise in [CO 2 ] atm is well established ( 1 ) but its effect on future climate is less certain ( 2 ). Many recent studies indicate that [CO 2 ] atm has controlled or strongly amplified Phanerozoic (542 Ma–present) climate variations ( 3 – 8 ) and therefore understanding the relationship between [CO 2 ] atm and climate over geologic time provides crucial empirical constraints on the magnitude of future global warming ( 1 , 9 ). Estimates of Paleozoic and Mesozoic [CO 2 ] atm are largely based on the soil carbonate CO 2 paleobarometer ( 10 ), which is the most temporally continuous proxy (indicator) for [CO 2 ] atm over the past 400 million years. The CO 2 paleobarometer is also considered the most reliable provider of [CO 2 ] atm estimates for times when [CO 2 ] atm was significantly above modern values ( 11 ). The CO 2 paleobarometer suggests that [CO 2 ] atm values exceeded 3,000 parts per million by volume (ppmV) during Permian (289–251 Ma) and Mesozoic (251–65 Ma) greenhouse climates ( 5 , 8 , 12 ). However, other [CO 2 ] atm proxies, which are either considered to be less reliable at high [CO 2 ] atm (stomatal index) or are newly developed and therefore less widely utilized (e.g., fossil bryophytes), typically result in [CO 2 ] atm estimates for greenhouse climates that are much lower than estimates from soil carbonate ( 5 , 6 ). The large discrepancy among proxies can be interpreted two ways: 1) large (1,000s of ppmV) variations in [CO 2 ] atm occurred over relatively short time periods (in certain cases shorter than the temporal resolution of the proxy records) throughout the Phanerozoic or 2) some of the proxy estimates are inaccurate. In this study we use data from modern soils and incorporate an improved understanding of pedogenic carbonate formation to recalibrate the CO 2 paleobarometer. We report that the most often quoted [CO 2 ] atm values, those previously determined from pedogenic carbonate, are too high, and that paleo [CO 2 ] atm values did not persist above 1,500 ppmV during the past 400 million years. Pedogenic (soil) carbonate (calcite, CaCO 3 ) forms in soils where potential evapotranspiration exceeds precipitation, typically in arid to subhumid regions that receive less than 100 cm of rain per year. , released primarily by the dissolution of Ca-bearing minerals in dust ( 13 ) is carried to depth by downward-percolating water and eventually reprecipitates as pedogenic carbonate. The dissolution and precipitation of calcite in soils occurs by the reaction: and the following equation illustrates changes in the soil environment that can drive calcite precipitation [1] where a CaCO 3 is the activity of calcite; m Ca 2+ is the concentration of calcium ions in aqueous solution; pCO 2 is the partial pressure of CO 2 in the soil g",
+          "sha256_10": "f44b42ef3c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paleoclimatology",
+          "title": "Paleoclimatology - Wikipedia",
+          "tier": "A",
+          "text": "Paleoclimatology - Wikipedia Jump to content From Wikipedia, the free encyclopedia Study of changes in ancient climate Part of a series on Paleontology Fossils Fossil Fossil preparation Fossil collecting Index fossil Microfossil Trace fossil Transitional fossil Geology Geology Absolute dating Relative dating Biochronology Geochronology Geologic formation Geologic record Geologic time scale Geological map Lagerstätte Stratigraphy Extinction Extinction Extinction event Lazarus taxon Living fossil Pseudoextinction Mass extinction Evolution Evolution Cladistics Convergent evolution Natural selection Phyletic gradualism Punctuated equilibrium Phylogenetic tree Speciation History History of paleontology List of years in paleontology Applications Age of Earth Origin of life History of life Cambrian explosion Ediacaran biota Biogeography Biochronology Biostratigraphy Ecological succession Anagenesis Evolutionary taxonomy Macroevolution Microevolution Cultural impact Cultural depictions of dinosaurs List of films featuring dinosaurs Dinosaur renaissance Paleoart Paleontology portal Category v t e Paleoclimatology ( British spelling , palaeoclimatology ) is the scientific study of climates predating the invention of meteorological instruments , when no direct, artificial measurement data were available. [ 1 ] As instrumental records only span a tiny part of Earth's history , the reconstruction of ancient climate is important to understand natural variation and the evolution of the current climate. Paleoclimatology uses a variety of proxy methods from Earth and life sciences to obtain data previously preserved within rocks , sediments , boreholes , ice sheets , tree rings , corals , shells , and microfossils . Combined with techniques to date the proxies, the paleoclimate records are used to determine the past states of Earth's atmosphere . The scientific field of paleoclimatology came to maturity in the 20th century. Notable periods studied by paleoclimatologists include the frequent glaciations that Earth has undergone, rapid cooling events like the Younger Dryas , and the rapid warming during the Paleocene–Eocene Thermal Maximum . Studies of past changes in the environment and biodiversity often reflect on the current situation, specifically the impact of climate on mass extinctions and biotic recovery and current global warming . [ 2 ] [ 3 ] Studying paleoclimatology is important when looking towards the Earth's future regarding climate specifically. History [ edit ] Main articles: History of climate change science and Historical climatology Notions of a changing climate most likely evolved in ancient Egypt , Mesopotamia , the Indus Valley and China , where prolonged periods of droughts and floods were experienced. [ 4 ] In the seventeenth century, Robert Hooke postulated that fossils of giant turtles found in Dorset could only be explained by a once warmer climate, which he thought could be explained by a shift in Earth's axis. [ 4 ] Fossils were, at that time, often explained as a consequence of a biblical flood. [ 5 ] Systematic observations of sunspots started by amateur astronomer Heinrich Schwabe in the early 19th century, starting a discussion of the Sun's influence on Earth's climate. [ 4 ] The scientific study of paleoclimatology began to take shape in the early 19th century, when discoveries about glaciations and natural changes in Earth's past climate helped to understand the greenhouse effect . It was only in the 20th century that paleoclimatology became a unified scientific field. Before, different aspects of Earth's climate history were studied by a variety of disciplines. [ 5 ] At the end of the 20th century, the empirical research into Earth's ancient climates started to be combined with computer models of increasing complexity. A new objective also developed in this period: finding ancient analog climates that could provide information about current climate change . [ 5 ] Reconstructing ancient climates [ edit ] Preliminary results from a Smithsonian Institution project, showing Earth's average surface temperature over the past 500 million years [ 6 ] [ 7 ] Palaeotemperature graphs placed together The oxygen content in the atmosphere over the last billion years Main article: Proxy (climate) Paleoclimatologists employ a wide variety of techniques to deduce ancient climates. The techniques used depend on which variable has to be reconstructed (this could be temperature , precipitation , or something else) and how long ago the climate of interest occurred. For instance, the deep marine record, the source of most isotopic data, exists only on oceanic plates, which are eventually subducted ; the oldest remaining material is 200 million years old. Older sediments are also more prone to corruption by diagenesis . This is due to the millions of years of disruption experienced by the rock formations, such as pressure, tectonic activity, and fluid flowing. These factors often result in a lack in quality or quantity of data, which causes resolution and confidence in the data decrease over time. Specific techniques used to make inferences on ancient climate conditions are the use of lake sediment cores and speleothems. These utilize an analysis of sediment layers and rock growth formations respectively, amongst element-dating methods utilizing oxygen, carbon and uranium. Proxies for climate [ edit ] Direct Quantitative Measurements [ edit ] The Direct Quantitative Measurements method is the most direct approach to understand the change in a climate. Comparisons between recent data to older data allows a researcher to gain a basic understanding of weather and climate changes within an area. There is a disadvantage to this method. Data of the climate only started being recorded in the mid-1800s. This means that researchers can only utilize 150 years of data. That is not helpful when trying to map the climate of an area 10,000 years ago. This is where more complex methods can be used. [ 8 ] I",
+          "sha256_10": "d9df104573",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/968580683281312/posts/1601101926695848",
+          "title": "Learning from the ancient carbon cycle about climate change",
+          "tier": "C",
+          "text": "Climate Science and Environmental Issues | What can we learn from the ancient carbon cycle about climate change",
+          "sha256_10": "a1374f07d0",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.imperial.ac.uk/grantham/publications/briefing-papers/what-ancient-climates-tell-us-about-high-carbon-dioxide-concentrations-in-earths-atmosphere.php",
+          "title": "What ancient climates tell us about high carbon dioxide ...",
+          "tier": "C",
+          "text": "What ancient climates tell us about high carbon dioxide concentrations in Earth’s atmosphere | Grantham Institute – Climate Change and the Environment | Imperial College London Skip to main content View accessibility support page In this section Imperial Home Grantham Institute – Climate Change and the Environment Resources Briefing papers and notes What ancient climates tell us about high carbon dioxide concentrations in Earth’s atmosphere Topics: Earth and Life Sciences Type: Briefing paper Publication date: May 2020 Download What ancient climates tell us about high carbon dioxide concentrations in Earth’s atmosphere [PDF] Summary Authors: Professor Martin Siegert , Professor Alan Haywood , Professor Dan Lunt , Professor Tina Van De Flierdt and Professor Dame Jane Francis Alexander Island , painting of a Cretaceous forest from the Antarctic Peninsula. Artwork by Bob Nicholls (Paleocreations.com) 2009 This briefing discusses the last time our planet had the same levels of carbon dioxide in the atmosphere as it does today, and what environmental conditions were like then. Studying the geology from this and earlier periods tells us that global temperatures may rise by over 10°C if we keep emitting carbon dioxide as forecast for the next 80 years. The paper explains how, to avoid this catastrophic climate, the world must cut greenhouse gas emissions to net zero by 2050 at the latest. Headlines Earth’s climate has always closely followed the concentration of carbon dioxide (CO2), and other greenhouse gases in the atmosphere. The concentration was as low as 180 parts per million (ppm) in the coldest part of the last ice age, 20,000 years ago. Around 10,000 years later, when the concentration increased to 280ppm, that ice age came to an end. Over the last 800,000 years, the concentration of atmospheric CO2 naturally varied between 180-280ppm, but never rose significantly above 280ppm. In the 170 years since 1850, the concentration of CO2 has risen from 280ppm to more than 410ppm, primarily due to fossil fuel burning and changes in how humans use the land. Left unchallenged, the increasing rate of change could see the CO2 concentration increase to about 1000ppm by 2100. Earth last experienced 400ppm of CO2 around 4 million years ago, during the Pliocene era. At this time, the average temperature was 2-4°C warmer than today, and the sea level was 10-25m higher. The concentration of CO2 was last at over 1000ppm around 50 million years ago, when the average temperature was about 13°C warmer and sea level would have been around 70m higher than today because there was no (or very little) ice on the planet. Crucially, today’s rate of change of CO2 concentration, which is 200 times greater than it was after the last ice age, may prevent living organisms from adapting to new conditions. The lesson from the past is clear: sustained concentrations of CO2 in the atmosphere above 400ppm will lead to very different conditions to those we experience on Earth today. To avoid the most adverse consequences, and allow humanity to adapt to changes that are already happening, we need to step up action to curtail greenhouse gas emissions to zero by 2050 at the latest. Download: What ancient climates tell us about high carbon dioxide concentrations in Earth's atmosphere [PDF] 'Learning from ice': Listen to a Planet Pod podcast with Professor Siegert discussing what studying core samples from over 2.5 million years ago can tell us about the likely impact of climate change today. Tune in to the podcast here . View other Grantham Institute briefing papers. View publications by: Topic Climate Science Earth and Life Sciences Energy and Low-Carbon Futures Resources and Pollution Economics and Finance Health View all publications and browse by year Publication type Briefing papers and Briefing notes Grantham Institute Outlooks Evidence & submission papers Infographics Institute reports and analytics notes Grantham notes Collaborative publications Discussion papers Institute event overviews Working papers Academic publications Search our academic publications Sign up to the Grantham Institute newsletter",
+          "sha256_10": "d4390ac766",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2018/07/180702111239.htm",
+          "title": "Greenhouse gases were the main driver of climate change ...",
+          "tier": "C",
+          "text": "Greenhouse gases were the main driver of climate change in the deep past | ScienceDaily Science News from research organizations Greenhouse gases were the main driver of climate change in the deep past Date: July 3, 2018 Source: Purdue University Summary: Greenhouse gases were the main driver of climate throughout the warmest period of the past 66 million years, providing insight into the drivers behind long-term climate change. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Greenhouse gases were the main driver of climate throughout the warmest period of the past 66 million years, providing insight into the drivers behind long-term climate change. Antarctica and Australia separated around the end of the Eocene (56 to 22.9 million years ago), creating a deep water passage between them and changing ocean circulation patterns. Some researchers believe these changes were the driver of cooling temperatures near the end of the Eocene 'hothouse' period, but some think declining levels of carbon dioxide were to blame. If the cooling had been caused by changes in ocean circulation, regions around the equator would have warmed as the polar regions cooled, shifting the distribution of heat on Earth. But changing the concentration of greenhouse gases would affect the total heat trapped in Earth's atmosphere, causing cooling everywhere (including in the tropics), which is what the researchers found. The findings were published in the journal Nature . The synchronized evolution of tropical and polar temperature we reconstructed can only be explained by greenhouse gas forcing,\" said Margot Cramwinckel, a PhD candidate at Utrecht University in the Netherlands and first author of the paper. \"Our findings are uniquely compatible with the hypothesis that the long-term Eocene cooling was driven by greenhouse gasses. This greatly improves our understanding of the drivers behind long-term climate change, which is important in order to predict the development of future climate change.\" Climate change often has more intense effects near the poles than elsewhere on the planet, a phenomenon known as polar amplification. The study found that temperature change was more dramatic near the poles than in the tropics during the Eocene, even though most of the period was extremely warm, leaving little to no ice near the poles. \"Even in a largely ice-free world, the poles cooled more than the tropics as temperature dropped,\" Cramwinckel said. \"This indicates that greenhouse gas forcing by itself can cause polar amplification.\" The researchers had one more question about polar amplification: does it reach some sort of limit? \"Our results support the idea that polar amplification saturates out at some point in warm climates and does not continue to increase with further warming,\" said Matthew Huber, a professor of earth, atmospheric and planetary sciences at Purdue University and co-author of the paper. As a proxy for temperature, the research team looked at membrane lipids of simple, sea-surface dwelling organisms called Thaumarchaeota that change their membrane composition as temperatures change in deep sea sediment cores drilled near the Ivory Coast. They combined these observations with climate models, produced by Huber's team at Purdue, to mesh together a timeline of temperature throughout the Eocene. \"The simulations took about four years of continuous computing to achieve equilibrated climate states at various carbon dioxide levels,\" Huber said. \"For the first time, the climate model is capable of capturing the main trends in tropical sea surface temperatures and temperature gradients across a range of climate encompassing nearly 20 million years. The only problem is that the simulations required more carbon dioxide changes than observed, which demonstrates that this model is not sensitive enough to carbon dioxide.\" Historically, researchers have had trouble reproducing temperature gradients between the tropics and the poles throughout the Eocene. These new climate models are capable of overcoming most of the issues faced by past models. RELATED TOPICS Earth & Climate Global Warming Environmental Issues Climate Weather Fossils & Ruins Early Climate Origin of Life Evolution Fossils RELATED TERMS Greenhouse gas IPCC Report on Climate Change - 2007 Attribution of recent climate change Climate change mitigation Climate engineering Global warming Temperature record of the past 1000 years Greenhouse effect Story Source: Materials provided by Purdue University . Note: Content may be edited for style and length. Journal Reference : Margot J. Cramwinckel, Matthew Huber, Ilja J. Kocken, Claudia Agnini, Peter K. Bijl, Steven M. Bohaty, Joost Frieling, Aaron Goldner, Frederik J. Hilgen, Elizabeth L. Kip, Francien Peterse, Robin van der Ploeg, Ursula Röhl, Stefan Schouten, Appy Sluijs. Synchronous tropical and polar temperature evolution in the Eocene . Nature , 2018; DOI: 10.1038/s41586-018-0272-2 Cite This Page : MLA APA Chicago Purdue University. \"Greenhouse gases were the main driver of climate change in the deep past.\" ScienceDaily. ScienceDaily, 3 July 2018. <www.sciencedaily.com / releases / 2018 / 07 / 180702111239.htm>. Purdue University. (2018, July 3). Greenhouse gases were the main driver of climate change in the deep past. ScienceDaily . Retrieved July 25, 2026 from www.sciencedaily.com / releases / 2018 / 07 / 180702111239.htm Purdue University. \"Greenhouse gases were the main driver of climate change in the deep past.\" ScienceDaily. www.sciencedaily.com / releases / 2018 / 07 / 180702111239.htm (accessed July 25, 2026). Explore More from ScienceDaily RELATED STORIES Scientists Just Uncovered a 3 Million-Year Climate Mystery in Antarctic Ice Apr. 24, 2026  Ancient Antarctic ice is revealing a surprising new chapter in Earth’s climate story, stretching back 3 million years. By analyzing tiny pockets of trapped air and rare gases, scientists have ... Heat Caused Over 47,000 Deaths in Europe in 2023, th",
+          "sha256_10": "a304eb39eb",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/publication/288160915_PALEOCLIMATE_RELEVANCE_TO_GLOBAL_WARMING",
+          "title": "PALEOCLIMATE RELEVANCE TO GLOBAL WARMING",
+          "tier": "C",
+          "text": "Carbon, the main element in the top two human-enhanced greenhouse gases (carbon dioxide and methane), is the underpinning of most fuels used in ...Read more",
+          "sha256_10": "098ae85bb8",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VBocJQt5xj4",
+          "title": "CO2 Misconceptions: Debunking Doug LaMalfa on Climate Change",
+          "tier": "C",
+          "text": "CO2 Misconceptions: Debunking Doug LaMalfa on Climate Change - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "c5000c17b2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://royalsociety.org/news-resources/projects/climate-change-evidence-causes/basics-of-climate-change",
+          "title": "Climate change: evidence and causes",
+          "tier": "C",
+          "text": "## Greenhouse gases affect Earth’s energy balance and climate. Some of the incoming sunlight is reflected directly back into space, especially by bright surfaces such as ice and clouds, and the rest is absorbed by the surface and the atmosphere. For example, small changes in the output of energy from the Sun will affect this balance directly. Greenhouse gases in the atmosphere, including water vapour, carbon dioxide, methane, and nitrous oxide, act to make the surface much warmer than this because they absorb and emit heat energy in all directions (including downwards), keeping Earth’s surface and lower atmosphere warm [Figure B1]. Greenhouse gases emitted by human activities alter Earth’s energy balance and thus its climate. Greenhouse gases in the atmosphere, including water vapour, carbon dioxide, methane, and nitrous oxide, absorb heat energy and emit it in all directions (including downwards), keeping Earth’s surface and lower atmosphere warm.",
+          "sha256_10": "1f3c1623d8",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://grist.org/article/geological-history-does-not-support-co2s-importance",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.newscientist.com/article/2407270-ancient-climate-analysis-suggests-co2-causes-more-warming-than-thought",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://climatechangeconnection.org/science/what-about-lag-time",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.newscientist.com/article/1903504-climate-myths-ice-cores-show-co2-increases-lag-behind-temperature-rises-disproving-the-link-to-global-warming",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://courses.seas.harvard.edu/climate/eli/Courses/global-change-debates/Sources/Temperature-leads-CO2-in-ice-cores/more/RealClimate-2004.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://history.aip.org/climate/co2.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.knowyourh2o.com/water-blog/the-history-of-carbon-dioxide-co2-in-the-climate-change-debate",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Scientific analysis of past climates shows that greenhouse gasses, principally CO2, have controlled most ancient climate changes.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:02:32.143746+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 31901,
+        "output_tokens": 6957
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 309,
+          "output_tokens": 1521
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6052,
+          "output_tokens": 225
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6349,
+          "output_tokens": 722
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6097,
+          "output_tokens": 1021
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6536,
+          "output_tokens": 1683
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6446,
+          "output_tokens": 1554
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 112,
+          "output_tokens": 231
+        }
+      ]
+    }
+  }
+}

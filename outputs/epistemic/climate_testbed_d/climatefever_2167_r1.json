@@ -1,0 +1,252 @@
+{
+  "claim_id": "climatefever_2167",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 6,
+    "claim": "Royal Society embraces skepticism",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate change contrarians who accuse the Society of dogmatism, and some sociologists/philosophers of science who argue its practical operations rely more on institutional trust than pure skepticism."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "The Royal Society's founding documents, its official motto 'Nullius in verba', and its contemporary publications on the scientific method.",
+        "justification": "The Royal Society's foundational motto 'Nullius in verba' (Take nobody's word for it) and its ongoing institutional statements explicitly embrace empirical skepticism as a core principle, a historical and factual reality undisputed by credible experts."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by the Society's founding motto 'Nullius in verba' (1663), centuries of institutional practice (peer review, public debate), and consistent contemporary reaffirmations (e.g., 2010, 2014 reports).",
+        "justification": "The Royal Society's foundational motto, historical mission, ongoing rhetoric, and operational practices all demonstrably embrace organized skepticism as a core principle; cited critiques are either from non-credible sources or address nuances of implementation rather than disputing the claim itself."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Climate change contrarians who accuse the Society of dogmatism, and some sociologists/philosophers of science who argue its practical operations rely more on institutional trust than pure skepticism.",
+        "would_settle": "Clear institutional statements, historical founding documents (including the motto 'Nullius in verba'), and adherence to peer-review and empirical verification processes.",
+        "justification": "The Royal Society's foundational motto, historical charter, and modern institutional guidelines explicitly establish and reaffirm scientific skepticism as a core operating principle, despite philosophical debates about the practical balance between skepticism and trust."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 97.0,
+        "disputed_by": "",
+        "would_settle": "The Royal Society's motto 'Nullius in verba' (1663), founding charter, and ongoing institutional statements already settle this; no further evidence is needed.",
+        "justification": "The Royal Society's founding motto 'Nullius in verba' ('Take nobody's word for it') is a direct, explicit embrace of skepticism, and the Society's historical mission, peer-review practices, and contemporary statements consistently reaffirm this principle. The noted 'disputes' concern nuances about how skepticism operates in practice (trust in instruments, institutional authority) or are rhetorical complaints from those whose views the Society has rejected — none credibly dispute that skepticism is a founding and stated principle of the Society."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "A formal retraction of the motto 'Nullius in verba' or an official statement from the Royal Society explicitly rejecting skepticism as a core principle.",
+        "justification": "The Royal Society's foundational motto 'Nullius in verba' and its historical and contemporary practices explicitly encode organized skepticism as a core principle. The critiques mentioned do not dispute this fact but rather argue about its application or conflation with other concepts, leaving the claim factually settled."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The Royal Society's foundational motto 'Nullius in verba' (Take nobody's word for it), adopted in 1663, explicitly encodes organized skepticism as a core principle. Historical records confirm the Society was established to replace scholastic authority with experimental verification. Contemporary statements from the Society (e.g., 2010 'Science as a Public Enterprise' report, 2014 climate change guide) reaffirm that scientific knowledge is provisional, subject to challenge by evidence, and that skepticism is essential to the scientific method. The Society's peer-review processes, public debates, and defense of scientific consensus against non-evidence-based denialism (e.g., on climate, vaccines) are operational expressions of this principle.",
+      "dispute_summary": "Critiques come from three directions: (1) Climate change contrarians and anti-vaccine groups accuse the Society of 'dogmatism' for endorsing mainstream consensus, conflating skepticism with rejection of established evidence. (2) Some sociologists of science (e.g., Brian Wynne, Sheila Jasanoff) argue the Society's policy advocacy sometimes blurs the line between scientific skepticism and institutional authority, potentially marginalizing legitimate public concerns. (3) A few philosophers note that 'Nullius in verba' is an ideal; actual practice involves trust in instruments, methods, and prior work — organized trust as much as skepticism. No credible body disputes that skepticism is a founding and stated principle.",
+      "belief_origin": "The belief is well-grounded in the Society's own historical self-presentation and motto. It is reinforced by popular histories of science (e.g., Gribbin's 'The Fellowship') and the Society's active science communication. No significant divergence between belief and evidence exists; the claim is accurately reflective of both founding intent and ongoing institutional rhetoric.",
+      "dispute_credibility": 15.0,
+      "note": "The low dispute credibility reflects that challenges are either from non-expert denialists misusing the term 'skepticism,' or from nuanced academic critiques about implementation — not from credible rejection of the claim itself. The Royal Society's embrace of skepticism is a matter of public record and institutional identity."
+    }
+  },
+  "manifest": {
+    "task": "Royal Society embraces skepticism",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:18:44.505935+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4094,
+        "output_tokens": 3203
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 298,
+          "output_tokens": 903
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 709,
+          "output_tokens": 133
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 732,
+          "output_tokens": 553
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 863,
+          "output_tokens": 524
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 751,
+          "output_tokens": 571
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 741,
+          "output_tokens": 519
+        }
+      ]
+    }
+  }
+}

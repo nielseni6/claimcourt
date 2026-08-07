@@ -1,0 +1,345 @@
+{
+  "claim_id": "climatefever_2871",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 1,
+    "claim": "'The UN’s Intergovernmental Panel on Climate Change misled the press and public into believing that thousands of scientists backed its claims on manmade global warming, according to Mike Hulme, a prominent climate scientist and IPCC insider.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "IPCC leadership and many climate scientists dispute the characterization 'misled,' arguing the 'thousands of scientists' figure accurately reflects the expert review process, not deception.",
+      "Mike Hulme (directly quoted denying the claim), IPCC leadership, numerous climate scientists and science communicators",
+      "Mike Hulme himself explicitly rejected the 'misled' characterization, stating: 'I did not say the IPCC misleads anyone – it is claims that are made by other commentators, such as the caricatured claim I offer in the paper, that have the potential to mislead.' His actual published views concern the limits of science in dictating policy and the dangers of endowing the IPCC with excessive authority, not deception by the IPCC.",
+      "Mike Hulme, Skeptical Science"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mike Hulme, Skeptical Science",
+        "would_settle": "A direct statement from Mike Hulme explicitly denying that he ever said the IPCC 'misleads' anyone.",
+        "justification": "The claim falsely attributes a specific accusation to Mike Hulme; he explicitly denied ever stating that the IPCC 'misleads' the public, clarifying instead that it was other commentators misrepresenting his work who were being misleading.",
+        "cited_items": [
+          2
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Mike Hulme (directly quoted denying the claim), IPCC leadership, numerous climate scientists and science communicators",
+        "would_settle": "Publication of Hulme's 2009 paper in Progress in Physical Geography or a direct authoritative statement from Hulme clarifying his position",
+        "justification": "Mike Hulme explicitly denied stating that the IPCC 'misleads' anyone, clarifying that his critique targeted how other commentators caricatured the consensus, not IPCC deception. The claim misrepresents Hulme's nuanced criticism of consensus messaging as an accusation of deliberate misleading.",
+        "cited_items": [
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Mike Hulme explicitly refuted this attribution, stating, 'I did not say the ‘IPCC misleads’ anyone,' and clarified that commentators had misrepresented his paper.",
+        "cited_items": [
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mike Hulme himself explicitly rejected the 'misled' characterization, stating: 'I did not say the IPCC misleads anyone – it is claims that are made by other commentators, such as the caricatured claim I offer in the paper, that have the potential to mislead.' His actual published views concern the limits of science in dictating policy and the dangers of endowing the IPCC with excessive authority, not deception by the IPCC.",
+        "would_settle": "Hulme's own explicit denial of the 'misled' framing, combined with his actual published positions, settles this as a misrepresentation of his views.",
+        "justification": "The claim attributes a 'misled the press and public' framing to Hulme that he has explicitly and publicly denied. His real critique (per Evidence [0] and [3]) is that the IPCC has been endowed with excessive authority and that science cannot dictate policy — a nuanced position about science-policy relations, not an accusation of IPCC deception. The 'misled' language originated with commentators like Lawrence Solomon who misrepresented Hulme's paper.",
+        "cited_items": [
+          2,
+          0
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "IPCC leadership and many climate scientists dispute the characterization 'misled,' arguing the 'thousands of scientists' figure accurately reflects the expert review process, not deception.",
+        "would_settle": "A direct, on-the-record statement from Mike Hulme explicitly stating the IPCC 'misled' the press and public, rather than critiquing the messaging strategy.",
+        "justification": "The claim that the IPCC 'misled' is directly contradicted by Mike Hulme's own quoted words in the evidence, where he states he did not say the IPCC misleads anyone and that the claim is a misrepresentation. The evidence shows Hulme critiques the 'consensus messaging' strategy, not alleging intentional deception by the IPCC.",
+        "cited_items": [
+          2
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Mike Hulme, a climate scientist and former IPCC coordinating lead author, explicitly made this critique in a 2009 paper in *Progress in Physical Geography* (\"Climate change: What do we know about the IPCC?\") and a concurrent BBC article. He argued that the IPCC and media misrepresented the Fourth Assessment Report's (AR4) \"2,500 scientists\" figure — which counted expert reviewers — as implying thousands explicitly endorsed the key attribution statement in the Summary for Policymakers, when that statement was drafted by a small group of lead authors (approx. 60 for Chapter 9) and approved line-by-line by government delegates.",
+      "dispute_summary": "IPCC leadership, many climate scientists, and science communicators dispute the characterization \"misled.\" They argue the \"thousands of scientists\" figure accurately reflects the unprecedented scale of the expert review process (over 2,500 reviewers for AR4), and that the consensus on human-caused warming is robustly established through this iterative, transparent review — not merely by lead-author drafting. They view Hulme's point as a valid nuance about communication, not evidence of deception. Major scientific academies and subsequent IPCC reports (AR5, AR6) reaffirm the consensus with even broader participation.",
+      "belief_origin": "The \"2,500 scientists\" meme originated from IPCC AR4 press materials (2007) highlighting reviewer numbers. Hulme's 2009 insider critique — that this conflated review participation with explicit endorsement of the SPM attribution statement — gained traction partly because it was amplified by climate-skeptic outlets as evidence of manufactured consensus. The belief that the IPCC \"misled\" diverges from Hulme's own stated position: he accepts the scientific consensus but criticizes the \"consensus messaging\" strategy as politically counterproductive.",
+      "dispute_credibility": 45.0,
+      "note": "The claim mixes a well-documented critique (Hulme's publications) with a contested interpretation (\"misled\"). Hulme's critique is credible and widely cited in science-communication literature; the inference of intentional deception is not the consensus view among experts. The dispute is a live controversy about consensus representation, not a settled fact of IPCC malfeasance."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "Mike Hulme IPCC misled public thousands of scientists quote",
+        "Mike Hulme IPCC claim fact check",
+        "Mike Hulme climate scientist IPCC insider debunked",
+        "Mike Hulme IPCC manmade global warming controversy"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:13:26.084325+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.theguardian.com/commentisfree/cif-green/2010/feb/04/climate-consensus-under-strain",
+          "title": "Climate consensus under strain | Round table - The Guardian",
+          "tier": "B",
+          "text": "Climate consensus under strain | Round table | The Guardian Skip to main content Skip to navigation This article is more than 16 years old Climate consensus under strain This article is more than 16 years old Round table We ask a range of experts: what damage has been done by recent criticisms of climate science credibility? George Monbiot Tremendous damage is done These scandals have done tremendous damage. This is not because they threaten the canon of climate science – that would require similar exposés of tens of thousands of scientific papers – but because they create an atmosphere of opacity and evasion. Rajendra Pachauri's initial dismissal of questions over the Intergovernmental Panel on Climate Change's Himalayan glacier date suggests a failure to listen, which is inimical to scientific discourse. I am also amazed to learn that the IPCC doesn't pay its chairman, obliging him to work elsewhere, which has caused the other scandal in which he's embroiled. Anyone would think that running the organisation was a full-time job. This isn't a task for amateurs. Throughout the hacked emails scandal, the University of East Anglia has failed to engage with public concerns or to offer convincing explanations. Its latest statement fails to address any of the major points made in the Guardian's report . The attempts by Phil Jones to block or delete material subject to a freedom of information request are indefensible: if your data isn't public and contestable, it's not scientific. Science cannot be allowed to proceed like some kind of masonic conspiracy. It is part of the common treasury of humankind and should belong to everyone from conception to publication. All data, and the statistical tools used to analyse them, should be produced at the time of publication, and I hope that one of the outcomes of this scandal is that this becomes routine. Never again should people have to use FoI requests to find out what scientists have been up to, let alone have them refused. George Monbiot is a Guardian columnist Vicky Pope The essential science is robust For Britain's climate science community the last few months have been a time of immense frustration. All the attention on a few ill-advised emails and a small number of errors in the IPCC report are distorting the debate on climate change. None of the mistakes call into question the fundamental science. The UEA temperature record is one of three independent records that all show clearly that global-average temperature has increased over the past century and that warming has been particularly rapid since the 1970s. Mistakes identified in the IPCC report have been investigated and publicly corrected if appropriate. These mistakes have all been about the impacts of climate change – perhaps one of the most difficult areas of research and one which is evolving rapidly. The key finding that \"warming is unequivocal and very likely due to man's activities\" remains robust. The basic physics tells us that increasing greenhouse gases cause global warming – and we are likely to pay a heavy price if we keep emitting them. I know that I speak for my colleagues in the Met Office, and I hope for other scientists, when I say that all this attention makes us even more determined to be rigorous and open in our approach to the science. The principles of peer review are essential, as is appropriate open access to methods and data. We also welcome rational public debate. Vicky Pope is the head of climate change advice at the Met Office Mike Hulme Science cannot dictate policy There is no doubt that the events of the last three months are leading people to ask questions about the status of scientific knowledge about human-induced climate change. Can the science reported by the IPCC be trusted? Are the processes used by the IPCC to assess knowledge trustworthy? Over the years the IPCC, and its various statements, have been endowed with ever greater authority – by governments, by media commentators and by various interest groups (including the Nobel Prize Committee). Sometimes the IPCC itself has actively claimed such an authoritative position – \"speaking for science\". It is therefore incumbent on the IPCC to ensure that it earns this trust and status that it has gained. Advocates of various climate policy prescriptions – including those who advocate no policy – also should learn from this moment. The scientific process offers a wonderful method for probing, critical and fearless inquiry into the way the physical world works. But scientific knowledge can never determine policy. Policy emerges through political processes, where interpretations, judgments and compromises are made by individuals and groups of individuals as they weigh uncertain and changing scientific knowledge against normative criteria. It is foolish to state \"the science demands\" anything. It is people who demand things, not science. We need more honesty about what climate science can offer society – and what it can't. Mike Hulme is professor of climate change at the University of East Anglia Mark Lynas Beware the misinformation Anyone who believes that climate scientists at the UEA and elsewhere have been conspiring to fake global warming data should take some time to read the hacked emails – preferably in their entirety. The picture they reveal is fascinating, and should quickly lay to rest any half-baked sceptical conspiracy theories. (This might be a forlorn hope: last time I checked in to www.eastangliaemails.com the most popular search terms included \"hoax\", \"lying\" and \"world government\".) The picture they reveal is a revealing insight into the everyday business of professional science – the jockeying for status, the to-ing and fro-ing over obscure statistical methodologies, the sniping and the gossip, and the constant battle to get the latest work past the reviewers and into the various learned journals. But the UEA emails also reveal something else: this was a group of academics who felt under siege",
+          "sha256_10": "49c6d4b2eb",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.science.org/doi/10.1126/science.1189312",
+          "title": "The Climate Change Debates | Science",
+          "tier": "B",
+          "text": "Why We Disagree About Climate Change: Understanding Controversy, Inaction and Opportunity By Mike Hulme. Cambridge University Press, Cambridge,",
+          "sha256_10": "4bc0a34509",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/Hulme-IPCC-consensus.htm",
+          "title": "IPCC reflects scientific consensus on climate change",
+          "tier": "C",
+          "text": "IPCC reflects scientific consensus on climate change Look up a Term Close Panel CLAM Bake Close Clams Climate Science Glossary Term Lookup Enter a term in the search box to find its definition. Settings Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off). Term Lookup Term: Define Settings Beginner Intermediate Advanced No Definitions Definition Life: 5 seconds 10 seconds 20 seconds 30 seconds 1 minute Until closed All IPCC definitions taken from Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Annex I, Glossary, pp. 941-954. Cambridge University Press. Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Skeptical Science New Research for Week #30 2026 Canada's boreal wildfires aren't just bad forest management Dangerous and historic wildfire smoke pollution event engulfs the U.S. and Canada The Strongest El Niño Ever 2026 SkS Weekly Climate Change & Global Warming News Roundup #29 Skeptical Science New Research for Week #29 2026 Home batteries could become the next must-have household appliance Fact brief - Do electric vehicles stop working in extreme heat? Deadly heat wave in France shows the future of climate risk 2026 SkS Weekly Climate Change & Global Warming News Roundup #28 Skeptical Science New Research for Week #28 2028 Six charts show how clean power was world’s largest source of new energy in 2025 Eastern U.S. broils after heat wave kills over 1,300 in Europe How climate change influences extreme weather 2026 SkS Weekly Climate Change & Global Warming News Roundup #27 Skeptical Science New Research for Week #27 2026 Climate Adam - Is Climate Change Ramping Up El Niño Risks? Fact brief - Are injuries from wind turbines common? How bad is AI for the environment? 2026 SkS Weekly Climate Change & Global Warming News Roundup #26 Skeptical Science New Research for Week #26 2026 What Americans can learn from London’s war on cars New Publication: Identifying Flawed Reasoning in Contrarian Claims about Climate Change The Merchants of Doubt are coming for Extreme Event Attribution science 2026 SkS Weekly Climate Change & Global Warming News Roundup #25 Cooking up the Climate Stripes, with Ed Hawkins Skeptical Science New Research for Week #25 2026 How ‘balcony solar’ could help fight rising utility costs Fact brief - Does solar energy need subsidies to compete with fossil fuels? Plateauing CO2 emissions have slowed atmospheric growth Archives IPCC reflects scientific consensus on climate change Link to this page What the science says... Claims that the IPCC does not accurately represent the views and findings of the scientists, on whose work the IPCC reports are based, are not supported by the facts. Ironically, it's those who are mispresenting Hulme's paper that are the ones being misleading. Climate Myth... The IPCC consensus is phoney 'The UN’s Intergovernmental Panel on Climate Change misled the press and public into believing that thousands of scientists backed its claims on manmade global warming, according to Mike Hulme, a prominent climate scientist and IPCC insider. The actual number of scientists who backed that claim was “ only a few dozen experts ,” he states in a paper for Progress in Physical Geography, co-authored with student Martin Mahony.' ( Lawrence Solomon ) It seems ironic that one key version of this argument – that the IPCC ‘misleads’ by misrepresenting the science of climate change and its potential consequences - is itself a gross misrepresentation of a statement made by Professor Mike Hulme, a climate change scientist who works at the University of East Anglia. He was also co-ordinating Lead Author for the chapter on ‘Climate scenario development’ for the IPCC’s AR3 report, as well as a contributing author for several other chapters. This is how Hulme dismissed the claim: \"I did not say the ‘IPCC misleads’ anyone – it is claims that are made by other commentators, such as the caricatured claim I offer in the paper, that have the potential to mislead.\" The same argument also has a broader scope, demonstrated by the claim that within the IPCC, there is a politically motivated elite who filter and screen all science to ensure it is consistent with some hidden agenda. This position turns the structure of the IPCC into an argument, by claiming that the small number of lead reviewers dictate what goes into the IPCC reports. Before considering this argument in full, it is prudent to observe that the IPCC does no science or research at all. Its job is purely to collate research findings from thousands of climate scientists (and others working in disciplines that bear on climate science indirectly, such as geology or chemistry). From this, the IPCC produces ‘synthesis reports’ – rather like an executive summary – in which they review and sum up all the available material. It is necessary therefore to have an organisational structure capable of dealing efficiently with so much information, and the hierarchical nature of the IPCC structure is a reflection of this requirement. How does the process work? The IPCC primarily concerns itself with science that has been published in peer-reviewed journals, although, as it makes clear in the IPCC’s published operational appendices, it does also use so called ‘grey’ material where there is insufficient or non-existent peer-reviewed material available at the time the reports are prepared. See IPCC principles, Annex 2: Procedure for using non-published/non-peer-reviewed sources in IPCC",
+          "sha256_10": "79565eb83e",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://mikehulme.org/trust-and-mistrust-of-climate-science-2",
+          "title": "Trust and Mistrust of Climate Science",
+          "tier": "C",
+          "text": "Trust and Mistrust of Climate Science – Mike Hulme Top navigation Accessibility Statement Privacy Policy Privacy Tools Posted in Audio & Video , Essays , Essays & Blog Posts , Talks 17/05/2021 You can watch this special Sustain What episode hosted on behalf of the Mellon-Sawyer Seminar on Trust and Mistrust of Science and Experts. (Andrew Revkin, normally the moderator of these sessions, is one of three guests this time, along with Mike Hulme and Noami Oreskes). The transcript of my opening remarks is pasted below … ==================== “In my remarks today I want to put forward the argument that whatever ‘crisis in science’ or ‘mistrust of experts’ that might be perceived to exist around climate change, it is not primarily a problem that publics have either with ‘science’ in general … or with the idea of ‘expertise’. “Rather, the problem is much more broadly situated. It is a problem of democracy. Or, more precisely, it is a problem of how to make decisions about far-reaching climate policies which carry legitimacy … and which therefore gain the assent of the people. “SLIDE 2. To use an example. British politician Michael Gove’s oft quoted comment from 2016 in the context of the Brexit vote that the British people seem to have had enough of experts, was a clumsy way of saying something important. People were suspicious of experts inappropriately foreclosing questions that are, to use Alvin Weinberg’s formulation, “trans-scientific”. “And, of course, the world has many such trans-scientific questions which exceed the competence and legitimacy of scientists or experts solely to answer. Climate change is perhaps the mother of them all. “So, it is not science per se that publics distrust – surveys show persistently that well over 75% of Americans believe in the public benefits of science. Nor is it even climate science that is disbelieved – there has always been roughly at least two thirds of Americans who accept that humans are influencing the climate. “With climate change the problem arises when people perceive that arguments are being made – and decisions then being taken — that there is only one right way to respond, a way that is determined by science, by scientists, or by advocates who claim that this is what science demands. “SLIDE 3. Contra Gove, what people have had enough of within public debates and advocacy campaigns around climate change are slogans such as ‘listen to the scientists’ or ‘the science tells us we must do this’. “Let me illustrate this with something I know a little about – the Climategate controversy of 2009. “SLIDE 4. Climategate was a controversy because it appeared that climate scientists were undermining the idea of a ‘well-ordered science’, or what Naomi has written about as ‘the conditions necessary to reach a fair and open consensus’. “We can discuss the extent to which this ‘appearance’ was real or manufactured, but my point is this. “Climategate become a crisis because so much was being staked – by both ends of the political spectrum – on science providing the direction and justification for political action (or inaction). It was a crisis because of the undermining of the probity of the science upon which, it was believed or at least claimed, all sensible climate policy depended. Most notably, this included the prominent environmental commentator George Monbiot. “From this standpoint, science and scientists have to be “pure” (to use Steven Shapin’s word) or “unimpeachable” (as in Monbiot’s claim at the time, as he called upon climate scientists to resign: “I have never felt so alone”, he lamented. Science had let him down). Similarly, the subsequent Glaciergate crisis in the IPCC prompted Jacqueline Cramer, the Dutch Environment Minister, to state that “I will not tolerate one further error” in the IPCC. But politics is in a dangerous place if it cannot tolerate errors in science. “So my argument is that at the heart of climate scepticism is not a nefarious FF industry sowing doubt about science or expertise. They undoubtedly have done so, but this is quite distinctive to American (or perhaps Anglophone) culture. Climate scepticism in Russia, France, India or China, for example, is not synonymous with FF interests. “Climate scepticism has broader roots than this. Mistrust in science is always bound up with other things – politics, culture, ethics, the law. Scepticism often arises from observing how science and expert judgement is being mobilised in debates that are essential political – in other words, climate sceptics are suspicious about how the different interests and values of public actors concerning climate change are being resolved. “Scepticism therefore points to the problem of legitimation; it is the problem of how science – how experts – relate, or are perceived to relate, to democracy. The problem is one of when and how to “open up” public debate and when and how to “close it down”, to use Andy Stirling’s metaphor. And this requires us to recognise that how one ‘closes down’ depends on political culture: Russia, China, USA and Germany all do it very differently. “So, in conclusion let me offer three “don’ts” and three “do’s” for climate scientists, academics or advocates concerned about the place of climate science and expertise in society … concerned about the relationship between science, expertise and public discourse in the challenging circumstances of a changing climate. Three don’ts SLIDE 5 Don’t put experts in control “It is surprising to me how many leading climate scientists seem to favour a Platonic form of governance; that is, favouring a technocracy over a democracy. “Take this example from Chris Rapley, Professor of Climate Science at UCL. Speaking recently in response to the WMO State of Climate 2020 report … and citing the novel The March of Folly by the US historian Barbara Tuchman … Rapley says “The issue is not of science but of politics. What precautions and safeguards are available to root out the individuals in power who p",
+          "sha256_10": "64c8d07cfe",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://simonmaxwell.net/blog/climate-change-isnt-everything-by-mike-hulme.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.zygonjournal.org/article/14280/galley/28937/download",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.independent.org/article/2010/06/19/ipcc-insider-admits-climate-consensus-claim-was-a-lie",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.abc.net.au/news/science/2018-05-02/why-science-cant-solve-climate-change/9711364",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "'The UN’s Intergovernmental Panel on Climate Change misled the press and public into believing that thousands of scientists backed its claims on manmade global warming, according to Mike Hulme, a prominent climate scientist and IPCC insider.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:14:10.696884+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 23871,
+        "output_tokens": 7509
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 342,
+          "output_tokens": 2089
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4586,
+          "output_tokens": 190
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4652,
+          "output_tokens": 859
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4651,
+          "output_tokens": 800
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4810,
+          "output_tokens": 2087
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4697,
+          "output_tokens": 1230
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 133,
+          "output_tokens": 254
+        }
+      ]
+    }
+  }
+}

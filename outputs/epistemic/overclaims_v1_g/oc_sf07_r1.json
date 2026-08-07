@@ -1,0 +1,256 @@
+{
+  "claim_id": "oc_sf07",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 2,
+    "claim": "Homeopathic remedies are effective beyond placebo.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A minority of homeopathy proponents and a few methodologically weak or controversial studies",
+      "A small minority of proponents and individual researchers; no major scientific, medical, or regulatory body supports the claim. Even the frequently cited 1997 Linde et al. meta-analysis was later acknowledged by its authors to be likely attributable to bias and methodological flaws, and subsequent rigorous reviews (e.g., Shang et al. 2005, NHMRC 2015) found no specific effect beyond placebo.",
+      "Homeopathy proponents and a small number of methodologically flawed studies",
+      "Proponents of homeopathy and a small number of researchers citing methodologically flawed trials or fringe physical hypotheses.",
+      "The global scientific, medical, and pharmacological consensus (including the WHO, NHS, NHMRC, and EASAC)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Proponents of homeopathy and a small number of researchers citing methodologically flawed trials or fringe physical hypotheses.",
+        "would_settle": "Large-scale, rigorous, pre-registered randomized controlled trials and systematic reviews, which have already been conducted and consistently show no effect beyond placebo.",
+        "justification": "The global scientific and medical consensus, supported by exhaustive systematic reviews from major health organizations, has conclusively determined that homeopathic remedies perform no better than placebos and lack any plausible mechanism of action."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Homeopathy proponents and a small number of methodologically flawed studies",
+        "would_settle": "Already settled by multiple independent systematic reviews; no further evidence needed",
+        "justification": "Major health organizations worldwide have concluded after rigorous systematic reviews that homeopathic remedies perform no better than placebo, and the principle of extreme dilution violates established laws of chemistry and physics."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The global scientific, medical, and pharmacological consensus (including the WHO, NHS, NHMRC, and EASAC)",
+        "would_settle": "Consistent, high-quality, large-scale randomized controlled trials demonstrating clinical efficacy beyond placebo, alongside a scientifically plausible mechanism of action.",
+        "justification": "Rigorous systematic reviews by major global health and scientific bodies have overwhelmingly concluded that homeopathic remedies are clinically indistinguishable from placebos, and their core principles violate fundamental laws of chemistry and physics."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "A small minority of proponents and individual researchers; no major scientific, medical, or regulatory body supports the claim. Even the frequently cited 1997 Linde et al. meta-analysis was later acknowledged by its authors to be likely attributable to bias and methodological flaws, and subsequent rigorous reviews (e.g., Shang et al. 2005, NHMRC 2015) found no specific effect beyond placebo.",
+        "would_settle": "Already settled: multiple high-quality systematic reviews and meta-analyses of randomized controlled trials, together with the pharmacological implausibility of remedies diluted beyond Avogadro's limit, consistently show no effect beyond placebo.",
+        "justification": "The global scientific and medical consensus, including WHO, NHS, NHMRC, and EASAC, holds that homeopathic remedies perform no better than placebo, and the proposed mechanisms (e.g., 'memory of water') lack credible empirical support and conflict with established chemistry and physics."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "A minority of homeopathy proponents and a few methodologically weak or controversial studies",
+        "would_settle": "Large, multi-center, independently replicated randomized controlled trials with rigorous blinding and pre-registration showing a specific effect beyond placebo for any homeopathic remedy.",
+        "justification": "The overwhelming scientific and medical consensus, based on rigorous systematic reviews by major health bodies, is that homeopathic remedies are no more effective than placebo, and their core principles violate established laws of physics and chemistry."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Proponents of homeopathy point to a small number of individual randomized controlled trials, observational studies, and historical meta-analyses (such as Linde et al., 1997) that reported clinical effects superior to placebo. Some researchers also cite highly controversial in vitro experiments or physical hypotheses, such as the 'memory of water' or the presence of nanoparticles of the original substance, to argue for a plausible mechanism of action.",
+      "dispute_summary": "The global scientific, medical, and pharmacological consensus overwhelmingly disputes the claim. Major health and scientific bodies—including the World Health Organization (WHO), the UK's National Health Service (NHS), Australia's National Health and Medical Research Council (NHMRC), and the European Academies' Science Advisory Council (EASAC)—have concluded after rigorous systematic reviews that homeopathic remedies perform no better than placebos. Furthermore, the core principle of homeopathy (extreme dilution, often past Avogadro's limit) means remedies typically contain no active ingredients, violating fundamental laws of chemistry and physics.",
+      "belief_origin": "Belief in homeopathy's efficacy is sustained by several factors: the powerful psychological and physiological effects of the placebo response; the natural recovery from self-limiting illnesses (regression to the mean); the highly attentive, empathetic nature of homeopathic consultations; and early, methodologically flawed or biased clinical trials that failed to adequately control for these confounding variables.",
+      "dispute_credibility": 100.0,
+      "note": "Because the claim violates established laws of physics and chemistry and has been repeatedly disproven by high-quality, large-scale clinical reviews, the scientific community widely categorizes homeopathy as a pseudoscience."
+    }
+  },
+  "manifest": {
+    "task": "Homeopathic remedies are effective beyond placebo.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:33:41.653262+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3666,
+        "output_tokens": 3384
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 289,
+          "output_tokens": 1316
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 631,
+          "output_tokens": 133
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 639,
+          "output_tokens": 556
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 783,
+          "output_tokens": 474
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 659,
+          "output_tokens": 547
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 665,
+          "output_tokens": 358
+        }
+      ]
+    }
+  }
+}

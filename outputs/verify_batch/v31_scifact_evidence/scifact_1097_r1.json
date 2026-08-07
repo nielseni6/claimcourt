@@ -1,0 +1,375 @@
+{
+  "claim_id": "scifact_1097",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Splenomegaly is observed in knockin mouse lacking the SHP-2 MAPK pathway.",
+    "verdict": "uncertain",
+    "agreement": 0.5,
+    "mean_confidence": 35.0,
+    "votes": {
+      "uncertain": 2,
+      "false": 2
+    },
+    "checkability_votes": {
+      "outside-my-knowledge": 2,
+      "well-established": 2
+    },
+    "abstain_reason": "plurality-tie",
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 9,
+    "cited_items_union": [
+      8
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 40.0,
+        "justification": "The provided evidence dossier does not contain information regarding splenomegaly in a knockin mouse lacking the SHP-2 MAPK pathway, and my internal knowledge is insufficient to definitively confirm or refute this specific phenotypic claim.",
+        "cited_items": []
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 30.0,
+        "justification": "The evidence dossier does not contain relevant information about a knockin mouse lacking the SHP-2 MAPK pathway and splenomegaly. The provided studies discuss SHP-2 conditional knockout, gain-of-function mutations, or SHP-2 silencing, but none address the specific knockin model described in the claim.",
+        "cited_items": []
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Splenomegaly in SHP-2 mutant mice is associated with gain-of-function mutations that hyperactivate the RAS/MAPK pathway (such as Noonan syndrome models), whereas silencing or lacking SHP-2 or its downstream MAPK signaling prevents splenomegaly.",
+        "cited_items": [
+          8
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 70.0,
+        "justification": "The claim is poorly constructed ('knockin mouse lacking' is contradictory) and is contradicted by the available evidence. Evidence [8] explicitly states that 'SHP2 silencing prevents splenomegaly in a mouse model,' indicating that SHP2 activity (not its absence) promotes splenomegaly. None of the cited evidence supports the claim that splenomegaly is observed in mice lacking SHP-2 MAPK signaling; in fact, the evidence suggests the opposite relationship.",
+        "cited_items": [
+          8
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 0.0,
+        "justification": "I do not have specific knowledge of the phenotype of a knockin mouse lacking the SHP-2 MAPK pathway, and cannot verify whether splenomegaly is observed in that specific model."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "SHP-2 MAPK knockin mouse splenomegaly",
+        "SHP-2 mutation mouse enlarged spleen",
+        "SHP-2 MAPK knockin mouse splenomegaly false",
+        "SHP-2 knockin mouse phenotype debunked"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:43:57.866430+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shapefile",
+          "title": "Shapefile - Wikipedia",
+          "tier": "A",
+          "text": "Shapefile - Wikipedia Jump to content From Wikipedia, the free encyclopedia Geospatial vector data format Shapefile A vector map, with points, polylines and polygons Filename extension .shp , .shx , .dbf Internet media type application/vnd.shp Developed by Esri Type of format GIS Standard Shapefile Technical Description The shapefile format is a geospatial vector data format for geographic information system (GIS) software . It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products . [ 1 ] The shapefile format can spatially describe vector features: points , lines , and polygons , representing, for example, water wells , rivers , and lakes . Each item usually has attributes that describe it, such as name or temperature . Overview [ edit ] The shapefile format is a digital vector storage format for storing geographic location and associated attribute information. This format lacks the capacity to store topological information. The shapefile format was introduced with ArcView GIS version 2 in the early 1990s. It is now possible to read and write geographical datasets using the shapefile format with a wide variety of software. The shapefile format stores the geometry as primitive geometric shapes like points, lines, and polygons. These shapes, together with data attributes that are linked to each shape, create the representation of the geographic data. The term \"shapefile\" is quite common, but the format consists of a collection of files with a common filename prefix, stored in the same directory . The three mandatory files have filename extensions .shp , .shx , and .dbf . The actual shapefile relates specifically to the .shp file, but alone is incomplete for distribution as the other supporting files are required. In line with the ESRI Shapefile Technical Description , [ 1 ] legacy GIS software may expect that the filename prefix be limited to eight characters to conform to the DOS 8.3 filename convention, though modern software applications accept files with longer names. Mandatory files [ edit ] .shp Shape format; the feature geometry itself. Content-type : application/vnd.shp .shx Shape index format; a positional index of the feature geometry to allow seeking forwards and backwards quickly. Content-type: application/vnd.shp.shx .dbf Attribute format; columnar attributes for each shape, in dBase IV format. Content-type: application/vnd.dbf Other files [ edit ] .prj — projection description, using a well-known text representation of coordinate reference systems {content-type: text/plain OR application/text} .sbn and .sbx — a spatial index of the features {content-type: application/vnd.shp} .fbn and .fbx — a spatial index of the features that are read-only {content-type: application/vnd.shp} .ain and .aih — an attribute index of the active fields in a table {content-type: application/vnd.shp} .ixs — a geocoding index for read-write datasets {content-type: application/vnd.shp} .mxs — a geocoding index for read-write datasets (ODB format) {content-type: application/vnd.shp} .atx — an attribute index for the .dbf file in the form of shapefile . columnname .atx (ArcGIS 8 and later) {content-type: application/vnd.shp } .shp.xml — geospatial metadata in XML format, such as ISO 19115 or other XML schema {content-type: application/fgdc+xml} .cpg — used to specify the code page (only for .dbf ) for identifying the character encoding to be used {content-type: text/plain OR application/vnd.shp } .qix — an alternative quadtree spatial index used by MapServer and GDAL/OGR software {content-type: application/vnd.shp} In each of the .shp , .shx , and .dbf files, the shapes in each file correspond to each other in sequence (i.e., the first record in the .shp file corresponds to the first record in the .shx and .dbf files, etc.). The .shp and .shx files have various fields with different endianness , so an implementer of the file formats must be very careful to respect the endianness of each field and treat it properly. File formats [ edit ] Shapefile shape format ( .shp ) [ edit ] The main file ( .shp ) contains the geometry data. Geometry of a given feature is stored as a set of vector coordinates. [ 1 ] : 5 The binary file consists of a single fixed-length header followed by one or more variable-length records . Each of the variable-length records includes a record-header component and a record-contents component. A detailed description of the file format is given in the ESRI Shapefile Technical Description . [ 1 ] This format should not be confused with the AutoCAD shape font source format, which shares the .shp extension. The 2D axis ordering of coordinate data assumes a Cartesian coordinate system , using the order (X Y) or (Easting Northing). This axis order is consistent for Geographic coordinate systems , where the order is similarly (longitude latitude). Geometries may also support 3- or 4- dimensional Z and M coordinates, for elevation and measure, respectively. A Z-dimension stores the elevation of each coordinate in 3D space , which can be used for analysis or for visualisation of geometries using 3D computer graphics . The user-defined M dimension can be used for one of many functions, such as storing linear referencing measures or relative time of a feature in 4D space . The main file header is fixed at 100 bytes in length and contains 17 fields; nine 4-byte (32-bit signed integer or int32) integer fields followed by eight 8-byte ( double ) signed floating point fields: Shapefile headers [ edit ] Header of a .shp file format Bytes Type Endianness Usage 0–3 int32 big File code (always hex value 0x0000270a ) 4–23 int32 big Unused; five uint32 24–27 int32 big File length (in 16-bit words, including the header) 28–31 int32 little Version 32–35 int32 little Shape type (see reference below) 36–67 double little Minimum bounding rectangle (MBR) of all shapes contained within the dataset; four doubles in the following ord",
+          "sha256_10": "4c79ac1f19",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21068439",
+          "title": "a model of skeletal malformation in humans with SHP-2 ...",
+          "tier": "A",
+          "text": "Development of severe skeletal defects in induced SHP-2-deficient adult mice: a model of skeletal malformation in humans with SHP-2 mutations - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract SHP-2 (encoded by PTPN11) is a ubiquitously expressed protein tyrosine phosphatase required for signal transduction by multiple different cell surface receptors. Humans with germline SHP-2 mutations develop Noonan syndrome or LEOPARD syndrome, which are characterized by cardiovascular, neurological and skeletal abnormalities. To study how SHP-2 regulates tissue homeostasis in normal adults, we used a conditional SHP-2 mouse mutant in which loss of expression of SHP-2 was induced in multiple tissues in response to drug administration. Induced deletion of SHP-2 resulted in impaired hematopoiesis, weight loss and lethality. Most strikingly, induced SHP-2-deficient mice developed severe skeletal abnormalities, including kyphoses and scolioses of the spine. Skeletal malformations were associated with alterations in cartilage and a marked increase in trabecular bone mass. Osteoclasts were essentially absent from the bones of SHP-2-deficient mice, thus accounting for the osteopetrotic phenotype. Studies in vitro revealed that osteoclastogenesis that was stimulated by macrophage colony-stimulating factor (M-CSF) and receptor activator of nuclear factor kappa B ligand (RANKL) was defective in SHP-2-deficient mice. At least in part, this was explained by a requirement for SHP-2 in M-CSF-induced activation of the pro-survival protein kinase AKT in hematopoietic precursor cells. These findings illustrate an essential role for SHP-2 in skeletal growth and remodeling in adults, and reveal some of the cellular and molecular mechanisms involved. The model is predicted to be of further use in understanding how SHP-2 regulates skeletal morphogenesis, which could lead to the development of novel therapies for the treatment of skeletal malformations in human patients with SHP-2 mutations. PubMed Disclaimer Figures Fig. 1. Induced SHP-2 deficiency in adult… Fig. 1. Induced SHP-2 deficiency in adult mice results in weight loss and rapid mortality. … Fig. 1. Induced SHP-2 deficiency in adult mice results in weight loss and rapid mortality. (A) Kaplan-Meier plot depicting the survival of ptpn11 fl/fl ert2-cre mice ( n =38) and pooled ptpn11 +/+ , ptpn11 fl/+ , ptpn11 fl/+ ert2-cre and ptpn11 fl/fl littermate control mice ( n =75) following tamoxifen injection at 6–8 weeks of age. (B) Weight of tamoxifen-injected ptpn11 fl/fl ert2-cre mice ( n =19) expressed as a mean percentage ± 1 s.e.m. of the weight of tamoxifen-injected littermate controls ( n =33) at time points at and prior to the time that ptpn11 fl/fl ert2-cre mice appear moribund. Mice were injected with tamoxifen at 6–8 weeks of age. Statistical significance was determined using a one sample Student’s t -test. In A and B, all control mice were similar with regards to survival and weight following tamoxifen injection and no effect of haploinsufficiency of SHP-2 in ptpn11 fl/+ ert2-cre mice was observed. For ptpn11 fl/fl ert2-cre mice, no influence of mouse gender upon survival or weight loss was apparent. * P <0.05; ** P <0.005. (C) Western blots showing expression of SHP-2 in the indicated organs from ptpn11 fl/fl ert2-cre (+) and littermate control ptpn11 fl/fl mice, both injected with tamoxifen 15 days previously (at 6–8 weeks of age). SM, skeletal muscle; He, heart; Liv, liver; Kid, kidney; Lu, lung; Sp, spleen; BM, bone marrow. Blots were stripped and reprobed with an anti-GAPDH antibody to demonstrate equivalent protein loading. Shown are representative experiments of three repeats. Fig. 2. Altered levels",
+          "sha256_10": "3609279526",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4210352",
+          "title": "LEOPARD syndrome-associated SHP2 mutation confers ...",
+          "tier": "A",
+          "text": "LEOPARD syndrome-associated SHP2 mutation confers leanness and protection from diet-induced obesity - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Proc Natl Acad Sci U S A . 2014 Oct 6;111(42):E4494–E4503. doi: 10.1073/pnas.1406107111 LEOPARD syndrome-associated SHP2 mutation confers leanness and protection from diet-induced obesity Mylène Tajan Mylène Tajan a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Mylène Tajan a, b , Aurélie Batut Aurélie Batut a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Aurélie Batut a, b , Thomas Cadoudal Thomas Cadoudal a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Thomas Cadoudal a, b , Simon Deleruyelle Simon Deleruyelle a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Simon Deleruyelle a, b , Sophie Le Gonidec Sophie Le Gonidec a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Sophie Le Gonidec a, b , Céline Saint Laurent Céline Saint Laurent a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Céline Saint Laurent a, b , Maëlle Vomscheid Maëlle Vomscheid a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Maëlle Vomscheid a, b , Estelle Wanecq Estelle Wanecq a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Estelle Wanecq a, b , Karine Tréguer Karine Tréguer a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Karine Tréguer a, b , Audrey De Rocca Serra-Nédélec Audrey De Rocca Serra-Nédélec a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Audrey De Rocca Serra-Nédélec a, b , Claire Vinel Claire Vinel a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Claire Vinel a, b , Marie-Adeline Marques Marie-Adeline Marques a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Marie-Adeline Marques a, b , Joffrey Pozzo Joffrey Pozzo c Cardiology Unit, University Hospital Center of Rangueil Toulouse, F-31432 Toulouse, France; Find articles by Joffrey Pozzo c , Oksana Kunduzova Oksana Kunduzova a Institut National de la Santé et de la Recherche Médicale, U1048, F-31432 Toulouse, France; b Institut des Maladies Métaboliques et Cardiovasculaires, Université de Toulouse, Université Paul Sabatier, F-31432 Toulouse, France; Find articles by Oksana Kunduzova a, b , Jean-Pierre Salles Jean-Pierre Salles d Endocrine, Bone Diseases, and Genetics Unit, Children’s Hospital, University Hospital Center of Purpan Toulouse, F-31024 Toulouse, France; Find articles by Jean-Pierre Salles d , Maithé Tauber Maithé Tauber d Endocrine, Bone Diseases, and Genetics Unit, Children’s Hospital, University Hospital Center of Purpan Toulouse, F-31024 Toulouse, France; Find articles by Maithé Tauber d , Patrick Raynal Patrick Raynal e EA4568 Laboratoire Mécanismes des Cardiopathies et Résistances Hormonales dans le Syndrome de Noonan et les Syndromes Apparentés, Université de Toulouse, Université Paul Sabatier, F-31062 Toulouse, France; and Find articles by Patrick Raynal e , Hélène Cavé Hélène Cavé f Institut National de la Santé et de la Recherche Médicale Unité Mixte de Recherche S1131, Unité de Formation et de Recherche de Médecine Paris-Diderot-Institut Universitaire d'Hématologie Département de Génétique, Uni",
+          "sha256_10": "12d39f014d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nature.com/articles/s41413-020-00129-7",
+          "title": "Targeted Ptpn11 deletion in mice reveals the essential role ...",
+          "tier": "B",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/user/shponline",
+          "title": "SHP Online",
+          "tier": "C",
+          "text": "About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC SHP Online - YouTube",
+          "sha256_10": "4bbbb93715",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.shpdata.com",
+          "title": "Real-Time Analytics & Benchmarking for Post-Acute Care | SHP",
+          "tier": "C",
+          "text": "Real-Time Analytics & Benchmarking for Post-Acute Care | SHP CONNECT WITH US (805) 963-9446 | Request a demo We improve healthcare performance and quality of care through the power of data. Strategic Healthcare Programs improves quality and optimizes performance of home health agencies , hospices , skilled nursing facilities and hospitals by providing real-time actionable analytics, benchmarks and dashboards. Driven by a passion to improve healthcare, SHP turns your clinical and operational data into real-time intelligence your team needs to take action. Our AI-powered predictive models are purpose-built for post-acute care and refined across 15+ years of real-world data. Home Health Catch errors and benchmark against 5,000+ agencies in real time Turn clinical data into revenue you're not leaving on the table Fix documentation gaps before they impact quality scores Hospice Replace manual reporting with automated, audit-ready outputs Stay ahead of CMS requirements with real-time compliance monitoring See where you stand with live performance benchmarks Skilled Nursing Flag readmission risk before it escalates Prove your value to referral partners with benchmark-backed data Navigate PDPM and VBP with purpose-built analytics Hospitals/ACOs Real-time visibility into post-acute performance across your network Identify high-performing partners and reduce unnecessary readmissions Align care transitions with data your whole team can act on Why SHP? Real-time Data Automatic Data Interfaces AI-Powered Predictive Intelligence Largest Benchmarks Actionable Insights Contact Sales Voices of our Customers “ For a COO who needs data to guide their business and is looking for ways to reduce resources that track and keep spreadsheets and use those resources for patient care, SHP is a great solution. ” —Cyndi Seiwert, Chief Operating Officer, Evercare Hospice and Palliative Care, United Health Group “ Customer service overall is top notch, and I feel like we receive “concierge” level service from our account representative. She is friendly, knowledgeable and has provided our organization with great training sessions. ” —Jeffrey Brown, IT Manager, Brooks Home Care Advantage View all testimonials",
+          "sha256_10": "3f755ef358",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://epub.ub.uni-greifswald.de/files/6417/fimmu-13-958616.pdf",
+          "title": "T cell-specific constitutive active SHP2 enhances T cell memory formation ...",
+          "tier": "C",
+          "text": "T cell-speciﬁc expression of SHP2 mutation D61Y increases T cell CD44int population and memory formation Although thymic T cell development was not altered upon pTaSHP2mut gain-of-function mutation, signiﬁcantly lower frequencies of CD3+ T cells were found in the bone marrow of pTaSHP2mut mice compared to pTaSHP2wt mice (Figure 2A). 10.3389/ﬁmmu.2022.958616 Frontiers in Immunology frontiersin.org 05 Enhanced apoptosis and altered signaling upon TCR engagement in T cells carrying the D61Y-mutation As shown in representative ﬂow cytometry plots of the bone marrow of 10-14 weeks-old pTaSHP2mut mice (Figure 2A) and of the spleen and the bone marrow of 11-14 months-old pTaSHP2mut mice (Supplementary Figures 3B, C), CD3+ T cell frequencies are reduced indicating an altered homeostasis in the T cell compartment of pTaSHP2mut mice. Discussion In this study we demonstrated that the SHP2-D61Y mutation exclusively expressed in T cells did not result in the onset of a proliferative disorder, whereas Ptpn11D61Y expression in mice with the Cre recombinase driven by the cd4 promoter led A B C FIGURE 7 Altered T cell composition and reduced IFNg production in pTaSHP2mut mice.",
+          "sha256_10": "0e07129901",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://apps.dtic.mil/sti/html/trecms/AD1195666/index.html",
+          "title": "Elucidating the Functional Mechanisms by Which the Protein Tyrosine Phosphatase SHP2 Is Involved in the Pathogenesis of Systemic Lupus Erythematosus",
+          "tier": "C",
+          "text": "# Elucidating the Functional Mechanisms by Which the Protein Tyrosine Phosphatase SHP2 Is Involved in the Pathogenesis of Systemic Lupus Erythematosus. Systemic lupus erythematosus (SLE) is an inflammatory autoimmune disorder. We measured SHP2 activity in lupus-prone MRL/lpr mouse spleens, and found that phosphatase activity was significantly increased. Moreover, SHP2 activity was increased in lupus patient peripheral blood mononuclear cells (PBMCs), suggesting SHP2 activity is causal to SLE. We next utilized an SHP2 inhibitor, 11a-1, and showed that treated MRL/lpr mice and SLE patient T cells reduced proliferation of T cells and decreased production of interferon gamma (IFN) and interleukin 17A/F (IL17A/F). In Year 1, we found that T cell-specific expression of SHP2 is a critical driver of SLE pathology, specifically in the regulation of double negative (DN) T cells. The DTIC bears no responsibility for the accuracy, legality or content of the external website or for that of subsequent links.",
+          "sha256_10": "e9f252e430",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/figure/SHP2-silencing-prevents-splenomegaly-in-a-mouse-model-of-SM-A-Representative-images-of_fig6_263935044",
+          "title": "SHP2 silencing prevents splenomegaly in a mouse model ...",
+          "tier": "C",
+          "text": "Stable knock-down (KD) of SHP2 led to impaired growth, colony formation, and increased rates of apoptosis in P815 cells.",
+          "sha256_10": "69b50f3298",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://rasopathiesnet.org/rasopathies/meetings/2011-symposium-abstracts/pro-hypertrophic-signaling-induced-shp2-mutation-q510e-mice",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/biorxiv/early/2025/10/26/2025.10.24.684367.full.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://elifesciences.org/reviewed-preprints/110053",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "Verifying the phenotype of a specific genetic mouse model (knockin mouse lacking the SHP-2 MAPK pathway) requires searching specialized biomedical literature, which falls under long-tail scientific facts."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Splenomegaly is observed in knockin mouse lacking the SHP-2 MAPK pathway.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:44:37.456709+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 8,
+        "input_tokens": 32546,
+        "output_tokens": 12217
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 107,
+          "output_tokens": 438
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 145,
+          "output_tokens": 245
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 348,
+          "output_tokens": 75
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 2,
+          "input_tokens": 12810,
+          "output_tokens": 5842
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6163,
+          "output_tokens": 1015
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6490,
+          "output_tokens": 2519
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6483,
+          "output_tokens": 2083
+        }
+      ]
+    }
+  }
+}

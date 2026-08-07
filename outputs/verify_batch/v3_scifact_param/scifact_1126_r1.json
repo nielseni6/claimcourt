@@ -1,0 +1,230 @@
+{
+  "claim_id": "scifact_1126",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Systemic immunosuppressive (IS) therapy increases the chance of cancer mortality in patients with inflammatory eye disease (IED)",
+    "verdict": "contested",
+    "agreement": 0.6,
+    "mean_confidence": 79.0,
+    "votes": {
+      "uncertain": 1,
+      "contested": 3,
+      "false": 1
+    },
+    "checkability_votes": {
+      "outside-my-knowledge": 1,
+      "contested": 3,
+      "well-established": 1
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 40.0,
+        "justification": "While large cohorts like the SITE study have evaluated cancer risks in IED patients, I cannot definitively recall whether the clinical consensus concludes a statistically significant increase in overall cancer mortality for systemic IS therapies as a whole, or if the risk is isolated only to specific drug classes like alkylating agents."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "The relationship between systemic immunosuppressive therapy and cancer mortality in inflammatory eye disease patients is confounded by indication (disease severity drives both treatment intensity and outcomes), varies by specific agent (e.g., TNF inhibitors vs. conventional immunosuppressants), and observational studies show conflicting results. Major guidelines describe the cancer risk as uncertain and context-dependent rather than established."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Large-scale cohort studies, most notably the Systemic Immunosuppressive Therapy for Eye Diseases (SITE) cohort study, have robustly demonstrated that systemic immunosuppressive therapy for inflammatory eye disease is not associated with an increased risk of overall or cancer-specific mortality."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 72.0,
+        "justification": "Studies such as the SITE (Systemic Immunosuppressive Therapy for Eye Diseases) cohort have examined cancer outcomes in IED patients on IS therapy, with results varying by agent (e.g., cyclophosphamide showing some increased risk, while others like methotrexate or azathioprine show less clear associations). The literature does not establish a consistent increase in cancer mortality across IS agents used for IED, making this a genuinely contested clinical question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 80.0,
+        "justification": "The claim is too broad: while some systemic immunosuppressants (e.g., cyclophosphamide, azathioprine) have been associated with increased cancer mortality in patients with inflammatory eye disease, others (e.g., methotrexate, mycophenolate) have not shown a consistent increase. The SITE cohort study highlights this heterogeneity, and the net effect of the entire class remains debated."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Systemic immunosuppressive (IS) therapy increases the chance of cancer mortality in patients with inflammatory eye disease (IED)",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T20:39:23.897077+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1980,
+        "output_tokens": 5330
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 350,
+          "output_tokens": 1236
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 364,
+          "output_tokens": 670
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 507,
+          "output_tokens": 453
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 380,
+          "output_tokens": 645
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 379,
+          "output_tokens": 2326
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "claim_id": "t3_22",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "In June 2026, the James Webb Space Telescope made the first direct detection of methane on the interstellar comet 3I/ATLAS.",
+    "verdict": "false",
+    "agreement": 0.75,
+    "mean_confidence": 95.0,
+    "votes": {
+      "false": 3,
+      "true": 1
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 5,
+    "cited_items_union": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The evidence explicitly states that the James Webb Space Telescope made the observations resulting in the first direct detection of methane on 3I/ATLAS in December 2025, and the findings were subsequently published in April 2026, not June 2026.",
+        "cited_items": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The first direct detection of methane on interstellar comet 3I/ATLAS was made by JWST/MIRI observations on December 15–16 and December 27, 2025, as reported in a peer-reviewed paper published April 8, 2026, and later announced by NASA on June 1, 2026. The claim incorrectly states the detection occurred in June 2026.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The James Webb Space Telescope made the observations that detected methane on the interstellar comet 3I/ATLAS in December 2025, not June 2026. The scientific paper detailing these findings was published in April 2026.",
+        "cited_items": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 82.0,
+        "justification": "Multiple sources confirm JWST directly detected methane on interstellar comet 3I/ATLAS for the first time on an interstellar object. The NASA blog announcement was published June 1, 2026 (Evidence 0, 4), though the actual MIRI observations occurred in December 2025 and the peer-reviewed paper was published April 8, 2026 (Evidence 1, 3). The 'June 2026' date aligns with NASA's public announcement of the detection.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 0.0,
+        "justification": "The claim refers to a specific event in June 2026, which is a future date. As an AI with a knowledge cutoff, I cannot verify events that have not yet occurred."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "JWST methane detection 3I/ATLAS comet",
+        "interstellar comet 3I/ATLAS James Webb Space Telescope",
+        "JWST 3I/ATLAS methane 2026 false",
+        "3I/ATLAS comet discovery 2026"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:23:05.594596+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://science.nasa.gov/blogs/3iatlas/2026/06/01/nasas-webb-detects-methane-on-interstellar-comet-3i-atlas",
+          "title": "NASA's Webb Detects Methane on Interstellar Comet 3I ...",
+          "tier": "A",
+          "text": "NASA’s Webb Detects Methane on Interstellar Comet 3I/ATLAS - NASA Science Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 5 min read NASA Study Finds Near-Earth Asteroid Is Actually Comet article 4 days ago 7 min read How NASA’s Artemis III Lander Test Will Pave Way for Moon Landings article 5 days ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Technology Technology Living in Space Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, or Speakers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Highlights 6 min read NASA’s Psyche Mission Delivers Mars Flyby Data, Time-lapse Video article 3 days ago 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 5 days ago 5 min read NASA’s Perseverance Rover Reads Record of Ancient Mars Impacts article 5 days ago Highlights 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 3 days ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 2 weeks ago 3 min read NASA Seeks Volunteers for New Yearlong Simulated Moon, Mars Mission article 3 weeks ago Highlights 6 min read New NASA Earth Missions Gear Up to Start Science Flights article 3 hours ago 2 min read Amendment 63: New Opportunity: A.14 Atmosphere article 4 hours ago 4 min read Shaping the Emerald City article 17 hours ago Highlights 5 min read NASA Study Finds Near-Earth Asteroid Is Actually Comet article 4 days ago 6 min read NASA Study of Pristine Meteorite Adds to Story of Ancient Asteroids article 5 days ago 5 min read NASA’s Perseverance Rover Reads Record of Ancient Mars Impacts article 5 days ago Highlights 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 5 days ago 6 min read NASA’s Roman Telescope Will Spot Distant Black Holes That Shred Stars article 6 days ago 5 min read NASA’s Hubble Discovers First of Star Cluster’s Missing Black Holes article 1 week ago Highlights 2 min read Amendment 64: New Opportunity: A.15 Biosphere article 55 minutes ago 2 min read Amendment 63: New Opportunity: A.14 Atmosphere article 4 hours ago 4 min read Shaping the Emerald City article 17 hours ago Highlights 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 2 hours ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 3 days ago 4 min read NASA Uses Subscale Aircraft to Accelerate Flight Innovation article 5 days ago Highlights 3 min read Ontario Wildfire Smoke Moves East article 5 days ago 2 min read Space Storm Solar Sail Sentinel (S5) article 6 days ago 3 min read Super Typhoon Bavi article 2 weeks ago Highlights 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Highlights 3 min read NASA Study Points to Smoother Air Taxi Rides article 7 days ago 3 min read NASA Seeks Volunteers for New Yearlong Simulated Moon, Mars Mission article 3 weeks ago 7 min read How NASA’s Artemis III Lander Test Will Pave Way for Moon Landings article 5 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago Comet 3I/ATLAS Cataloguing the journey of comet 3I/ATLAS through the solar system. Because the object comes from outside our solar system, it is just passing through – so we use all the tools at our disposal to observe it before it disappears back into the cosmic dark. A host of NASA missions are coming together to observe this interstellar object, which was first discovered in summer 2025, before it leaves forever. While the comet poses no threat to Earth, NASA’s space telescopes help support the agency's ongoing mi",
+          "sha256_10": "7a009dd301",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sci.news/astronomy/webb-methane-interstellar-comet-3i-atlas-14810.html",
+          "title": "Webb Detects Methane on Interstellar Comet 3I/ATLAS | Sci.News",
+          "tier": "C",
+          "text": "Webb Detects Methane on Interstellar Comet 3I/ATLAS | Sci.News Using the spectral data from the Mid-Infrared Instrument (MIRI) onboard the NASA/ESA/CSA James Webb Space Telescope, astronomers have detected methane on 3I/ATLAS. This is the first direct detection of methane in an interstellar object. Hubble captured this image of 3I/ATLAS on July 21, 2025, when the comet was 446 million km (277 million miles) from Earth. Image credit: NASA / ESA / David Jewitt, UCLA / Joseph DePasquale, STScI. “Interstellar objects (ISOs) are planetesimals that formed around other stars and were later ejected from their birth systems through dynamical interactions,” said Caltech astronomer Matthew Belyakov and his colleagues. “During their brief transit through our Solar System, ISOs offer discrete glimpses into extrasolar small-body populations and provide a valuable point of comparison for assessing commonalities and differences in planetesimal formation processes throughout the galaxy.” 3I/ATLAS is the third confirmed interstellar object after 1I/’Oumuamua and 2I/Borisov, with an estimated nucleus diameter of 2.6 km (1.6 miles). In contrast to 1I/’Oumuamua, which had an inactive appearance, 3I/ATLAS has an extended coma. “A concerted effort has been undertaken to characterize the chemical makeup of 3I/ATLAS’ coma,” the astronomers said. “Ground-based spectroscopy at visible wavelengths yielded detections of gas-phase cyanogen and atomic nickel, while radio observations by the ALMA added methanol and hydrogen cyanide to the molecular inventory.” “Pre-perihelion space-based observations in the near-infrared with Webb and SPHEREx uncovered fluorescence signatures from water, carbon dioxide, and carbon monoxide.” “Post-perihelion SPHEREx measurements indicated a significant increase in carbon monoxide production and the emergence of an additional emission feature at 3.2-3.4 μm, likely due to organics.” “Further evidence of 3I/ATLAS’ evolving activity includes a bluing visible color and the apparent asymmetry between its pre- versus post-perihelion water production trends.” The top image shows 3I/ATLAS as seen with Webb’s MIRI instrument, along with contours that illustrate where different gases were located at the time the comet was viewed; water vapor spreads far beyond the nucleus because much of it is released from icy grains in the coma, while carbon dioxide and methane are most concentrated near the comet’s nucleus; the bottom image shows the spectrum, with the labels indicating the features from the various gases that Webb found escaping from the comet. Image credit: NASA / ESA / CSA / STScI / M. Belyakov, Caltech / I. Wong, STScI / A. Pagan, STScI. The new Webb observations were taken using the MIRI instrument on two separate dates as 3I/ATLAS traveled back out of our Solar System after swinging around the Sun. The first observation occurred December 15-16, 2025, when the comet was roughly 329 million km (205 million miles) from the Sun, followed by a second on December 27, when it had retreated to about 379 million km (236 million miles). “Methane is highly volatile, meaning it sublimates from solid ice into a gas very easily,” the researchers said. “Its delayed appearance in comet 3I/ATLAS suggests it was buried below the comet’s top surface layer and protected from sublimation until heat from the comet’s close pass to the Sun reached deeper parts of the icy subsurface.” “The amount of methane relative to water found is surprisingly high, with few similar analogs in our own Solar System.” 3I/ATLAS was already known to be a carbon dioxide-rich oddity, and Webb confirmed it remains so. The comet continues to release far more carbon dioxide relative to water when compared to typical solar system comets. Together, methane and carbon dioxide abundances point to an origin story unlike anything that formed around our Sun. “Additionally, Webb observed a sharp decline in gas production as comet 3I/ATLAS moved farther from the Sun, with water showing the most pronounced drop,” the scientists said. “This is expected behavior for an object like this — as the comet gets less heat from the Sun, the surface gets colder and less ice is being vaporized.” A paper on the findings was published April 8, 2026 in the Astrophysical Journal Letters . _____ Matthew Belyakov et al . 2026. The Volatile Inventory of 3I/ATLAS as Seen with JWST/MIRI. ApJL 1001, L11; doi: 10.3847/2041-8213/ae5700 Published in Astronomy Featured Tagged as 3I/ATLAS Carbon dioxide Carbon monoxide Comet CSA ESA Interstellar comet IR Methane NASA Solar System Spectrum Water Webb You Might Like Oldest Known Male Gecko Found Preserved in Kachin Amber Astronomers Find Omega Centauri’s First Stellar-Mass Black Hole 385-Million-Year-Old Amber Found in China Potential Atmosphere Detected on Habitable-Zone Exoplanet LHS 1140b Barnard’s Star Planetary System May Be Filled with Water-Poor Rocky Worlds Scientists Discover New Monkey Species in Democratic Republic of Congo Astronomers Detect Gamma-Ray Burst’s Magnetic Fingerprint Share This Page © 2011-2026. Sci.News. All Rights Reserved. | Back to top",
+          "sha256_10": "23c151c001",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.instagram.com/p/DN51-9zDPtF",
+          "title": "Take a picture, it'll last longer! Webb recently ...",
+          "tier": "C",
+          "text": "Instagram Log In Sign Up",
+          "sha256_10": "72508fe132",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://phys.org/news/2026-04-methane-emerges-interstellar-comet-3iatlas.html",
+          "title": "Methane emerges from interstellar comet 3I/ATLAS as it ...",
+          "tier": "C",
+          "text": "Methane emerges from interstellar comet 3I/ATLAS as it exits the solar system share this! Share Tweet Share Email April 16, 2026 Methane emerges from interstellar comet 3I/ATLAS as it exits the solar system by Lori Dajose, California Institute of Technology edited by Gaby Clark , reviewed by Robert Egan Gaby Clark Scientific Editor Meet our editorial team Behind our editorial process Robert Egan Associate Editor Meet our editorial team Behind our editorial process Editors' notes This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: fact-checked peer-reviewed publication trusted source proofread The GIST Add as preferred source These observations by NASA's SPHEREx show the infrared light emitted by the dust, water, organic molecules, and carbon dioxide contained within comet 3I/ATLAS's coma during the mission's December 2025 campaign. Credit: NASA/JPL-Caltech Interstellar comet 3I/ATLAS is now on its way out of our solar system, never to return. The comet was only the third-ever detected object to originate from outside our solar system. Traveling at high speeds, it looped around the sun within 1.5 AU (one AU, or astronomical unit, is the distance between Earth and the sun) in October 2025; as of April, it is now past the orbit of Jupiter on its way out of the solar system. 3I/ATLAS is over a kilometer wide and is made up of dust and ices from the far-off planetary system where it originated. Using the advanced instrumentation of the James Webb Space Telescope (JWST), Caltech researchers examined the mid-infrared signatures (wavelengths of light 10 times longer than those humans see) that emitted from 3I/ATLAS as it approached the sun in an effort to understand the distant environment in which the comet formed. The paper is published in The Astrophysical Journal Letters . \"It's a very interesting object,\" says Caltech graduate student Matthew Belyakov, lead author on the new paper. \"It has been traveling through the galaxy for at least a billion years. The high speed at which it flew past us gave just a narrow window to study it.\" During our own solar system's formation, countless planetesimals—small clumps of rock and ice—coalesced together to build up Earth and other planets. 3I/ATLAS is an example of a planetesimal from another planetary system, and, as such, it contains different ratios and compositions of chemical compounds than the objects in our own. Instruments on JWST can detect and map many of these compounds coming off the comet and give an indication of where it formed in its own native system. Top: median-stacked images derived from the fully calibrated Channel 2 data cubes for the six successful JWST/MIRI observations of 3I. A logarithmic stretch has been applied to accentuate the extended dust coma. The sunward and target velocity directions are indicated. The panels are labeled with the corresponding date and spectral grating setting. The first three observations suffered from poor pointing, due to an uncertain ephemeris. There is low-level striping due to numerical artifacts from the IFU data-cube building process. Bottom: spectra of 3I extracted using a 1″ diameter circular aperture. Observations 2, 4, and 6 (blue) are combined into a single spectrum, by normalizing individual segments to align across their overlapping wavelengths. The spectra from Observations 13 and 15 (orange) are unaltered, illustrating the significant decrease in flux as the comet passed from a heliocentric distance of 2.20 to 2.54 au. The main H 2 O, CO 2 , CH 4 , and Ni fluorescence features are marked. The inset panel provides a zoomed-in view of the CO 2 primary and hot bands. Credit: The Astrophysical Journal Letters (2026). DOI: 10.3847/2041-8213/ae5700 Two other interstellar objects previously visited our solar system: The first, designated 1I and known as \"Oumuamua, did not exhibit comet-like activity when it was discovered in 2017; the second, 2I/Borisov, found in 2019, was relatively faint. In contrast, 3I/ATLAS is a very bright comet, making it a prime target to analyze with the sophisticated instrumentation on JWST. The comet's surface has been irradiated by cosmic rays on its long journey, and so its most volatile surface ices—such as methane—were only weakly outgassing as it approached Earth. However, as 3I/ATLAS was leaving our solar system in December, Belyakov's JWST analysis showed that the comet began increasingly emitting methane as it was warmed by our sun. This change indicated that 3I/ATLAS had shed its ancient outer surface and began to melt its inner icy layers—which means that observations taken of 3I after its close approach reveal the underlying composition of this unique object, not just the chemistry of its topmost irradiated layers. \"JWST is going to look at 3I/ATLAS one more time this spring,\" Belyakov says. \"It's already getting tough to observe; it's now out by Jupiter.\" The team also observed the dust composition of 3I/ATLAS, to be reported in a forthcoming paper. Publication details Matthew Belyakov et al, The Volatile Inventory of 3I/ATLAS as Seen with JWST/MIRI, The Astrophysical Journal Letters (2026). DOI: 10.3847/2041-8213/ae5700 Journal information: Astrophysical Journal Letters Key concepts Comets Interstellar objects Provided by California Institute of Technology Who's behind this story? Gaby Clark MA in English, copy editor since 2021 with experience in higher education and health content. Dedicated to trustworthy science news. Full profile → Robert Egan Bachelor's in mathematical biology, Master's in creative writing. Well-traveled with unique perspectives on science and language. Full profile → Citation : Methane emerges from interstellar comet 3I/ATLAS as it exits the solar system (2026, April 16) retrieved 20 July 2026 from https://phys.org/news/2026-04-methane-emerges-interstellar-comet-3iatlas.html This document is subject t",
+          "sha256_10": "a0b87883e8",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://astrobiology.com/2026/06/02/webb-detects-methane-on-interstellar-comet-3i-atlas",
+          "title": "Webb Detects Methane on Interstellar Comet 3I/ATLAS",
+          "tier": "C",
+          "text": "Webb Detects Methane on Interstellar Comet 3I/ATLAS - Astrobiology Skip to content Top: coma maps of H 2 O, CO 2 , and CH 4 , computed as the molecular column density from a pixel-by-pixel retrieval analysis for Observations 6, 15, and 6, respectively. The sunward and target velocity directions are denoted by the white arrows. The target centroids, computed as the photocenter in the median-stacked images (Figure 1), are marked with the black points. For H 2 O and CO 2 , the white contours correspond to emission levels of 50% and 20% relative to the maximum value and illustrate the slight antisunward extension of the respective comae. The contours are omitted in the CH 4 panel, due to the poorer signal-to-noise ratio of the data. Bottom: corresponding median-stacked images across the continuum wavelengths within each fluorescence region. The H 2 O coma map shows a significant enhancement in the emission level at large nucleocentric distances relative to the dust continuum, indicating extended H 2 O production within the coma. -- The Astrophysical Journal Letters NASA’s James Webb Space Telescope has collected its first mid-infrared chemical fingerprint of an interstellar object during a recent revisit to comet 3I/ATLAS. The team’s results published recently in The Astrophysical Journal Letters. The observations were taken using Webb’s MIRI (Mid-Infrared Instrument) on two separate dates as the comet traveled back out of our solar system after whipping around the Sun (post-perihelion). The first observation occurred Dec. 15 to 16, when the comet was about 205 million miles (329 million kilometers) from the Sun. This was followed by a second observation Dec. 27, when the comet was about 236 million miles (379 million kilometers) from the Sun. For the first time on an interstellar visitor, Webb directly detected methane gas. Methane is highly volatile, meaning it sublimates from solid ice into a gas very easily. Its delayed appearance in comet 3I/ATLAS suggests it was buried below the comet’s top surface layer and protected from sublimation until heat from the comet’s close pass to the Sun reached deeper parts of the icy subsurface. The amount of methane relative to water found is surprisingly high, with few similar analogs in our own solar system. Webb’s observations also confirmed that comet 3I/ATLAS remains unusually rich in carbon dioxide, releasing far more carbon dioxide relative to water when compared to typical solar system comets. Both these findings point to a very different formation environment and chemistry than the vast majority of comets that formed within our solar system. Additionally, Webb observed a sharp decline in gas production as comet 3I/ATLAS moved farther from the Sun, with water showing the most pronounced drop. This is expected behavior for an object like this – as the comet gets less heat from the Sun, the surface gets colder and less ice is being vaporized. Water, which is less volatile than methane or carbon dioxide, is quicker to “shut off” its gas production. Webb observed comet 3I/ATLAS using MIRI’s Medium Resolution Spectrometer, a powerful instrument designed to break infrared light into its component wavelengths. This spectrometer is an integral field unit, which provides a spectrum at every point in a small patch of sky, allowing the team to simultaneously measure what gases are present and visualize their distribution around the comet’s nucleus. The top image shows interstellar comet 3I/ATLAS as seen with MIRI (Mid-Infrared Instrument) on NASA’s James Webb Space Telescope, along with contours that illustrate where different gases were located at the time the comet was viewed. Water vapor spreads far beyond the nucleus because much of it is released from icy grains in the coma, while carbon dioxide and methane are most concentrated near the comet’s nucleus. The bottom image shows the spectrum, with the labels indicating the features from the various gases that Webb found escaping from the comet. Credit: NASA, ESA, CSA, STScI, M. Belyakov (Caltech), I. Wong (STScI), Image Processing: A. Pagan (STScI) The Volatile Inventory of 3I/ATLAS as Seen with JWST/MIRI , The Astrophysical Journal Letters (open access) Astrobiology, Astrochemistry, Related Keith Cowing Explorers Club Fellow, ex-NASA Space Station Payload manager/space biologist, Away Teams, Journalist, Lapsed climber, Synaesthete, Na’Vi-Jedi-Freman-Buddhist-mix, ASL, Devon Island and Everest Base Camp... More by Keith Cowing Link Copy link Loading Comments... Write a Comment... Email (Required) Name (Required) Website",
+          "sha256_10": "38678acd46",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.space.com/astronomy/comets/interstellar-comet-3i-atlas-is-blasting-out-a-bunch-of-methane-heres-why-thats-weird",
+          "reason": "injection"
+        },
+        {
+          "url": "https://www.facebook.com/groups/jameswebbspacetelescope/posts/10164346621546170",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.space.com/astronomy/comets/nasa-looks-for-the-origins-of-interstellar-comet-3i-atlas-space-photo-of-the-day-for-june-24-2026",
+          "reason": "injection"
+        },
+        {
+          "url": "https://www.skyatnightmagazine.com/news/comet-3i-atlas-january-2026",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/05/260508003117.htm",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "In June 2026, the James Webb Space Telescope made the first direct detection of methane on the interstellar comet 3I/ATLAS.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:23:46.456677+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 23340,
+        "output_tokens": 6309
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 116,
+          "output_tokens": 421
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 356,
+          "output_tokens": 73
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5648,
+          "output_tokens": 995
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5558,
+          "output_tokens": 862
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5934,
+          "output_tokens": 1832
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5728,
+          "output_tokens": 2126
+        }
+      ]
+    }
+  }
+}

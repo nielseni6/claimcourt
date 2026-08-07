@@ -1,0 +1,258 @@
+{
+  "claim_id": "climatefever_2055",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Over the past one million years climate cycles ranging from Ice Ages to warmer periods have been caused by changing levels of energy from the sun, planetary alignments and ocean currents.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "IPCC AR6, PAGES, and mainstream paleoclimate reviews, which treat solar variability as a minor modulator (not a co-equal cause) and ocean circulation as a feedback/amplifier within the orbital-CO2 framework rather than an independent driver of glacial-interglacial cycles.",
+      "Mainstream paleoclimate consensus (IPCC AR6, PAGES, Hays, Imbrie & Shackleton 1976 and subsequent literature)",
+      "Mainstream paleoclimate science consensus (e.g., IPCC, PAGES)",
+      "Mainstream paleoclimatology (e.g., IPCC AR6), which identifies orbital forcing (Milankovitch cycles) and greenhouse gas (CO2) feedbacks as the primary drivers, rejecting solar output variability and planetary alignments as causes of glacial-interglacial cycles.",
+      "mainstream paleoclimate consensus (IPCC AR6, PAGES, major reviews)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mainstream paleoclimatology (e.g., IPCC AR6), which identifies orbital forcing (Milankovitch cycles) and greenhouse gas (CO2) feedbacks as the primary drivers, rejecting solar output variability and planetary alignments as causes of glacial-interglacial cycles.",
+        "would_settle": "Reconstructions of past total solar irradiance and radiative forcing, which already exist and demonstrate that solar output changes are orders of magnitude too small to drive glacial cycles.",
+        "justification": "The claim is settled as false because scientific consensus attributes Pleistocene glacial cycles to Earth's orbital variations and CO2 feedbacks, definitively rejecting changes in solar output and 'planetary alignments' as the primary causes."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "mainstream paleoclimate consensus (IPCC AR6, PAGES, major reviews)",
+        "would_settle": "already settled by orbital proxy records, radiative-forcing analyses, and ice-core greenhouse-gas data showing solar variability is too small to drive glacial-interglacial cycles and ocean circulation acts as a feedback/amplifier, not an independent cause",
+        "justification": "The claim incorrectly lists solar variability and ocean currents as co-equal causes of million-year glacial cycles; the consensus identifies Milankovitch orbital forcing plus CO₂/ice-sheet feedbacks as the dominant mechanism, with solar forcing minor and ocean circulation a feedback."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Mainstream paleoclimate science consensus (e.g., IPCC, PAGES)",
+        "would_settle": "Quantitative radiative forcing models and paleoclimate proxy data demonstrating that solar output variability is insufficient to drive glacial cycles, and that greenhouse gases (CO2) are a necessary feedback/driver.",
+        "justification": "While orbital changes (planetary alignments) initiate ice ages, mainstream science has settled that solar output variability is too weak to cause them, ocean currents act as feedbacks rather than primary causes, and greenhouse gases (CO2) are a primary feedback required to drive these cycles."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 78.0,
+        "disputed_by": "IPCC AR6, PAGES, and mainstream paleoclimate reviews, which treat solar variability as a minor modulator (not a co-equal cause) and ocean circulation as a feedback/amplifier within the orbital-CO2 framework rather than an independent driver of glacial-interglacial cycles.",
+        "would_settle": "Quantitative radiative-forcing and energy-balance analyses decomposing the relative contributions of orbital parameters, solar irradiance changes, greenhouse gases (especially CO2), and ocean circulation to glacial-interglacial temperature swings over the past million years, as compiled in IPCC AR6 Chapter 5 and supporting literature.",
+        "justification": "The Milankovitch/orbital-alignment component is settled as the primary pacemaker of glacial-interglacial cycles, but the claim misleadingly presents solar variability and ocean currents as co-equal 'causes' alongside it. Mainstream climate science disputes this framing: solar forcing is too small to account for the ~5–6 °C swings and is treated as a minor modulator, while ocean circulation is understood as a feedback/amplifier rather than an independent driver. The lumped-together framing reflects older or popular-science accounts that predate quantitative radiative-forcing analyses."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mainstream paleoclimate consensus (IPCC AR6, PAGES, Hays, Imbrie & Shackleton 1976 and subsequent literature)",
+        "would_settle": "A quantitative energy-budget model showing that solar variability and ocean currents alone, without orbital forcing and CO2 feedbacks, can reproduce the observed ~5-6°C glacial-interglacial temperature swings over the past million years.",
+        "justification": "The claim falsely equates three mechanisms of vastly different magnitudes and roles: Milankovitch cycles are the established pacemaker, ocean currents are a feedback, and solar variability is a minor forcing. The framing as co-equal 'causes' is factually incorrect and contradicted by the radiative-forcing evidence."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "The orbital/planetary-alignment component (Milankovitch cycles — eccentricity ~100 kyr, obliquity ~41 kyr, precession ~26 kyr) is strongly supported as the primary pacemaker of glacial-interglacial cycles over the past million years, confirmed by Hays, Imbrie & Shackleton (1976) and corroborated by deep-sea sediment, ice-core, and benthic δ¹⁸O records. Ocean circulation (e.g., Atlantic thermohaline overturning) is well-supported as an important amplifier and redistributor of heat that modulates glacial cycles, though it is generally framed as a feedback/response rather than an independent driver. Solar irradiance variability is supported as a real but quantitatively minor forcing — too small in magnitude to account for the ~5–6 °C glacial-interglacial temperature swings on its own.",
+      "dispute_summary": "Mainstream paleoclimate consensus (IPCC AR6, PAGES, major reviews) disputes the framing that solar variability is a co-equal 'cause' of the million-year glacial cycles; orbital forcing plus greenhouse-gas (especially CO₂) and ice-sheet feedbacks are considered the dominant mechanism, with solar forcing playing at most a modulating role on millennial-to-centennial scales. The '100,000-year problem' — why the dominant cycle length matches eccentricity despite eccentricity's weak direct radiative effect — remains an active research area, with proposed roles for ice-sheet dynamics, CO₂, and ocean circulation, but no serious contemporary model treats solar output as the primary pacemaker. Some contrarian/skeptical authors (e.g., Landscheidt, parts of the 'solar hypothesis' literature) argue solar variability is dominant, but this position is not supported by the proxy or radiative-budget evidence.",
+      "belief_origin": "The claim appears to conflate three mechanisms that operate on different timescales and with different magnitudes. The Milankovitch portion is genuinely settled. The solar-variability portion likely reflects confusion between (a) the well-documented solar influence on short-term climate (e.g., Maunder Minimum, ~11-year cycle) and (b) the much larger glacial-interglacial cycles, or popularizations that list 'the sun' as a climate driver without quantifying its role. The ocean-currents portion is real but is miscast as an independent cause rather than a feedback/amplifier within the orbital-CO₂ framework. The lumping together is characteristic of older or popular-science accounts predating the quantitative radiative-forcing literature of the 1980s–2000s.",
+      "dispute_credibility": 38.0,
+      "note": "The claim is partially correct (Milankovitch orbital forcing is the established pacemaker) but misleading as a whole: it elevates solar variability to co-equal causal status and treats ocean circulation as an independent driver rather than a feedback. A careful expert reviewer would accept the orbital-alignment half as settled, downgrade the solar half as overstated, and recharacterize ocean currents as a modulator. The claim is therefore not 'wrong' in every clause, but its synthesis does not reflect the consensus attribution of causes."
+    }
+  },
+  "manifest": {
+    "task": "Over the past one million years climate cycles ranging from Ice Ages to warmer periods have been caused by changing levels of energy from the sun, planetary alignments and ocean currents.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:09:47.887022+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5241,
+        "output_tokens": 7081
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 460,
+          "output_tokens": 1551
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 905,
+          "output_tokens": 187
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 922,
+          "output_tokens": 1063
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1046,
+          "output_tokens": 980
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 952,
+          "output_tokens": 1130
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 956,
+          "output_tokens": 2170
+        }
+      ]
+    }
+  }
+}

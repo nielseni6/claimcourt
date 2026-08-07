@@ -1,0 +1,346 @@
+{
+  "claim_id": "scifact_1128",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "T cell receptor /CD3 microdomains are required to induce the immunologic synapse.",
+    "verdict": "true",
+    "agreement": 1.0,
+    "mean_confidence": 90.0,
+    "votes": {
+      "true": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 4,
+    "cited_items_union": [
+      0,
+      1,
+      3
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "High-quality sources confirm that the formation and signaling of TCR/CD3 microclusters (which organize into segregated microdomains) initiate and are required for the genesis and stability of the immunological synapse.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The evidence shows that immunological synapses are initiated by signaling in discrete TCR microclusters, with the first step in synapse formation being TCR engagement leading to actin-dependent microcluster formation and signalosome assembly (Evidence 0). High-resolution imaging confirms that IS genesis is characterized by the formation of TCR/CD3 microclusters that organize into segregated microdomains (Evidence 1). While the cSMAC may not be required for sustained signaling, the initial TCR microclusters are essential for synapse induction (Evidence 3).",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Evidence 0 and 1 establish that immunological synapses are initiated by signaling in discrete T cell receptor (TCR) microclusters, and that the genesis of the synapse is characterized by the organization of these TCR-CD3 complexes into segregated microdomains.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Evidence [0] explicitly states that 'Immunological synapses are initiated by signaling in discrete T cell receptor (TCR) microclusters' and that 'The first step in synapse formation is the engagement of the T cell receptor (TCR) with the appropriate MHC-antigenic peptide complexes leading to actin dependent microcluster formation.' Evidence [1] further confirms that 'The genesis of the IS and the onset of juxtacrine signalling is characterized by the formation of cell membrane microclusters and the organization of such into segregated microdomains.' While evidence [3] nuances the role of the mature cSMAC bullseye pattern, it does not contradict the requirement of TCR/CD3 microclusters for initiating synapse formation.",
+        "cited_items": [
+          0,
+          1
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "TCR/CD3 microclusters, not pre-existing microdomains, are the key signaling units that form and are required to initiate the immunological synapse; the synapse can form without pre-existing microdomains through actin-driven clustering of individual TCR/CD3 complexes."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "TCR CD3 microdomains immunologic synapse",
+        "TCR CD3 microdomains required for immunological synapse formation",
+        "TCR CD3 microdomains immunologic synapse debunked",
+        "immunological synapse formation without TCR CD3 microdomains"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:29:09.399390+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2719775",
+          "title": "T cell receptor signaling and immunological synapse stability ...",
+          "tier": "A",
+          "text": "T cell receptor signaling and immunological synapse stability require myosin IIA - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Nat Immunol . Author manuscript; available in PMC: 2009 Aug 3. Published in final edited form as: Nat Immunol. 2009 Apr 6;10(5):531–539. doi: 10.1038/ni.1723 T cell receptor signaling and immunological synapse stability require myosin IIA Tal Ilani Tal Ilani 1 Department of Molecular Biology and Genetics, Weill Institute for Cell and Molecular Biology, Cornell University, Ithaca, NY, 14853 Find articles by Tal Ilani 1 , Gaia Vasiliver-Shamis Gaia Vasiliver-Shamis 2 Molecular Pathogenesis Program, Helen L. and Martin S. Kimmel Center for Biology and Medicine of the Skirball Institute of Biomolecular Medicine, New York University School of Medicine, New York, NY 10016 Find articles by Gaia Vasiliver-Shamis 2 , Santosh Vardhana Santosh Vardhana 2 Molecular Pathogenesis Program, Helen L. and Martin S. Kimmel Center for Biology and Medicine of the Skirball Institute of Biomolecular Medicine, New York University School of Medicine, New York, NY 10016 Find articles by Santosh Vardhana 2 , Anthony Bretscher Anthony Bretscher 1 Department of Molecular Biology and Genetics, Weill Institute for Cell and Molecular Biology, Cornell University, Ithaca, NY, 14853 Find articles by Anthony Bretscher 1 , Michael L Dustin Michael L Dustin 2 Molecular Pathogenesis Program, Helen L. and Martin S. Kimmel Center for Biology and Medicine of the Skirball Institute of Biomolecular Medicine, New York University School of Medicine, New York, NY 10016 Find articles by Michael L Dustin 2 Author information Article notes Copyright and License information 1 Department of Molecular Biology and Genetics, Weill Institute for Cell and Molecular Biology, Cornell University, Ithaca, NY, 14853 2 Molecular Pathogenesis Program, Helen L. and Martin S. Kimmel Center for Biology and Medicine of the Skirball Institute of Biomolecular Medicine, New York University School of Medicine, New York, NY 10016 ✉ Correspondence should be addressed to A.B. ( apb5@cornell.edu ) or M.L.D. ( Michael.dustin@med.nyu.edu ) Issue date 2009 May. PMC Copyright notice PMCID: PMC2719775 NIHMSID: NIHMS128700 PMID: 19349987 The publisher's version of this article is available at Nat Immunol Abstract Immunological synapses are initiated by signaling in discrete T cell receptor (TCR) microclusters and play an important role in T cell differentiation and effector functions. Synapse formation involves orchestrated motion of microclusters toward the center of the contact area with the antigen-presenting cell. Microcluster movement is associated with centripetal actin flow, but the role of motor proteins is unknown. Here we show that myosin IIA was necessary for complete assembly and movement of TCR microclusters and that activated myosin IIA was recruited to the synapse. In the absence of myosin IIA or its ATPase activity, T cell signaling was interrupted downstream of Lck and the synapse was destabilized. Thus, TCR signaling and subsequent immunological synapse formation are active processes dependent on myosin IIA. Introduction The specific and long-lasting interface between a T cell and an antigen-presenting cell (APC), termed the immunological synapse, is critical for afferent and efferent limbs of the adaptive immune response 1 , 2 . The supramolecular organization of the immunological synapse was described more than a decade ago 3 - 5 , yet the mechanisms leading to its formation and persistence are unknown. No role for motor proteins in immune cell signaling and synapse formation has been established 6 , 7 . The first step in synapse formation is the engagement of the T cell receptor (TCR) with the appropriate MHC-antigenic peptide complexes leading to actin dependent microcluster formation and recruitment of signaling components to form a signalosome within s 8 - 10 . The TCR signalosome includes tyrosine-phosphorylated Lck { http://www.signaling-gateway.org/molecule/query?afcsid=A001394 }, ZAP-70 { http://www.signaling-gateway.org/molecule/query?afcsid=A002396 } and LAT { http://www.signaling-gateway.org/molecule/query?afcsid=A001392 } and excludes transmembrane phosphatase CD45 (refs. 8, 9, 11–13) 8 , 9 , 11 - 13 . The contact area expands by integrin-mediated spreading as TCR microclusters continue to form at the outer edge 11 , 13 . Over a period of min, the microclusters move to the center of the contact area where they fuse into larger clusters and become part of the non-motile central supramolecular activation cluster (cSMAC) 13 . As tyrosine phosphorylation is reduced in the cSMAC, it was suggested to be the site of inactivation of old clusters, while new microclusters form at the periphery 9 , 13 , 14 . The formation and movement of new TCR microcluster based signalosomes towards the cSMAC sustains signaling 13 . The driving force for protein rearrangement in the immunological synapse is unknown though actomyosin driven contraction had been proposed to drive TCR movement 15 . An intriguing alternative was proposed based on size dependent segregation of proteins coupled with receptor-ligand interaction kinetics and membrane dynamics 16 . Recently, T cell synapses have been shown to display a centripetal version of retrograde actin flow 2 , 17 , a process that propels growth cones of neurons and other motile cells 18 . A close examination of ",
+          "sha256_10": "81af58a1a9",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3163423",
+          "title": "High-resolution imaging of the immunological synapse and T-cell ...",
+          "tier": "A",
+          "text": "High-resolution imaging of the immunological synapse and T-cell receptor microclustering through microfabricated substrates - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice J R Soc Interface . 2011 Apr 13;8(63):1462–1471. doi: 10.1098/rsif.2011.0025 High-resolution imaging of the immunological synapse and T-cell receptor microclustering through microfabricated substrates M J P Biggs M J P Biggs 1 Department of Applied Physics and Applied Mathematics, Columbia University, Schapiro CEPSR, 530 West 120th Street, New York, NY 10027, USA Find articles by M J P Biggs 1, * , M C Milone M C Milone 2 Department of Pathology and Laboratory Medicine, Abramson Family Cancer Research Institute, University of Pennsylvania, Philadelphia, PA 19104-5160, USA Find articles by M C Milone 2 , L C Santos L C Santos 3 Department of Biological Sciences, Columbia University, 1212 Amsterdam Avenue, New York, NY 10027, USA Find articles by L C Santos 3 , A Gondarenko A Gondarenko 1 Department of Applied Physics and Applied Mathematics, Columbia University, Schapiro CEPSR, 530 West 120th Street, New York, NY 10027, USA Find articles by A Gondarenko 1 , S J Wind S J Wind 1 Department of Applied Physics and Applied Mathematics, Columbia University, Schapiro CEPSR, 530 West 120th Street, New York, NY 10027, USA Find articles by S J Wind 1 Author information Article notes Copyright and License information 1 Department of Applied Physics and Applied Mathematics, Columbia University, Schapiro CEPSR, 530 West 120th Street, New York, NY 10027, USA 2 Department of Pathology and Laboratory Medicine, Abramson Family Cancer Research Institute, University of Pennsylvania, Philadelphia, PA 19104-5160, USA 3 Department of Biological Sciences, Columbia University, 1212 Amsterdam Avenue, New York, NY 10027, USA * Author for correspondence ( mb3235@columbia.edu ). Received 2011 Jan 18; Accepted 2011 Feb 18; Issue date 2011 Oct 7. This journal is © 2011 The Royal Society PMC Copyright notice PMCID: PMC3163423 PMID: 21490003 Abstract T-cell activation via antigen presentation is associated with the formation of a macromolecular membrane assembly termed the immunological synapse (IS). The genesis of the IS and the onset of juxtacrine signalling is characterized by the formation of cell membrane microclusters and the organization of such into segregated microdomains. A central zone rich in T-cell receptor (TCR)–major histocompatibility complex microclusters termed the central supramolecular activation cluster (cSMAC) forms the bullseye of this structure, while the cellular interface surrounding the cSMAC is characterized by regions enriched in adhesion and co-stimulatory molecules. In vitro , the study of dynamic TCR microcluster coalescence and IS genesis in T-cell populations is hampered by cell migration within the culture system and resolution constraints resulting from lateral cell–cell contact. Here, we detail a novel system describing the fabrication of micropit arrays designed to sequester single T-cell–antigen presenting cell (APC) conjugates and promote IS formation in the horizontal imaging plane for high-resolution studies of microcluster dynamics. We subsequently use this system to describe the formation of the cSMAC in T-cell populations and to investigate the morphology of the interfacial APC membrane. Keywords: micropits, microclusters, CD3, T-cell, immunological synapse 1. Introduction Juxtacrine signalling and cell–cell interactions involve multiple adhesion and regulatory molecules, the collective interaction of which can direct cell activation and differential cell function. In particular, T-cell recognition and activation is mediated by clonotypically distributed αβ and γδ T-cell receptor (TCR) molecules that interact with peptide-loaded major histocompatibility complexes (MHCs) presented on the antigen-presenting cell (APC) membrane [ 1 ]. The antigen-specific chains of the TCR do not possess signalling domains per se but instead are coupled to the multi-subunit signalling apparatus CD3, to form the TCR–CD3 receptor complex [ 2 , 3 ]. The mechanism by which TCR ligation can directly regulate the T-cell signalling apparatus remains elusive in immunology. It seems clear however that a sustained T-cell response involves the engagement of multiple co-stimulatory and adhesion membrane receptors, TCR oligomerization and a high-order arrangement of TCR–MHC complexes at the T-cell–APC interface. Coined by C. Sherrington from the Greek ‘syn’ (together) and ‘haptein’ (to clasp) to signify neuronal cell–cell junctions [ 4 , 5 ], the term immunological synapse (IS) was first extended to T-cell biology by M. Norcross to describe the interfacial interaction that occurred between a T-cell and an antigen-presenting B-cell [ 6 , 7 ]. Later, Kupfer and colleagues revealed a compartmentalization of the interactions at the interface of the T-cell and antigen-presenting membranes [ 8 ], whereby signalling and adhesion molecules self-organize into concentric regions at the IS. A central TCR–MHC-rich zone termed the central supramolecular activation cluster (cSMAC) forms the bullseye of this structure, while the cellular interface surrounding the cSMAC, termed the peripheral supramolecular activation cluster (pSMAC), denotes an outer region enriched in cell–cell adhesion molecules. Parallel studies with supported planar bilayers have led to the proposal that the",
+          "sha256_10": "a0b6309940",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5834689",
+          "title": "Chimeric antigen receptor T cells form nonclassical and potent immune ...",
+          "tier": "A",
+          "text": "Chimeric antigen receptor T cells form nonclassical and potent immune synapses driving rapid cytotoxicity - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Proc Natl Acad Sci U S A . 2018 Feb 12;115(9):E2068–E2076. doi: 10.1073/pnas.1716266115 Chimeric antigen receptor T cells form nonclassical and potent immune synapses driving rapid cytotoxicity A J Davenport A J Davenport a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; b Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3000, Australia; Find articles by A J Davenport a, b , R S Cross R S Cross a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; c Immunology Division, The Walter and Eliza Hall Institute of Medical Research, Parkville, VIC 3052, Australia; d Department of Medical Biology, The University of Melbourne, Parkville, VIC 3052, Australia; Find articles by R S Cross a, c, d , K A Watson K A Watson c Immunology Division, The Walter and Eliza Hall Institute of Medical Research, Parkville, VIC 3052, Australia; d Department of Medical Biology, The University of Melbourne, Parkville, VIC 3052, Australia; Find articles by K A Watson c, d , Y Liao Y Liao d Department of Medical Biology, The University of Melbourne, Parkville, VIC 3052, Australia; e Bioinformatics Division, The Walter and Eliza Hall Institute of Medical Research, Parkville, VIC 3052, Australia; Find articles by Y Liao d, e , W Shi W Shi e Bioinformatics Division, The Walter and Eliza Hall Institute of Medical Research, Parkville, VIC 3052, Australia; f Department of Computing and Information Systems, The University of Melbourne, Parkville, VIC 3010, Australia; Find articles by W Shi e, f , H M Prince H M Prince a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; b Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3000, Australia; Find articles by H M Prince a, b , P A Beavis P A Beavis a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; b Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3000, Australia; Find articles by P A Beavis a, b , J A Trapani J A Trapani a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; b Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3000, Australia; Find articles by J A Trapani a, b , M H Kershaw M H Kershaw a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; b Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3000, Australia; Find articles by M H Kershaw a, b , D S Ritchie D S Ritchie g Australian Cancer Research Foundation Translational Research Laboratory, Melbourne Health, Parkville, VIC 3050, Australia; h Department of Medicine, The University of Melbourne, Parkville, VIC 3010, Australia; Find articles by D S Ritchie g, h , P K Darcy P K Darcy a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; b Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3000, Australia; Find articles by P K Darcy a, b, 1, 2 , P J Neeson P J Neeson a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; b Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3000, Australia; Find articles by P J Neeson a, b, 1, 2 , M R Jenkins M R Jenkins a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; b Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3000, Australia; c Immunology Division, The Walter and Eliza Hall Institute of Medical Research, Parkville, VIC 3052, Australia; d Department of Medical Biology, The University of Melbourne, Parkville, VIC 3052, Australia; i Institute for Molecular Science, LaTrobe University, Bundoora, VIC 3086, Australia Find articles by M R Jenkins a, b, c, d, i, 1, 2 Author information Article notes Copyright and License information a Cancer Immunology Research, Peter MacCallum Cancer Center, Melbourne, VIC 3000, Australia; b Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3000, Australia; c Immunology Division, The Walter and Eliza Hall Institute of Medical Research, Parkville, VIC 3052, Australia; d Department of Medical Biology, The University of Melbourne, Parkville, VIC 3052, Australia; e Bioinformatics Division, The Walter and Eliza Hall Institute of Medical Research, Parkville, VIC 3052, Australia; f Department of Computing and Information Systems, The University of Melbourne, Parkville, VIC 3010, Australia; g Australian Cancer Research Foundation Translational Research Laboratory, Melbourne Health, Parkville, VIC 3050, Australia; h Department of Medicine, The University of Melbourne, Parkville, VIC 3010, Australia; i Institute for Molecular Science, LaTrobe University, Bundoora, VIC 3086, Australia 2 To whom correspondence may be addressed. Email: phil.darcy@petermac.org , paul.neeson@petermac.org , or jenkins.m@wehi.edu.au . Edited by Ronald N. Germain, National Institutes of Health, Bethesda, MD, and approved January 16, 2018 (received for review September",
+          "sha256_10": "f46d6848ac",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3143353",
+          "title": "The immunological synapse: a cause or consequence of T ...",
+          "tier": "A",
+          "text": "The immunological synapse: a cause or consequence of T-cell receptor triggering? - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Immunology . 2011 Aug;133(4):420–425. doi: 10.1111/j.1365-2567.2011.03458.x The immunological synapse: a cause or consequence of T-cell receptor triggering? Balbino Alarcón Balbino Alarcón 1 Centro de Biología Molecular Severo Ochoa, CSIC-UAM, Madrid, Spain Find articles by Balbino Alarcón 1 , David Mestre David Mestre 1 Centro de Biología Molecular Severo Ochoa, CSIC-UAM, Madrid, Spain Find articles by David Mestre 1 , Nuria Martínez-Martín Nuria Martínez-Martín 1 Centro de Biología Molecular Severo Ochoa, CSIC-UAM, Madrid, Spain Find articles by Nuria Martínez-Martín 1 Author information Article notes Copyright and License information 1 Centro de Biología Molecular Severo Ochoa, CSIC-UAM, Madrid, Spain ✉ B. Alarcón, Centro de Biología Molecular Severo Ochoa, Nicolás Cabrera 1, Universidad Autónoma de Madrid, 28049 Madrid, Spain.Email: balarcon@cbm.uam.es Senior author: Balbino Alarcón Received 2011 Apr 4; Revised 2011 Apr 27; Accepted 2011 Apr 28. Copyright © 2011 Blackwell Publishing Ltd PMC Copyright notice PMCID: PMC3143353 PMID: 21631496 Abstract The immunological synapse forms as a result of the tight apposition of a T cell with an antigen-presenting cell (APC) and it is the site where the T-cell receptor (TCR) is triggered by its antigen ligand, the peptide–MHC complex present in the APC membrane. The immunological synapse was initially characterized in the T-cell membrane as three concentric rings of membrane receptors and their underlying cytoskeletal and signalling proteins. The inner circle, or central supramolecular activation cluster (cSMAC), concentrates most of the TCR and CD28, and it is surrounded by the peripheral SMAC that is formed by integrins. Finally, the most external ring or distal SMAC (dSMAC) is where proteins with large ectodomains are located, such as CD43 and CD45, far from the cSMAC. This arrangement was initially thought to be responsible for maintaining sustained TCR signalling, however, this typical concentric bull's-eye pattern is not found in the immunological synapses formed with the APCs of dendritic cells. Interestingly, TCR signalling has been detected in microclusters formed in the dSMAC area and it extinguishes as the TCRs reach the cSMAC. Hence, it appears that TCR signalling and full T-cell activation do not require the formation of the cSMAC and that this structure may rather play a role in TCR down-regulation, as well as participating in the polarized secretion of lytic granules. Here, we shall review the historical evolution of the role of the cSMAC in T-cell activation, finally discussing our most recent data indicating that the cSMAC serves to internalize exhausted TCRs by phagocytosis. Keywords: central supramolecular activation cluster, down-regulation, immunological synapse, phagocytosis, T-cell receptor Introduction A synapse is a specialized structure that forms when the plasma membranes of two cells come into close apposition to transmit signals. Initially, this term brings to mind the long-lasting structures, sometimes life-long, formed between two neurons, or between neurons and other cell types such as muscle cells. However, cells of the immune system also form synapses that, although more transient than neural synapses, are nevertheless structured and essential for cell activation. T cells, B cells and natural killer cells form synapses that are referred to as immunological synapses (ISs). Of these, we will focus on the ISs formed between T cells and antigen-presenting cells (APCs), a structure that forms during the recognition of the peptide antigen–major histocompatibility complex (pMHC) ligand by the T-cell antigen receptor (TCR). The TCR and pMHC are both membrane bound so it is clear that the TCR will only be triggered by its ligand at the interface between T cells and APCs. The term ‘immunological synapse’ was first coined as a result of the seminal work of Kupfer and colleagues 1 showing that a specialized structure forms at the T-cell : APC interface, consisting of two concentric rings of molecules. These rings are visible by confocal microscopy and they were named the central supramolecular activation cluster (cSMAC) and peripheral supramolecular activation cluster (pSMAC). Both the TCR and intracellular signalling molecules like protein kinase Cθ (PKCθ) and Lck have been detected in the cSMAC, whereas the integrin lymphocyte function-associated antigen-1 and talin, an actin cytoskeleton-bound protein, are integrated into the pSMAC ring that surrounds the TCR. Although both naive T cells and T-cell blast cells were found to form cSMAC and pSMAC structures with the typical bull's-eye pattern when contacting B cells, tumour cells and artificial planar bilayers, the formation of this structure is not universal. 2 , 3 More significantly, T cells do not appear to form the bull's-eye pattern when contacting dendritic cells (DCs), which on the other hand are excellent professional APCs capable of strongly activating T cells. Instead, T cells establish what have been termed ‘multifocal ISs’ with DCs, because the TCR appears to cluster at multiple sites at the T-cell : DC interface. 4 Therefore, although the initial hypothesis was that the bull's-eye organization of the cSMAC and pSMAC was crucial to provide a sustained TCR si",
+          "sha256_10": "38170ee758",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.researchgate.net/publication/40447304_The_Immunological_Synapse_TCR_Microclusters_and_T_Cell_Activation",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2016.00255/full",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://rupress.org/jcb/article/220/3/e201908108/211687/Developing-T-cells-form-an-immunological-synapse",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.0710258105",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://profiles.wustl.edu/en/publications/t-cell-receptor-signaling-precedes-immunological-synapse-formatio",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves a highly specific scientific mechanism in immunology regarding TCR/CD3 microdomains and the immunologic synapse, which requires verification against scientific literature and research findings."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "T cell receptor /CD3 microdomains are required to induce the immunologic synapse.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:29:36.934650+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 25730,
+        "output_tokens": 6775
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 104,
+          "output_tokens": 304
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 145,
+          "output_tokens": 446
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 345,
+          "output_tokens": 85
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6273,
+          "output_tokens": 1978
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6001,
+          "output_tokens": 793
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6398,
+          "output_tokens": 1874
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6464,
+          "output_tokens": 1295
+        }
+      ]
+    }
+  }
+}

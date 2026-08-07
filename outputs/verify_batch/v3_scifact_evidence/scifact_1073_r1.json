@@ -1,0 +1,354 @@
+{
+  "claim_id": "scifact_1073",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Sepsis related mortality has risen from 2009 to 2014.",
+    "verdict": "contested",
+    "agreement": 0.5,
+    "mean_confidence": 70.0,
+    "votes": {
+      "false": 2,
+      "contested": 2
+    },
+    "checkability_votes": {
+      "well-established": 2,
+      "contested": 2
+    },
+    "abstain_reason": "plurality-tie",
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 4,
+    "cited_items_union": [
+      2,
+      3
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Epidemiological studies and reviews indicate that sepsis mortality rates have been falling or remaining essentially stable over the past decades, including the specific 2009-2014 period, rather than rising.",
+        "cited_items": [
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 88.0,
+        "justification": "High-quality evidence shows sepsis mortality rates have been decreasing or stable, not rising, during the 2009-2014 period. A 2020 review states mortality rates have been falling over decades and recent surveillance shows stable rates, while a meta-analysis of clinical trials demonstrates a 3% annual mortality decrease through 2009 with similar trends in administrative data.",
+        "cited_items": [
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "Whether sepsis-related mortality has risen, fallen, or remained stable is a subject of ongoing scientific debate, as administrative claims data and objective clinical data from electronic health records yield conflicting trends.",
+        "cited_items": [
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 55.0,
+        "justification": "The evidence does not directly address the specific 2009-2014 timeframe. Evidence [3] shows severe sepsis mortality was DECREASING through 2009 (from 46.9% in 1991-1995 to 29% in 2006-2009). Evidence [2] notes that many studies report falling mortality rates alongside rising incidence, but also highlights controversy about whether observed trends reflect true changes or ascertainment bias. The claim's specific time window and whether it refers to mortality rate vs. absolute deaths is not settled by the dossier.",
+        "cited_items": [
+          2,
+          3
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Multiple large-scale epidemiological studies, including those using Nationwide Inpatient Sample data, show that sepsis-related mortality rates in the United States declined from 2009 to 2014, not rose."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "sepsis mortality trends 2009 to 2014",
+        "sepsis related deaths increased 2009 2014",
+        "sepsis mortality decreased 2009 to 2014",
+        "sepsis mortality 2009 2014 fact check"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:36:42.258014+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sepsis",
+          "title": "Sepsis",
+          "tier": "A",
+          "text": "Sepsis - Wikipedia Jump to content From Wikipedia, the free encyclopedia Life-threatening response to infection For the fly, see Sepsis (fly) . Medical condition Sepsis Skin blotching and inflammation caused by sepsis Pronunciation / ˈ s ɛ p s ɪ s / Specialty Infectious disease , critical care medicine , emergency medicine Symptoms Fever increased heart rate low blood pressure increased breathing rate low urine output absent or near absent urine output severe pain confusion [ 1 ] Complications Multiple organ dysfunction syndrome temporary, transient, or permanent organ damage Usual onset May be rapid (less than three hours) or prolonged (several days) [ citation needed ] Causes Immune response triggered by an infection [ 2 ] [ 3 ] Risk factors Young or old age cancer diabetes major trauma burns [ 1 ] Diagnostic method Sequential organ failure assessment (SOFA) score [ 4 ] , Systemic inflammatory response syndrome (SIRS) criteria [ 2 ] Prevention Influenza vaccination , vaccines , pneumonia vaccination [ citation needed ] Treatment Intravenous fluids , antimicrobials , vasopressors , [ 1 ] [ 5 ] blood filtration or dialysis Prognosis Mortality: sepsis ~30%, septic shock ~80%. The mortality may be lower if treated aggressively and early, depending on the organism and disease, the patient's previous health, and the abilities of the treatment location and its staff. Frequency In 2017, there were 48.9 million cases and 11 million sepsis-related deaths worldwide (according to WHO) Sepsis (also referred to as blood poisoning) is a potentially life-threatening condition that arises when the body's dysregulated response to infection causes injury to its own tissues and organs. [ 4 ] [ 6 ] This initial stage of sepsis is followed by dysregulation of the immune system . [ 7 ] Common signs and symptoms include fever , increased heart rate , increased breathing rate , and confusion . [ 1 ] There may also be symptoms related to a specific infection, such as a cough with pneumonia , or painful urination with a kidney infection . [ 2 ] The very young, old, and people with a weakened immune system may not have any symptoms specific to their infection, and their body temperature may be low or normal instead of constituting a fever. [ 2 ] Severe sepsis may cause organ dysfunction and significantly reduced blood flow. [ 8 ] The presence of low blood pressure , high blood lactate , or low urine output may suggest poor blood flow. [ 8 ] Septic shock is low blood pressure due to sepsis that does not improve after fluid replacement or requires medications to raise the blood pressure. [ 8 ] [ 9 ] Sepsis is caused by many organisms, including bacteria, viruses, and fungi. [ 10 ] Gram-negative and Gram-positive bacteria are the most common causes of sepsis; when caused by bacteria, it is also referred to as septicaemia. Viral pathogens and diarrhoeal illnesses are common causes in children. [ 9 ] In 60–70% of cases, an infectious pathogen is found. [ 9 ] Common locations for the primary infection include the lungs, brain, urinary tract , skin, and abdominal organs . [ 2 ] Risk factors include being very young or old, a weakened immune system from conditions such as cancer or diabetes , major trauma , and burns . [ 1 ] A shortened sequential organ failure assessment score (SOFA score), known as the quick SOFA score (qSOFA), has replaced the SIRS system of diagnosis. [ 4 ] qSOFA criteria for sepsis include at least two of the following three: increased breathing rate, change in the level of consciousness, and low blood pressure. [ 4 ] Sepsis guidelines recommend obtaining blood cultures before starting antibiotics; however, the diagnosis does not require the blood to be infected . [ 2 ] Medical imaging is helpful when looking for the possible location of the infection. [ 8 ] Other potential causes of similar signs and symptoms include anaphylaxis , adrenal insufficiency , low blood volume , heart failure , and pulmonary embolism . [ 2 ] Sepsis requires immediate treatment with intravenous fluids and antimicrobial medications. [ 1 ] [ 5 ] Ongoing care and stabilization often continues in an intensive care unit . [ 1 ] If an adequate trial of fluid replacement is not enough to maintain blood pressure, then the use of medications that raise blood pressure becomes necessary. [ 1 ] Mechanical ventilation and dialysis may be needed to support the function of the lungs and kidneys, respectively. [ 1 ] A central venous catheter and arterial line may be placed for access to the bloodstream and to guide treatment. [ 8 ] Other helpful measurements include cardiac output and superior vena cava oxygen saturation . [ 8 ] People with sepsis need preventive measures for deep vein thrombosis , stress ulcers , and pressure ulcers unless other conditions prevent such interventions. [ 8 ] Some people might benefit from tight control of blood sugar levels with insulin . [ 8 ] The use of corticosteroids is controversial, with some reviews finding benefit, [ 11 ] [ 12 ] others not. [ 13 ] A person's age, immune system function, the virulence of the pathogen causing infection, and the amount of microorganisms in the body causing infection (pathogen burden) all affect the incidence, severity, and prognosis of sepsis. [ 9 ] [ 14 ] The risk of death from sepsis is as high as 30%, while for severe sepsis it is as high as 50%, and the risk of death from septic shock is 80%. [ 15 ] [ 16 ] [ 14 ] Sepsis affected about 49 million people in 2017, with 11 million deaths (1 in 5 deaths worldwide). [ 17 ] In the developed world , approximately 0.2 to 3 people per 1000 are affected by sepsis yearly. [ 14 ] [ 18 ] Rates of disease have been increasing. [ 8 ] 85% of cases occurred in low or middle income countries with 40% of cases worldwide occurring in Sub-Saharan Africa . [ 9 ] Some data indicate that sepsis is more common among men than women; [ 2 ] however, other data show a greater prevalence of the disease among women. [ 17 ] Video summary ( scrip",
+          "sha256_10": "d10ee6d786",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/sepsis",
+          "title": "Sepsis | National Institute of General Medical Sciences - NIH",
+          "tier": "A",
+          "text": "Sepsis | National Institute of General Medical Sciences Skip to main content < Return to Featured Topic: Sepsis On this page: What Is Sepsis? The Importance of Studying Sepsis What Scientists Know About the Causes of Sepsis NIGMS-Funded Research Advancing Our Understanding of Sepsis How Sepsis Is Studied What Is Sepsis? Sepsis is a person’s overwhelming or impaired whole-body immune response to an insult —an infection or an injury to the body, or something else that provokes such a response. Sepsis occurs unpredictably and can progress rapidly. In the worst cases, blood pressure drops, the heart weakens, and the patient spirals toward septic shock . Once this happens, multiple organs —lungs, kidneys, liver—can quickly fail, and the patient can die. The Importance of Studying Sepsis Sepsis is a serious condition and a leading cause of death in hospitals. Each year, according to the Centers for Disease Control and Prevention (CDC), at least 1.7 million adults in the U.S. develop sepsis, and at least 350,000 die as a result. It’s also a main reason why people are readmitted to the hospital. Unfortunately, there’s no specific treatment protocol for sepsis other than supportive care for the health problems resulting from sepsis and therapy to fight infectious agents that may be the underlying cause. NIGMS funded the inception of the first FDA-approved AI-based sepsis diagnosis algorithm (the Sepsis ImmunoScore ). The impact of this exciting new development on sepsis care is yet to be tested in the real world. More information about the symptoms, diagnosis, and treatment of sepsis is available from CDC . The bacterial species Escherichia coli ( E. coli ), as seen under the microscope. Infection with E. coli is a common cause of bacterial sepsis. Credit: National Institute of Allergy and Infectious Diseases, National Institutes of Health . What Scientists Know About the Causes of Sepsis Bacterial infections cause most cases of sepsis. However, viral infections, such as COVID-19 or influenza; fungal infections; or noninfectious insults, such as traumatic injury , can also cause sepsis. Normally, the body releases chemical or protein immune mediators into the blood to combat the infection or insult. If unchecked, those immune mediators trigger widespread inflammation , blood clots, and leaky blood vessels. As a result, blood flow is impaired, depriving organs of nutrients and oxygen and leading to organ damage. Noninfectious insults can lead to sepsis because they can activate the body’s immune responses just like infections do. Sometimes, the cause can’t be determined, particularly when it’s a bacterial agent and the patient has received antibiotics , which kill the bacteria thus making infectious agents no longer detectable. The people at highest risk of sepsis are infants, children, older adults, and vulnerable people who have underlying medical problems, have concurrent injuries or surgeries, or are taking certain medications. There are also unknown biological characteristics in the body that may increase or decrease a person’s susceptibility to sepsis and cause some people to decline more rapidly while others recover quickly. NIGMS-Funded Research Advancing Our Understanding of Sepsis NIGMS funded scientists seek to answer the fundamental and clinical questions that affect multiple organ systems in the body and are key to improving patient care, including: How can clinicians distinguish different kinds of sepsis? Scientists are searching for faster and more accurate tests to diagnose and classify sepsis during its early stages by studying the activity of proteins and other biological chemicals in the blood. These markers can give health care providers information on how severe a case of sepsis a patient has, and whether it might progress, which can help them make decisions about treatment. What patient traits are associated with sepsis? Sepsis is difficult to treat for many reasons, including differences in patient physiology and the many possible underlying causes of the disease. Researchers are looking for molecular markers associated with overall sepsis risk and poor long-term outcomes. With the help of systematic data and sample collection from patients with sepsis, NIGMS scientists are studying why some people develop the disease and respond to certain treatment while others don’t—insight that could lead to improved diagnosis, therapies, and outcomes. How does the body fight sepsis? Some patients with sepsis resolve inflammation and regain control of their immune response. Certain proteins and other mediators produced by the body are involved in this immune resolution, but it’s unclear why this process breaks down in some patients. Researchers are studying the mechanisms of immune resolution to investigate new therapies that may be useful for controlling sepsis. How do health care inequities contribute to sepsis outcomes? African American/Black and Latino sepsis patients experience a lower quality of care and higher rates of complications and death when compared to non-Hispanic White patients. NIGMS researchers are developing interventions to address these issues to improve outcomes and drive reductions in inequities. What causes poor health outcomes in some sepsis survivors? Sepsis can cause illness and death in many ways, even after the underlying trauma or infection and widespread inflammation are under control. Researchers are studying why some recovered patients have a suppressed immune system that leaves them highly susceptible to future infections and whether the nervous system has a role in this suppression. Sepsis can also result in lung injury, muscle wasting, cognitive dysfunction, and impaired blood production. Immune cells undergoing a cascade of biochemical changes in response to a pathogen . Uncontrolled activation of inflammation in response to infection or traumatic injury can cause sepsis. Credit: Xiaolei Su, HHMI Whitman Center of the Marine Biological Laboratory . Ho",
+          "sha256_10": "c9dd9a71be",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7024753",
+          "title": "Sepsis trends: increasing incidence and decreasing mortality ...",
+          "tier": "A",
+          "text": "Sepsis trends: increasing incidence and decreasing mortality, or changing denominator? - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice J Thorac Dis . 2020 Feb;12(Suppl 1):S89–S100. doi: 10.21037/jtd.2019.12.51 Sepsis trends: increasing incidence and decreasing mortality, or changing denominator? Chanu Rhee Chanu Rhee 1 Department of Population Medicine, Harvard Medical School/Harvard Pilgrim Health Care Institute, Boston, MA, USA; 2 Division of Infectious Diseases, Brigham and Women’s Hospital, Boston, MA, USA Find articles by Chanu Rhee 1, 2, ✉ , Michael Klompas Michael Klompas 1 Department of Population Medicine, Harvard Medical School/Harvard Pilgrim Health Care Institute, Boston, MA, USA; 2 Division of Infectious Diseases, Brigham and Women’s Hospital, Boston, MA, USA Find articles by Michael Klompas 1, 2 Author information Article notes Copyright and License information 1 Department of Population Medicine, Harvard Medical School/Harvard Pilgrim Health Care Institute, Boston, MA, USA; 2 Division of Infectious Diseases, Brigham and Women’s Hospital, Boston, MA, USA Contributions: (I) Conception and design: All authors; (II) Administrative support: None; (III) Provision of study materials or patients: None; (IV) Collection and assembly of data: None; (V) Data analysis and interpretation: None; (VI) Manuscript writing: All authors; (VII) Final approval of manuscript: All authors. ✉ Correspondence to: Chanu Rhee, MD, MPH. Department of Population Medicine, Harvard Medical School and Harvard Pilgrim Health Care Institute, 401 Park Drive, Suite 401, Boston, MA 02215, USA. Email: crhee@bwh.harvard.edu . ✉ Corresponding author. Received 2019 Dec 3; Accepted 2019 Dec 5; Issue date 2020 Feb. 2020 Journal of Thoracic Disease. All rights reserved. PMC Copyright notice PMCID: PMC7024753 PMID: 32148931 Abstract Numerous studies suggest that the incidence of sepsis has been steadily increasing over the past several decades while mortality rates are falling. However, reliably assessing trends in sepsis epidemiology is challenging due to changing diagnosis and coding practices over time. Ongoing efforts by clinicians, administrators, policy makers, and patient advocates to increase sepsis awareness, screening, and recognition are leading to more patients being labeled with sepsis. Subjective clinical definitions and heterogeneous presentations also allow for wide discretion in diagnosing sepsis rather than specific infections alone or non-specific syndromes. These factors create a potential ascertainment bias whereby the inclusion of less severely ill patients in sepsis case counts over time leads to a perceived increase in sepsis incidence and decrease in sepsis mortality rates. Analyses that rely on administrative data alone are further confounded by changing coding practices in response to new policies, financial incentives, and efforts to improve documentation. An alternate strategy for measuring sepsis incidence, outcomes, and trends is to use objective and consistent clinical criteria rather than administrative codes or registries to identify sepsis. This is feasible using data routinely found in electronic health record systems, such as blood culture draws and sustained courses of antibiotics to identify infection and laboratory values, vasopressors, and mechanical ventilation to measure acute organ dysfunction. Recent surveillance studies using this approach suggest that sepsis incidence and mortality rates have been essentially stable over the past decade. In this review, we summarize the major epidemiologic studies of sepsis trends, potential biases in these analyses, and the recent change in the surveillance paradigm toward using objective clinical data from electronic health records to more accurately characterize sepsis trends. Keywords: Sepsis, trends, incidence, surveillance Many epidemiologic studies have reported that the incidence of sepsis has dramatically increased over the past several decades while mortality rates have fallen ( 1 - 5 ). Despite improvements in sepsis outcomes, these reports indicate that the total burden of sepsis-associated mortality has increased owing to the marked rise in the number of sepsis cases. Commonly cited explanations for the increase in sepsis incidence include an aging population with more predisposing comorbidities, more frequent use of immunosuppression, more invasive procedures and medical devices, and the spread of multi-drug resistant pathogens ( 6 - 8 ). Declining sepsis-associated mortality rates are generally attributed to better sepsis recognition, faster treatment, increasing uptake of sepsis bundles, and general improvements in the care of critically ill patients ( 9 - 13 ). However, there is considerable controversy over the degree to which these observed trends represent true increases in disease incidence and improvements in outcomes versus artifacts of changing sepsis diagnosis and coding practices over time ( 14 , 15 ). Specifically, critics have raised the concern that these reports could be due to the “Will Rogers phenomenon”, or ascertainment bias from the introduction of new diagnostic strategies that lead to improved detection and labeling of patients with sepsis, particularly those with milder disease ( 16 ). This then produces a misleading impression of decreases in mortality that do not reflect actual improvements in patient outcomes. Sepsis is hig",
+          "sha256_10": "ee2067ccc7",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24201173",
+          "title": "Two decades of mortality trends among patients with severe ...",
+          "tier": "A",
+          "text": "Two decades of mortality trends among patients with severe sepsis: a comparative meta-analysis* - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Objectives: Trends in severe sepsis mortality derived from administrative data may be biased by changing International Classification of Diseases, 9th Revision, Clinical Modification, coding practices. We sought to determine temporal trends in severe sepsis mortality using clinical trial data that does not rely on International Classification of Diseases, 9th Revision, Clinical Modifications coding and compare mortality trends in trial data with those observed from administrative data. Design: We searched MEDLINE for multicenter randomized trials that enrolled patients with severe sepsis from 1991 to 2009. We calculated standardized mortality ratios for each trial from observed 28-day mortality of usual care participants and predicted mortality from severity-of-illness scores. To compare mortality trends from clinical trials to administrative data, we identified adult severe sepsis hospitalizations in the Nationwide Inpatient Sample, 1993-2009, using two previously validated algorithms. Setting: In-patient. Patients: Patients with severe sepsis or septic shock. Interventions: None. Measurements and main results: Of 3,244 potentially eligible articles, we included 36 multicenter severe sepsis trials, with a total of 14,418 participants in a usual care arm. Participants with severe sepsis receiving usual care had a 28-day mortality of 33.2%. Observed mortality decreased 3.0% annually (95% CI, 0.8%-5.0%; p = 0.009), decreasing from 46.9% (standardized mortality ratio 0.94; 95% CI, 0.86-1.03) during years 1991-1995 to 29% (standardized mortality ratio 0.53; 95% CI, 0.50-0.57) during years 2006-2009 (3.0% annual change). Trends in hospital mortality among patients with severe sepsis identified from administrative data (Angus definition, 4.7% annual change; 95% CI, 4.1%-5.3%; p = 0.69 and Martin definition, 3.5% annual change; 95% CI, 3.0%-4.1%; p = 0.97) were similar to trends identified from clinical trials. Conclusion: Since 1991, patients with severe sepsis enrolled in usual care arms of multicenter randomized trials have experienced decreasing mortality. The mortality trends identified in clinical trial participants appear similar to those identified using administrative data and support the use of administrative data to monitor mortality trends in patients with severe sepsis. PubMed Disclaimer Figures Figure 1 Flow diagram for selection of… Figure 1 Flow diagram for selection of severe sepsis trials. Figure 1 Flow diagram for selection of severe sepsis trials. Figure 2 Severe sepsis mortality trends comparing… Figure 2 Severe sepsis mortality trends comparing multicenter trials by date of patient enrollment, Martin… Figure 2 Severe sepsis mortality trends comparing multicenter trials by date of patient enrollment, Martin administrative definition and Angus administrative definition. ICD-9-CM codes for severe sepsis and septic shock were introduced in 2002 and 2003 respectively. See this image and copyright information in PMC Comment in Can administrative data be used to consistently measure the burden of sepsis?*. Cremer OL. Cremer OL. Crit Care Med. 2014 Mar;42(3):747-9. doi: 10.1097/CCM.0000000000000075. Crit Care Med. 2014. PMID: 24534970 No abstract available. References Martin GS, Mannino DM, Eaton S, Moss M. The epidemiology of sepsis in the United States from 1979 through 2000. N Engl J Med. 2003;348:1546–1554. - PubMed Dombrovskiy VY, Martin AA, Sunderram J, Paz HL. Rapid increase in hospitalization and mortality rates for severe sepsis in the United States: A trend analysis from 199",
+          "sha256_10": "4e0dec6c0f",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://apps.legislature.ky.gov/CommitteeDocuments/366/30823/08%2028%202024%204.%20Teichman%20-%20Fact%20Sheet%20-%20Lochlins%20Law.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://mdedge.com/content/increase-sepsis-incidence-stable-2009-2014",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.researchgate.net/publication/319698093_Incidence_and_Trends_of_Sepsis_in_US_Hospitals_Using_Clinical_vs_Claims_Data_2009-2014",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.researchgate.net/figure/Sepsis-Trends-From-2009-2014-Incidence-In-hospital-Sepsis-Mortality-and-In-hospital_fig2_319698093",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.mdedge.com/internalmedicine/article/147265/infectious-diseases/increase-sepsis-incidence-stable-2009-2014?channel=234",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1186/s13054-020-02950-2",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves specific medical statistics and mortality trends over a defined historical period (2009 to 2014), which requires verification against epidemiological data and scientific studies."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Sepsis related mortality has risen from 2009 to 2014.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:37:25.556503+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 23376,
+        "output_tokens": 6744
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 102,
+          "output_tokens": 389
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 148,
+          "output_tokens": 168
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 342,
+          "output_tokens": 67
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5642,
+          "output_tokens": 1951
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5536,
+          "output_tokens": 785
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5704,
+          "output_tokens": 1135
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5902,
+          "output_tokens": 2249
+        }
+      ]
+    }
+  }
+}

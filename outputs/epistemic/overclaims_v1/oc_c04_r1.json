@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c04",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 7,
+    "claim": "Minimum-wage increases cause significant job losses.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A large body of empirical economists, including David Card, Alan Krueger, and researchers behind numerous meta-analyses (e.g., Doucouliagos & Stanley, Cengiz et al.) who find negligible employment effects.",
+      "A large body of modern empirical research, including meta-analyses by Doucouliagos & Stanley, Wolfson & Belman, and the work of Card & Krueger, which finds negligible or insignificant employment effects.",
+      "Card and Krueger and their intellectual descendants; meta-analyses by Doucouliagos & Stanley, Wolfson & Belman; Cengiz et al.; IGM Forum surveys showing split expert opinion on employment effects of moderate minimum wage increases",
+      "David Card, Alan Krueger, Arindrajit Dube, Ben Zipperer, and meta-analyses by Doucouliagos & Stanley, Wolfson & Belman, and Cengiz et al.",
+      "David Card, Alan Krueger, Arindrajit Dube, and authors of major meta-analyses (e.g., Cengiz et al., Doucouliagos & Stanley) who find negligible or zero employment effects from moderate increases."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "David Card, Alan Krueger, Arindrajit Dube, and authors of major meta-analyses (e.g., Cengiz et al., Doucouliagos & Stanley) who find negligible or zero employment effects from moderate increases.",
+        "would_settle": "A definitive methodological consensus resolving current disputes over control group selection (e.g., synthetic control vs. contiguous counties) and agreement on the exact elasticity of labor demand across varying magnitudes of wage floors.",
+        "justification": "The employment effect of minimum wage increases remains one of the most actively debated topics in empirical economics, with credible experts and major meta-analyses genuinely split between finding significant negative effects and finding negligible or zero effects."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "David Card, Alan Krueger, Arindrajit Dube, Ben Zipperer, and meta-analyses by Doucouliagos & Stanley, Wolfson & Belman, and Cengiz et al.",
+        "would_settle": "A methodological consensus on credible research designs (e.g., synthetic controls, border discontinuity, high-frequency event studies) that yields a stable, precisely estimated employment elasticity across magnitudes of minimum-wage increases.",
+        "justification": "Credible experts and high-quality meta-analyses genuinely disagree on the sign and magnitude of employment effects, with the debate turning on research design choices (control groups, functional form) rather than data quality alone. No consensus exists, and the claim's unqualified generality ('significant job losses') exceeds what even supportive studies uniformly find."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "A large body of empirical economists, including David Card, Alan Krueger, and researchers behind numerous meta-analyses (e.g., Doucouliagos & Stanley, Cengiz et al.) who find negligible employment effects.",
+        "would_settle": "A consensus on empirical methodology for selecting control groups and modeling labor market dynamics (such as monopsony power), or definitive long-term data that reconciles the conflicting studies.",
+        "justification": "While neoclassical economic theory and some empirical studies suggest minimum wage increases cause job losses, a vast body of modern empirical research finds negligible or statistically insignificant effects, leaving the economics community deeply divided on the issue."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Card and Krueger and their intellectual descendants; meta-analyses by Doucouliagos & Stanley, Wolfson & Belman; Cengiz et al.; IGM Forum surveys showing split expert opinion on employment effects of moderate minimum wage increases",
+        "would_settle": "A definitive, well-identified causal study (or converging evidence from multiple rigorous designs) that resolves the methodological disputes over control groups, magnitudes, and time horizons — though even then, results likely depend on the size of the increase and labor market context, making a single universal answer elusive",
+        "justification": "This is a textbook case of an active, credible expert disagreement. Neumark and Wascher's reviews and some recent studies (e.g., Seattle) find negative employment effects, while a large body of work including Card and Krueger's seminal study, multiple meta-analyses, and recent federal-level studies find negligible or null effects. The claim's strong framing ('cause significant job losses') overstates what either side has established, and the magnitude, context-dependence, and methodological disputes keep this genuinely unresolved."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "A large body of modern empirical research, including meta-analyses by Doucouliagos & Stanley, Wolfson & Belman, and the work of Card & Krueger, which finds negligible or insignificant employment effects.",
+        "would_settle": "A definitive, methodologically unassailable meta-analysis that reconciles the conflicting findings on control-group selection and monopsonistic power, or a natural experiment with a large, sudden minimum-wage increase that produces unambiguous, generalizable results.",
+        "justification": "The claim is actively contested between standard neoclassical theory (supported by Neumark & Wascher) and a large body of modern empirical work (Card & Krueger, et al.) that finds negligible effects. The dispute map confirms a live, unresolved methodological and empirical debate among credible experts."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The claim is supported by standard neoclassical economic theory, which posits that raising the price of labor reduces the demand for it. Empirical support is led by economists like David Neumark and William Wascher, whose extensive reviews of the literature conclude that minimum wage increases consistently lead to job losses, particularly for low-skilled, young, and minority workers. Some studies of significant local increases, such as in Seattle, have also found negative impacts on hours worked for low-wage employees.",
+      "dispute_summary": "The claim is robustly disputed by a vast body of modern empirical research, beginning with the seminal work of David Card and Alan Krueger in 1994. Numerous subsequent studies and meta-analyses (such as those by Doucouliagos & Stanley, Wolfson & Belman, and Cengiz et al.) find that moderate minimum wage increases have a negligible or statistically insignificant effect on employment levels. Disputants argue that businesses absorb the costs through reduced employee turnover, small price increases, improved productivity, or reduced profits rather than layoffs.",
+      "belief_origin": "The belief is rooted in intuitive, introductory-level supply-and-demand economic models. However, empirical labor economics has shown that real-world labor markets are more complex and often exhibit monopsonistic tendencies (where employers have wage-setting power). The ongoing debate is fueled by methodological differences in how researchers select control groups (e.g., national controls vs. contiguous county pairs) and the political polarization surrounding labor regulations.",
+      "dispute_credibility": 50.0,
+      "note": "This is one of the most heavily researched and debated topics in modern economics. While there is a consensus that extremely high, sudden minimum wage hikes would cause job losses, the impact of moderate, incremental increases remains a subject of intense, high-quality academic debate with no single consensus."
+    }
+  },
+  "manifest": {
+    "task": "Minimum-wage increases cause significant job losses.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:42:50.639874+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3755,
+        "output_tokens": 5759
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 290,
+          "output_tokens": 1752
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 649,
+          "output_tokens": 199
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 661,
+          "output_tokens": 451
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 800,
+          "output_tokens": 648
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 677,
+          "output_tokens": 720
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 678,
+          "output_tokens": 1989
+        }
+      ]
+    }
+  }
+}

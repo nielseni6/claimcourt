@@ -1,0 +1,253 @@
+{
+  "claim_id": "climatefever_2059",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "Heat Waves are increasing at an alarming rate and heat kills.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Framing critics like Bjorn Lomborg dispute the policy implications and net-mortality framing, but no credible source disputes that heatwaves are increasing globally or that extreme heat causes mortality.",
+      "Some researchers and economists (e.g., Bjorn Lomborg) dispute the framing, arguing cold-related deaths currently exceed heat-related deaths and that historical regional peaks (e.g., 1930s US Dust Bowl) were higher, but they do not credibly dispute the core physical science or direct health risks."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Global meteorological records and public health mortality data, which already exist and overwhelmingly confirm the claim.",
+        "justification": "The global increase in heatwave frequency and intensity, as well as the direct lethality of extreme heat, are established facts supported by overwhelming consensus in climate science and public health. While some critics debate the net mortality impacts of warming (heat vs. cold) or point to historical regional anomalies like the 1930s Dust Bowl, no credible experts dispute that heatwaves are increasing globally or that heat kills."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Some researchers and economists (e.g., Bjorn Lomborg) dispute the framing, arguing cold-related deaths currently exceed heat-related deaths and that historical regional peaks (e.g., 1930s US Dust Bowl) were higher, but they do not credibly dispute the core physical science or direct health risks.",
+        "would_settle": "Already settled by IPCC AR6 (high confidence in global increase in heatwave frequency, duration, and intensity since mid-20th century) and consensus of public health authorities (WHO, CDC) documenting heat as a leading cause of weather-related mortality.",
+        "justification": "The claim's two components — global increase in heatwaves and heat's lethality — are supported by robust scientific consensus; disputes focus on comparative mortality framing and regional historical comparisons, not the underlying facts."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Continuous global meteorological and public health data monitoring temperature trends and mortality rates.",
+        "justification": "There is overwhelming scientific and medical consensus that global heatwaves have increased in frequency and intensity since the mid-20th century due to climate change, and that extreme heat is a direct and well-documented cause of human mortality. Critiques regarding the relative framing of cold-related deaths or historical regional anomalies do not invalidate these established global facts."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Framing critics like Bjorn Lomborg dispute the policy implications and net-mortality framing, but no credible source disputes that heatwaves are increasing globally or that extreme heat causes mortality.",
+        "would_settle": "IPCC AR6 attribution assessments, WHO/CDC mortality data, and epidemiological studies on heat-related deaths (e.g., 2003 European heatwave, 2021 Pacific Northwest heatwave) already establish both claims.",
+        "justification": "The two core propositions — that heatwaves are increasing in frequency, duration, and intensity globally (IPCC AR6, high confidence) and that extreme heat kills (basic physiology, documented in mass-casualty events) — are not credibly disputed by any mainstream scientific or public health authority. The remaining debate concerns policy framing and net mortality accounting, not the underlying facts."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "A meta-analysis showing no global increase in heatwave frequency, duration, or intensity, or evidence that heat does not cause excess mortality.",
+        "justification": "The core claim that heatwaves are increasing and heat kills is a settled scientific fact, confirmed by the IPCC and global health bodies. The noted disputes concern framing, historical comparisons, and net temperature mortality, none of which refute the claim's literal truth."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The claim is strongly supported by global scientific consensus. The Intergovernmental Panel on Climate Change (IPCC) AR6 states with high confidence that the frequency, duration, and intensity of heatwaves have increased globally since the mid-20th century due to human-induced climate change. Public health authorities, including the World Health Organization (WHO) and the CDC, extensively document that extreme heat is a leading cause of weather-related mortality, causing heat stroke, cardiovascular failure, and exacerbating pre-existing conditions, as evidenced by mass-casualty events like the 2003 European heatwave and the 2021 Pacific Northwest heatwave.",
+      "dispute_summary": "While the physical science and direct health risks of heat are not credibly disputed, some researchers and economists (such as Bjorn Lomborg) dispute the framing of the crisis. They argue that: 1) globally, cold-related deaths currently outnumber heat-related deaths by a significant margin, and moderate warming may reduce net temperature-related mortality in some regions; and 2) in specific regions like the United States, the absolute peak for heatwave intensity occurred during the 1930s Dust Bowl era, meaning current trends do not exceed all historical precedents. Climatologists and public health experts counter that heat-related mortality is rising rapidly, adaptation has limits, and cold-related mortality declines do not fully offset the projected long-term damages of extreme heat.",
+      "belief_origin": "The divergence in public debate stems from selective framing. Climate communication emphasizes the rapid upward trend in heatwaves since the late 20th century to highlight the urgency of mitigation. Conversely, critics and contrarians highlight historical anomalies (like the US 1930s Dust Bowl) or focus on net temperature mortality (heat vs. cold) to argue that the threat is overstated or that adaptation is a more cost-effective focus than rapid decarbonization.",
+      "dispute_credibility": 15.0,
+      "note": "The dispute score is low because the core scientific claims—that global heatwaves are increasing due to climate change and that extreme heat is lethal—are settled facts. The minor credibility lies in legitimate academic debates regarding the precise net balance of global heat- versus cold-related mortality under future warming scenarios."
+    }
+  },
+  "manifest": {
+    "task": "Heat Waves are increasing at an alarming rate and heat kills.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:59:07.436130+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4190,
+        "output_tokens": 3667
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 293,
+          "output_tokens": 1415
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 727,
+          "output_tokens": 125
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 755,
+          "output_tokens": 560
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 882,
+          "output_tokens": 452
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 768,
+          "output_tokens": 553
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 765,
+          "output_tokens": 562
+        }
+      ]
+    }
+  }
+}

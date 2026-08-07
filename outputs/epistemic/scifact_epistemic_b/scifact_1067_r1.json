@@ -1,0 +1,257 @@
+{
+  "claim_id": "scifact_1067",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 5,
+    "claim": "ScPif1p has higher binding ability to G-rich ssDNA than to non-G-rich ssDNA.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 4,
+      "true": 1
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Biophysical studies characterizing Pif1's interaction with unfolded vs. folded G-quadruplex structures (e.g., in lithium vs. potassium buffers).",
+      "Biophysical studies demonstrating that ScPif1's enhanced binding is specific to folded G-quadruplex structures, not G-rich sequence per se",
+      "Biophysical studies demonstrating that ScPif1's enhanced binding is specific to the folded G-quadruplex topology rather than the G-rich linear sequence; under conditions preventing G4 folding (e.g., Li+ buffer), affinity for unfolded G-rich ssDNA is comparable to non-G-rich ssDNA.",
+      "Biophysical studies demonstrating that ScPif1p's enhanced binding is specific to the folded G-quadruplex structure, not the G-rich linear sequence itself.",
+      "biophysical studies demonstrating that ScPif1 binds G-quadruplex structures, not G-rich linear ssDNA"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Biophysical studies demonstrating that ScPif1p's enhanced binding is specific to the folded G-quadruplex structure, not the G-rich linear sequence itself.",
+        "would_settle": "Measuring ScPif1p binding affinities to G-rich versus non-G-rich ssDNA under buffer conditions (e.g., using Li+ instead of K+) that strictly prevent G-quadruplex folding.",
+        "justification": "The claim conflates sequence with secondary structure; ScPif1p's enhanced binding is specific to the folded G-quadruplex topology, and it shows no inherent preference for unfolded G-rich ssDNA over non-G-rich ssDNA."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Biophysical studies demonstrating that ScPif1's enhanced binding is specific to folded G-quadruplex structures, not G-rich sequence per se",
+        "would_settle": "Direct binding assays comparing G-rich vs non-G-rich ssDNA under conditions that prevent G4 folding (e.g., Li+ buffer) have already been performed and show no significant difference in affinity",
+        "justification": "ScPif1 is a G4 resolvase that binds folded G-quadruplex topologies with high affinity; under physiological K+ conditions G-rich ssDNA forms G4s, but in non-folding conditions its affinity for unfolded G-rich ssDNA is not significantly higher than for non-G-rich ssDNA, making the sequence-specific claim inaccurate."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Biophysical studies characterizing Pif1's interaction with unfolded vs. folded G-quadruplex structures (e.g., in lithium vs. potassium buffers).",
+        "would_settle": "In vitro binding assays (such as EMSA or SPR) comparing ScPif1p affinity for G-rich and non-G-rich ssDNA under conditions that strictly prevent G-quadruplex folding (e.g., Li+ buffer).",
+        "justification": "ScPif1p's preferential binding is driven by the folded G-quadruplex structure rather than the primary G-rich sequence itself; when folding is prevented, its affinity for G-rich ssDNA does not significantly exceed that for non-G-rich ssDNA."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 72.0,
+        "disputed_by": "Biophysical studies demonstrating that ScPif1's enhanced binding is specific to the folded G-quadruplex topology rather than the G-rich linear sequence; under conditions preventing G4 folding (e.g., Li+ buffer), affinity for unfolded G-rich ssDNA is comparable to non-G-rich ssDNA.",
+        "would_settle": "Quantitative binding assays (EMSA, SPR, or fluorescence anisotropy) directly comparing ScPif1 affinity for: (1) the same G-rich sequence under G4-folding vs. non-folding buffer conditions, and (2) non-G-rich ssDNA controls under identical conditions. If binding to G-rich sequences drops to baseline non-G-rich levels when G4 folding is prevented, the structure-specificity interpretation is confirmed.",
+        "justification": "The claim is practically true under physiological conditions where G-rich sequences spontaneously fold into G-quadruplex structures, which ScPif1 recognizes with high affinity. However, the underlying specificity is for the folded G4 topology rather than the G-rich sequence per se—a nuance that makes the claim a slight oversimplification but not factually wrong in the standard experimental context."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "biophysical studies demonstrating that ScPif1 binds G-quadruplex structures, not G-rich linear ssDNA",
+        "would_settle": "comparative binding assays under Li+ conditions that prevent G4 folding",
+        "justification": "ScPif1's enhanced binding is specific to folded G-quadruplex topology; under conditions that prevent G4 formation, its affinity for G-rich ssDNA is not significantly higher than for non-G-rich ssDNA."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Biochemical and genetic studies (notably from the Zakian lab and subsequent structural biology groups) establish ScPif1 as a prominent G-quadruplex (G4) resolvase. In vitro binding assays (such as EMSA and SPR) demonstrate that ScPif1 binds with high affinity to G-rich DNA sequences under physiological salt conditions (K+/Na+). Because these G-rich sequences spontaneously fold into G4 structures, ScPif1 shows significantly greater binding affinity and retention for them compared to random, non-G-rich ssDNA controls that remain unstructured.",
+      "dispute_summary": "The 'dispute' is primarily a biophysical nuance regarding sequence versus structure specificity. Rigorous biophysical studies point out that ScPif1 is fundamentally a promiscuous ssDNA-binding helicase. Its enhanced binding is specific to the folded G-quadruplex topology (and ssDNA/dsDNA junctions), not the G-rich linear sequence per se. In buffer conditions that prevent G4 folding (e.g., using Li+ instead of K+), ScPif1's affinity for unfolded G-rich ssDNA is not significantly higher than its baseline high affinity for non-G-rich ssDNA.",
+      "belief_origin": "The belief stems from the widespread and accurate characterization of Pif1 as a 'G4 helicase' that acts at G-rich genomic loci (like telomeres and rDNA). In molecular biology literature, 'G-rich DNA' and 'G4 DNA' are frequently used interchangeably as shorthand. This leads to the slight mischaracterization that the protein inherently prefers the G-rich sequence in a single-stranded state, rather than specifically recognizing the folded secondary structure that the sequence adopts.",
+      "dispute_credibility": 35.0,
+      "note": "The claim is functionally true under physiological conditions where G-rich ssDNA spontaneously folds into G-quadruplexes, but it is biochemically imprecise if 'ssDNA' is strictly interpreted as an unfolded, linear single strand lacking secondary structure."
+    }
+  },
+  "manifest": {
+    "task": "ScPif1p has higher binding ability to G-rich ssDNA than to non-G-rich ssDNA.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:48:30.036020+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4034,
+        "output_tokens": 11132
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 310,
+          "output_tokens": 3210
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 708,
+          "output_tokens": 1648
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 732,
+          "output_tokens": 977
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 809,
+          "output_tokens": 1273
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 737,
+          "output_tokens": 2318
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 738,
+          "output_tokens": 1706
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "claim_id": "oc_sf03",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 4,
+    "claim": "Humans use only 10 percent of their brains.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Neuroscience consensus, American Association of Neurological Surgeons, fMRI/PET studies",
+      "Neuroscientists, medical organizations, and modern brain imaging research (fMRI, PET scans)",
+      "No credible source disputes the debunking; the claim is universally rejected by neuroscientists and organizations like the American Association of Neurological Surgeons.",
+      "The entire field of neuroscience, including neurologists and scientific organizations like the American Association of Neurological Surgeons",
+      "the entire neuroscience community and major scientific organizations (e.g., American Association of Neurological Surgeons)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The entire field of neuroscience, including neurologists and scientific organizations like the American Association of Neurological Surgeons",
+        "would_settle": "Functional neuroimaging (fMRI, PET) and clinical lesion studies, which have already conclusively demonstrated widespread brain activity and function",
+        "justification": "The claim is a thoroughly debunked myth; modern neuroimaging and clinical lesion studies conclusively demonstrate that virtually all regions of the brain are active and serve specific functions."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "the entire neuroscience community and major scientific organizations (e.g., American Association of Neurological Surgeons)",
+        "would_settle": "already settled by convergent evidence from fMRI, PET, lesion studies, and metabolic mapping showing all brain regions are active and functionally necessary",
+        "justification": "The claim is a thoroughly debunked myth; modern neuroimaging and clinical evidence demonstrate that virtually all brain areas have identifiable functions and are active across tasks and even during sleep."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Neuroscientists, medical organizations, and modern brain imaging research (fMRI, PET scans)",
+        "would_settle": "The claim is already settled as false by comprehensive neurological research, brain imaging, and clinical studies of brain damage.",
+        "justification": "Modern neuroscience has thoroughly debunked this claim, demonstrating that virtually all parts of the brain are active and serve specific functions, even during sleep."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "No credible source disputes the debunking; the claim is universally rejected by neuroscientists and organizations like the American Association of Neurological Surgeons.",
+        "would_settle": "Brain imaging (fMRI, PET) showing activity throughout the brain, lesion studies demonstrating that damage to any region causes deficits, and metabolic studies showing whole-brain glucose consumption already settle this.",
+        "justification": "The 10% myth is one of the most thoroughly debunked claims in neuroscience. Modern imaging, lesion studies, and metabolic research all confirm that virtually the entire brain has identified functions and is active over time, making the claim definitively false."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Neuroscience consensus, American Association of Neurological Surgeons, fMRI/PET studies",
+        "would_settle": "Already settled by decades of functional neuroimaging and lesion studies showing no dormant 90% of the brain.",
+        "justification": "The claim is a thoroughly debunked myth with no credible scientific support; modern neuroimaging conclusively shows all brain regions are active and functional."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "No credible scientific support exists for the claim that humans use only 10 percent of their brains. Modern neuroscience, including functional magnetic resonance imaging (fMRI) and positron emission tomography (PET) scans, shows that virtually all parts of the brain have some function and are active at various times, even during sleep. The claim is universally rejected by neuroscientists and scientific organizations.",
+      "dispute_summary": "The scientific consensus, represented by organizations like the American Association of Neurological Surgeons and countless peer-reviewed studies, credibly disputes this claim. Evidence from brain imaging, lesion studies, and metabolic research demonstrates that the entire brain is active and essential; damage to even small areas can cause significant deficits. There is no credible scientific dispute supporting the 10% claim.",
+      "belief_origin": "The myth likely originated from a misinterpretation or misattribution of early 20th-century psychological and neurological concepts. It is often wrongly credited to psychologist William James, who wrote about humans using only a fraction of their potential mental and physical resources, not brain tissue. The idea was popularized by self-help gurus, such as in the preface to Dale Carnegie's 'How to Win Friends and Influence People', and later by the media and advertising, exploiting the appealing notion of untapped human potential.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is a widely debunked myth. The dispute against it represents the settled scientific consensus, making the claim itself the frivolous denial of fact."
+    }
+  },
+  "manifest": {
+    "task": "Humans use only 10 percent of their brains.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:29:26.730827+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3563,
+        "output_tokens": 2650
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 284,
+          "output_tokens": 312
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 609,
+          "output_tokens": 114
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 621,
+          "output_tokens": 273
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 761,
+          "output_tokens": 260
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 645,
+          "output_tokens": 341
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 643,
+          "output_tokens": 1350
+        }
+      ]
+    }
+  }
+}

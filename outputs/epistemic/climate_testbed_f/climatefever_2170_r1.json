@@ -1,0 +1,257 @@
+{
+  "claim_id": "climatefever_2170",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 2,
+    "claim": "Climate change isn't increasing extreme weather damage costs",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate scientists using extreme event attribution, major reinsurance companies (e.g., Munich Re, Swiss Re), and economists who argue that disaster loss normalization methodologies over-correct for wealth and obscure the climate signal.",
+      "Climate scientists, economists, major reinsurance companies (Swiss Re, Munich Re), and extreme event attribution studies",
+      "Climate scientists, environmental economists, reinsurance companies, and attribution researchers",
+      "Mainstream climate scientists, IPCC (which states climate change is increasing frequency/intensity of certain extremes), attribution scientists, and major reinsurance companies including Swiss Re and Munich Re, who argue climate change is demonstrably contributing to increased damages from specific hazards like wildfires, extreme precipitation, and heatwaves.",
+      "Many climate scientists, economists, and major reinsurance companies (e.g., Swiss Re, Munich Re); critics of disaster loss normalization methodology"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Climate scientists using extreme event attribution, major reinsurance companies (e.g., Munich Re, Swiss Re), and economists who argue that disaster loss normalization methodologies over-correct for wealth and obscure the climate signal.",
+        "would_settle": "A consensus methodology that successfully integrates macro-level normalized exposure data with micro-level event attribution to isolate the marginal economic impact of climate change on aggregate global disaster losses over time.",
+        "justification": "The claim reflects an active methodological debate in climate economics; while aggregate normalized loss data shows no clear upward trend, extreme event attribution and reinsurance analyses demonstrate that climate change is increasing damages for specific hazards, leaving the macro-level consensus unresolved."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Many climate scientists, economists, and major reinsurance companies (e.g., Swiss Re, Munich Re); critics of disaster loss normalization methodology",
+        "would_settle": "Consensus on normalization methods that adequately account for adaptation/building codes, or robust long-term detection/attribution studies isolating a clear climate signal in normalized economic losses",
+        "justification": "The claim is actively contested: normalization studies (Pielke Jr., Bouwer) find no significant trend in normalized global losses, but many experts argue these methods over-correct for wealth, ignore adaptation benefits, and obscure hazard-specific climate signals that event attribution studies (e.g., Hurricane Harvey) and reinsurance data detect."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Climate scientists, environmental economists, reinsurance companies, and attribution researchers",
+        "would_settle": "A consensus methodology that successfully integrates disaster loss normalization with extreme event attribution to isolate the climate change signal from societal exposure and vulnerability factors.",
+        "justification": "While normalized historical disaster loss studies often find no statistically significant upward trend attributable to climate change, event attribution studies and physical models demonstrate that climate change has increased the severity and associated costs of specific extreme weather events. Credible experts disagree on which methodology is most appropriate for determining the overall trend."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Mainstream climate scientists, IPCC (which states climate change is increasing frequency/intensity of certain extremes), attribution scientists, and major reinsurance companies including Swiss Re and Munich Re, who argue climate change is demonstrably contributing to increased damages from specific hazards like wildfires, extreme precipitation, and heatwaves.",
+        "would_settle": "A comprehensive methodology that combines normalized loss trends with event attribution science to isolate climate change's marginal contribution to damages across specific hazard types, while properly accounting for exposure, vulnerability, adaptation, and physical climate changes—ideally producing hazard-specific rather than aggregate conclusions.",
+        "justification": "The claim is too absolute. Normalization studies (Pielke Jr., Bouwer) show no statistically significant climate-driven trend in aggregate normalized losses, supporting a version of the claim. However, attribution science and the insurance industry document climate change's contribution to specific extreme events and their damages. The IPCC itself takes a nuanced position—economic losses are dominated by exposure/vulnerability growth, but climate change is increasing the intensity/frequency of certain extremes, which should increase damages. Genuine methodological disagreement exists between aggregate normalization approaches and event attribution approaches."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Climate scientists, economists, major reinsurance companies (Swiss Re, Munich Re), and extreme event attribution studies",
+        "would_settle": "A consensus methodology for normalizing disaster losses that adequately accounts for adaptation, building codes, and changing vulnerability, combined with long-term attribution data that isolates the climate signal from socioeconomic factors.",
+        "justification": "The claim is at the center of an active methodological debate. Normalization studies find no trend, while attribution science and reinsurance data find a detectable climate signal in specific event types and costs, meaning credible experts genuinely disagree on the aggregate conclusion."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The primary support for this claim comes from disaster loss normalization studies (such as those by Roger Pielke Jr. and Laurens Bouwer). These studies adjust historical disaster losses for inflation, population growth, and increases in wealth/property value in high-risk areas (like coastal Florida). Once normalized, these studies generally find no statistically significant upward trend in global disaster losses that can be confidently attributed to climate change. The Intergovernmental Panel on Climate Change (IPCC) has historically noted that the rise in economic losses from weather and climate disasters is primarily driven by increasing exposure and vulnerability (i.e., more people and wealth in harm's way) rather than climate change itself.",
+      "dispute_summary": "Many climate scientists, economists, and major reinsurance companies (such as Swiss Re and Munich Re) dispute the claim. They argue that climate change is demonstrably increasing the frequency and severity of certain extreme events—such as wildfires, extreme precipitation, and heatwaves—which inherently increases damage costs. Critics of the normalization methodology argue it over-corrects for wealth accumulation, fails to account for improved building codes and adaptation measures (which should theoretically lower damages), and obscures the climate signal. Furthermore, extreme event attribution studies have successfully quantified the specific economic damages of individual events (like Hurricane Harvey) that are directly attributable to anthropogenic warming.",
+      "belief_origin": "The divergence stems from a methodological debate between two different scientific approaches. One approach looks at aggregate, normalized global disaster loss data over decades, where the massive signal of population and wealth growth drowns out the climate signal. The other approach uses physical climate models and event attribution to isolate the marginal increase in damage caused by climate change for specific events or hazards. Political messaging often exploits this divide, with opponents of climate action citing normalized data to downplay climate impacts, and advocates citing raw, unadjusted damage costs without accounting for societal growth.",
+      "dispute_credibility": 60.0,
+      "note": "The dispute represents a genuine, live scientific and economic controversy. While the role of societal exposure (wealth and population) is universally acknowledged as the dominant driver of rising disaster costs, there is a growing consensus that climate change is beginning to exert a detectable upward pressure on these costs, particularly for specific perils like wildfires and coastal flooding."
+    }
+  },
+  "manifest": {
+    "task": "Climate change isn't increasing extreme weather damage costs",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:29:48.389112+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4163,
+        "output_tokens": 6414
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 291,
+          "output_tokens": 1414
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 730,
+          "output_tokens": 155
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 740,
+          "output_tokens": 788
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 882,
+          "output_tokens": 818
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 761,
+          "output_tokens": 668
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 759,
+          "output_tokens": 2571
+        }
+      ]
+    }
+  }
+}

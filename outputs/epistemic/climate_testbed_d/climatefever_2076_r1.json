@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2076",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Snowfall is increasing in the fall and winter in the Northern Hemisphere and North America with many records being set.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "IPCC Sixth Assessment Report (2021), NOAA Rutgers Snow Cover Lab, NSIDC, and multiple peer-reviewed studies (Kapnick & Delworth 2013, Mankin & Diffenbaugh 2015, Siirila-Woodburn et al. 2021) all document widespread declines in snow cover extent, snowfall days, and snow water equivalent across the Northern Hemisphere and North America.",
+      "IPCC Sixth Assessment Report (2021), NOAA Rutgers Snow Cover Lab, NSIDC, peer-reviewed studies (Kapnick & Delworth 2013, Mankin & Diffenbaugh 2015, Siirila-Woodburn et al. 2021)",
+      "IPCC Sixth Assessment Report, NOAA Rutgers Snow Cover Lab, NSIDC, peer-reviewed studies (Kapnick & Delworth 2013, Mankin & Diffenbaugh 2015, Siirila-Woodburn et al. 2021)",
+      "IPCC, NOAA, NSIDC, and the broader climate science community",
+      "IPCC, NOAA, Rutgers Global Snow Lab, and the mainstream climate science community"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC, NOAA, NSIDC, and the broader climate science community",
+        "would_settle": "Long-term, hemispheric-scale observational data on snowfall and snow cover, which already exists and demonstrates a net decline.",
+        "justification": "The claim contradicts the established scientific consensus and long-term observational datasets from major institutions like the IPCC and NOAA, which document widespread declines in snow cover extent, snow season length, and snowfall days across the Northern Hemisphere and North America."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC Sixth Assessment Report (2021), NOAA Rutgers Snow Cover Lab, NSIDC, peer-reviewed studies (Kapnick & Delworth 2013, Mankin & Diffenbaugh 2015, Siirila-Woodburn et al. 2021)",
+        "would_settle": "Already settled by overwhelming consensus; continued long-term monitoring of snow cover extent, snow water equivalent, and snowfall days would reinforce the established trend.",
+        "justification": "The claim contradicts the established scientific consensus that Northern Hemisphere snow cover extent has decreased since 1979, the snow season has shortened, and snowfall days and snow water equivalent have declined across most mid-latitude regions; localized increases in extreme snowfall do not support a hemispheric or continental generalization."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC, NOAA, Rutgers Global Snow Lab, and the mainstream climate science community",
+        "would_settle": "Long-term observational satellite and ground-station data of snowfall and snow cover extent across the Northern Hemisphere and North America.",
+        "justification": "Comprehensive observational data and the scientific consensus (including the IPCC) show that Northern Hemisphere snow cover extent and winter snowfall have overall decreased, rather than increased, over recent decades."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC Sixth Assessment Report (2021), NOAA Rutgers Snow Cover Lab, NSIDC, and multiple peer-reviewed studies (Kapnick & Delworth 2013, Mankin & Diffenbaugh 2015, Siirila-Woodburn et al. 2021) all document widespread declines in snow cover extent, snowfall days, and snow water equivalent across the Northern Hemisphere and North America.",
+        "would_settle": "Long-term homogenized station records and satellite-derived snow cover datasets (e.g., NSIDC, NOAA Rutgers) consistently show declining trends in Northern Hemisphere snow cover extent, snow season length, and the fraction of precipitation falling as snow across most mid-latitude land areas.",
+        "justification": "The claim is the inverse of the established scientific consensus. While isolated extreme snow events occur and may increase in some high-latitude/elevation regions due to increased atmospheric moisture, the hemispheric and continental trend is one of declining snowfall, shorter snow seasons, and reduced snow cover — as documented by IPCC AR6, NOAA, NSIDC, and numerous peer-reviewed studies."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC Sixth Assessment Report, NOAA Rutgers Snow Cover Lab, NSIDC, peer-reviewed studies (Kapnick & Delworth 2013, Mankin & Diffenbaugh 2015, Siirila-Woodburn et al. 2021)",
+        "would_settle": "A meta-analysis of long-term station records across the Northern Hemisphere showing a statistically significant increasing trend in total seasonal snowfall and an increasing ratio of record-high to record-low snowfall years.",
+        "justification": "The claim is presented as a settled hemispheric trend, but the scientific consensus, supported by satellite data and station records, shows the opposite: declining snow cover extent, shorter snow seasons, and a decreasing fraction of precipitation falling as snow across most mid-latitude regions."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is limited and qualified support for a narrow version of this claim. Some studies have documented increases in extreme single-event snowfall in specific high-latitude or high-elevation regions, consistent with the thermodynamic expectation that a warmer atmosphere holds more moisture (the 'Clausius-Clapeyron' relationship). A handful of station-level analyses in places like parts of the northeastern US, the Great Lakes region, and certain Arctic/coastal areas have shown localized increases in heavy snow events. However, there is no credible support for the claim as a hemispheric or continental generalization, and no peer-reviewed body or major scientific institution endorses it as a settled trend.",
+      "dispute_summary": "The mainstream scientific consensus directly disputes this claim. The IPCC Sixth Assessment Report (2021) states with high confidence that Northern Hemisphere snow cover extent has decreased since 1979, that the snow season has shortened, and that the fraction of winter precipitation falling as snow has declined across most mid-latitude land areas. NOAA's Rutgers Snow Cover Lab and NSIDC datasets show statistically significant declines in annual and spring snow cover extent. Peer-reviewed studies (e.g., Kapnick & Delworth 2013, Mankin & Diffenbaugh 2015, Siirila-Woodburn et al. 2021) document widespread reductions in snow water equivalent and snowfall days across the western US, Europe, and much of Asia. The claim that 'many records are being set' for snowfall is contradicted by long-term station records showing more frequent low-snowfall records than high-snowfall records in most populated regions.",
+      "belief_origin": "The belief likely arises from several sources: (1) cherry-picking of memorable individual snowstorms (e.g., the February 2023 US Northeast blizzard, the 2021 Texas cold snap) and conflating them with long-term trends; (2) motivated reasoning by climate contrarians who use snow events as rhetorical evidence against warming; (3) a misapplication of the Clausius-Clapeyron relationship — while warmer air does hold more moisture, the same warming that increases moisture potential also pushes many mid-latitude locations above the rain/snow temperature threshold, so the net effect on snowfall is negative in most regions; and (4) recency bias, since extreme events are highly salient and widely reported, while gradual declines in snow days or average snow depth are not. The claim is essentially the inverse of what the evidence shows.",
+      "dispute_credibility": 88.0,
+      "note": "The claim as written is not settled fact and is in fact contradicted by the scientific consensus. The dispute side represents the actual settled science; the claim itself reflects a common misperception. A careful expert reviewer would view the claim as a textbook example of confusing weather events with climate trends and of misapplying thermodynamic principles to a regional-scale phenomenon dominated by temperature thresholds."
+    }
+  },
+  "manifest": {
+    "task": "Snowfall is increasing in the fall and winter in the Northern Hemisphere and North America with many records being set.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:15:14.911011+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5041,
+        "output_tokens": 3411
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 449,
+          "output_tokens": 1240
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 862,
+          "output_tokens": 188
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 890,
+          "output_tokens": 574
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1015,
+          "output_tokens": 419
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 916,
+          "output_tokens": 424
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 909,
+          "output_tokens": 566
+        }
+      ]
+    }
+  }
+}

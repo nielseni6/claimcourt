@@ -1,0 +1,371 @@
+{
+  "claim_id": "scifact_1126",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Systemic immunosuppressive (IS) therapy increases the chance of cancer mortality in patients with inflammatory eye disease (IED)",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 92.0,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "true"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 7,
+    "cited_items_union": [
+      0,
+      1,
+      4,
+      5,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple high-quality studies, including the large SITE Cohort Study, explicitly found no increased risk of cancer-related or overall mortality in patients with inflammatory eye disease treated with systemic immunosuppressive therapy.",
+        "cited_items": [
+          4,
+          6
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The Systemic Immunosuppressive Therapy for Eye Diseases (SITE) cohort study, a large multicenter study of inflammatory eye disease patients, found no increased cancer mortality with systemic immunosuppressive therapy; adjusted hazard ratios for cancer mortality were not significantly elevated for common agents (azathioprine, methotrexate, mycophenolate mofetil, cyclosporine), and a smaller tertiary referral cohort observed zero cancer-related deaths.",
+        "cited_items": [
+          1,
+          4,
+          6
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Large-scale cohort studies, such as the Systemic Immunosuppressive Therapy for Eye Diseases (SITE) Cohort Study, have found no increased risk of cancer-related mortality in patients with inflammatory eye disease treated with systemic immunosuppressive therapy.",
+        "cited_items": [
+          1,
+          4,
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 88.0,
+        "justification": "The claim specifically concerns cancer mortality, and the largest and most relevant study—the SITE Cohort Study (cited in evidence items [4] and [6])—found no excess risk of cancer mortality with commonly used immunosuppressants (antimetabolites, calcineurin inhibitors) over 5–7 years of follow-up, with adjusted HRs near 1.0. Evidence [1] found increased malignancy incidence but explicitly noted 'No cancer-related deaths were observed.' Evidence [0] and [5] similarly report no increased cancer risk with short-term immunosuppressant use.",
+        "cited_items": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Large cohort studies, such as those by Kempen et al., have demonstrated a significantly increased risk of overall and cancer-related mortality in patients with inflammatory eye disease treated with systemic immunosuppressive therapy compared to those who are not, primarily driven by an increase in fatal cancers."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "immunosuppressive therapy cancer mortality inflammatory eye disease",
+        "systemic immunosuppressive therapy cancer risk inflammatory eye disease",
+        "immunosuppressive therapy inflammatory eye disease cancer mortality false",
+        "immunosuppressive therapy inflammatory eye disease cancer risk fact check"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:41:24.746875+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.nei.nih.gov/research-and-training/research-news/short-term-use-immunosuppressants-not-linked-cancer-risk",
+          "title": "Short-term use of immunosuppressants not linked to cancer risk",
+          "tier": "A",
+          "text": "Relatively short-term use of immunosuppressant medications to control an inflammatory disease was not associated with an increased risk of later developing cancer, according to new research led by scientists at the University of Pittsburgh and Mass Eye and Ear, a member of the Mass General Brigham health care system, and published in the journal BMJ Oncology. Jeanine Buchanich, Ph.D., associate dean for research and associate professor of biostatistics at University of Pittsburgh's School of Public Health, and John Kempen, M.D., Ph.D., senior scientist and director of epidemiology for ophthalmology at Mass Eye and Ear and professor of ophthalmology at Harvard Medical School. The new findings were from the Systemic Immunosuppressive Therapy for Eye Diseases (SITE) Cohort, which began two decades ago when principal investigator John Kempen, M.D., Ph.D., senior scientist and director of epidemiology for ophthalmology at Mass Eye and Ear and professor of ophthalmology at Harvard Medical School, approached Buchanich to partner in evaluating cancer risk for people with noninfectious ocular inflammatory diseases taking immunosuppressants.",
+          "sha256_10": "4af6a51bca",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25312044",
+          "title": "Malignancy risk in patients with inflammatory eye disease treated ...",
+          "tier": "A",
+          "text": "Malignancy risk in patients with inflammatory eye disease treated with systemic immunosuppressive therapy: a tertiary referral cohort study - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Objective: To ascertain whether patients on long-term systemic immunosuppressive therapy for inflammatory eye disease (IED) are at increased risk of malignancy. Design: A single-center, retrospective cohort study. Participants: We included 190 adults with IED treated with corticosteroids only (n = 58) or systemic immunosuppression (n = 132) for ≥6 months between 1985 and 2007. Immunosuppressed patients were treated with antimetabolites, T-cell inhibitors, and/or alkylating agents. Methods: Incident malignancies were ascertained by self-report and confirmed by medical record review. Multiple malignancies in a single patient were counted, except for nonmelanoma skin cancer (NMSC), where only the first was counted. Standardized incidence ratios (SIRs) were calculated by malignancy type. Cox regression models were used to compare malignancy incidence by treatment type. Main outcome measures: Risk of malignancy relative to the general population and within the cohort. Results: During a median 7.34 years of follow-up, 25 malignancies were observed in 17 patients, namely, 2.10 per 100 person-years and 0.43 per 100 person-years in the immunosuppressed and corticosteroid only groups, respectively. In the immunosuppressed group, the most common malignancies were NMSC (n = 11) and non-Hodgkin's lymphoma (NHL; n = 4) and malignancy risk was significantly increased compared with the general population for any malignancy (SIR, 4.39; 95% CI, 2.78-6.59) and for any malignancy excluding NMSC (SIR, 4.16; 95% CI, 1.67-8.57). Significantly elevated SIRs were observed for NMSC and NHL in those treated with immunosuppressive agents. Compared with the corticosteroid treatment-only group, the immunosuppressed group was at an increased risk of any malignancy (adjusted hazard ratio, 4.36; 95% CI, 1.02-18.7), but not first malignancy (n = 17; adjusted hazard ratio, 2.56; 95% CI, 0.57-11.5). No cancer-related deaths were observed. Conclusions: Our findings suggest that patients with IED treated with systemic immunosuppressive therapy are at increased risk of malignancy; however, the increase in absolute risk was modest. The types of malignancies observed at excess risk are similar to those observed in solid organ transplant recipients and patients with autoimmune diseases treated with systemic immunosuppression. Immunosuppressive therapy remains an important treatment modality in IED; however, patients may benefit from targeted malignancy-prevention strategies and long-term clinical follow-up. These findings require validation by a prospective, long-term, population-based cohort study. Copyright © 2015 American Academy of Ophthalmology. Published by Elsevier Inc. All rights reserved. PubMed Disclaimer Comment in Immunosuppressive therapy and cancer risk in ocular inflammation patients: fresh evidence and more questions. Khachatryan N, Kempen JH. Khachatryan N, et al. Ophthalmology. 2015 Feb;122(2):219-21. doi: 10.1016/j.ophtha.2014.11.023. Ophthalmology. 2015. PMID: 25618424 No abstract available. MeSH terms Adult Actions Search in PubMed Search in MeSH Add to Search Alkylating Agents / adverse effects Actions Search in PubMed Search in MeSH Add to Search Alkylating Agents / therapeutic use Actions Search in PubMed Search in MeSH Add to Search Antimetabolites / adverse effects Actions Search in PubMed Search in MeSH Add to Search Antimetabolites / therapeutic use Actions Search in PubMed Search in MeSH Add to Search Cohort Studies Actions Search in PubMed Search in MeSH Add t",
+          "sha256_10": "00374ad722",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3695808",
+          "title": "Are patients with inflammatory eye disease treated with systemic immunosuppressive therapy at increased risk of malignancy? - PMC",
+          "tier": "A",
+          "text": "Checking your browser - reCAPTCHA Checking your browser before accessing pmc.ncbi.nlm.nih.gov ... Click here if you are not automatically redirected after 5 seconds.",
+          "sha256_10": "03c517d95d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18579112",
+          "title": "Long-term risk of malignancy among patients treated with immunosuppressive agents for ocular inflammation: a critical assessment of the evidence - PubMed",
+          "tier": "A",
+          "text": "Long-term risk of malignancy among patients treated with immunosuppressive agents for ocular inflammation: a critical assessment of the evidence - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Purpose: To critically assess potentially carcinogenic effects of immunosuppressive therapy in the ocular inflammation setting. Design: Focused evidence assessment. Methods: Relevant publications were identified by MEDLINE and EMBASE queries and reference list searches. Results: Extrapolation from transplant, rheumatology, skin disease, and inflammatory bowel disease cohorts to the ocular inflammation setting suggest that: 1) alkylating agents increase hematologic malignancy risk and cyclophosphamide increases bladder cancer risk, but less so with < or =18 months' duration of therapy and hydration, respectively; 2) calcineurin inhibitors and azathioprine probably do not increase total cancer risk to a detectable degree, except perhaps some other risk factors (uncommon in ocular inflammation patients) might interact with the former to raise risk; 3) tumor necrosis factor (TNF) inhibitors may accelerate diagnosis of cancer in the first six to 12 months, but probably do not increase long-term cancer risk; and 4) changes in risk with methotrexate, mycophenolate mofetil, and daclizumab appear negligible, although nontransplant data are limited for the latter agents. Immunosuppression in general may increase skin cancer risk in a sun exposure-dependent manner. Conclusion: Use of alkylating agents for a limited duration seems justifiable for severe, vision-threatening disease, but otherwise cancer risk may be a relevant constraint on use of this approach. Antimetabolites, daclizumab, TNF inhibitors, and calcineurin inhibitors probably do not increase cancer risk to a degree that outweighs the expected benefits of therapy. Monitoring for skin cancer may be useful for highly sun-exposed patients. Data from ocular inflammation patients are needed to confirm the conclusions made in this analysis by extrapolation. PubMed Disclaimer References GORDON DM. Prednisone and prednisolone in ocular disease. Am J Ophthalmol. 1956;41:593–600. - PubMed Jabs DA, Rosenbaum JT, Foster CS, Holland GN, Jaffe GJ, Louie JS, Nussenblatt RB, Stiehm ER, Tessler H, Van Gelder RN, Whitcup SM, Yocum D. Guidelines for the use of immunosuppressive drugs in patients with ocular inflammatory disorders: recommendations of an expert panel. Am J Ophthalmol. 2000;130:492–513. - PubMed Lindelof B, Sigurgeirsson B, Gabel H, Stern RS. Incidence of skin cancer in 5356 patients following organ transplantation. Br J Dermatol. 2000;143:513–519. - PubMed Hartevelt MM, Bavinck JN, Kootte AM, Vermeer BJ, Vandenbroucke JP. Incidence of skin cancer after renal transplantation in The Netherlands. Transplantation. 1990;49:506–509. - PubMed McGregor JM, Berkhout RJ, Rozycka M, ter SJ, Bouwes Bavinck JN, Brooks L, Crook T. p53 mutations implicate sunlight in post-transplant skin cancer irrespective of human papillomavirus status. Oncogene. 1997;15:1737–1740. - PubMed Show all 96 references Publication types Evaluation Study Actions Search in PubMed Search in MeSH Add to Search Research Support, N.I.H., Extramural Actions Search in PubMed Search in MeSH Add to Search Research Support, Non-U.S. Gov't Actions Search in PubMed Search in MeSH Add to Search MeSH terms Antibodies, Monoclonal / adverse effects Actions Search in PubMed Search in MeSH Add to Search Antibodies, Monoclonal, Humanized Actions Search in PubMed Search in MeSH Add to Search Antimetabolites / adverse effects Actions Search in PubMed Search in MeSH Add to Search Azathioprine / adverse effects Actions Search in PubMed Search in MeSH Add ",
+          "sha256_10": "dce5ade6ac",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.aaojournal.org/article/S0161-6420(14)01117-8/fulltext",
+          "title": "Immunosuppressive Therapy and Cancer Risk in Ocular Inflammation Patients: Fresh Evidence and More Questions - Ophthalmology",
+          "tier": "C",
+          "text": "Malignancy Risk in Patients with Inflammatory Eye Disease Treated with Systemic Immunosuppressive Therapy: A Tertiary Referral Cohort Study00762-3/fulltext \"Malignancy Risk in Patients with Inflammatory Eye Disease Treated with Systemic Immunosuppressive Therapy: A Tertiary Referral Cohort Study\"). Observational studies potentially are subject to indications-for-treatment bias: the conditions that serve as indications for immunosuppression therapy often themselves are associated with an increased risk of cancer, and the patients with more severe disease are more likely to receive the treatment. **Long-term risk of malignancy among patients treated with immunosuppressive agents for ocular inflammation: a critical assessment of the evidence**. **Long-term risk of malignancy among patients treated with immunosuppressive agents for ocular inflammation: a critical assessment of the evidence**. **Long-term risk of malignancy among patients treated with immunosuppressive agents for ocular inflammation: a critical assessment of the evidence**. **Overall and cancer related mortality among patients with ocular inflammation treated with immunosuppressive drugs: retrospective cohort study**. However, a well-powered multicenter retrospective cohort study of inflammatory eye disease (IED) patients (the Systemic Immunosuppressive Therapy for Eye Diseases [SITE] Cohort Study) found no excess risk of death resulting from malignancy with use of antimetabolites or T-cell inhibitors over 5 to 7 years of follow-up: azathioprine (adjusted hazard ratio [HR] for cancer mortality, 1.13; 95% confidence interval [CI], 0.60–2.14), methotrexate (adjusted HR, 0.89; 95% CI, 0.48–1.63), mycophenolate mofetil (adjusted HR, 0.83; 95% CI, 0.20–3.52), and cyclosporine (adjusted HR, 0.82; 95% CI, 0.40–1.67).3. **Overall and cancer related mortality among patients with ocular inflammation treated with immunosuppressive drugs: retrospective cohort study**. **Malignancy risk in patients with inflammatory eye disease treated with systemic immunosuppressive therapy: a tertiary referral cohort study**. **Overall and cancer related mortality among patients with ocular inflammation treated with immunosuppressive drugs: retrospective cohort study**. **Long-term risk of malignancy among patients treated with immunosuppressive agents for ocular inflammation: a critical assessment of the evidence**. **Overall and cancer related mortality among patients with ocular inflammation treated with immunosuppressive drugs: retrospective cohort study**. **Overall and cancer related mortality among patients with ocular inflammation treated with immunosuppressive drugs: retrospective cohort study**. **Malignancy risk in patients with inflammatory eye disease treated with systemic immunosuppressive therapy: a tertiary referral cohort study**.",
+          "sha256_10": "9a6d780d17",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.academia.edu/165074005/Use_of_immunosuppression_and_subsequent_cancer_incidence_cohort_study",
+          "title": "(PDF) Use of immunosuppression and subsequent cancer incidence: cohort study",
+          "tier": "C",
+          "text": "Title: (PDF) Use of immunosuppression and subsequent cancer incidence: cohort study\nObjective Evaluate the association between cancer incidence and immunosuppressive treatment in patients with ocular inflammatory disease (OID). Conclusions We found no increased risk of overall or site-specific cancer incidence associated with shortterm (non-transplant) therapy with most commonly used immunosuppressive drug classes and many specific drugs. ⇒ In this retrospective cohort study of 10 872 patients with ocular immune-mediated diseases, there was no increased risk of overall or site-specific cancer incidence associated with the tumour necrosis factor inhibitor, antimetabolite, calcineurin inhibitor and alkylating agent immunosuppressive drug classes and specific drugs most commonly used for inflammatory disease indications. Systemic Drug Toxicity Trends in immunosuppressive Therapy of Immune and Inflammatory Ocular Disease. To compare the relative toxicities of six systemic immunosuppressive drugs and systemic corticosteroids used to treat patients with severe ocular inflammatory disease and to identify factors influencing their occurrence. Methods for identifying long-term adverse effects of treatment in patients with eye diseases: the systemic immunosuppressive therapy for eye diseases (SITE) cohort study. Overall and cancer related mortality among patients with ocular inflammation treated with immunosuppressive drugs: retrospective cohort study. Anti-tumour necrosis factor-Α therapy and recurrent or new primary cancers in patients with inflammatory bowel disease, rheumatoid arthritis, or psoriasis and previous cancer in Denmark: a nationwide, population-based cohort study. Overall and cancer related mortality among patients with ocular inflammation treated with immunosuppressive drugs: retrospective cohort study. Design Retrospective cohort study evaluating overall and cancer mortality in relation to immunosuppressive drug exposure among patients with ocular inflammatory diseases. Malignancy Risk in Patients with Inflammatory Eye Disease Treated with Systemic Immunosuppressive Therapy. Objective: To ascertain whether patients on long-term systemic immunosuppressive therapy for inflammatory eye disease (IED) are at increased risk of malignancy. Systemic Immunosuppressive Therapy and the Occurrence of Malignancy in Patients with Ocular Inflammatory Disease. To compare the occurrence of malignancy in patients with severe ocular inflammatory disease treated with systemic corticosteroids alone or with systemic immunosuppressive drugs with or without systemic corticosteroids. Are patients with inflammatory eye disease treated with systemic immunosuppressive therapy at increased risk of malignancy? The purpose of this study is to review the literature on the risk of malignancy in patients with inflammatory eye disease (IED) treated with systemic immunosuppressive (IS) therapy.",
+          "sha256_10": "cbdaf773f4",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.ophthalmologytimes.com/view/immunosuppressants-used-to-control-ocular-inflammation-not-involved-in-cancer-development",
+          "title": "Immunosuppressants used to control ocular inflammation ...",
+          "tier": "C",
+          "text": "Commonly used immunosuppressants used in the short term to control an ocular inflammatory disease were not associated with increased risk of developing cancer later,1 according to the first study author Jeanine Buchanich, MEd, MPH, PhD, from the Department of Biostatistics, University of Pittsburgh School of Public Health,Pittsburgh. Immunosuppressants are widely used and transformative for care of patients with inflammatory diseases, but the potential concern that they carry a cancer risk has forced people to make difficult decisions without enough information. In a study published last month in _Ophthalmology_,2 the researchers found no increased risk in cancer-related and overall mortality in individuals taking commonly used immunosuppressants. A total of 10,872 patients were included in the cancer incidence cohort who were at risk of incident cancer and who lived in 1 of the states covered. for the Systemic Immunosuppressive Therapy for Eye Diseases (SITE) Cohort Study Research Group.00519-5/fulltext) Use of immunosuppression and the risk of subsequent overall or cancer mortality.",
+          "sha256_10": "54f608500a",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.aao.org/education/editors-choice/in-short-term-immunosuppressants-do-not-appear-to-",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.aao.org/editors-choice/systemic-immunosuppression-appears-safe-longterm-t",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.aao.org/eyenet/article/short-term-use-immunosuppressants-mortality",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "Verifying this claim requires consulting medical literature and clinical study results regarding the association between systemic immunosuppressive therapy and cancer mortality in patients with inflammatory eye disease."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Systemic immunosuppressive (IS) therapy increases the chance of cancer mortality in patients with inflammatory eye disease (IED)",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:41:52.273472+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 21001,
+        "output_tokens": 5474
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 111,
+          "output_tokens": 297
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 149,
+          "output_tokens": 203
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 350,
+          "output_tokens": 81
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5068,
+          "output_tokens": 745
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4922,
+          "output_tokens": 678
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5124,
+          "output_tokens": 2400
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5277,
+          "output_tokens": 1070
+        }
+      ]
+    }
+  }
+}

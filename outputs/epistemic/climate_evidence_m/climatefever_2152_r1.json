@@ -1,0 +1,380 @@
+{
+  "claim_id": "climatefever_2152",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 5,
+    "claim": "Venus doesn't have a runaway greenhouse effect",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "A narrow semantic debate distinguishes a transient 'runaway' phase from a post-runaway equilibrium state; some climate-skeptic sources also falsely attribute Venus's heat primarily to pressure rather than greenhouse gases.",
+      "Climate skeptics who attribute Venus's heat solely to atmospheric pressure/adiabatic compression, and those making a strict semantic distinction between a transient 'runaway' phase and a 'post-runaway' equilibrium.",
+      "Climate-skeptic sources (tier C) and semantic arguments distinguishing a transient 'runaway' phase from the current stable post-runaway equilibrium",
+      "Evidence [0] (Wikipedia, Tier A) explicitly states 'This likely happened in the early history of Venus' regarding the runaway greenhouse effect, and notes the term was coined by Ingersoll specifically to describe Venus's atmosphere. Evidence [2] (EGU) and [4] (Rochester) both describe Venus as the archetypal example of a planet that underwent a runaway greenhouse effect.",
+      "climate-skeptic websites and alternative physics arguments"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptics who attribute Venus's heat solely to atmospheric pressure/adiabatic compression, and those making a strict semantic distinction between a transient 'runaway' phase and a 'post-runaway' equilibrium.",
+        "would_settle": "Clear consensus in planetary science that Venus underwent a runaway greenhouse effect, which is responsible for its current extreme CO2-driven climate and surface temperatures, refuting the idea that its heat is merely due to pressure.",
+        "justification": "Planetary science consensus establishes that Venus underwent a runaway greenhouse effect, which is responsible for its current extreme climate; claims denying this typically rely on debunked myths attributing its heat solely to atmospheric pressure or on narrow semantic distinctions.",
+        "cited_items": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Climate-skeptic sources (tier C) and semantic arguments distinguishing a transient 'runaway' phase from the current stable post-runaway equilibrium",
+        "would_settle": "Already settled by planetary science consensus; no further evidence needed",
+        "justification": "Authoritative sources (Wikipedia tier A, EGU, university educational materials) consistently describe Venus as the archetypal planet that underwent a runaway greenhouse effect in its history, which caused its current extreme climate. The claim exploits a narrow technical distinction between the transient runaway phase and the resulting stable state to misleadingly deny the phenomenon.",
+        "cited_items": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "climate-skeptic websites and alternative physics arguments",
+        "would_settle": "academic consensus on planetary atmospheric physics",
+        "justification": "Planetary science consensus overwhelmingly identifies Venus as the classic example of a planet shaped by a runaway greenhouse effect. While Venus is technically in a stable post-runaway equilibrium today rather than an active transient phase, stating it 'doesn't have' a runaway greenhouse effect is scientifically false and misrepresents the origin of its extreme climate.",
+        "cited_items": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Evidence [0] (Wikipedia, Tier A) explicitly states 'This likely happened in the early history of Venus' regarding the runaway greenhouse effect, and notes the term was coined by Ingersoll specifically to describe Venus's atmosphere. Evidence [2] (EGU) and [4] (Rochester) both describe Venus as the archetypal example of a planet that underwent a runaway greenhouse effect.",
+        "would_settle": "A clear authoritative statement distinguishing between Venus's current stable post-runaway equilibrium state and its historical runaway greenhouse phase would resolve the ambiguity. The claim is technically defensible in a narrow sense (Venus is currently in radiative equilibrium, not actively 'running away'), but the mainstream scientific view treats Venus as the classic example of a runaway greenhouse outcome.",
+        "justification": "The claim is ambiguous and contested. The most authoritative source (Wikipedia, Tier A) and multiple other sources clearly state Venus underwent a runaway greenhouse effect in its early history, making it the archetypal example. However, a narrow technical reading is defensible: Venus is currently in a stable (though extremely hot) radiative equilibrium, not in an active transient runaway phase. The claim is also frequently deployed in climate-skeptic discourse to falsely attribute Venus's heat solely to atmospheric pressure rather than greenhouse gases—a view robustly disputed by atmospheric physicists.",
+        "cited_items": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "A narrow semantic debate distinguishes a transient 'runaway' phase from a post-runaway equilibrium state; some climate-skeptic sources also falsely attribute Venus's heat primarily to pressure rather than greenhouse gases.",
+        "would_settle": "Clear wording on whether the claim refers to Venus's current state (post-runaway) or its climatic history; specifying that Venus 'underwent' a runaway greenhouse effect in the past would resolve the ambiguity.",
+        "justification": "Overwhelming scientific evidence indicates that Venus experienced a runaway greenhouse effect in its early history, which is responsible for its current extreme CO2-dominated atmosphere. Reliable sources like Wikipedia and EGU confirm this occurrence, directly contradicting the claim.",
+        "cited_items": [
+          0,
+          2
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "The most credible support for the literal claim relies on the strict thermodynamic definition of a 'runaway greenhouse.' In atmospheric physics, a runaway greenhouse is a transient, unstable phase where outgoing longwave radiation hits a limit, causing continuous heating until oceans boil away. Because Venus lost its water billions of years ago, it is currently in a stable (though extremely hot) radiative equilibrium, meaning it is not actively in a transient 'runaway' state today.",
+      "dispute_summary": "The overwhelming consensus in planetary science describes Venus as the archetypal example of a planet that underwent a runaway greenhouse effect, which is responsible for its current extreme CO2-driven climate. Furthermore, if the claim is used to argue that Venus's heat is not caused by a greenhouse effect at all (a common skeptic argument attributing the heat solely to atmospheric pressure/adiabatic compression), atmospheric physicists robustly dispute this, proving that while pressure sets the lapse rate, radiative forcing (the greenhouse effect) sets the absolute surface temperature.",
+      "belief_origin": "The belief diverges based on semantics and motivated reasoning. Scientifically, it originates from a technically accurate but narrow distinction in planetary physics between a transient 'runaway' phase and a 'post-runaway' equilibrium. In public discourse, it frequently originates from climate-skeptic blogs and motivated messaging that falsely attribute Venus's 460°C surface temperature entirely to atmospheric mass (the ideal gas law) to downplay the mechanics of greenhouse gases.",
+      "dispute_credibility": 95.0,
+      "note": "While planetary scientists may technically classify Venus's current state as a post-runaway equilibrium, Venus remains the universal textbook archetype for the catastrophic results of a runaway greenhouse effect. Claims denying the greenhouse effect's role in Venus's temperature in favor of 'atmospheric pressure' are physically invalid."
+    },
+    "dossier": {
+      "claim_id": 5,
+      "queries": [
+        "Venus runaway greenhouse effect",
+        "Venus does not have a runaway greenhouse effect",
+        "Venus runaway greenhouse effect debunked",
+        "Venus atmosphere greenhouse effect facts",
+        "Venus doesn't have a runaway greenhouse effect debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:24:00.694366+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Runaway_greenhouse_effect",
+          "title": "Runaway greenhouse effect - Wikipedia",
+          "tier": "A",
+          "text": "Runaway greenhouse effect - Wikipedia Jump to content From Wikipedia, the free encyclopedia Climatic effect causing a planet's atmosphere to trap heat and prevent cooling Not to be confused with Tipping points in the climate system . A runaway greenhouse effect occurs when a planet's atmosphere contains greenhouse gas in an amount sufficient to block thermal radiation from leaving the planet, preventing the planet from cooling and from having liquid water on its surface. A runaway version of the greenhouse effect can be defined by a limit on a planet's outgoing longwave radiation , which is asymptotically reached due to higher surface temperatures evaporating water into the atmosphere, increasing its optical depth . [ 1 ] This positive feedback loop means the planet cannot cool down through longwave radiation (via the Stefan–Boltzmann law ) and continues to heat up until it can radiate outside of the absorption bands [ 2 ] of the water vapour. The runaway greenhouse effect is often formulated with water vapour as the condensable species. The water vapour reaches the stratosphere and escapes into space via hydrodynamic escape , resulting in a desiccated planet. [ 3 ] This likely happened in the early history of Venus . A 2012 study on climate change indicated that \"Earth presently absorbs around 240 W m −2 of solar radiation . Increasing carbon dioxide concentration will make surface warmer with the same outgoing thermal flux. Following this theory, we are not near the threshold of a runaway greenhouse. However, the behaviour of hot, water-vapour-rich atmospheres is poorly understood, and an in-depth study of these is necessary.\" However, the authors cautioned that \"our understanding of the dynamics, thermodynamics, radiative transfer and cloud physics of hot and steamy atmospheres is weak,\" and that we \"cannot therefore completely rule out the possibility that human actions might cause a transition, if not to full runaway, then at least to a much warmer climate state than the present one.\" [ 4 ] A runaway greenhouse effect similar to Venus appears to have virtually no chance of being caused by anthropogenic activities. [ 5 ] A 2013 article concluded that a runaway greenhouse effect \"could in theory be triggered by increased greenhouse forcing,\" but that \"anthropogenic emissions are probably insufficient.\" [ 6 ] Venus-like conditions on Earth require a large long-term forcing that is unlikely to occur until the Sun brightens by some tens of percents, which will take a few billion years. [ 7 ] Earth is expected to experience a runaway greenhouse effect \"in about 2 billion years as solar luminosity increases\". [ 4 ] History [ edit ] This 1902 article attributes to Swedish Nobel laureate (for chemistry) Svante Arrhenius a theory that coal combustion could eventually lead to a degree of global warming causing human extinction . [ 8 ] While the term was first coined by Caltech scientist Andrew Ingersoll in a paper that described a model of the atmosphere of Venus, [ 9 ] the initial idea of a limit on terrestrial outgoing infrared radiation was published by George Simpson in 1927. [ 10 ] The physics relevant to what would later be named the runaway greenhouse effect, was explored by Makoto Komabayashi at Nagoya University . [ 11 ] Assuming a water vapor-saturated stratosphere, Komabayashi and Ingersoll independently calculated the limit on outgoing infrared radiation that defines the runaway greenhouse state. That limit is now known as the Komabayashi–Ingersoll limit , to recognize their contributions. [ 3 ] Physics [ edit ] Graph of tropopause optical depth by tropopause temperature, illustrating the Komabayashi–Ingersoll limit of 385 W/m 2 using equations and values from Nakajima et al. (1992) \"A Study on the Runaway Greenhouse Effect with a One-Dimensional Radiative–Convective Equilibrium Model\". The Komabayashi–Ingersoll limit is the value of outgoing longwave radiation (FIRtop) beyond which the lines do not intersect. A runaway greenhouse effect occurs when greenhouse gases accumulate in the atmosphere through a positive feedback cycle to such an extent that they substantially block radiated heat from escaping into space, thus greatly increasing the temperature of the planet. [ 12 ] The runaway greenhouse effect is often formulated in terms of how the surface temperature of a planet changes with differing amounts of received starlight. [ 13 ] If the planet is assumed to be in radiative equilibrium , then the runaway greenhouse state is calculated as the equilibrium state at which water cannot exist in liquid form. [ 3 ] The water vapor is then lost to space through hydrodynamic escape . [ 4 ] In radiative equilibrium, a planet's outgoing longwave radiation (OLR) must balance the incoming stellar flux. The Stefan–Boltzmann law is an example of a negative feedback cycle that stabilizes a planet's climate system. If the Earth received more sunlight it would result in a temporary disequilibrium (more energy in than out) and result in warming. However, because the Stefan–Boltzmann response mandates that this hotter planet emits more energy, eventually a new radiation balance can be reached and the temperature will be maintained at its new, higher value. [ 2 ] Positive climate change feedbacks amplify changes in the climate system, and can lead to destabilizing effects for the climate. [ 2 ] An increase in temperature from greenhouse gases leading to increased water vapor (which is itself a greenhouse gas) causing further warming is a positive feedback, but not a runaway effect, on Earth. [ 13 ] Positive feedback effects are common (e.g. ice–albedo feedback ) but runaway effects do not necessarily emerge from their presence. Though water plays a major role in the process, the runaway greenhouse effect is not a result of water vapor feedback . [ 4 ] The runaway greenhouse effect can be seen as a limit on a planet's outgoing longwave radiation that, when surpassed, results in a state where water c",
+          "sha256_10": "25618d45f6",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Mgw-hMZi5eA",
+          "title": "Venus is NOT a \"Runaway\" Greenhouse Effect!",
+          "tier": "C",
+          "text": "Venus is NOT a \"Runaway\" Greenhouse Effect! - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "06121451ab",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.egu.eu/news/909/how-venus-went-rogue-and-what-that-might-mean-for-earth",
+          "title": "EGU - News - How Venus went rogue and what that might mean for Earth",
+          "tier": "C",
+          "text": "EGU - News - How Venus went rogue and what that might mean for Earth Skip to main content How Venus went rogue and what that might mean for Earth 24 May 2022 MUNICH — Venus, Earth’s nearest neighbour and once-potential twin, is a hot mess. Surface temperatures average about 475 degrees Celsius (hot enough to melt lead), it is covered in volcanoes, and it is enshrouded in a toxic atmospheric soup of carbon dioxide and sulfuric acid. The planet is often described as a hellscape. But it wasn’t always this way. In fact, at one time, it may have been habitable. If and how it transitioned from habitable to hothouse are areas of, um, hot debate. But Michael Way of NASA Goddard Institute for Space Studies and Uppsala University and his colleagues have an idea — and it has potential implications for Earth and other Earth-like planets. Basically, Way says, somewhere between 250 million and 3 billion years ago, Venus’s temperate climate gave way to a runaway greenhouse state. How? Likely massive volcanism worse than the worst ever seen on Earth, he says. Way, Richard Ernst of Carleton University in Canada and Tomsk State University in Russia, and Jeffrey Scargle of NASA Ames Research Center in California, will present their hypothesis and evidence on how Venus went rogue this week during the European Geosciences Union ( EGU ) General Assembly 2022 . Way, Ernst and Scargle turned to Earth’s history of massive volcanic eruptions — called Large Igneous Provinces or LIP s — for a model. In the last 2.8 billion years, they say 560 enormous fissures have opened up and spewed lava over much of our planet. Some, including the Siberian Traps that erupted 252 million years ago in present-day Siberia, caused mass extinctions (the Permian-Triassic mass extinction that killed some 90% of Earth’s species). Others, like the more-recent Columbia River Basalts in the Pacific Northwest of the United States, just created beautiful scenery (though they were pretty devastating between 16.7 and 5.5 million years ago). Many of these LIP s occurred in close proximity — geologically speaking. Had they been larger or occurred even closer together, with two or three simultaneous events or even stacked up within a few hundred thousand or million years, Earth may have had a very different history, the team says. When the crust opens up and enormous amounts of lava flow out, greenhouse gases are released into the atmosphere, creating a toxic atmosphere along with strong warming. This can trigger a runaway greenhouse effect, the team notes. Had this occurred on Venus — a distinct possibility, the team says — it could have triggered the so-called “Great Climate Transition” in which a habitable planet becomes quickly inhospitable. Simulations like this, which show how natural events may have led to a runaway greenhouse on Venus, rendering it the hellscape it is today, reveal how such a runaway greenhouse could occur on Earth should such volcanism occur. Temperatures rise, the atmosphere traps more heat and temperatures rise further, oceans evaporate, trapping more heat … and eventually an Earth turns into a Venus. It does not paint a rosy picture. “A long-term temperate climate in a terrestrial world like Earth should not be taken for granted,” Way says. “Large-scale volcanism is capable of dramatic climate change and can drive a lovely temperate world like Earth today to something that resembles our hothouse neighbour Venus,” he says. “So we should not be surprised if we find worlds in Earth-like orbits around solar-like stars with Venus-like climates.” Despite being so hot, Venus is one cool planet to study. Want to learn more about our closest neighbour? Check out the PS4.1 session at EGU 2022 on Wednesday 25 May. More information When reporting on this story, please mention the EGU General Assembly 2022, which is taking place from 23-27 May 2022. This paper will be presented in session PS4.1 on Wed, 25 May, 10:54–11:01 CEST . If reporting online, please include a link to the abstract: https://meetingorganizer.copernicus.org/EGU22/EGU22-4357.html . Press release text by Megan Sever. Contact Gillian D’Souza EGU Media and Communications Officer Munich, Germany media@egu.eu Links Abstract EGU22 Press Centre Share this Share on LinkedIn Share on Facebook Pin it Submit to Reddit Send email Media k_VenusMaatMons_PIA00106_NASAJPL.jpg Venus_NASAJPLCaltech.jpg",
+          "sha256_10": "9bec88453e",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://climateataglance.com/earth-vs-venus-and-the-runaway-greenhouse-effect",
+          "title": "Earth vs. Venus and the Runaway Greenhouse Effect",
+          "tier": "C",
+          "text": "Earth vs. Venus and the Runaway Greenhouse Effect Earth vs. Venus and the Runaway Greenhouse Effect Key Takeaways: Venus’ atmosphere is composed of about 96 percent carbon dioxide (CO₂) and is approximately 92 times denser than Earth’s. Venus’ hot conditions, with an average surface temperature of 464°C (867°F), stem from intense atmospheric pressure due to the dense atmosphere, lack of water, and geology—not “too much CO₂” in the atmosphere. Earth’s self-regulating systems, oceans, weathering, and plate tectonics prevent massive heating from a runaway greenhouse effect. There is no chance that “Earth will become like Venus,” a common claim made by those who warn about a dangerous runaway greenhouse effect. Short Summary: Venus has an average surface temperature of 464°C (867°F), whereas Earth’s average surface temperature is 15°C (59°F). 1 Venus’ extreme heat compared to Earth isn’t primarily the result of high levels of atmospheric carbon dioxide (CO 2 ). Instead, it’s driven by immense atmospheric pressure, lack of water, and the absence of natural stabilizing geologic processes. Earth’s CO₂ levels, even when they were much higher in the past, never caused a runaway greenhouse effect because our planet’s unique systems naturally regulate temperature over time. Venus’ atmosphere is composed of 96 percent carbon dioxide and is about 92 times denser than Earth’s . 2 This immense pressure creates intense adiabatic heating , the same principle that warms compressed air in a bicycle pump. 3 Simply put, the surface of Venus is hot in large part because its air is squeezed under the weight of an ultra-dense atmosphere. Although Venus receives about 1.9 times more solar energy than Earth because it is closer to the Sun, its thick cloud cover reflects approximately 75 percent of that sunlight into space. Thus, Venus absorbs less solar energy overall than Earth does. Adiabatic pressure heating is the main driver of Venus’ temperature. Carbon dioxide absorbs infrared energy in narrow wavelength bands, and these bands quickly become saturated as CO₂ levels rise . 4 See Figure 1. Figure 1: A graph of transparency of the atmosphere with three different concentrations of carbon dioxide. On Earth, most CO₂ absorption bands are already effectively filled. Therefore, additional CO₂ has a progressively smaller influence on surface temperature. This diminishing impact follows a logarithmic pattern, meaning each doubling of CO₂ adds less warming than the previous one. 5 See Figure 2. Figure 2. The logarithmic heating effect of carbon dioxide in Earth’s atmosphere. At today’s CO2 concentration in the atmosphere of approximately 425 parts per million, additional CO2 concentrations have little ability to absorb heat and therefore is now a weak greenhouse gas. At higher concentrations in the future, the ability of future increases to warm the planet will be even smaller. The notion of a runaway greenhouse effect on Earth overlooks the physics of this saturation and the fact that Earth’s atmosphere operates at low pressure compared to Venus. 6 In the case of Venus, with no liquid water or active geology to remove CO₂ from the atmosphere or distribute heat, the Venusian climate system remains locked in a superheated equilibrium. 7 Earth’s abundant water vapor not only amplifies warming but also moderates it through ocean heat sinks, condensation, clouds, and precipitation . 8 Another difference between Venus and Earth is the latter’s carbonate–silicate weathering cycle , a natural thermostat that regulates CO₂ levels over geologic time. 9 When CO₂ rises and the planet warms, chemical weathering of rocks accelerates, drawing carbon dioxide out of the atmosphere and locking it into carbonate rocks such as limestone; this process slows as the planet cools, maintaining long-term stability. Unlike Venus, Earth has plate tectonics, which continuously recycle carbon dioxide (embedded in rocks) between the crust and the atmosphere, maintaining a balance that keeps the Earth temperate and habitable . 10 Both geologic processes act over millennia, but prevent the runaway greenhouse effect from taking hold on Earth. Thus, Venus’ intense heat is not a matter of “too much CO₂,” but rather the outcome of its unique combination of pressure, chemistry, and the absence of the stabilizing mechanisms found on Earth. References Amanda Barnett, “Solar System Temperatures,” science.NASA.gov, accessed November 6, 2025, https://science.nasa.gov/resource/solar-system-temperatures/ National Aeronautics and Space Administration, “Venus Facts,” April 21, 2025, https://science.nasa.gov/venus/venus-facts/ Encyclopedia.com, “Adiabatic Heating,” accessed November 6, 2025, https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/adiabatic-heating William Happer and Richard Lindzen, “Comment and Declaration on the SEC’s Proposed Rule: The Enhancement and Standardization of Climate-Related Disclosures for Investors,” File No. S7-10-22, 87 Fed. Reg. 21334, April 11, 2022, https://www.sec.gov/comments/s7-10-22/s71022-20132171-302668.pdf Richard Lindzen and William Happer, “Physics Demonstrates That Increasing Greenhouse Gases Cannot Cause Dangerous Warming, Extreme Weather or Any Harm,” CO 2 Coalition, June 7, 2025, https://co2coalition.org/wp-content/uploads/2025/06/Lindzen-Happer-GHGs-and-Fossil-Fuels-Climate-Physics-2025-06-07.pdf J. F. Kastings, “Runaway and moist greenhouse atmospheres and the evolution of Earth and Venus,” National Academies Press, accessed November 6, 2025, https://nap.nationalacademies.org/read/1790/chapter/18 Daniel Strain, “Venus has almost no water. A new study may reveal why,” CU Boulder Today, University of Colorado, Boulder, May 6, 2024, https://www.colorado.edu/today/2024/05/06/venus-has-almost-no-water-new-study-may-reveal-why Anthony D. Del Genio, “The Role of Clouds in Climate,” Climate Lecture 5, NASA Goddard Institute for Space Studies, published April 10, 2019, https://ntrs.nasa.gov/api/",
+          "sha256_10": "fc4c906ca9",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.pas.rochester.edu/~blackman/ast104/vgreenhouse.html",
+          "title": "A Runaway Greenhouse Effect?",
+          "tier": "C",
+          "text": "A Runaway Greenhouse Effect? A Runaway Greenhouse Effect? The Earth and Venus are near each other in the Solar System, and are similar in size, density, and composition. Based on our understanding of the origin of the Solar System, we would expect that their initial atmospheres would have been rather similar. Yet the present atmospheres of the two planets could hardly be much more different than they are. How did this come to be? The reason is thought to lie in what is termed the \"Runaway Greenhouse Effect\". Radiation Trapping by Greenhouse Gases Sunlight falling on the surface of a planet is primarily in the visible part of the spectrum. However, the reflection of light from the surface tends to produce light of longer wavelength called infrared (IR) radiation (also known as radiant heat; IR radiation is the heat that we sense being radiated from a hot surface like a hot piece of metal). Now, because of their molecular structures, certain gases like carbon dioxide and water vapor (and many others) have the property that they are essentially transparent to visible light but absorb IR radiation very strongly. Such compounds are sometimes termed greenhouse gases because, if they are present in a planetary atmosphere, they absorb the scattered IR radiation and tend to raise the temperature of the atmosphere by trapping solar energy. (The analogy with a real greenhouse is imperfect because the mechanism by which a greenhouse stays warm is different, but it is sufficiently good that the name \"(Planetary) Greenhouse Effect\" is now the common one for this phenomenon.) The Greenhouse Effect Out of Control The greenhouse effect occurs for all planetary atmospheres containing greenhouse gases, and is responsible for their being warmer than would be the case otherwise. The greenhouse effect by itself could not account for the conditions that we find on Venus. However, under certain conditions we believe the greenhouse effect can \"run away\". For example, consider the case of a planet like the Earth. The Earth has enormous amounts of two greenhouse gases: water vapor and carbon dioxide. However, for the Earth most of the water and carbon dioxide are not in the atmosphere. The water is mostly in the oceans, and the carbon dioxide is mostly bound chemically in rocks made from compounds that chemists call carbonates (for example, limestone). Now suppose we increased the effectiveness of greenhouse heating of the Earth's atmosphere, for example by increasing the amount of solar radiation falling on it, or by increasing the concentration of greenhouse gases in the atmosphere (for example, by burning fossil fuels, which produce water vapor and carbon dioxide as byproducts of burning). We would then expect the temperature to rise in the atmosphere (assuming no other effects intervened---a big \"if\" in the realistic case since the atmosphere is complicated). This would be a greenhouse effect. . . . and the Oceans Would Boil It would become a runaway greenhouse effect if the rising temperature approached the boiling point of water, because then the oceans would begin to convert to water vapor, the water vapor would increase the effectiveness of heat trapping and accelerate the greenhouse effect, this would cause the temperature to rise further, thus causing the oceans to evaporate faster, etc., etc. (This type of runaway is also called a \"positive feedback loop\".) When the oceans were gone the atmosphere would finally stabilize at a much higher temperature and at much higher density, because all the water would now be in the atmosphere. . . . and the Rocks Would Sublimate We can envision even a further runaway stage in this scenario. Suppose the preceding runaway raised the temperature so high that chemical reactions begin to occur that drive the carbon dioxide from the rocks into the atmosphere (the process is called sublimation ; a few hundred degrees Celsius would be sufficient). Then another runaway would occur as the carbon dioxide feeding into the atmosphere would accelerate the heating, which would in turn accelerate the transfer of carbon dioxide from the rocks to the atmosphere. The Mother of All Environmental Disasters The atmosphere would finally stablilize at a still higher temperature and pressure after all the carbon dioxide had been driven from the rocks. In fact, we believe that if this sequence were to take place on the Earth, the resulting temperature and pressure of the atmosphere left behind would not be very different from that for present-day Venus: the atmospheric termperature would be hundreds of degrees Celsius and the pressure would be maybe 100 times greater than it is today. Thus, we believe that in the case of Venus the initial solar heating kept oceans from forming, or kept them from staying around if they did form, and the subsequent lack of rainfall and failure of plant life to evolve kept the carbon dioxide in the atmosphere rather than binding it in the rocks as is the case for the Earth; thus, Venus has an environmental disaster for an atmosphere. The sobering warning for us is obvious: we have to be extremely concerned about processes such as burning of fossil fuels in large volumes that might (we don't know for sure because the scientific questions are complex) have the potential to trigger a runaway greenhouse effect and produce on the Earth atmospheric conditions such as those found on Venus. Comment on the Concept of Instabilities When we talk about a \"runaway effect\" or a \"positive feedback loop\" we are talking about the concept of an \"instability.\" The idea of an instability is that a slight perturbation leads to a growing perturbation and then the effect becomes completely unstable catastrophically. Other examples include knocking down a house of cards. You slightly perturb the equilibrium and the whole thing comes crashing down. It turns out that the DYNAMO AMPLIFICATION of magnetic fields is also an instability. (There are also emotional instabilities or emotional f",
+          "sha256_10": "35009c591c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/nasajameswebb/posts/1066318548880528",
+          "title": "like Planet into a Hellish planet? Venus, once possibly ...",
+          "tier": "C",
+          "text": "NASA James Webb Space Telescope - JWST | What happened to Venus that turned it from an Earth-like Planet into a Hellish planet",
+          "sha256_10": "db5c667223",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/askastronomy/comments/1e9bkln/climate_change_deniers_argument_involving_venus",
+          "title": "Climate change denier's argument involving Venus : r/askastronomy",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://ui.adsabs.harvard.edu/abs/2020E3SWC.16704002L/abstract",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/Venus_Express/Greenhouse_effects_also_on_other_planets",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.esa.int/Science_Exploration/Space_Science/Venus_Express/Greenhouse_effect_clouds_and_winds",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Venus doesn't have a runaway greenhouse effect",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:25:48.559191+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 29784,
+        "output_tokens": 12598
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 297,
+          "output_tokens": 3465
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5752,
+          "output_tokens": 2220
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5887,
+          "output_tokens": 1448
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5740,
+          "output_tokens": 1567
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6070,
+          "output_tokens": 1138
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5943,
+          "output_tokens": 2394
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 95,
+          "output_tokens": 366
+        }
+      ]
+    }
+  }
+}

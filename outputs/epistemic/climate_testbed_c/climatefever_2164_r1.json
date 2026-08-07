@@ -1,0 +1,258 @@
+{
+  "claim_id": "climatefever_2164",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 1,
+    "claim": "Greenland has only lost a tiny fraction of its ice mass",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 3,
+      "contested": 2
+    },
+    "truth_votes": {
+      "true": 2,
+      "uncertain": 2,
+      "false": 1
+    },
+    "status_agreement": 0.4,
+    "disputed_by": [
+      "IPCC (AR6), IMBIE consortium, NASA GRACE/GRACE-FO teams, PROMICE, GEUS, and major cryosphere research groups",
+      "IPCC AR6, IMBIE consortium, NASA GRACE/GRACE-FO teams, PROMICE, GEUS",
+      "IPCC AR6, IMBIE consortium, NASA GRACE/GRACE-FO teams, PROMICE, GEUS, and major cryosphere research groups, all of which emphasize that the 'tiny fraction' framing misrepresents the significance of Greenland's ice loss given its accelerating rate, sea-level contribution, and non-linear dynamics."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Satellite gravimetry (e.g., GRACE/GRACE-FO) and ice volume measurements confirming the total mass of the Greenland Ice Sheet and the cumulative mass lost to date.",
+        "justification": "The literal mathematical claim is settled as true, as the cumulative mass lost so far (~4,890 Gt) represents roughly 0.17% of the Greenland Ice Sheet's total mass (~2.9 million Gt). While climate scientists strongly dispute the misleading rhetorical implication that this loss is insignificant or stable, the underlying numerical fraction is undisputed."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "IPCC (AR6), IMBIE consortium, NASA GRACE/GRACE-FO teams, PROMICE, GEUS, and major cryosphere research groups",
+        "would_settle": "A consensus statement from the scientific community on whether characterizing Greenland's ~0.17% mass loss since 1992 as 'only a tiny fraction' is an appropriate or misleading framing given the observed acceleration, current sea-level contribution, and committed future loss.",
+        "justification": "The absolute percentage loss (≈0.17% from 1992–2020) is a settled measurement, but the claim's framing as 'only a tiny fraction' is actively disputed by the scientific consensus because it obscures the accelerating loss rate (now ~234 Gt/yr), Greenland's role as the largest cryospheric contributor to sea-level rise, and the risk of non-linear, potentially irreversible ice-sheet dynamics."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Precise satellite measurements of Greenland's total ice sheet mass and cumulative mass loss over the satellite era.",
+        "justification": "The claim is a mathematically accurate statement of fact; Greenland has lost approximately 0.17% of its total ice mass since 1992. While the rhetorical framing is highly contested in climate communication due to concerns about implying stability, the physical measurement itself is undisputed."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "IPCC AR6, IMBIE consortium, NASA GRACE/GRACE-FO teams, PROMICE, GEUS, and major cryosphere research groups, all of which emphasize that the 'tiny fraction' framing misrepresents the significance of Greenland's ice loss given its accelerating rate, sea-level contribution, and non-linear dynamics.",
+        "would_settle": "The underlying percentage (~0.17%) is already settled and verifiable. The framing dispute cannot be resolved by additional evidence alone, as it concerns how to characterize the loss's significance — though a comprehensive presentation including loss rate acceleration, sea-level contribution, and committed future loss would address the misleading implication.",
+        "justification": "The claim is technically true in the narrow sense that ~0.17% of total ice mass is a small percentage, but the 'only' framing implies insignificance or stability that is actively disputed by the scientific consensus. Credible bodies emphasize that the loss rate has accelerated from ~25 Gt/yr to ~234+ Gt/yr, that Greenland is now the largest cryospheric contributor to sea-level rise (~1.2 cm since 1992), and that the framing obscures threshold behavior and committed future loss. The dispute is genuine and concerns the evaluative implication of the claim, not the underlying numbers."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC AR6, IMBIE consortium, NASA GRACE/GRACE-FO teams, PROMICE, GEUS",
+        "would_settle": "The claim is already settled by satellite gravimetry and altimetry; no further evidence is needed to confirm the framing is misleading.",
+        "justification": "While the absolute percentage of ice lost is small, the claim's framing implies stability and triviality, which is factually false given the measured acceleration in mass loss and its significant contribution to sea-level rise. The scientific consensus is that the 'tiny fraction' framing is a misleading rhetorical device, not a valid representation of the ice sheet's dynamics."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "In absolute terms, the Greenland Ice Sheet lost approximately 4,890 ± 460 Gt of ice from 1992–2020 (IMBIE 2020, Nature), which represents roughly 0.17% of its total ice mass (~2.9 million Gt). Over the full satellite era (1992–present), the cumulative loss is a small fraction of the total ice sheet mass. This numerical fact is not disputed in the scientific literature.",
+      "dispute_summary": "The dispute is not about the absolute percentage but about the framing. The IPCC (AR6), IMBIE consortium, and major cryosphere research groups (e.g., NASA GRACE/GRACE-FO teams, PROMICE, GEUS) emphasize that: (1) the loss rate has accelerated from ~25 Gt/yr (1990s) to ~234 Gt/yr (2010s), with record years exceeding 500 Gt/yr (2019, 2022); (2) Greenland has contributed ~1.2 cm to global sea-level rise since 1992 and is now the single largest cryospheric contributor; (3) the 'tiny fraction' framing obscures the non-linear dynamics, threshold behavior, and committed future loss. No credible scientific body disputes the mass-loss measurements; the controversy is entirely about rhetorical framing and risk communication.",
+      "belief_origin": "The 'tiny fraction' talking point originates in climate-skeptic and contrarian literature (e.g., GWPF reports, certain op-eds) that correctly cites the small percentage but omits acceleration, sea-level contribution, and projection contexts. It exploits a true-but-misleading statistic to imply stability where the scientific consensus sees accelerating, potentially irreversible loss.",
+      "dispute_credibility": 90.0,
+      "note": "The claim is numerically accurate but contextually misleading. A careful expert reviewer would rate the *framing dispute* as highly credible (90/100) because the scientific consensus holds that emphasizing the small cumulative percentage while ignoring rate acceleration and future commitment is a form of cherry-picking that distorts risk perception. The dispute is not about data but about what the data implies for policy and planning."
+    }
+  },
+  "manifest": {
+    "task": "Greenland has only lost a tiny fraction of its ice mass",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:07:57.893905+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4158,
+        "output_tokens": 6330
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 1026
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 707,
+          "output_tokens": 167
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 753,
+          "output_tokens": 966
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 866,
+          "output_tokens": 2186
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 764,
+          "output_tokens": 1065
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 764,
+          "output_tokens": 920
+        }
+      ]
+    }
+  }
+}

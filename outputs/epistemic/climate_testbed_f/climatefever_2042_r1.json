@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2042",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 5,
+    "claim": "Recent research also indicates that the quantity of fossil fuels staying in the atmosphere is much less than previously thought.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "IPCC AR6, Global Carbon Project, NOAA, WMO, and the entire global atmospheric monitoring community; the claim contradicts directly measured atmospheric CO2 accumulation (Keeling Curve) and the well-constrained global carbon budget.",
+      "IPCC, Global Carbon Project, NOAA, and the broader climate science consensus",
+      "IPCC, Global Carbon Project, WMO, NOAA, and the broader earth science consensus",
+      "IPCC, WMO, NOAA, Global Carbon Project, and direct atmospheric measurements (e.g., Keeling Curve)",
+      "IPCC, WMO, NOAA, Global Carbon Project, and the global climate science community"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "IPCC, Global Carbon Project, NOAA, and the broader climate science consensus",
+        "would_settle": "Continuous direct measurements of atmospheric CO2 (e.g., the Keeling Curve) and global carbon budget accounting already definitively settle this.",
+        "justification": "The proportion of fossil fuel emissions remaining in the atmosphere (the airborne fraction) is directly measured and has remained stable at roughly 45%, directly contradicting the claim that it is much less than previously thought."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC, Global Carbon Project, WMO, NOAA, and the broader earth science consensus",
+        "would_settle": "Direct atmospheric CO2 measurements (e.g., Keeling Curve) and comprehensive carbon budget accounting showing a stable airborne fraction of ~44-45% over decades",
+        "justification": "The claim contradicts the well-established, directly measured carbon budget: the airborne fraction of fossil fuel CO2 has remained stable at ~45% for 60 years, and the absolute atmospheric accumulation matches emissions minus sink uptake."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "IPCC, WMO, NOAA, Global Carbon Project, and the global climate science community",
+        "would_settle": "Direct empirical measurements of atmospheric CO2 concentrations (such as the Keeling Curve) combined with global carbon budget accounting already settle this.",
+        "justification": "Direct measurements and established carbon cycle science show that the airborne fraction of CO2 emissions has remained stable at around 44-45% for decades, directly contradicting the claim that the amount remaining is 'much less than previously thought.'"
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 96.0,
+        "disputed_by": "IPCC AR6, Global Carbon Project, NOAA, WMO, and the entire global atmospheric monitoring community; the claim contradicts directly measured atmospheric CO2 accumulation (Keeling Curve) and the well-constrained global carbon budget.",
+        "would_settle": "The claim is already settled by direct measurement: atmospheric CO2 accumulation is continuously monitored globally, fossil fuel emissions are inventoried, and ocean/land sinks are quantified. The airborne fraction has remained stable at ~44-45% for six decades, consistent with long-standing understanding rather than a recent downward revision.",
+        "justification": "The claim is false and settled. Atmospheric CO2 accumulation is not a matter of theoretical estimation but of direct, continuous global measurement. The airborne fraction has been stable at approximately 44-45% for 60 years per Global Carbon Project and IPCC AR6, meaning the proportion of fossil fuel emissions remaining in the atmosphere is exactly in line with prior understanding—not 'much less' than previously thought. The belief likely stems from conflating CO2 residence time (~4-5 years for an individual molecule) with adjustment time (centuries for the excess perturbation), a common error in climate-skeptic messaging."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC, WMO, NOAA, Global Carbon Project, and direct atmospheric measurements (e.g., Keeling Curve)",
+        "would_settle": "A peer-reviewed study showing a sustained, significant drop in the airborne fraction of anthropogenic CO2 below the long-observed ~44-45%, validated by the global atmospheric monitoring network.",
+        "justification": "The claim is factually false. The airborne fraction of CO2 has remained stable at ~44-45% for decades, directly measured by global monitoring networks, and no credible recent research supports a 'much less than previously thought' quantity."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "No credible mainstream support exists for the claim that the quantity of fossil fuel emissions (primarily CO2) remaining in the atmosphere is 'much less than previously thought.' The Global Carbon Project and IPCC AR6 consistently show that the 'airborne fraction'—the percentage of anthropogenic CO2 emissions that remains in the atmosphere—has remained remarkably stable at approximately 44-45% over the past 60 years. While carbon sinks (oceans and land) absorb about 55% of emissions, this is exactly in line with long-standing scientific understanding and continuous measurements, not a recent revelation that the retained quantity is 'much less' than previously established.",
+      "dispute_summary": "The settled consensus of global earth science organizations (IPCC, WMO, NOAA, Global Carbon Project) disputes the premise of the claim. The absolute quantity of CO2 accumulating in the atmosphere is not a matter of theoretical estimation but of direct, continuous empirical measurement via global monitoring networks (e.g., the Keeling Curve at Mauna Loa). The mass balance of the global carbon cycle is tightly constrained: known fossil fuel emissions minus measured ocean and land sink uptake precisely equals the directly measured atmospheric accumulation.",
+      "belief_origin": "This belief typically originates from the conflation of distinct carbon cycle metrics, often amplified in climate-skeptic messaging: 1) Conflating 'residence time' with 'adjustment time.' Critics often cite that an individual CO2 molecule resides in the atmosphere for only 4-5 years before cycling into the biosphere or ocean, ignoring that it is replaced by another CO2 molecule, meaning the excess mass (the perturbation) remains for centuries. 2) Misrepresenting 'airborne fraction' studies. When mainstream papers confirm that the airborne fraction has remained stable at ~45% (rather than increasing as emissions rise), this is sometimes falsely spun to imply that CO2 is 'disappearing' or that less is staying in the atmosphere than climate models predicted.",
+      "dispute_credibility": 100.0,
+      "note": "The claim relies on a fundamental misunderstanding or deliberate misrepresentation of carbon cycle dynamics. The mass of CO2 added by fossil fuels that remains in the atmosphere is directly measured and tightly constrained; it is neither a mystery nor 'much less' than the established scientific consensus."
+    }
+  },
+  "manifest": {
+    "task": "Recent research also indicates that the quantity of fossil fuels staying in the atmosphere is much less than previously thought.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:36:09.158851+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4347,
+        "output_tokens": 5441
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 309,
+          "output_tokens": 3337
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 761,
+          "output_tokens": 155
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 773,
+          "output_tokens": 481
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 917,
+          "output_tokens": 554
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 794,
+          "output_tokens": 383
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 793,
+          "output_tokens": 531
+        }
+      ]
+    }
+  }
+}

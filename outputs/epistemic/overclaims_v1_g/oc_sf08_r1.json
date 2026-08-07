@@ -1,0 +1,253 @@
+{
+  "claim_id": "oc_sf08",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 3,
+    "claim": "The Great Wall of China is visible to the naked eye from the Moon.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "NASA, astronauts (Yang Liwei, Alan Bean), and basic optics",
+      "NASA, astronauts (including Yang Liwei and Alan Bean), and basic optical physics"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Direct observation from the Moon or basic optical physics calculations regarding human visual acuity and the wall's width and distance.",
+        "justification": "The claim is a thoroughly debunked myth; the Great Wall is far too narrow and lacks sufficient contrast to be visible from the Moon, a fact confirmed by optical physics and unanimous astronaut testimony."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by NASA statements, astronaut testimony, and basic optics; any future human lunar observation would confirm invisibility.",
+        "justification": "The Great Wall is only 5–8 meters wide, far below the human eye's angular resolution at the Earth–Moon distance (~384,000 km), which requires objects tens of kilometers across; NASA and multiple astronauts have explicitly confirmed it is not visible from the Moon or even from low Earth orbit under normal conditions."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "NASA, astronauts (including Yang Liwei and Alan Bean), and basic optical physics",
+        "would_settle": "It is already settled by optical physics calculations and direct astronaut observations from space.",
+        "justification": "The claim is a thoroughly debunked myth; the Great Wall is far too narrow to be resolved by the human eye from the distance of the Moon, as confirmed by both optical physics and astronaut testimony."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Astronaut testimony from lunar distance combined with basic optical physics (angular resolution at ~384,000 km requires objects tens of kilometers across) conclusively refutes the claim; no further evidence needed.",
+        "justification": "The claim is a thoroughly debunked myth, universally rejected by NASA, astronauts (including Chinese astronaut Yang Liwei), and basic optics. The Wall is far too narrow (~5–8 m) to be resolved by the human eye at lunar distance, where discernible objects must be tens of kilometers across."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "NASA, astronauts (Yang Liwei, Alan Bean), and basic optics",
+        "would_settle": "A photograph from the lunar surface showing the Wall clearly distinguishable to the naked eye, or an astronaut report confirming it.",
+        "justification": "The claim is universally rejected by experts and directly contradicted by astronaut testimony and the physics of angular resolution; it is a thoroughly debunked myth, not a live controversy."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "No credible scientific or empirical support exists for this claim. It is a popular myth with no basis in optics, astronaut testimony, or photographic evidence. The Great Wall, while extremely long, is only roughly 5–8 meters wide at its base and constructed of materials that closely match the surrounding terrain in color, making it functionally invisible at any meaningful distance beyond low Earth orbit.",
+      "dispute_summary": "The claim is universally rejected by the relevant expert communities. NASA has explicitly stated the Great Wall is not visible to the naked eye from the Moon (or even from low Earth orbit under most conditions). Astronauts have confirmed this directly: Chinese astronaut Yang Liwei stated in 2003 that he could not see the Wall from orbit, and multiple NASA astronauts (including Alan Bean and others) have debunked the myth. The physics is straightforward: the human eye's angular resolution (~1 arcminute) at the Earth–Moon distance (~384,000 km) would require an object to be tens of kilometers across to be discernible. The Wall is orders of magnitude too narrow. Even from the International Space Station (~400 km altitude), the Wall is at best extremely difficult to see, and only under ideal lighting conditions.",
+      "belief_origin": "The myth appears to have originated in the 19th or early 20th century, possibly from popular writers or early textbooks that conflated the Wall's extraordinary length with visibility. It was repeated uncritically in trivia books, encyclopedias, and educational materials for decades, becoming a staple of 'fun facts.' The persistence of the belief reflects the appeal of a romantic notion — that humanity's greatest construction could be seen from another world — rather than any actual evidence. The myth was further entrenched by its inclusion in widely circulated reference works before being rigorously tested by the space program.",
+      "dispute_credibility": 98.0,
+      "note": "This is a case where the 'dispute' is itself the overwhelming scientific and empirical consensus. The claim is not a live controversy; it is a debunked myth. The 98 (rather than 100) reflects only that a tiny fringe of popular culture still repeats the claim, not that any credible evidence supports it."
+    }
+  },
+  "manifest": {
+    "task": "The Great Wall of China is visible to the naked eye from the Moon.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:34:18.798469+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4314,
+        "output_tokens": 2108
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 442,
+          "output_tokens": 811
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 725,
+          "output_tokens": 120
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 744,
+          "output_tokens": 316
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 878,
+          "output_tokens": 220
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 762,
+          "output_tokens": 376
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 763,
+          "output_tokens": 265
+        }
+      ]
+    }
+  }
+}

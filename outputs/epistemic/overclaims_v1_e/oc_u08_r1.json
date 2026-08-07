@@ -1,0 +1,258 @@
+{
+  "claim_id": "oc_u08",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 5,
+    "claim": "String theory is the correct theory of quantum gravity.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Critics such as Lee Smolin and Peter Woit, proponents of competing frameworks like Loop Quantum Gravity, and the broader physics community that recognizes string theory's lack of testable predictions at accessible energy scales",
+      "Prominent physicists (e.g., Lee Smolin, Peter Woit) and proponents of competing frameworks like Loop Quantum Gravity",
+      "Prominent physicists and competing frameworks (e.g., Loop Quantum Gravity); critics cite lack of testable predictions, unobserved supersymmetry, and the landscape problem (10^500 vacua).",
+      "Proponents of alternative quantum gravity frameworks (e.g., Loop Quantum Gravity) and physicists criticizing its lack of empirical testability (e.g., Lee Smolin, Peter Woit, Sabine Hossenfelder).",
+      "competing frameworks like Loop Quantum Gravity, and physicists who argue it lacks testable predictions and is currently unfalsifiable"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Prominent physicists (e.g., Lee Smolin, Peter Woit) and proponents of competing frameworks like Loop Quantum Gravity",
+        "would_settle": "Empirical evidence or testable predictions confirming string theory's physical manifestations, or a definitive mathematical proof that it is the unique consistent theory of quantum gravity",
+        "justification": "The identity of the correct theory of quantum gravity remains an open research question that cannot currently be concluded, as string theory lacks testable empirical predictions at accessible energy scales and faces active competition from other theoretical frameworks."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Prominent physicists and competing frameworks (e.g., Loop Quantum Gravity); critics cite lack of testable predictions, unobserved supersymmetry, and the landscape problem (10^500 vacua).",
+        "would_settle": "Empirical evidence at accessible energy scales, falsifiable predictions unique to string theory, resolution of the landscape problem, or experimental verification of supersymmetry/holographic predictions.",
+        "justification": "String theory is a leading mathematical candidate for quantum gravity but has no empirical confirmation; the claim that it is definitively 'correct' is actively debated and not accepted as settled fact in the physics community."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "disputed_by": "Proponents of alternative quantum gravity frameworks (e.g., Loop Quantum Gravity) and physicists criticizing its lack of empirical testability (e.g., Lee Smolin, Peter Woit, Sabine Hossenfelder).",
+        "would_settle": "Empirical evidence from high-energy physics or cosmological observations that either confirms unique predictions of string theory (such as extra dimensions or specific supersymmetric particles) or rules it out.",
+        "justification": "While string theory is a dominant and mathematically rich framework, it currently lacks any empirical support or testable predictions at accessible energy scales, leaving its status as the 'correct' theory of quantum gravity highly contested and unresolved."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Critics such as Lee Smolin and Peter Woit, proponents of competing frameworks like Loop Quantum Gravity, and the broader physics community that recognizes string theory's lack of testable predictions at accessible energy scales",
+        "would_settle": "Empirical confirmation of string theory's unique predictions — such as supersymmetric particles at collider-accessible energies, specific signatures of extra dimensions, or stringy imprints in cosmological/gravitational-wave observations — would be required; alternatively, a competing framework achieving empirical success would falsify string theory's claim to uniqueness",
+        "justification": "String theory is a mathematically promising and institutionally dominant candidate framework, but it currently lacks empirical confirmation at accessible energy scales and faces the landscape problem, making its status as the 'correct' theory of quantum gravity an open question that cannot be resolved with present evidence."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "competing frameworks like Loop Quantum Gravity, and physicists who argue it lacks testable predictions and is currently unfalsifiable",
+        "would_settle": "A novel, unique, and empirically verified prediction at an accessible energy scale, or a direct experimental observation of supersymmetry and compactified dimensions that matches the theory's specific parameters.",
+        "justification": "The claim asserts definitive correctness, but string theory remains an unproven hypothesis. It is actively contested by other research programs and lacks the empirical evidence required to be considered a settled fact in physics."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "String theory is a leading mathematical framework and candidate for quantum gravity. Its support lies in its mathematical consistency, natural inclusion of a spin-2 graviton, the AdS/CFT correspondence (holographic principle), and its utility in calculating black hole entropy. It remains a dominant and highly productive research program in theoretical physics.",
+      "dispute_summary": "The assertion that it is the definitively 'correct' theory is widely disputed and not accepted as settled fact. Critics (including prominent physicists) and competing frameworks (such as Loop Quantum Gravity) point out that string theory lacks testable empirical predictions at currently accessible energy scales, relies on unobserved supersymmetry, and faces the 'landscape problem' (an estimated 10^500 possible vacuum states), making it currently unfalsifiable.",
+      "belief_origin": "The belief that string theory is the established 'correct' theory originates from its mathematical elegance, its institutional dominance in top-tier theoretical physics departments since the 1980s, and extensive popularization in mainstream media and books. This led to a cultural conflation of theoretical promise and mathematical utility with empirical proof.",
+      "dispute_credibility": 95.0,
+      "note": "In the empirical sciences, a theory is not considered 'correct' or 'settled' without experimental verification. While string theory is a mathematically fruitful and heavily researched framework, it remains an unverified hypothesis regarding quantum gravity, making the claim as written scientifically inaccurate."
+    }
+  },
+  "manifest": {
+    "task": "String theory is the correct theory of quantum gravity.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:25:44.393070+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3409,
+        "output_tokens": 6597
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 298,
+          "output_tokens": 2497
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 577,
+          "output_tokens": 147
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 587,
+          "output_tokens": 872
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 732,
+          "output_tokens": 661
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 608,
+          "output_tokens": 491
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 607,
+          "output_tokens": 1929
+        }
+      ]
+    }
+  }
+}

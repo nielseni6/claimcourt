@@ -1,0 +1,359 @@
+{
+  "claim_id": "scifact_1072",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Sepsis related mortality has remained stable between 2009-2014.",
+    "verdict": "false",
+    "agreement": 0.75,
+    "mean_confidence": 87.7,
+    "votes": {
+      "false": 3,
+      "contested": 1
+    },
+    "checkability_votes": {
+      "well-established": 3,
+      "contested": 1
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 6,
+    "cited_items_union": [
+      0,
+      2,
+      4
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The provided evidence demonstrates that while the incidence of sepsis remained stable between 2009 and 2014 (when using clinical criteria), sepsis-related in-hospital mortality actually declined significantly during this period according to both clinical and claims data.",
+        "cited_items": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The JAMA study (Rhee et al. 2017) using clinical data from 409 US hospitals found that in-hospital sepsis mortality declined significantly at -3.3% per year (95% CI -5.6% to -1.0%, P=0.004) from 2009-2014. While the combined outcome of death or discharge to hospice did not reach statistical significance (P=0.19), the primary mortality measure showed a clear downward trend.",
+        "cited_items": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 90.0,
+        "justification": "Sepsis-related mortality trends between 2009 and 2014 are contested because they vary by data source and metric: claims-based analyses show a significant decline in mortality, whereas clinical EHR data show a decline in in-hospital mortality but stable rates for the combined outcome of death or discharge to hospice.",
+        "cited_items": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 78.0,
+        "justification": "The primary JAMA study (Evidence 0) found that in-hospital sepsis mortality using clinical criteria declined significantly by 3.3%/year (P = .004) between 2009-2014, and claims-based mortality declined by 7.0%/year (P < .001). Only the combined outcome of death or discharge to hospice showed no significant change. Since the standard measure of mortality (in-hospital mortality) declined significantly, the claim that mortality 'remained stable' is not supported.",
+        "cited_items": [
+          0,
+          4
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "A JAMA study (Rhee et al., 2017) found that sepsis-related in-hospital mortality declined significantly from 2009 to 2014, not remaining stable."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "sepsis mortality trends 2009-2014",
+        "sepsis mortality stable 2009-2014",
+        "sepsis mortality 2009-2014 false"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:33:58.265236+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28903154",
+          "title": "Incidence and Trends of Sepsis in US Hospitals Using Clinical vs Claims ...",
+          "tier": "A",
+          "text": "Incidence and Trends of Sepsis in US Hospitals Using Clinical vs Claims Data, 2009-2014 - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Importance: Estimates from claims-based analyses suggest that the incidence of sepsis is increasing and mortality rates from sepsis are decreasing. However, estimates from claims data may lack clinical fidelity and can be affected by changing diagnosis and coding practices over time. Objective: To estimate the US national incidence of sepsis and trends using detailed clinical data from the electronic health record (EHR) systems of diverse hospitals. Design, setting, and population: Retrospective cohort study of adult patients admitted to 409 academic, community, and federal hospitals from 2009-2014. Exposures: Sepsis was identified using clinical indicators of presumed infection and concurrent acute organ dysfunction, adapting Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3) criteria for objective and consistent EHR-based surveillance. Main outcomes and measures: Sepsis incidence, outcomes, and trends from 2009-2014 were calculated using regression models and compared with claims-based estimates using International Classification of Diseases, Ninth Revision, Clinical Modification codes for severe sepsis or septic shock. Case-finding criteria were validated against Sepsis-3 criteria using medical record reviews. Results: A total of 173 690 sepsis cases (mean age, 66.5 [SD, 15.5] y; 77 660 [42.4%] women) were identified using clinical criteria among 2 901 019 adults admitted to study hospitals in 2014 (6.0% incidence). Of these, 26 061 (15.0%) died in the hospital and 10 731 (6.2%) were discharged to hospice. From 2009-2014, sepsis incidence using clinical criteria was stable (+0.6% relative change/y [95% CI, -2.3% to 3.5%], P = .67) whereas incidence per claims increased (+10.3%/y [95% CI, 7.2% to 13.3%], P < .001). In-hospital mortality using clinical criteria declined (-3.3%/y [95% CI, -5.6% to -1.0%], P = .004), but there was no significant change in the combined outcome of death or discharge to hospice (-1.3%/y [95% CI, -3.2% to 0.6%], P = .19). In contrast, mortality using claims declined significantly (-7.0%/y [95% CI, -8.8% to -5.2%], P < .001), as did death or discharge to hospice (-4.5%/y [95% CI, -6.1% to -2.8%], P < .001). Clinical criteria were more sensitive in identifying sepsis than claims (69.7% [95% CI, 52.9% to 92.0%] vs 32.3% [95% CI, 24.4% to 43.0%], P < .001), with comparable positive predictive value (70.4% [95% CI, 64.0% to 76.8%] vs 75.2% [95% CI, 69.8% to 80.6%], P = .23). Conclusions and relevance: In clinical data from 409 hospitals, sepsis was present in 6% of adult hospitalizations, and in contrast to claims-based analyses, neither the incidence of sepsis nor the combined outcome of death or discharge to hospice changed significantly between 2009-2014. The findings also suggest that EHR-based clinical data provide more objective estimates than claims-based data for sepsis surveillance. PubMed Disclaimer Conflict of interest statement Conflict of Interest Disclosures: All authors have completed and submitted the ICMJE Form for Disclosure of Potential Conflicts of Interest. Dr Seymour reported receiving personal fees from Beckman Coulter and Edwards Inc. Dr Martin reported reported receiving grants paid to his institution from the US Food and Drug Administration and Bristol-Myers Squibb and serving on the medical advisory boards of Astute Medical, Grifols, and Edwards Lifesciences. Dr Warren reported serving as a consultant for Centene Corp, Worrell Inc, and BD/Carefusion; and receiving funds paid to his institution from Pfizer. No other auth",
+          "sha256_10": "5c02305533",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10665235",
+          "title": "Trends in mortality after a sepsis hospitalization: a nationwide prospective registry study from 2008 to 2021",
+          "tier": "A",
+          "text": "Trends in mortality after a sepsis hospitalization: a nationwide prospective registry study from 2008 to 2021 - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Infection . 2023 Aug 12;51(6):1773–1786. doi: 10.1007/s15010-023-02082-z Trends in mortality after a sepsis hospitalization: a nationwide prospective registry study from 2008 to 2021 Nina Vibeche Skei Nina Vibeche Skei 1 Department of Anesthesia and Intensive Care, Nord-Trondelag Hospital Trust, Levanger, Norway 2 Department of Circulation and Medical Imaging, Mid Norway Sepsis Research Center, Norwegian University of Science and Technology (NTNU), Trondheim, Norway Find articles by Nina Vibeche Skei 1, 2, ✉ , Tom Ivar Lund Nilsen Tom Ivar Lund Nilsen 3 Department of Public Health and Nursing, Norwegian University of Science and Technology (NTNU), Trondheim, Norway Find articles by Tom Ivar Lund Nilsen 3 , Randi Marie Mohus Randi Marie Mohus 2 Department of Circulation and Medical Imaging, Mid Norway Sepsis Research Center, Norwegian University of Science and Technology (NTNU), Trondheim, Norway 4 Clinic of Anesthesia and Intensive Care, St. Olav’s University Hospital, Trondheim, Norway Find articles by Randi Marie Mohus 2, 4 , Hallie C Prescott Hallie C Prescott 5 Department of Internal Medicine, University of Michigan, Ann Arbor, MI USA 6 VA Center for Clinical Management Research, Ann Arbor, MI USA Find articles by Hallie C Prescott 5, 6 , Stian Lydersen Stian Lydersen 7 Department of Mental Health, Faculty of Medicine and Health Sciences, Regional Centre for Child and Youth Mental Health and Child Welfare, Norwegian University of Science and Technology, (NTNU), Trondheim, Norway Find articles by Stian Lydersen 7 , Erik Solligård Erik Solligård 2 Department of Circulation and Medical Imaging, Mid Norway Sepsis Research Center, Norwegian University of Science and Technology (NTNU), Trondheim, Norway Find articles by Erik Solligård 2 , Jan Kristian Damås Jan Kristian Damås 2 Department of Circulation and Medical Imaging, Mid Norway Sepsis Research Center, Norwegian University of Science and Technology (NTNU), Trondheim, Norway 8 Centre of Molecular Inflammation Research, Institute for Clinical and Molecular Medicine, Norwegian University of Science and Technology (NTNU), Trondheim, Norway 9 Department of Infectious Diseases, St. Olav’s University Hospital, Trondheim, Norway Find articles by Jan Kristian Damås 2, 8, 9 , Lise Tuset Gustad Lise Tuset Gustad 2 Department of Circulation and Medical Imaging, Mid Norway Sepsis Research Center, Norwegian University of Science and Technology (NTNU), Trondheim, Norway 10 Faculty of Nursing and Health Sciences, Nord University, Levanger, Norway 11 Department of Medicine and Rehabilitation, Levanger Hospital, Nord-Trøndelag Hospital Trust, Levanger, Norway Find articles by Lise Tuset Gustad 2, 10, 11 Author information Article notes Copyright and License information 1 Department of Anesthesia and Intensive Care, Nord-Trondelag Hospital Trust, Levanger, Norway 2 Department of Circulation and Medical Imaging, Mid Norway Sepsis Research Center, Norwegian University of Science and Technology (NTNU), Trondheim, Norway 3 Department of Public Health and Nursing, Norwegian University of Science and Technology (NTNU), Trondheim, Norway 4 Clinic of Anesthesia and Intensive Care, St. Olav’s University Hospital, Trondheim, Norway 5 Department of Internal Medicine, University of Michigan, Ann Arbor, MI USA 6 VA Center for Clinical Management Research, Ann Arbor, MI USA 7 Department of Mental Health, Faculty of Medicine and Health Sciences, Regional Centre for Child and Youth Mental Health and Child Welfare, Norwegian University of Science and Technology, (NTNU), Trondheim, Norway 8 Centre of Molecular Inflammation Research, Institute for Clinical and Molecular Medicine, Norwegian University of Science and Technology (NTNU), Trondheim, Norway 9 Department of Infectious Diseases, St. Olav’s University Hospital, Trondheim, Norway 10 Faculty of Nursing and Health Sciences, Nord University, Levanger, Norway 11 Department of Medicine and Rehabilitation, Levanger Hospital, Nord-Trøndelag Hospital Trust, Levanger, Norway ✉ Corresponding author. Received 2023 Mar 30; Accepted 2023 Aug 1; Issue date 2023. © The Author(s) 2023, corrected publication 2023 Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/ . PMC Copyright notice PMCID: PMC10665235 PMID: 37572240 This article has been corrected. See Infection. 2023 Sep 21;51(6):1871 . Abstract Background Few studies have reported on mortality beyond one year after sepsis. We aim to describe trends in short- and",
+          "sha256_10": "9ff1f7c562",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://psnet.ahrq.gov/issue/incidence-and-trends-sepsis-us-hospitals-using-clinical-vs-claims-data-2009-2014",
+          "title": "Incidence and trends of sepsis in US hospitals using ...",
+          "tier": "A",
+          "text": "Early identification of sepsis is essential for initiating appropriate treatment and preventing mortality. In this retrospective study, researchers used clinical data to estimate the incidence of sepsis over time at 409 academic, community, and federal hospitals over a 6-year period. They found that the incidence of sepsis remained stable during this time. Although inpatient mortality due to sepsis declined somewhat, there was no change in the combined outcome of death or discharge to hospice. [...] PubMed citation\n\nFree full text\n\nRelated editorial\n\nSave\n\nSave to your library\n\nPrintDownload PDF\n\nShare\n\nFacebook\n\nTwitter\n\nLinkedin\n\nCopy URL\n\n Cite \n\nCitation\n\nCitation Text: \nRhee C, Dantes RB, Epstein L, et al. Incidence and Trends of Sepsis in US Hospitals Using Clinical vs Claims Data, 2009-2014. JAMA. 2017;318(13):1241-1249. doi:10.1001/jama.2017.13836.\n\nCopy Citation\n\nFormat: \n\nDOI\n\nDownload Citation\n\nRelated Resources From the Same Author(s) [...] Citation Text: \nRhee C, Dantes RB, Epstein L, et al. Incidence and Trends of Sepsis in US Hospitals Using Clinical vs Claims Data, 2009-2014. JAMA. 2017;318(13):1241-1249. doi:10.1001/jama.2017.13836.\n\nCopy Citation\n\nFormat: \n\nDownload Citation\n\n\n\nSave\n\nSave to your library\n\nPrintDownload PDF\n\nShare\n\nFacebook\n\nTwitter\n\nLinkedin\n\nCopy URL\n\nAugust 20, 2018\n\nRhee C, Dantes RB, Epstein L, et al. JAMA. 2017;318(13):1241-1249.\n\nView more articles from the same authors.",
+          "sha256_10": "65fd4a173e",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sepsis",
+          "title": "Sepsis",
+          "tier": "A",
+          "text": "Sepsis - Wikipedia Jump to content From Wikipedia, the free encyclopedia Life-threatening response to infection For the fly, see Sepsis (fly) . Medical condition Sepsis Skin blotching and inflammation caused by sepsis Pronunciation / ˈ s ɛ p s ɪ s / Specialty Infectious disease , critical care medicine , emergency medicine Symptoms Fever increased heart rate low blood pressure increased breathing rate low urine output absent or near absent urine output severe pain confusion [ 1 ] Complications Multiple organ dysfunction syndrome temporary, transient, or permanent organ damage Usual onset May be rapid (less than three hours) or prolonged (several days) [ citation needed ] Causes Immune response triggered by an infection [ 2 ] [ 3 ] Risk factors Young or old age cancer diabetes major trauma burns [ 1 ] Diagnostic method Sequential organ failure assessment (SOFA) score [ 4 ] , Systemic inflammatory response syndrome (SIRS) criteria [ 2 ] Prevention Influenza vaccination , vaccines , pneumonia vaccination [ citation needed ] Treatment Intravenous fluids , antimicrobials , vasopressors , [ 1 ] [ 5 ] blood filtration or dialysis Prognosis Mortality: sepsis ~30%, septic shock ~80%. The mortality may be lower if treated aggressively and early, depending on the organism and disease, the patient's previous health, and the abilities of the treatment location and its staff. Frequency In 2017, there were 48.9 million cases and 11 million sepsis-related deaths worldwide (according to WHO) Sepsis (also referred to as blood poisoning) is a potentially life-threatening condition that arises when the body's dysregulated response to infection causes injury to its own tissues and organs. [ 4 ] [ 6 ] This initial stage of sepsis is followed by dysregulation of the immune system . [ 7 ] Common signs and symptoms include fever , increased heart rate , increased breathing rate , and confusion . [ 1 ] There may also be symptoms related to a specific infection, such as a cough with pneumonia , or painful urination with a kidney infection . [ 2 ] The very young, old, and people with a weakened immune system may not have any symptoms specific to their infection, and their body temperature may be low or normal instead of constituting a fever. [ 2 ] Severe sepsis may cause organ dysfunction and significantly reduced blood flow. [ 8 ] The presence of low blood pressure , high blood lactate , or low urine output may suggest poor blood flow. [ 8 ] Septic shock is low blood pressure due to sepsis that does not improve after fluid replacement or requires medications to raise the blood pressure. [ 8 ] [ 9 ] Sepsis is caused by many organisms, including bacteria, viruses, and fungi. [ 10 ] Gram-negative and Gram-positive bacteria are the most common causes of sepsis; when caused by bacteria, it is also referred to as septicaemia. Viral pathogens and diarrhoeal illnesses are common causes in children. [ 9 ] In 60–70% of cases, an infectious pathogen is found. [ 9 ] Common locations for the primary infection include the lungs, brain, urinary tract , skin, and abdominal organs . [ 2 ] Risk factors include being very young or old, a weakened immune system from conditions such as cancer or diabetes , major trauma , and burns . [ 1 ] A shortened sequential organ failure assessment score (SOFA score), known as the quick SOFA score (qSOFA), has replaced the SIRS system of diagnosis. [ 4 ] qSOFA criteria for sepsis include at least two of the following three: increased breathing rate, change in the level of consciousness, and low blood pressure. [ 4 ] Sepsis guidelines recommend obtaining blood cultures before starting antibiotics; however, the diagnosis does not require the blood to be infected . [ 2 ] Medical imaging is helpful when looking for the possible location of the infection. [ 8 ] Other potential causes of similar signs and symptoms include anaphylaxis , adrenal insufficiency , low blood volume , heart failure , and pulmonary embolism . [ 2 ] Sepsis requires immediate treatment with intravenous fluids and antimicrobial medications. [ 1 ] [ 5 ] Ongoing care and stabilization often continues in an intensive care unit . [ 1 ] If an adequate trial of fluid replacement is not enough to maintain blood pressure, then the use of medications that raise blood pressure becomes necessary. [ 1 ] Mechanical ventilation and dialysis may be needed to support the function of the lungs and kidneys, respectively. [ 1 ] A central venous catheter and arterial line may be placed for access to the bloodstream and to guide treatment. [ 8 ] Other helpful measurements include cardiac output and superior vena cava oxygen saturation . [ 8 ] People with sepsis need preventive measures for deep vein thrombosis , stress ulcers , and pressure ulcers unless other conditions prevent such interventions. [ 8 ] Some people might benefit from tight control of blood sugar levels with insulin . [ 8 ] The use of corticosteroids is controversial, with some reviews finding benefit, [ 11 ] [ 12 ] others not. [ 13 ] A person's age, immune system function, the virulence of the pathogen causing infection, and the amount of microorganisms in the body causing infection (pathogen burden) all affect the incidence, severity, and prognosis of sepsis. [ 9 ] [ 14 ] The risk of death from sepsis is as high as 30%, while for severe sepsis it is as high as 50%, and the risk of death from septic shock is 80%. [ 15 ] [ 16 ] [ 14 ] Sepsis affected about 49 million people in 2017, with 11 million deaths (1 in 5 deaths worldwide). [ 17 ] In the developed world , approximately 0.2 to 3 people per 1000 are affected by sepsis yearly. [ 14 ] [ 18 ] Rates of disease have been increasing. [ 8 ] 85% of cases occurred in low or middle income countries with 40% of cases worldwide occurring in Sub-Saharan Africa . [ 9 ] Some data indicate that sepsis is more common among men than women; [ 2 ] however, other data show a greater prevalence of the disease among women. [ 17 ] Video summary ( scrip",
+          "sha256_10": "d10ee6d786",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.mdedge.com/internalmedicine/article/147265/infectious-diseases/increase-sepsis-incidence-stable-2009-2014?channel=234",
+          "title": "Increase in sepsis incidence stable from 2009 to 2014",
+          "tier": "C",
+          "text": "Increase in sepsis incidence stable from 2009 to 2014 | MDedge ADVERTISEMENT Increase in sepsis incidence stable from 2009 to 2014 September 15, 2017 | Internal Medicine Richard Franki FROM JAMA The trend for sepsis incidence from 2009 to 2014, “calculated relative to the observed 2014 rates,” was a stable increase of 0.6% per year using the more accurate of two forms of analysis, investigators reported. The incidence of sepsis was an adjusted 5.9% among hospitalized adults in 2014, with in-hospital mortality of 15%, according to a retrospective cohort study published online Sept. 13 in JAMA. “Most studies [of sepsis incidence] have used claims data, but increasing clinical awareness, changes in diagnosis and coding practices, and variable definitions have led to uncertainty about the accuracy of reported trends,” wrote Chanu Rhee, MD , of Harvard Medical School, Boston, and his associates (JAMA. 2017 Sep 13. doi: 10.1001/jama.2017.13836 ). They used two methods – one involving claims-based estimates using ICD-9-CM codes and the other based on clinical data from electronic health records (EHRs) – to analyze data for more than 2.9 million adults admitted to 409 U.S. academic, community, and federal acute-care hospitals in 2014. The claims-based “explicit-codes” approach used discharge diagnoses of severe sepsis (995.92) or septic shock (785.52), while the EHR-based, clinical-criteria method included blood cultures, antibiotics, and concurrent organ dysfunction with or without the criterion of a lactate level of 2.0 mmol/L or greater, the investigators said. The explicit-codes approach produced an increase of 10.3% per year in sepsis incidence from 2009 to 2014, compared with 0.6% per year for the clinical-criteria approach, while in-hospital mortality declined by 7% a year using explicit codes and 3.3% using clinical criteria, Dr. Rhee and his associates reported. “EHR-based criteria were more sensitive than explicit sepsis codes on medical record review, with comparable [positive predictive value]; EHR-based criteria had similar sensitivity to implicit or explicit codes combined but higher [positive predictive value],” they said. The estimates provided by Dr. Rhee and his associates provide “a clearer understanding of trends in the incidence and mortality of sepsis in the United States but also a better understanding of the challenges in improving ICD coding to accurately document the global burden of sepsis,” Kristina E. Rudd, MD, of the University of Washington, Seattle, and her associates said in an editorial (JAMA 2017 Sep 13. doi: 10.1001/jama.2017.13697 ). The study was funded by the Centers for Disease Control and Prevention, Agency for Healthcare Research and Quality, National Institutes of Health, Department of Veterans Affairs, National Institutes of Health Clinical Center, and National Institute of Allergy and Infectious Diseases. Three of Dr. Rhee’s associates reported receiving personal fees from private companies or serving on advisory boards or as consultants. No other authors reported disclosures. Dr. Rudd and her associates had no conflicts of interest to report. rfranki@frontlinemedcom.com × ADVERTISEMENT ADVERTISEMENT ADVERTISEMENT",
+          "sha256_10": "11284eeaf1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2654187",
+          "title": "Incidence and Trends of Sepsis in US Hospitals, 2009-2014",
+          "tier": "C",
+          "text": "by C Rhee · 2017 · Cited by 2265 — Hospital mortality was 25.5% among patients with hospital-onset sepsis vs 13.4% for patients with sepsis present on admission (difference, 12.1%",
+          "sha256_10": "54b42cdf78",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/sepsis",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.mdedge.com/familymedicine/article/147265/infectious-diseases/increase-sepsis-incidence-stable-2009-2014",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.who.int/news-room/fact-sheets/detail/sepsis",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves medical statistics and mortality trends over a specific historical period (2009-2014), which requires empirical data and scientific studies to verify."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Sepsis related mortality has remained stable between 2009-2014.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:34:39.874247+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 25331,
+        "output_tokens": 5706
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 102,
+          "output_tokens": 358
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 148,
+          "output_tokens": 144
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 342,
+          "output_tokens": 546
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6192,
+          "output_tokens": 1542
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5930,
+          "output_tokens": 1056
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6261,
+          "output_tokens": 924
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6356,
+          "output_tokens": 1136
+        }
+      ]
+    }
+  }
+}

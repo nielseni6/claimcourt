@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_sf02",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 3,
+    "claim": "The 2020 U.S. presidential election was decided by widespread voter fraud.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Donald Trump, his political allies, and some conservative commentators",
+      "Donald Trump, political allies, and some media figures (e.g., One America News, Mike Lindell)",
+      "Former President Donald Trump and political allies, some media figures (e.g., One America News, Newsmax), and commentators such as Mike Lindell and Sidney Powell — but none with credible evidentiary support",
+      "The Department of Justice, CISA, federal and state courts, and bipartisan election officials"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The Department of Justice, CISA, federal and state courts, and bipartisan election officials",
+        "would_settle": "Comprehensive audits, court proceedings, and federal investigations, which have already been conducted and conclusively found no evidence of widespread fraud.",
+        "justification": "The claim has been exhaustively investigated and universally rejected by courts, the DOJ, and election officials across multiple states, with no credible evidence of widespread fraud ever produced."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "The claim has been settled by exhaustive investigations, court rulings, recounts, and bipartisan certifications confirming no widespread fraud.",
+        "justification": "Every official investigation, court ruling, recount, and bipartisan certification found no evidence of widespread voter fraud sufficient to change the 2020 election outcome; the claim persists only through political rhetoric, not credible evidence."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Donald Trump, his political allies, and some conservative commentators",
+        "would_settle": "Credible, verifiable evidence of widespread voter fraud sufficient to alter the election outcome in multiple states, validated by bipartisan election officials and courts.",
+        "justification": "Extensive investigations, audits, recounts, and over 60 court challenges found no evidence of widespread voter fraud, and the election results were certified by officials from both parties."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Former President Donald Trump and political allies, some media figures (e.g., One America News, Newsmax), and commentators such as Mike Lindell and Sidney Powell — but none with credible evidentiary support",
+        "would_settle": "Already settled: the claim has been tested through 60+ dismissed lawsuits (including by Trump-appointed judges), DOJ investigation under AG Barr, CISA review, multiple state recounts and audits (including the Trump-commissioned Cyber Ninjas audit), and bipartisan certification by state officials — none found evidence of fraud sufficient to alter the outcome",
+        "justification": "The claim is thoroughly and repeatedly debunked by every authoritative investigation that has examined it — courts, the DOJ, CISA, state election officials from both parties, recounts, and audits all confirmed the results. The persistence of the belief is sustained by political messaging rather than any credible evidence."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Donald Trump, political allies, and some media figures (e.g., One America News, Mike Lindell)",
+        "would_settle": "A court ruling, official investigation, or audit finding evidence of fraud sufficient to change the election outcome.",
+        "justification": "The claim has been thoroughly investigated and rejected by courts, the Department of Justice, state election officials, and cybersecurity experts, with no credible evidence of widespread fraud found."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is no credible evidentiary support for the claim that the 2020 U.S. presidential election was decided by widespread voter fraud. The Department of Justice under then-Attorney General William Barr found no evidence of fraud sufficient to change the outcome. The Cybersecurity and Infrastructure Security Agency (CISA) called the 2020 election 'the most secure election in American history.' Over 60 lawsuits challenging the results were dismissed by courts, including by judges appointed by President Trump. Multiple recounts (including in Georgia, Wisconsin, and Arizona) and state-level audits confirmed the results. State election officials from both parties certified the results. The Trump campaign's own commissioned 'Cyber Ninjas' recount in Arizona ultimately confirmed Biden's victory, though it was widely criticized for flawed methodology.",
+      "dispute_summary": "The claim is primarily advanced by former President Donald Trump and his political allies, along with some media figures (e.g., One America News, Newsmax in early 2021) and commentators such as Mike Lindell and Sidney Powell. Specific allegations have included claims about voting machines (e.g., Dominion and Smartmatic), dead voters, ballot harvesting, and statistical anomalies. These claims have been repeatedly examined and rejected by courts, election officials, cybersecurity experts, and the Department of Justice. No court, audit, or official investigation has found evidence of widespread fraud sufficient to alter the outcome.",
+      "belief_origin": "The belief appears to have originated from former President Trump in the days and weeks following the election, as he and his campaign lost a series of legal challenges and recounts. It was amplified through certain media outlets, social media, and political rallies. Pre-existing rhetoric questioning mail-in voting legitimacy (which Trump had promoted during the campaign) appears to have laid groundwork. The belief has persisted despite the absence of supporting evidence, sustained by political messaging, motivated reasoning, and ongoing partisan reinforcement rather than by any retracted study or genuine evidentiary development.",
+      "dispute_credibility": 5.0,
+      "note": "This is not a genuine live scientific or factual controversy. The dispute is overwhelmingly political and rhetorical rather than evidentiary. Every formal legal, administrative, and forensic examination conducted has rejected the claim of outcome-determinative fraud. A credibility score of 5 (rather than 0) reflects only that the dispute is real in the sense that it is sincerely held by a large political faction, not that it has any substantive evidentiary basis."
+    }
+  },
+  "manifest": {
+    "task": "The 2020 U.S. presidential election was decided by widespread voter fraud.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:28:55.853771+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4430,
+        "output_tokens": 3726
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 443,
+          "output_tokens": 919
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 746,
+          "output_tokens": 122
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 770,
+          "output_tokens": 442
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 900,
+          "output_tokens": 415
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 786,
+          "output_tokens": 1014
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 785,
+          "output_tokens": 814
+        }
+      ]
+    }
+  }
+}

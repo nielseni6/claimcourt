@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_st07",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "Community water fluoridation at recommended levels reduces tooth decay.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A minority of researchers and advocacy groups who argue that the incremental benefit is negligible in modern populations with widespread fluoride toothpaste use.",
+      "Critics including the Fluoride Action Network and some researchers question the magnitude of benefit in modern populations with widespread fluoride toothpaste use and raise safety concerns (e.g., neurodevelopmental effects at higher exposures), but do not credibly dispute the basic efficacy of recommended-level fluoridation for caries reduction.",
+      "Fluoride Action Network and some researchers citing high-exposure neurodevelopmental studies",
+      "Some researchers argue the magnitude of benefit is now marginal in modern populations due to widespread fluoride toothpaste use (the 'halo effect'), and groups like the Fluoride Action Network dispute the practice more broadly; however, these disputes concern magnitude and safety, not whether any caries-reducing effect exists."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Systematic reviews and meta-analyses comparing caries incidence in fluoridated versus unfluoridated communities, which already exist and confirm the effect.",
+        "justification": "The efficacy of community water fluoridation in reducing tooth decay is a settled consensus supported by extensive systematic reviews and major public health organizations. Credible scientific debates focus on the magnitude of this benefit in the era of widespread fluoride toothpaste use and potential neurodevelopmental risks, not on whether it reduces decay."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Critics including the Fluoride Action Network and some researchers question the magnitude of benefit in modern populations with widespread fluoride toothpaste use and raise safety concerns (e.g., neurodevelopmental effects at higher exposures), but do not credibly dispute the basic efficacy of recommended-level fluoridation for caries reduction.",
+        "would_settle": "Already settled by consistent findings from systematic reviews (Cochrane 2015) and consensus of major public health bodies (CDC, WHO, ADA).",
+        "justification": "Extensive systematic reviews and major health organizations consistently demonstrate that community water fluoridation at recommended levels (0.7 mg/L) reduces dental caries; current disputes concern the size of the incremental benefit in the fluoride-toothpaste era and potential adverse effects, not the fundamental efficacy claim."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "A minority of researchers and advocacy groups who argue that the incremental benefit is negligible in modern populations with widespread fluoride toothpaste use.",
+        "would_settle": "Decades of epidemiological data and systematic reviews (such as the Cochrane Collaboration reviews) have already established this effect, though modern research continues to monitor the precise magnitude of the benefit.",
+        "justification": "There is an overwhelming consensus among global public health organizations, backed by extensive systematic reviews, that community water fluoridation effectively reduces dental caries. While critics debate the modern magnitude of this benefit relative to other fluoride sources, the existence of a preventive effect remains a settled scientific fact."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 92.0,
+        "disputed_by": "Some researchers argue the magnitude of benefit is now marginal in modern populations due to widespread fluoride toothpaste use (the 'halo effect'), and groups like the Fluoride Action Network dispute the practice more broadly; however, these disputes concern magnitude and safety, not whether any caries-reducing effect exists.",
+        "would_settle": "Well-controlled observational studies comparing caries rates in fluoridated vs. non-fluoridated communities, or ideally randomized community trials (ethically difficult), would settle this. The existing body of evidence — including the 2015 Cochrane review and consistent findings across multiple jurisdictions — already establishes the basic efficacy claim.",
+        "justification": "The claim that fluoridation at recommended levels reduces tooth decay is supported by extensive systematic review evidence, including the Cochrane Collaboration's findings of meaningful caries reductions, and is endorsed by virtually all major public health bodies. While the magnitude of benefit in modern populations with widespread topical fluoride use is genuinely debated, and neurodevelopmental safety concerns exist at higher exposures, the core efficacy claim — that it reduces decay — is not credibly disputed by mainstream science."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Fluoride Action Network and some researchers citing high-exposure neurodevelopmental studies",
+        "would_settle": "A large, long-term randomized controlled trial comparing optimally fluoridated communities to non-fluoridated ones with modern dental care, measuring both caries rates and comprehensive health outcomes.",
+        "justification": "The core claim that fluoridation at recommended levels reduces tooth decay is supported by a vast, consistent body of evidence from major public health bodies and systematic reviews. Disputes concern the magnitude of benefit in modern contexts and potential risks at higher exposure levels, not the existence of a caries-reducing effect at recommended levels."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Extensive evidence from systematic reviews, meta-analyses, and major public health bodies supports the claim. The Cochrane Collaboration review (2015) found that water fluoridation reduces dental caries in children, with a 35% reduction in decayed, missing, and filled primary teeth and a 26% increase in caries-free children. The U.S. Centers for Disease Control and Prevention (CDC) named community water fluoridation one of the ten great public health achievements of the 20th century. The World Health Organization, American Dental Association, and numerous national health agencies endorse fluoridation at recommended levels (typically 0.7 mg/L) as safe and effective for caries prevention.",
+      "dispute_summary": "Credible disputes focus on the magnitude of benefit in modern populations with widespread fluoride toothpaste use, and on potential adverse effects. Recent studies, such as the 2019 JAMA Pediatrics study (Green et al.) and the 2023 National Toxicology Program (NTP) monograph, have reported associations between higher prenatal fluoride exposure and slightly lower IQ scores in children, though these studies largely involve fluoride levels above those recommended for water fluoridation. Critics argue that the benefit is now marginal due to the 'halo effect' from other fluoride sources, and that the risk-benefit calculus has shifted, warranting a precautionary approach. Some researchers and organizations, like the Fluoride Action Network, cite these findings to question the safety of current fluoridation practices.",
+      "belief_origin": "The belief that fluoridation is unequivocally beneficial and risk-free originated in the mid-20th century when fluoride's caries-preventive effects were first observed in naturally fluoridated areas, and before widespread use of fluoride toothpaste. Early dramatic reductions in decay (50-60%) cemented the public health narrative. As topical fluoride products became ubiquitous, the incremental benefit of water fluoridation diminished, but the original narrative persisted in institutional messaging. Conversely, recent high-profile studies on neurodevelopmental risks have fueled a counter-belief that fluoridation is harmful, sometimes overstating the direct applicability of high-exposure studies to optimally fluoridated water.",
+      "dispute_credibility": 35.0,
+      "note": "The core claim of caries reduction is well-supported, but the dispute about the current magnitude of benefit and potential neurodevelopmental risks at recommended levels is a legitimate, though minority, scientific concern. The dispute is not frivolous, but the weight of evidence and consensus still favors the claim. The credibility score reflects that a careful expert reviewer would see the dispute as raising valid questions about risk-benefit in modern contexts, but not as overturning the established evidence of efficacy."
+    }
+  },
+  "manifest": {
+    "task": "Community water fluoridation at recommended levels reduces tooth decay.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:50:32.143131+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4464,
+        "output_tokens": 3832
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 284,
+          "output_tokens": 547
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 777,
+          "output_tokens": 161
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 799,
+          "output_tokens": 741
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 927,
+          "output_tokens": 690
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 836,
+          "output_tokens": 609
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 841,
+          "output_tokens": 1084
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "claim_id": "climatefever_2170",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 5,
+    "claim": "Climate change isn't increasing extreme weather damage costs",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "false": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "IPCC, WMO, Munich Re, Swiss Re, and the climate attribution science community argue that anthropogenic climate change is increasing the frequency and intensity of specific hazards (heavy precipitation, heatwaves, coastal flooding, wildfires), driving up financial losses. Dossier items [1], [2], and [3] all support this view, with [3] explicitly stating the rise in severe storms is 'most plausibly linked to climate change.'",
+      "IPCC, WMO, major reinsurance firms, and climate attribution science community",
+      "IPCC, WMO, major reinsurers (Munich Re, Swiss Re), and climate attribution scientists who argue climate change is increasing hazard frequency/intensity and driving up losses; normalization studies (e.g., Pielke Jr.) argue socioeconomic factors dominate normalized loss trends",
+      "Roger Pielke Jr. and proponents of strict historical normalization studies, as well as some political and industry groups.",
+      "The IPCC, World Meteorological Organization (WMO), major reinsurance firms (e.g., Munich Re), and climate attribution scientists"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Roger Pielke Jr. and proponents of strict historical normalization studies, as well as some political and industry groups.",
+        "would_settle": "IPCC Assessment Reports, WMO statements, and major reinsurance firms (e.g., Munich Re, Swiss Re) which explicitly attribute a portion of rising financial losses to climate-driven hazard intensification.",
+        "justification": "The scientific and institutional consensus establishes that while socioeconomic exposure is a major driver of rising disaster costs, climate change also actively increases costs by intensifying the frequency and severity of extreme weather events, rendering the absolute negative claim false.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "IPCC, WMO, major reinsurers (Munich Re, Swiss Re), and climate attribution scientists who argue climate change is increasing hazard frequency/intensity and driving up losses; normalization studies (e.g., Pielke Jr.) argue socioeconomic factors dominate normalized loss trends",
+        "would_settle": "Longer, higher-quality loss datasets with improved normalization methods that account for changing hazard probabilities and compounding physical impacts; consensus on attribution methodologies across climate science and economics",
+        "justification": "Major scientific bodies and reinsurers cite evidence that climate change is increasing extreme weather costs, but normalization studies contend rising absolute costs are driven by exposure and vulnerability, not a detectable climate signal in normalized losses — a genuine scientific disagreement.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "The IPCC, World Meteorological Organization (WMO), major reinsurance firms (e.g., Munich Re), and climate attribution scientists",
+        "would_settle": "A definitive, universally accepted meta-analysis or consensus report that successfully isolates and quantifies the precise financial impact of climate change on extreme weather damages separate from socioeconomic factors like inflation, population growth, and coastal development.",
+        "justification": "While some economic normalization studies suggest that rising disaster costs are primarily driven by population growth and wealth accumulation in high-risk areas, major scientific bodies and insurers argue that climate change is actively increasing the frequency and severity of extreme events, thereby directly driving up damage costs.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 30.0,
+        "disputed_by": "IPCC, WMO, Munich Re, Swiss Re, and the climate attribution science community argue that anthropogenic climate change is increasing the frequency and intensity of specific hazards (heavy precipitation, heatwaves, coastal flooding, wildfires), driving up financial losses. Dossier items [1], [2], and [3] all support this view, with [3] explicitly stating the rise in severe storms is 'most plausibly linked to climate change.'",
+        "would_settle": "A comprehensive peer-reviewed attribution analysis that isolates the climate signal from socioeconomic drivers across multiple hazard types globally, combined with consensus statements from IPCC AR6 and major reinsurance firms, would settle this. The current state of evidence shows the mainstream scientific and insurance consensus rejects the claim, but a minority normalization literature (Pielke Jr. et al.) provides a credible counterargument that has not been fully resolved.",
+        "justification": "The claim is too absolute. The dossier evidence (items 1, 2, 3) and mainstream scientific consensus (IPCC, WMO, attribution science, major reinsurers) all indicate climate change IS contributing to increased extreme weather damage costs, though socioeconomic factors (exposure, vulnerability) also play significant roles. However, the dispute map identifies a genuine minority view (Pielke Jr.'s normalization studies) arguing that inflation- and wealth-adjusted losses show no statistically significant climate signal, particularly for US hurricanes. This constitutes credible disagreement among experts.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "IPCC, WMO, major reinsurance firms, and climate attribution science community",
+        "would_settle": "A comprehensive meta-analysis of attribution studies isolating the climate signal from socioeconomic factors in global disaster loss trends.",
+        "justification": "The claim is contradicted by evidence showing climate change is increasing the frequency/intensity of extreme weather, driving up costs. Evidence [1] and [2] explicitly state climate change is causing heavier downpours, intensifying storms, and increasing certain disaster types, while [3] projects trillions in future damages linked to climate change.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "The primary support for the claim relies on 'normalization' studies of historical disaster losses (most notably associated with researcher Roger Pielke Jr.). These studies argue that when absolute economic damages are adjusted for inflation, population growth, and wealth accumulation in vulnerable areas, the long-term trend in normalized losses (particularly for US hurricanes) does not show a statistically significant upward trend. Proponents argue that rising absolute costs are driven overwhelmingly by socioeconomic factors—such as increased development in hazard-prone areas—rather than a detectable climate signal.",
+      "dispute_summary": "The claim is strongly disputed by the IPCC, the World Meteorological Organization (WMO), major reinsurance firms (e.g., Munich Re, Swiss Re), and the broader climate attribution science community. They argue that anthropogenic climate change is increasing the frequency and intensity of specific hazards (e.g., heavy precipitation, heatwaves, coastal flooding, and wildfires), which directly drives up financial losses. Recent event attribution studies and analyses of global loss databases increasingly isolate the climate signal in rising costs, arguing that traditional normalization models often fail to account for the compounding physical impacts of climate change on modern infrastructure.",
+      "belief_origin": "The belief stems from a narrow reliance on older normalization literature that struggled to detect a climate signal in normalized hurricane losses against the overwhelming statistical noise of socioeconomic growth. It is also amplified by motivated messaging from political and industry groups seeking to minimize the economic urgency of climate mitigation by attributing all rising disaster costs to poor land-use planning, zoning, and population growth.",
+      "dispute_credibility": 90.0,
+      "note": "While socioeconomic exposure (building in harm's way) remains a massive driver of historical absolute loss increases, the blanket claim that climate change 'isn't' increasing costs is rejected by current scientific consensus. Modern attribution science and reinsurance risk models clearly identify climate change as a compounding and accelerating driver of extreme weather damages, particularly for perils like inland flooding, severe convective storms, and wildfires."
+    },
+    "dossier": {
+      "claim_id": 5,
+      "queries": [
+        "climate change extreme weather damage costs",
+        "is climate change increasing weather damage costs",
+        "climate change not increasing extreme weather damage costs debunked",
+        "extreme weather damage costs rising fact check",
+        "Climate change isn't increasing extreme weather damage costs debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:10:07.004667+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.weatherapi.com/",
+          "title": "Weather in global",
+          "tier": "C",
+          "text": "Free Weather API - WeatherAPI.com JSON and XML Weather API and Geolocation Developer API Designed for developers by developers, Weather API is the ultimate weather and geolocation API trusted by 850,000+ users worldwide. Integrate weather in . Sign Up View Docs Real Time, Forecasted, Future, Marine and Historical Weather Free Weather Forecast in JSON and XML for commercial and non-commercial use Real-time Weather API Real-time or current JSON weather and XML weather API provides access to near real-time weather information including pollen for millions of locations worldwide by global collaborations of weather stations and high resolution local weather models. Learn more → Historical and Future Weather 14 day daily, hourly and 15 min interval weather forecast, future weather (upto 365 days ahead), solar irradiance, pollen, marine weather and hourly historical weather (from 2010 onwards) for millions of cities and towns around the world in JSON and XML format. Learn more → Geolocation API Air Quality Data, Pollen, Time zone, Astronomy, IP lookup, Sports API, Currency API, Map API and Geo API. Learn more → Technology Lightweight XML and JSON format with 200 ms average response time. Bulk request with complete weather API documentation. APIs auto select using AI and machine learning from our global weather stations and high resolution weather models to deliver most reliable weather for given location anywhere in the world. View docs → View All Features High Resolution, Real time, Commercial and non-commercial use JSON and XML Weather API Access to real time global weather stations and millions of high resolution (1 to 11 km) weather points for Hourly, Daily and 15 min interval weather, history, marine, astronomy, solar irradiance, air quality data, pollen, evapotranspiration, sports, bulk request and much more. 1 Upgrade Anytime Signup for Free Weather API and then upgrade at anytime. No long term commitments. 2 Scalable with 99.99% uptime We manage the infrastructure, hardware and network. While you simply enjoy the weather forecast data and leave rest on us. 3 Launch All data in lightweight, simple and easy JSON and XML format. Bulk request. Current Weather Example Forecast Example History Example Search/Autocomplete Example Astronomy Example { \"location\": { \"name\": \"London\", \"region\": \"City of London, Greater London\", \"country\": \"United Kingdom\", \"lat\": 51.52, \"lon\": -0.11, \"tz_id\": \"Europe/London\", \"localtime_epoch\": 1613896955, \"localtime\": \"2021-02-21 8:42\" }, \"current\": { \"last_updated_epoch\": 1613896210, \"last_updated\": \"2021-02-21 08:30\", \"temp_c\": 11, \"temp_f\": 51.8, \"is_day\": 1, \"condition\": { \"text\": \"Partly cloudy\", \"icon\": \"//cdn.weatherapi.com/weather/64x64/day/116.png\", \"code\": 1003 }, \"wind_mph\": 3.8, \"wind_kph\": 6.1, \"wind_degree\": 220, \"wind_dir\": \"SW\", \"pressure_mb\": 1009, \"pressure_in\": 30.3, \"precip_mm\": 0.1, \"precip_in\": 0, \"humidity\": 82, \"cloud\": 75, \"feelslike_c\": 9.5, \"feelslike_f\": 49.2, \"vis_km\": 10, \"vis_miles\": 6, \"uv\": 1, \"gust_mph\": 10.5, \"gust_kph\": 16.9, \"air_quality\": { \"co\": 230.3, \"no2\": 13.5, \"o3\": 54.3, \"so2\": 7.9, \"pm2_5\": 8.6, \"pm10\": 11.3, \"us-epa-index\": 1, \"gb-defra-index\": 1 } } } { \"location\": { \"name\": \"London\", \"region\": \"City of London, Greater London\", \"country\": \"United Kingdom\", \"lat\": 51.52, \"lon\": -0.11, \"tz_id\": \"Europe/London\", \"localtime_epoch\": 1572750327, \"localtime\": \"2019-11-03 3:05\" }, \"current\": { \"temp_c\": 9, \"temp_f\": 48.2, \"is_day\": 0, \"condition\": { \"text\": \"Clear\", \"icon\": \"//cdn.weatherapi.com/weather/64x64/night/113.png\", \"code\": 1000 }, \"wind_mph\": 6.9, \"wind_kph\": 11.2, \"wind_degree\": 220, \"wind_dir\": \"SW\", \"pressure_mb\": 979, \"pressure_in\": 29.4, \"precip_mm\": 0, \"precip_in\": 0, \"humidity\": 81, \"cloud\": 0, \"feelslike_c\": 7.2, \"feelslike_f\": 45, \"vis_km\": 10, \"vis_miles\": 6, \"uv\": 0, \"gust_mph\": 16.3, \"gust_kph\": 26.3 }, \"forecast\": { \"forecastday\": [ { \"date\": \"2019-11-03\", \"date_epoch\": 1572739200, \"day\": { \"maxtemp_c\": 13.2, \"maxtemp_f\": 55.8, \"mintemp_c\": 9.2, \"mintemp_f\": 48.6, \"avgtemp_c\": 10.9, \"avgtemp_f\": 51.7, \"maxwind_mph\": 12.1, \"maxwind_kph\": 19.4, \"totalprecip_mm\": 1.1, \"totalprecip_in\": 0.04, \"avgvis_km\": 10, \"avgvis_miles\": 6, \"avghumidity\": 73, \"condition\": { \"text\": \"Heavy rain at times\", \"icon\": \"//cdn.weatherapi.com/weather/64x64/day/305.png\", \"code\": 1192 }, \"uv\": 1 }, \"astro\": { \"sunrise\": \"06:57 AM\", \"sunset\": \"04:30 PM\", \"moonrise\": \"01:27 PM\", \"moonset\": \"09:45 PM\", \"moon_phase\": \"Waxing Crescent\", \"moon_illumination\": \"39\" }, \"hour\": [ { \"time_epoch\": 1572739200, \"time\": \"2019-11-03 00:00\", \"temp_c\": 10, \"temp_f\": 50, \"is_day\": 0, \"condition\": { \"text\": \"Partly cloudy\", \"icon\": \"//cdn.weatherapi.com/weather/64x64/night/116.png\", \"code\": 1003 }, \"wind_mph\": 12.1, \"wind_kph\": 19.4, \"wind_degree\": 229, \"wind_dir\": \"SW\", \"pressure_mb\": 979, \"pressure_in\": 29.4, \"precip_mm\": 0, \"precip_in\": 0, \"humidity\": 69, \"cloud\": 39, \"feelslike_c\": 7.4, \"feelslike_f\": 45.3, \"windchill_c\": 7.4, \"windchill_f\": 45.3, \"heatindex_c\": 10, \"heatindex_f\": 50, \"dewpoint_c\": 4.5, \"dewpoint_f\": 40.1, \"will_it_rain\": 0, \"chance_of_rain\": \"0\", \"will_it_snow\": 0, \"chance_of_snow\": \"0\", \"vis_km\": 10, \"vis_miles\": 6 }, { \"time_epoch\": 1572742800, \"time\": \"2019-11-03 01:00\", \"temp_c\": 9.9, \"temp_f\": 49.8, \"is_day\": 0, \"condition\": { \"text\": \"Partly cloudy\", \"icon\": \"//cdn.weatherapi.com/weather/64x64/night/116.png\", \"code\": 1003 }, \"wind_mph\": 10.5, \"wind_kph\": 16.9, \"wind_degree\": 229, \"wind_dir\": \"SW\", \"pressure_mb\": 979, \"pressure_in\": 29.4, \"precip_mm\": 0, \"precip_in\": 0, \"humidity\": 69, \"cloud\": 29, \"feelslike_c\": 7.6, \"feelslike_f\": 45.7, \"windchill_c\": 7.6, \"windchill_f\": 45.7, \"heatindex_c\": 9.9, \"heatindex_f\": 49.8, \"dewpoint_c\": 4.5, \"dewpoint_f\": 40.1, \"will_it_rain\": 0, \"chance_of_rain\": \"0\", \"will_it_snow\": 0, \"chance_of_snow\": \"0\", \"vis_km\": 10, \"vis_miles\": 6 }, { \"time_epoch\": 1572746400, \"time\": \"2019-11-03 02:00\", \"temp_c\": 9.8, \"temp_f\": 49.6, \"is_day\": 0, \"condition\": { \"text\": \"Partly cloudy\", \"icon\": \"//cd",
+          "sha256_10": "1bcae72daf",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2026/january/natural-disaster-costs-2025",
+          "title": "Global Natural Disaster Damage Topped $220 Billion in 2025",
+          "tier": "C",
+          "text": "Global Natural Disaster Damage Topped $220 Billion in 2025 Skip to content A firefighter walks past a burning liquor store during the Eaton fire in the Altadena area of Los Angeles County, California, on 8 January 2025. More than 15,000 buildings were damaged or detroyed in multiple wildfires that erupted around America's second biggest city, forcing tens of thousands of people from their homes. (Photo by JOSH EDELSON/AFP via Getty Images) National security Emergency preparedness, response, & recovery Climate and energy security Global Natural Disaster Damage Topped $220 Billion in 2025 By Claire Meyer 14 January 2026 Today in Security Record-breaking heatwaves, cyclones, heavy rainfall, and wildfires made 2025 one of the costliest years globally for climate disasters. Damage reached approximately $224 billion—only $108 billion of which was covered by insurers, according to new numbers from multinational insurance firm Munich Re. Around 17,200 people were killed in natural disasters worldwide last year—significantly more than in 2024 (11,000 people killed), but below the 10-year average of 17,800. Non-peak perils such as wildfires and severe storms drove up insured catastrophe losses last year. Peak perils, including major hurricanes and earthquakes, still affected some regions, but the number of non-peak events significantly increased overall costs, according to data from insurer Howden. The reports largely did not account for extreme heat , drought, and other prolonged climate-related challenges, even though parts of the world experienced record-breaking temperatures last year. Here’s how different regions were affected in 2025. Asia Nearly a third of global economic losses from natural disasters last year occurred in Asia. Losses cost around $73 billion, but only $9 billion was insured, Munich Re reported . The March 2025 earthquake in Myanmar , Thailand, China, and Vietnam was the second largest natural disaster in 2025, the insurer found, with 4,500 fatalities, $12 billion in overall losses, and $1.5 billion in insured losses. “The earthquake—which occurred in the trembler-prone region home to the megacity of Mandalay—happened along the Sagaing Fault, which runs through Myanmar from north to south,” Munich Re said. “Of the overall losses amounting to approximately US$ 12 billion, only a small share was insured. Even in Bangkok—approximately 1,000 km from the epicentre—there was earthquake damage mainly attributable to the deep and soft alluvial soil beneath the Thai capital, which amplifies tectonic activity.” The Myanmar earthquake also had the highest number of fatalities of any natural disaster last year, followed by an earthquake in Afghanistan in early September. In the northwestern Pacific, most tropical cyclones tracked south, sparing Japan but hitting more Southeast Asian countries, including Thailand, Vietnam, Indonesia, the Philippines, and China. Tropical Cyclone Ditwah was Asia-Pacific’s third costliest disaster last year, devastating Sri Lanka and parts of India. Intense rainfall led to extreme flooding and landslides. Approximately 650 people were killed in the storm that caused total losses of around $4 billion. “In addition, the storms coincided with a very intense rainy season,” Munich Re said. “Many regions experienced multiple downpours, with hundreds of mm of precipitation falling quickly; 1 mm of rainfall corresponds to 1 litre per square metre. This led to severe flooding in several countries.” In Australia, 2025 was the second most expensive year since 1980 for overall losses from natural disasters. Cyclone Alfred in February and flooding in May resulted in major damage, followed by losses during thunderstorm season in October and November. United States For the first time in a decade, no hurricanes hit U.S. shores in 2025. But U.S. disaster damage costs reached above $115 billion anyway, driven by the Los Angeles wildfires and a series of severe thunderstorms, according to non-profit group Climate Central. More than half of the disaster costs for the year—upwards of $61 billion—were tied to the Los Angeles wildfires. Insured losses from the wildfires reached $35 billion or higher; more than 15,000 structures were destroyed or damaged . Thirty people died in the fires. The LA County widlfires were the most expensive wildfire disaster recorded, Munich Re said. Elsewhere, severe storms caused largescale damage across broad swaths of the United States. Climate change is causing heavier downpours and intensifying storms, and increased property development has expanded the amount of losses possible, according to The New York Times . For every 1 degree Celsius (1.8 degrees Fahrenheit) of global warming, the air can hold about 7 percent more moisture, resulting in more damaging storms. Hail may form less frequently, but when it does, hailstones are growing larger. Tornado outbreaks are changing location, pushing outside the traditional “Tornado Alley” of the Great Plains toward the Southeast and other states that are less prepared for them. Those shifting risks have also had significant effects on insurance and home affordability. Climate Central’s tally showed that 2025 was the least costly year for disasters in the United States since 2019, but well above the $67 billion annual average since 1980. The costliest year for the United States was 2017 ($405.2 billion), driven primarily by a painful hurricane season that hit Texas, Florida, and parts of the Caribbean. “The increasing number and cost of weather and climate disasters in the U.S. result from a combination of increased exposure (more assets at risk), vulnerability (how much damage a hazard of given intensity causes at a location), and changes in the frequency of some types of extreme weather that lead to billion-dollar disasters,” Climate Central said. Climate Central took over the “billion-dollar disaster” database last year after the Trump administration announced the government would stop tracking this da",
+          "sha256_10": "87beb169d3",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climatecentral.org/climate-services/billion-dollar-disasters",
+          "title": "U.S. Billion-Dollar Weather and Climate Disasters",
+          "tier": "C",
+          "text": "U.S. Billion-Dollar Weather and Climate Disasters | Climate Central U.S. Billion-Dollar Weather and Climate Disasters Continuing NOAA's dataset. Climate Central now stewards it with the same methodology and lead scientist, Adam Smith . Recently, Smith spoke with S&P Global about the rise of billion-dollar disasters. Climate Central maintains this comprehensive database tracking U.S. weather and climate disasters since 1980 where overall damages/costs reached or exceeded $1 billion (including Consumer Price Index (CPI) adjustment to 2026 ). As of March 2026 , the U.S. has sustained 431 such events, with a total cost exceeding $3.1 trillion . CPI-Adjusted Costs CPI-Adjusted: All costs are adjusted for inflation to 2026 dollars using the U.S. Bureau of Labor Statistics' Consumer Price Index (CPI). All years 1980–2026 Year to date 2026 Last 10 years 2017–2026 All years ( 1980–2026 ) 431 Events $3.1 trillion Total Cost 17,370 Deaths Potential Events Several potential billion-dollar events from 2026 are still being assessed: Hawaii Flooding mid-March Northeast Winter Storm February 9-11 Disaster Types All types shown Drought Selected disaster type: Drought Flooding Selected disaster type: Flooding Freeze Selected disaster type: Freeze Severe Storm Selected disaster type: Severe Storm Tropical Cyclone Selected disaster type: Tropical Cyclone Wildfire Selected disaster type: Wildfire Winter Storm Selected disaster type: Winter Storm State Coming Soon All States Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware Florida Georgia Guam Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada New Hampshire New Jersey New Mexico New York North Carolina North Dakota Ohio Oklahoma Oregon Pennsylvania Puerto Rico Rhode Island South Carolina South Dakota Tennessee Texas Utah Vermont Virgin Islands Virginia Washington West Virginia Wisconsin Wyoming Region Coming Soon All Regions Central Climate Region East North Central Climate Region Great Lakes States Gulf Coast States Northeast Climate Region Northwest Climate Region South Climate Region Southeast Climate Region Southern Plains Southwest Climate Region Tornado Alley West Climate Region West North Central Climate Region Metric Cost Frequency 1980-2026 United States Billion-Dollar Disaster Year-to-Date Event Cost (CPI-Adjusted) Month-by-month accumulation of billion-dollar disasters for each year on record. The colored lines represent the top 6 years for most billion-dollar disasters. The dark gray line shows the average. All other years are colored light gray. US Summary Methodology and Data Sources As of July 28, 2025, Climate Central manages and maintains this billion-dollar disaster dataset, building upon the foundational work established by NOAA's National Centers for Environmental Information (NCEI). This dataset tracks and evaluates weather and climate events in the U.S. that have significant economic and societal impacts, providing critical insights into the growing costs of extreme weather in a changing climate. The billion-dollar disasters analysis demonstrates the economic impact of extreme weather and climate events in inflation-adjusted dollars, helping communicate the real-world consequences of climate change to communities, policymakers, and the public. As Climate Central continues this important work, we emphasize that disaster impacts result from a combination of increased risk and climate variability. The increase in population and material wealth over recent decades contributes to rising costs, particularly as development has expanded into vulnerable areas like coasts, the wildland-urban interface, and river floodplains. Vulnerability is especially high where building codes are insufficient for reducing damage from extreme events. This increasing exposure and vulnerability helps explain why the 2010-2019 decade is far costlier than previous decades (all inflation-adjusted to current dollars). The methodology and data sets are documented in peer-reviewed literature and continue to be refined and improved. The increasing number and cost of weather and climate disasters in the U.S. result from a combination of increased exposure (more assets at risk), vulnerability (how much damage a hazard of given intensity causes at a location), and changes in the frequency of some types of extreme weather that lead to billion-dollar disasters (National Academies of Sciences, Engineering, and Medicine. Compounding Disasters in Gulf Coast Communities 2020-2021: Impacts, Findings, and Lessons (2024); Multi-Hazard Mitigation Council. Natural Hazard Mitigation Saves (2019)). Research shows that climate variability can alter the frequency and intensity of certain types of extreme weather that lead to billion-dollar disasters — most notably the rise in vulnerability to drought, lengthening wildfire seasons in western states, and the potential for extreme heavy rainfall becoming more common in eastern states. Sea level rise can worsen hurricane storm surge flooding (Fifth National Climate Assessment (2023)). The original methodology for this dataset was thoroughly reviewed by NCEI in 2012, when NCEI held a workshop with economic experts and worked with consulting partners to examine possible inaccuracies and biases in data sources and methodology. This review process ensured greater consistency and confidence in year-to-year comparisons. The methodology improvements are documented in the peer-reviewed article \"U.S. Billion-Dollar Weather and Climate Disasters: Data Sources, Trends, Accuracy and Biases\" (Smith and Katz, 2013) . This research found that the net effect of all biases appears to be an underestimation of average loss, with the factor approach potentially underestimating average loss by approximately 10% to 15%, which was updated for all events, after a reanalysis of the loss data to reflect more accurate loss totals. Climate Centra",
+          "sha256_10": "082c08935d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://climate.uchicago.edu/news/u-s-weather-and-climate-disasters-could-cause-over-1-trillion-in-damage-in-next-five-years",
+          "title": "U.S. Weather and Climate Disasters Could Cause Over $1 Trillion in ...",
+          "tier": "C",
+          "text": "U.S. Weather and Climate Disasters Could Cause Over $1 Trillion in Damage in Next Five Years - The Institute for Climate and Sustainable Growth Skip to content Weather and climate disasters are an increasingly familiar and costly part of life in the United States. From tornadoes and hurricanes to wildfires and floods, these events cause billions of dollars in damage, disrupt communities, and strain public resources. A new study published in Geophysical Research Letters suggests that the economic toll is likely to grow even larger by the end of this decade, with roughly a 50–50 chance that U.S. disasters will cause more than $1 trillion in damages between 2026 and 2030. The study, led by B. B. Cael , assistant professor in the Department of Geophysical Sciences at the University of Chicago, analyzes four decades of data from the National Oceanic and Atmospheric Administration’s (NOAA) database of U.S. billion-dollar weather and climate disasters. By examining how often these events occur and how costly they have become since 1980, the research offers a clearer picture of what the next several years may bring. “There is a tendency to see the biggest disasters as isolated events,” Cael said. “But thanks to NOAA’s efforts, we now have enough data to identify the broader statistical patterns of these extreme events. Once we’ve found these patterns, we can utilize them to get a better sense of what the future might hold.” To understand these trends, Cael simplified NOAA’s billion-dollar weather and climate disaster categories into two broad buckets based on how their frequency and damages change over time. One bucket contains severe storms (such as tornadoes and hailstorms), which NOAA tracks as a separate category and which show a distinct statistical frequency. The other bucket combines all remaining disaster categories, including hurricanes (classified as a unique meteorological category), wildfires, and floods, which do not differ as clearly from one another in NOAA’s statistics on frequency and damages. The analysis shows that both buckets are becoming more frequent and more damaging, though not for the same reasons. The rise in billion-dollar severe storms is most plausibly linked to climate change, which is increasing the likelihood of extreme weather conditions. At the same time, the growing size of damages across both disaster types appears to be driven largely by social and economic factors. As populations grow and development expands, more homes, businesses, and infrastructure are exposed to harm, increasing the cost of each event. Using a statistical model that captures these changing patterns, the study estimates the range of possible economic damages over the rest of the decade. While outcomes of the model vary, the results suggest a greater than 90% chance that total U.S. disaster damages from 2026 to 2030 will exceed $500 billion, and a 54% chance they will exceed $1 trillion. The research also sheds new light on how past disasters are understood. Hurricane Katrina, which devastated the Gulf Coast—New Orleans, in particular—in 2005, is often described as a statistical anomaly in terms of economic damage. But the results of this study suggest otherwise. Statistically speaking, Katrina’s damages fall near the middle of the expected range for the single most damaging event over the last few decades. Despite these projections, the study emphasizes uncertainty rather than inevitability. Weather and climate disasters are highly variable, and the exact scale of future damages cannot be predicted with 100% accuracy. While not a crystal ball, the high probability of future events nearing the trillion-dollar mark highlights the importance of continuing to systematically track disasters and to invest in resilience and preparedness. “This kind of statistical approach cannot tell us exactly what will happen. So, we can’t say when exactly to expect the next major wildfire or Hurricane Katrina,” Cael said. “But it can serve as a guide to the range of outcomes we can expect, which is critical for planning.” About About the Institute Balancing the urgency of climate action with society’s need for sustainable growth through research, education, and international engagement What They're Saying: Our Mission and Potential for Impact Global Approach Driving impact in the countries most central to the global climate and growth challenge Building Blocks - EPIC - ETI - CSEi - Seeding new research Leadership & Staff Faculty Advisory Committee Advisory Group Visiting Fellows Alumni Community Work at UChicago Contact + Connect Education Chicago Curriculum on Climate and Sustainable Growth To understand the climate and sustainable growth challenge, students must grapple with its foundational elements, complexities, and tradeoffs from every angle. What They’re Saying: Chicago Curriculum Degree Programs Climate and Sustainable Growth Major Climate and Sustainable Growth Minor Master of Science in Climate and Energy Policy Other Academic Programs View All India Summer Fellows Program Student Life Research Opportunities Polsky Research Fellows Bartlett Fellowships DRW Fellowships Predoctoral Fellowships View All Global Experiences Students have the opportunity to connect with global stakeholders through participation in treks and major energy gatherings like COP, CERA Week and Climate Week NYC. Energy & Climate Club An undergraduate student group fostering the climate community on campus. Careers & Mentoring Internships and Funding Career Series Alumni Community Work in Climate Climate & Energy Career Fair On Campus Programs UChicago Sustainability Dialogue Green Fund Climate Case Competition Environmental Frontiers Lunch & Learn Research Research Pillars Energy, Markets, and Policy Through EPIC, we're delivering solutions rooted in markets and smart policy design. Technology and Innovation Through ETI, we're advancing energy storage technologies. Climate Systems Engineering Through CSEi, we're evaluating the ",
+          "sha256_10": "f461ed7af0",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://climateimpactstracker.com/climate-change-2026",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.facebook.com/climatepower/posts/between-2026-and-2030-extreme-weather-events-are-likely-to-cost-us-taxpayers-1-t/1432871825556612",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/climate-change-increasing-extreme-weather-damage-costs.htm",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Climate change isn't increasing extreme weather damage costs",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:11:26.526720+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 34016,
+        "output_tokens": 7950
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 297,
+          "output_tokens": 3014
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6457,
+          "output_tokens": 158
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6894,
+          "output_tokens": 1544
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6494,
+          "output_tokens": 1026
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6982,
+          "output_tokens": 760
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6797,
+          "output_tokens": 1236
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 95,
+          "output_tokens": 212
+        }
+      ]
+    }
+  }
+}

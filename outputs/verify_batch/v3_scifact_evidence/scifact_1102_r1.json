@@ -1,0 +1,335 @@
+{
+  "claim_id": "scifact_1102",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verdict": "true",
+    "agreement": 1.0,
+    "mean_confidence": 96.0,
+    "votes": {
+      "true": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 4,
+    "cited_items_union": [
+      0,
+      1
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 99.0,
+        "justification": "The provided literature explicitly demonstrates that culturing human embryonic stem cells on stiff substrates elevates integrin-dependent GSK3 and Src activity, which promotes β-catenin degradation and consequently inhibits mesodermal differentiation.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The claim is directly supported by the primary research article (Evidence 0) and its commentary (Evidence 1), which demonstrate that stiff hydrogels promote integrin-dependent GSK3/Src activity leading to β-catenin degradation and inhibition of mesoderm differentiation in hESCs.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "According to the provided studies, human embryonic stem cells cultured on stiff substrates exhibit elevated integrin-dependent activity that promotes the degradation of beta-catenin, which in turn inhibits mesodermal differentiation.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The primary paper (Przybyla et al. 2016, Cell Stem Cell) explicitly states that on stiff hydrogel matrices, hESCs show 'elevated integrin-dependent GSK3 and Src activity that promotes β-catenin degradation and inhibits differentiation,' and the commentary confirms that integrin β1 activation on stiff substrates 'inhibits β-catenin and E-cadherin expression and ultimately compromises mesoderm specification.' All three components of the claim (stiff substrates, β-catenin degradation, integrin-dependence, mesodermal differentiation inhibition) are directly supported.",
+        "cited_items": [
+          0,
+          1
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Stiff substrates generally promote, not inhibit, mesodermal differentiation, and they typically stabilize rather than degrade beta-catenin through integrin-mediated mechanotransduction pathways."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "stiff substrates inhibit mesodermal differentiation beta-catenin integrin",
+        "stiff substrates beta-catenin degradation mesoderm false",
+        "integrin-dependent beta-catenin degradation stiff substrates"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:53:08.474374+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5336327",
+          "title": "Tissue Mechanics Orchestrate Wnt-Dependent Human ... - PMC",
+          "tier": "A",
+          "text": "Tissue Mechanics Orchestrate Wnt-Dependent Human Embryonic Stem Cell Differentiation - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Cell Stem Cell . Author manuscript; available in PMC: 2017 Oct 6. Published in final edited form as: Cell Stem Cell. 2016 Jul 21;19(4):462–475. doi: 10.1016/j.stem.2016.06.018 Tissue Mechanics Orchestrate Wnt-Dependent Human Embryonic Stem Cell Differentiation Laralynne Przybyla Laralynne Przybyla 1 Center for Bioengineering and Tissue Regeneration and Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA Find articles by Laralynne Przybyla 1 , Johnathon N Lakins Johnathon N Lakins 1 Center for Bioengineering and Tissue Regeneration and Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA Find articles by Johnathon N Lakins 1 , Valerie M Weaver Valerie M Weaver 1 Center for Bioengineering and Tissue Regeneration and Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA 2 Departments of Anatomy, Bioengineering, and Therapeutic Sciences, Eli and Edythe Broad Center of Regeneration Medicine and Stem Cell Research, and The Helen Diller Family Comprehensive Cancer Center, University of California, San Francisco, San Francisco, CA 94143, USA Find articles by Valerie M Weaver 1, 2, 3, * Author information Article notes Copyright and License information 1 Center for Bioengineering and Tissue Regeneration and Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA 2 Departments of Anatomy, Bioengineering, and Therapeutic Sciences, Eli and Edythe Broad Center of Regeneration Medicine and Stem Cell Research, and The Helen Diller Family Comprehensive Cancer Center, University of California, San Francisco, San Francisco, CA 94143, USA * Correspondence: valerie.weaver@ucsf.edu 3 Lead Contact Issue date 2016 Oct 6. PMC Copyright notice PMCID: PMC5336327 NIHMSID: NIHMS852644 PMID: 27452175 The publisher's version of this article is available at Cell Stem Cell See commentary \" E-cadherin adhesion-mediated Wnt activation for mesoderm specification in human embryonic stem cells needs a soft mattress \" in Stem Cell Investig , volume 3, 77. SUMMARY Regenerative medicine is predicated on understanding the mechanisms regulating development and applying these conditions to direct stem cell fate. Embryogenesis is guided by cell-cell and cell-matrix interactions, but it is unclear how these physical cues influence stem cells in culture. We used human embryonic stem cells (hESCs) to examine whether mechanical features of the extracellular microenvironment could differentially modulate mesoderm specification. We found that, on a hydrogel-based compliant matrix, hESCs accumulate β-catenin at cell-cell adhesions and show enhanced Wnt-dependent mesoderm differentiation. Mechanistically, Src-driven ubiquitination of E-cadherin by Cbl-like ubiquitin ligase releases P120-catenin to facilitate transcriptional activity of β-catenin, which initiates and reinforces mesoderm differentiation. By contrast, on a stiff hydrogel matrix, hESCs show elevated integrin-dependent GSK3 and Src activity that promotes β-catenin degradation and inhibits differentiation. Thus, we found that mechanical features of the microenvironmental matrix influence tissue-specific differentiation of hESCs by altering the cellular response to morphogens. Graphical abstract INTRODUCTION Regenerative medicine is predicated on understanding the molecular basis of tissue-specific differentiation and then judiciously applying the appropriate soluble and physical cues to optimize stem cell fate. Although much is known about the role of morphogens and transcription factors in stem cell fate specification, less is known about how physical cues modulate stem cell behavior. Thus, while it is appreciated that mechanical cues can dramatically affect cell fate ( McBeath et al., 2004 ), little is known about how extracellular forces are translated into intracellular signals to direct tissue-specific differentiation and development. Cells undergoing the coordinated processes involved in embryonic development require dynamic and reciprocal changes in cytoskeletal organization, which affect mechanical inputs via changes in tension at cell adhesions between cells and between cells and their extracellular matrix (ECM). Indeed, many developmental processes require mechanical signaling at cell-cell adhesions ( Simôes et al., 2014 ; Weber et al., 2012 ) and tension at the cell-ECM interface ( Crawford et al., 2003 ; Pines et al., 2012 ). Consistently, knockout of E-cadherin in cell-cell adhesions is embryonic lethal during epiblast formation before implantation ( Riethmacher et al., 1995 ), while loss of integrin β1-containing cell-ECM adhesions causes embryos to degenerate soon after implantation and inhibits mesoderm formation ( Stephens et al., 1995 ). These studies imply that coordination of cell adhesions is likely a key mechanism whereby mechanics regulate tissue-specific development, though the molecular mechanisms that link cell adhesion to mechanics to direct development remain unclear. A more thorough understanding of how these signals guide developmental processes will inform the generation of differentiation strategies that faithfully recapitulate the complexity of mature tissues and organs. Tissue archite",
+          "sha256_10": "9b9b652fd0",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5182202",
+          "title": "E-cadherin adhesion-mediated Wnt activation for mesoderm specification in human embryonic stem cells needs a soft mattress - PMC",
+          "tier": "A",
+          "text": "E-cadherin adhesion-mediated Wnt activation for mesoderm specification in human embryonic stem cells needs a soft mattress - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Stem Cell Investig . 2016 Nov 14;3:77. doi: 10.21037/sci.2016.10.12 E-cadherin adhesion-mediated Wnt activation for mesoderm specification in human embryonic stem cells needs a soft mattress Andrew Sulaiman Andrew Sulaiman 1 Department of Biochemistry, Microbiology and Immunology, Faculty of Medicine, University of Ottawa, Ottawa, Canada; Find articles by Andrew Sulaiman 1 , Li Li Li Li 1 Department of Biochemistry, Microbiology and Immunology, Faculty of Medicine, University of Ottawa, Ottawa, Canada; Find articles by Li Li 1 , Lisheng Wang Lisheng Wang 1 Department of Biochemistry, Microbiology and Immunology, Faculty of Medicine, University of Ottawa, Ottawa, Canada; 2 Ottawa Institute of Systems Biology, University of Ottawa, 451 Smyth Road, Ottawa, Ontario K1H 8M5, Canada; 3 Regenerative Medicine Program, Ottawa Hospital Research Institute, Ottawa, Ontario K1H 8L6, Canada Find articles by Lisheng Wang 1, 2, 3, ✉ Author information Article notes Copyright and License information 1 Department of Biochemistry, Microbiology and Immunology, Faculty of Medicine, University of Ottawa, Ottawa, Canada; 2 Ottawa Institute of Systems Biology, University of Ottawa, 451 Smyth Road, Ottawa, Ontario K1H 8M5, Canada; 3 Regenerative Medicine Program, Ottawa Hospital Research Institute, Ottawa, Ontario K1H 8L6, Canada ✉ Correspondence to: Lisheng Wang. Department of Biochemistry, Microbiology and Immunology, Faculty of Medicine, University of Ottawa, Ottawa, Canada. Email: lisheng.wang@uottawa.ca . ✉ Corresponding author. Received 2016 Oct 15; Accepted 2016 Oct 28; Collection date 2016. 2016 Stem Cell Investigation. All rights reserved. PMC Copyright notice PMCID: PMC5182202 PMID: 28066779 See the article \" Tissue Mechanics Orchestrate Wnt-Dependent Human Embryonic Stem Cell Differentiation \" in Cell Stem Cell , volume 19 on page 462. While the roles of transcription factors and morphogens in stem cell differentiation have been well studied, little is known about how extracellular forces are translated into intracellular signals to direct tissue specific differentiation and development. A report published in Cell Stem Cell by Przybyla et al. reveal that E-cadherin-mediated cell-cell adhesion and integrin β1-medicated cell-extracellular matrix (ECM) interaction regulate Wnt/β-catenin signaling and mesoderm specification in human embryonic stem cells (hESCs) ( 1 ). By accumulating β-catenin at cell-cell adhesion, hESCs on soft gel show enhanced Wnt-dependent mesoderm differentiation. Mechanistically, E-cadherin, β-catenin, and P120-catenin at cell-cell junctions are stabilized when hESCs are cultured on soft hydrogel (400 kPa). Knockdown of E-cadherin, β-catenin or P120-catenin significantly impairs cell-cell adhesion and also diminishes mesoderm specification ( 1 ). In contrast, hESCs on stiff hydrogel express high levels of integrin β1, which activates SFK (Src-family kinases) to promote cell-ECM adhesion. Junctional stabilization of E-cadherin, P120-cadherin and β-cadherin inhibits integrin β1 activity in hESCs on soft hydrogel. Conversely, integrin β1 activation destabilizes the cell-cell adhesion, inhibits β-catenin and E-cadherin expression and ultimately compromises mesoderm specification ( 1 ). E-cadherin is a transmembrane glycoprotein that mediates calcium-dependent, homophilic cell-cell adhesion in all epithelial tissues including hESCs. Cytoplasmic tails of E-cadherin bind to its cytoplasmic partners P120-catenin and β-catenin proteins. β-catenin plays an important role in structural organization and E-cadherin function by linking E-cadherin to the actin cytoskeleton through α-catenin ( 2 , 3 ). β-catenin is also a pivotal effector of the canonical Wnt signaling pathway via association with the transcription factor—T cell factor (TCF) in the nucleus ( 3 ). It is well known that Wnt/β-catenin signaling is one of potent drivers for mesoderm differentiation. The stabilization and accumulation of β-catenin in the cytoplasm is crucial for Wnt signaling. One of interesting observations made by Przybyla et al. ( 1 ) is the stabilization and rapid release of β-catenin in cell-cell adhesion in hESCs on soft but not stiff substrates. Upon morphogen stimulation, abundant β-catenin in cell-cell adhesion is quickly released to cytoplasm and subsequently enters nucleus to initiate the mesoderm gene transcription essential for epithelial-to-mesenchymal transition (EMT) and tissue-specific differentiation ( 1 ). It appears that Cbl-Like 1 (CBLL1) and SFKs are involved in the above regulation. CBLL1 is an E3 ubiquitin ligase capable of promoting the internalization of E-cadherin. CBLL1 is activated by SFKs, and SFKs is stimulated by integrin β1-medicated cell-ECM adhesion. The majority of the SFKs in hESCs on the soft gels are inactivated and localized at cell-cell junctions due to the formation of cell-cell adhesion. Morphogen stimulation of hESCs on soft gels leads to activation of SFKs in cell-cell junctions within 2 h, which induces a rapid release of abundant β-catenin from cell-cell adhesion through CBLL1-mediated E-cadherin endocytosis. Concurrently, P120-catenin is also released from cell-cell adhesion into cytoplasm, which further enhances transcriptional",
+          "sha256_10": "45bcae580e",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525202",
+          "title": "Substrate Stiffness Modulates TGF-β Activation and ECM ...",
+          "tier": "A",
+          "text": "Substrate Stiffness Modulates TGF-β Activation and ECM-Associated Gene Expression in Fibroblasts - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Bioengineering (Basel) . 2023 Aug 23;10(9):998. doi: 10.3390/bioengineering10090998 Substrate Stiffness Modulates TGF-β Activation and ECM-Associated Gene Expression in Fibroblasts Brijesh Kumar Verma Brijesh Kumar Verma 1 Centre for Biosystems Science and Engineering, Indian Institute of Science, Bengaluru 560012, India Conceptualization, Methodology, Formal analysis, Investigation, Writing – original draft Find articles by Brijesh Kumar Verma 1 , Aritra Chatterjee Aritra Chatterjee 1 Centre for Biosystems Science and Engineering, Indian Institute of Science, Bengaluru 560012, India Methodology, Formal analysis, Investigation, Writing – review & editing Find articles by Aritra Chatterjee 1 , Paturu Kondaiah Paturu Kondaiah 2 Department of Developmental Biology and Genetics, Indian Institute of Science, Bengaluru 560012, India Conceptualization, Methodology, Writing – review & editing, Supervision Find articles by Paturu Kondaiah 2, * , Namrata Gundiah Namrata Gundiah 3 Department of Mechanical Engineering, Indian Institute of Science, Bengaluru 560012, India Conceptualization, Methodology, Resources, Data curation, Writing – review & editing, Supervision, Project administration, Funding acquisition Find articles by Namrata Gundiah 3, * Editors: Liang Luo , Aarti Sharma Author information Article notes Copyright and License information 1 Centre for Biosystems Science and Engineering, Indian Institute of Science, Bengaluru 560012, India 2 Department of Developmental Biology and Genetics, Indian Institute of Science, Bengaluru 560012, India 3 Department of Mechanical Engineering, Indian Institute of Science, Bengaluru 560012, India * Correspondence: paturu@iisc.ac.in or kondaiah1954@gmail.com (P.K.); namrata@iisc.ac.in or ngundiah@gmail.com (N.G.); Tel.: +91-80-2293-2860 (N.G.) Roles Brijesh Kumar Verma : Conceptualization, Methodology, Formal analysis, Investigation, Writing – original draft Aritra Chatterjee : Methodology, Formal analysis, Investigation, Writing – review & editing Paturu Kondaiah : Conceptualization, Methodology, Writing – review & editing, Supervision Namrata Gundiah : Conceptualization, Methodology, Resources, Data curation, Writing – review & editing, Supervision, Project administration, Funding acquisition Liang Luo : Academic Editor Aarti Sharma : Academic Editor Received 2023 Mar 4; Revised 2023 Jun 19; Accepted 2023 Jul 6; Collection date 2023 Sep. © 2023 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( https://creativecommons.org/licenses/by/4.0/ ). PMC Copyright notice PMCID: PMC10525202 PMID: 37760100 Abstract Transforming growth factor-β (TGF-β) is a multifunctional cytokine that regulates the expression of ECM-associated genes during early injury. Tissue fibrosis development is driven by synergistic cues between the evolving biochemical and mechanical milieu. Few studies have addressed the role of substrate stiffness on TGF-β activity and extracellular matrix (ECM)-associated genes. We used a commercial formulation of polydimethylsiloxane (PDMS) to fabricate substrates of 40 kPa, 300 kPa, and 1.5 MPa stiffness, and cultured the HMF3S fibroblasts on substrates. We quantified TGF-β protein secreted by HMF3S cells on different substrates using a TGF-β responsive promoter reporter assay. We also tested for variations in gene expression levels on the substrates using RT-PCR and Western blotting and determined the MMP-2 and MMP-9 activities with gelatin zymography. The results showed that TGF-β protein activation was significantly compromised at lower stiffnesses. The expression of integrin α5 decreased on lower stiffness substrates and correlated with inefficient TGF-β protein activation. Collagen I, collagen III, and MMP-2 expression levels were lower on softer substrates; there was little MMP-9 activity on all substrates. Cell and nuclear morphologies were more rounded on compliant substrates, correlating with increased tubulin expression. Proliferations were higher on stiffer substrates, whereas cells on softer substrates showed cell cycle arrest. These results demonstrated critical feedback mechanisms between substrate stiffness and ECM regulation by fibroblasts, relevant in fibrosis. Keywords: polydimethylsiloxane; cell–matrix interactions; collagen; MMP; TGF-β, substrate stiffness 1. Introduction Tissue fibrosis is a result of chronic inflammation, initiated due to the immune response and accompanied with the recruitment of growth factors, proteolytic enzymes, cytokines, and angiogenic factors secreted by transformed fibroblasts that progressively remodel the affected extracellular matrix (ECM) [ 1 , 2 ]. Fibrosis occurs when the synthesis of de novo collagen by fibroblasts exceeds the rate at which the matrix gets degraded by metalloproteinases (MMPs) and is a primary reason underlying the dysfunction of tissues, for example, the myocardium after infarction and aneurysm growth [ 1 , 3 ]. Differential ECM protein expressions, cross-linking, and protease activities result in dramatic changes to tissue stiffness during fibrosis. These occur due to variations in the biophysical milieu that alter the physical",
+          "sha256_10": "3f36700de6",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5319208",
+          "title": "The Important Elements of Integrin-Mediated Rigidity Sensing",
+          "tier": "A",
+          "text": "Stretchy Proteins on Stretchy Substrates: The Important Elements of Integrin-Mediated Rigidity Sensing - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Dev Cell . Author manuscript; available in PMC: 2017 Feb 21. Published in final edited form as: Dev Cell. 2010 Aug 17;19(2):194–206. doi: 10.1016/j.devcel.2010.07.018 Stretchy Proteins on Stretchy Substrates: The Important Elements of Integrin-Mediated Rigidity Sensing Simon W Moore Simon W Moore 1 Department of Biological Sciences, Columbia University, 1212 Amsterdam Ave., New York, NY 10027, USA Find articles by Simon W Moore 1 , Pere Roca-Cusachs Pere Roca-Cusachs 1 Department of Biological Sciences, Columbia University, 1212 Amsterdam Ave., New York, NY 10027, USA 2 Institute for Bioengineering of Catalonia (IBEC), c/ Baldiri Reixac, 10-12, 08028 Barcelona, Spain Find articles by Pere Roca-Cusachs 1, 2 , Michael P Sheetz Michael P Sheetz 1 Department of Biological Sciences, Columbia University, 1212 Amsterdam Ave., New York, NY 10027, USA Find articles by Michael P Sheetz 1 Author information Copyright and License information 1 Department of Biological Sciences, Columbia University, 1212 Amsterdam Ave., New York, NY 10027, USA 2 Institute for Bioengineering of Catalonia (IBEC), c/ Baldiri Reixac, 10-12, 08028 Barcelona, Spain ✉ Corresponding author: Michael P. Sheetz, PhD, William R. Kenan, Jr. Professor of Cell Biology, Department of Biological Sciences, PO Box 2408, Columbia University, Sherman Fairchild Center, Rm. 713, 1212 Amsterdam Ave., New York, NY 10027, Tel. #212-854-4857, lab 4-8133, FAX 212-854-6399, ms2001@columbia.edu PMC Copyright notice PMCID: PMC5319208 NIHMSID: NIHMS228895 PMID: 20708583 The publisher's version of this article is available at Dev Cell Abstract Matrix and tissue rigidity guides many cellular processes, including the differentiation of stem cells and the migration of cells in health and disease. Cells actively and transiently test rigidity using mechanisms limited by inherent physical parameters that include the strength of extracellular attachments, the pulling capacity on these attachments, and the sensitivity of the mechanotransduction system. Here we focus on rigidity sensing mediated through the integrin family of extracellular matrix receptors and linked proteins, and discuss the evidence supporting these proteins as mechanosensors. What is rigidity and why is it important? Local rigidities form a landscape within an organism. During development, this landscape acts in concert with chemical cues to shape the organism ( Keller et al., 2003 ). Conversely, recovery from injury can require cells to sense and reshape this landscape, as seen in healing of bones and wounds ( Chao et al., 1989 ; Grinnell, 1994 ; Hinz, 2006 ). Numerous pathologies are characterized by disturbance of the rigidity landscape, including atherosclerosis, arthritis, osteoporosis, and fibrosis of the heart, lung, kidney, and liver ( Ingber, 2003 ). There are also a growing number of medical uses for pharmacological drugs that affect the rigidity of tissues, including Botulinum toxin (relaxes smooth muscles) and Rho kinase inhibitors (relaxes cytoskeleton) ( Felber, 2006 ; Hahmann and Schroeter, 2010 ). Recently, an appreciation for the altered rigidity responses of cancer cells has emerged ( Kostic et al., 2009 ; Wang et al., 2000b ). However, rigidity sensing defects are likely to have an important role in classical ‘anchorage independence’ studies ( Stoker et al., 1968 ) that examined the ability of cancerous, but not normal, cells to proliferate on each other when in suspension. In a broad sense, rigidity is a measure of the relationship between applied forces and the resulting stretch of a material. To quantify it, the elastic (or Young’s) modulus and the shear modulus are commonly employed. Both are defined as the ratio of the stress (applied force per unit area) to the resulting strain. For the elastic modulus ( E ), the force is applied perpendicular to the material’s surface, whereas for shear modulus ( G ), the force is applied parallel to the surface ( Figure 1A ). Because strain is a dimensionless value, the units for rigidity are force per area, with the SI unit being the Pascal ( Burdun et al., 1972 ). However, to ease interpretation of the values, this Review will use the proposed ‘natural’ SI units for pressure of nN/μm 2 (equivalent to kPa, Hochmuth, 2000 ). There are two useful observations that assist the interpretation of elastic and shear moduli values. The first is that they represent the amount of force per unit area required to double the length of a material (elastic modulus) or deflect it by a distance equal to its height (shear modulus). The second is that elastic and shear moduli are related by the following function: E =2 G ( 1+ ν ), where v is the Poisson ratio. For materials that do not change volume under stretch, the Poisson ratio equals 0.5. As a consequence, the elastic modulus will be three times its shear modulus. Figure 1. Rigidity Moduli and the Energy Landscapes of a Slip bond. Open in a new tab (A) Stress is the amount of force applied per area (F/A) and strain is the displacement in the direction of applied force relative to initial length (Δx/L or ΔL/L). While both elastic and shear moduli are the ratio of stress over strain, there is a difference in the direction of the applied force. (B) The energy landscapes o",
+          "sha256_10": "4ee13bd48c",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.nature.com/articles/srep20395",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.cell.com/cell-stem-cell/fulltext/S1934-5909(16)30193-X",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S193459091630193X",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "This claim is a highly specific scientific finding from molecular biology regarding cellular differentiation pathways, which requires verification against academic literature and scientific studies."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:53:25.954398+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 25152,
+        "output_tokens": 3457
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 109,
+          "output_tokens": 270
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 149,
+          "output_tokens": 366
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 347,
+          "output_tokens": 61
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6085,
+          "output_tokens": 637
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5853,
+          "output_tokens": 506
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6169,
+          "output_tokens": 810
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6440,
+          "output_tokens": 807
+        }
+      ]
+    }
+  }
+}

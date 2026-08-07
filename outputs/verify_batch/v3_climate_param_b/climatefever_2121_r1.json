@@ -1,0 +1,231 @@
+{
+  "claim_id": "climatefever_2121",
+  "label": null,
+  "result": {
+    "claim_id": 0,
+    "claim": "Infrared Iris will reduce global warming",
+    "verdict": "uncertain",
+    "agreement": 0.4,
+    "mean_confidence": 82.5,
+    "votes": {
+      "false": 2,
+      "contested": 1,
+      "uncertain": 2
+    },
+    "checkability_votes": {
+      "well-established": 2,
+      "contested": 1,
+      "unverifiable": 2
+    },
+    "abstain_reason": "plurality-tie",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "The 'infrared iris' (or Iris hypothesis) proposed a strong negative cloud feedback that would mitigate global warming, but extensive subsequent research and IPCC assessments have rejected it, concluding that net cloud feedbacks are likely positive."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The 'Iris hypothesis' (Lindzen et al., 2001) proposed a negative cloud feedback that would reduce warming, but subsequent satellite observations (CERES, MODIS) and climate model assessments (IPCC AR6) find that tropical cloud feedbacks are weakly positive or near-neutral, not strongly negative. The scientific consensus rejects the Iris effect as a significant mitigating factor for global warming."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 95.0,
+        "justification": "The 'Iris hypothesis', proposed by Richard Lindzen in 2001, suggests that increased tropical temperatures reduce cirrus clouds, allowing more infrared radiation to escape. However, this hypothesis is highly contested, with the vast majority of subsequent climate studies finding little to no supporting evidence, or concluding that the feedback is actually positive."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 70.0,
+        "justification": "Infrared Iris appears to refer to a speculative geoengineering concept (possibly a space-based infrared radiation management device), and claims about its future effectiveness at reducing global warming cannot be verified as it is a theoretical proposal whose real-world impact is unknown."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 95.0,
+        "justification": "The claim is vague and lacks a defined mechanism or context; 'Infrared Iris' is a hypothetical atmospheric feedback effect, not a proven or implemented technology, and its net impact on global warming is not a settled fact but a subject of scientific hypothesis and debate."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Infrared Iris will reduce global warming",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T20:05:10.048611+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 2289,
+        "output_tokens": 4945
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 334,
+          "output_tokens": 82
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 346,
+          "output_tokens": 465
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 492,
+          "output_tokens": 530
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 365,
+          "output_tokens": 876
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 2,
+          "input_tokens": 752,
+          "output_tokens": 2992
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_u07",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 4,
+    "claim": "Amelia Earhart's plane crashed and sank in the ocean near Howland Island.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "TIGHAR (International Group for Historic Aircraft Recovery), which has conducted multiple expeditions and proposes the Nikumaroro castaway theory; researchers supporting Japanese capture in the Marshall Islands; and other investigators who note the absence of confirmed wreckage",
+      "TIGHAR (Nikumaroro castaway hypothesis), proponents of Japanese capture theory, and the general absence of definitive wreckage.",
+      "The International Group for Historic Aircraft Recovery (TIGHAR) and proponents of the Nikumaroro landing hypothesis; proponents of the Japanese capture theory in the Marshall Islands; other researchers and historians who argue the lack of physical wreckage leaves the fate unresolved.",
+      "The International Group for Historic Aircraft Recovery (TIGHAR) and researchers advocating for the Nikumaroro or Marshall Islands hypotheses.",
+      "The International Group for Historic Aircraft Recovery (TIGHAR), alternative historians, and researchers advocating for the Nikumaroro (castaway) or Marshall Islands hypotheses."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "The International Group for Historic Aircraft Recovery (TIGHAR) and researchers advocating for the Nikumaroro or Marshall Islands hypotheses.",
+        "would_settle": "The physical discovery and definitive identification of the wreckage of Earhart's Lockheed Electra 10E.",
+        "justification": "Although the crash-and-sink theory is the official and most widely accepted hypothesis, it lacks definitive physical proof and is actively disputed by credible researchers advocating for alternative scenarios like the Nikumaroro castaway theory."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "The International Group for Historic Aircraft Recovery (TIGHAR) and proponents of the Nikumaroro landing hypothesis; proponents of the Japanese capture theory in the Marshall Islands; other researchers and historians who argue the lack of physical wreckage leaves the fate unresolved.",
+        "would_settle": "Discovery and verified identification of the Lockheed Electra wreckage near Howland Island (or at an alternative site such as Nikumaroro) through deep-sea search or archaeological investigation.",
+        "justification": "The crash-and-sink theory is the official U.S. government position and aligns with radio logs and fuel exhaustion, but no physical wreckage has been found, and credible alternative hypotheses with some supporting evidence (e.g., TIGHAR's reef landing, Japanese capture) remain actively debated, making the exact fate an open question."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "The International Group for Historic Aircraft Recovery (TIGHAR), alternative historians, and researchers advocating for the Nikumaroro (castaway) or Marshall Islands hypotheses.",
+        "would_settle": "Definitive physical discovery and identification of the wreckage of Earhart's Lockheed Electra 10E.",
+        "justification": "While the crash-and-sink theory near Howland Island is the most widely accepted scientific and official hypothesis, the complete lack of physical wreckage means her exact fate remains an unsolved historical mystery with active, credible competing theories."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "TIGHAR (International Group for Historic Aircraft Recovery), which has conducted multiple expeditions and proposes the Nikumaroro castaway theory; researchers supporting Japanese capture in the Marshall Islands; and other investigators who note the absence of confirmed wreckage",
+        "would_settle": "Recovery and positive identification of the Lockheed Electra's wreckage (e.g., matching serial number or unique components) on the ocean floor near Howland Island, or alternatively, definitive DNA/osteological identification of the Nikumaroro bones as Earhart's",
+        "justification": "While the crash-and-sink theory is the official U.S. government position, it rests on inference from radio logs and search circumstances rather than confirmed physical evidence. Multiple credible research organizations actively dispute it with competing theories supported by their own evidence, and no wreckage has ever been definitively located, leaving Earhart's fate a genuinely open and actively investigated question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "TIGHAR (Nikumaroro castaway hypothesis), proponents of Japanese capture theory, and the general absence of definitive wreckage.",
+        "would_settle": "Discovery and definitive identification of the aircraft wreckage, such as a serial-numbered part, at a specific location.",
+        "justification": "The claim is presented as settled fact, but the official crash-and-sink conclusion is credibly disputed by organizations like TIGHAR and other theories, and the lack of physical evidence means the exact fate remains an unresolved historical debate."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "The U.S. Navy and Coast Guard concluded at the time that Earhart's Lockheed Electra ran out of fuel, crashed, and sank in deep ocean waters near Howland Island. This remains the official position of the U.S. government and is supported by the radio logs showing increasing signal strength as she approached the island, followed by loss of contact. The deep water (approx. 18,000 feet) and lack of floating debris are consistent with a sinking aircraft.",
+      "dispute_summary": "Multiple credible parties dispute the crash-and-sink theory. The International Group for Historic Aircraft Recovery (TIGHAR) hypothesizes she landed on a reef at Nikumaroro (Gardner Island) and died as a castaway, citing forensic analysis of bones found in 1940, artifacts, and radio distress calls heard for days after disappearance. Other theories include capture by the Japanese in the Marshall Islands, supported by some witness accounts and a contested photograph. The lack of definitive wreckage leaves the exact fate an open question.",
+      "belief_origin": "The crash-and-sink narrative became the default public belief due to the immediate official pronouncements, the intuitive logic of fuel exhaustion over open ocean, and its simplicity. It was reinforced by decades of textbook and media repetition, despite the absence of physical evidence. The belief persists because it is the path of least resistance absent a confirmed wreck site.",
+      "dispute_credibility": 55.0,
+      "note": "The crash-and-sink theory is the most straightforward and officially endorsed, but it is not a settled fact. The Nikumaroro hypothesis is a credible, evidence-based alternative that has gained significant traction in peer-reviewed and expert circles. The controversy remains genuinely live due to the absence of a definitive aircraft wreckage."
+    }
+  },
+  "manifest": {
+    "task": "Amelia Earhart's plane crashed and sank in the ocean near Howland Island.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:11:42.645075+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3714,
+        "output_tokens": 4929
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 290,
+          "output_tokens": 372
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 638,
+          "output_tokens": 143
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 657,
+          "output_tokens": 671
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 793,
+          "output_tokens": 597
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 667,
+          "output_tokens": 828
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 669,
+          "output_tokens": 2318
+        }
+      ]
+    }
+  }
+}

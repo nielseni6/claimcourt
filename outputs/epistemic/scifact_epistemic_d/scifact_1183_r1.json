@@ -1,0 +1,256 @@
+{
+  "claim_id": "scifact_1183",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 5,
+    "claim": "The TRaF1/C5 rs10818488 allele polymorphism regulates the neighboring C5 gene.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Modern functional genomics, fine-mapping studies, and eQTL analyses (including GTEx and immune-cell-specific datasets) consistently show rs10818488 and linked SNPs act as eQTLs for TRAF1, not C5.",
+      "Modern functional genomics, fine-mapping, and eQTL studies (GTEx, immune-cell-specific datasets)",
+      "Modern functional genomics, fine-mapping, and eQTL studies (e.g., GTEx and immune-cell-specific datasets)",
+      "Modern functional genomics, fine-mapping, and eQTL studies (such as GTEx and immune-cell-specific datasets)",
+      "modern functional genomics, fine-mapping, and eQTL studies (e.g., GTEx, immune-cell-specific datasets)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Modern functional genomics, fine-mapping, and eQTL studies (e.g., GTEx and immune-cell-specific datasets)",
+        "would_settle": "eQTL and functional genomic assays demonstrating the specific target gene of the rs10818488 haplotype (which has already been done, pointing to TRAF1)",
+        "justification": "Contemporary eQTL and fine-mapping studies have established that the autoimmune-associated risk alleles in this locus regulate TRAF1 expression rather than C5, rendering the claim factually incorrect based on current genomic consensus."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Modern functional genomics, fine-mapping, and eQTL studies (GTEx, immune-cell-specific datasets)",
+        "would_settle": "Already settled by current consensus from functional genomic evidence",
+        "justification": "Modern eQTL and fine-mapping studies demonstrate that rs10818488 regulates TRAF1 expression in immune cells, not C5; the original GWAS locus name 'TRAF1/C5' reflected linkage disequilibrium spanning both genes before functional resolution."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Modern functional genomics, fine-mapping, and eQTL studies (such as GTEx and immune-cell-specific datasets)",
+        "would_settle": "CRISPR-mediated genomic editing of the rs10818488 locus in relevant immune cell lines demonstrating a lack of transcriptional effect on C5 while affecting TRAF1, which has already been established by comprehensive eQTL mapping.",
+        "justification": "While early GWAS associated the TRAF1/C5 locus with rheumatoid arthritis, modern functional genomics and eQTL data have settled that the rs10818488 polymorphism regulates TRAF1 expression, not C5."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Modern functional genomics, fine-mapping studies, and eQTL analyses (including GTEx and immune-cell-specific datasets) consistently show rs10818488 and linked SNPs act as eQTLs for TRAF1, not C5.",
+        "would_settle": "Allele-specific expression assays, CRISPR-based regulatory element dissection, and chromatin conformation capture in relevant immune cell types demonstrating that the rs10818488-containing regulatory element physically interacts with and modulates TRAF1 but not C5 would definitively resolve this.",
+        "justification": "The claim reflects a legacy interpretation from the original GWAS locus naming ('TRAF1/C5 locus') before functional resolution was possible. Contemporary fine-mapping and eQTL evidence has converged on TRAF1 as the causal gene at this locus, making the assertion that rs10818488 regulates C5 functionally incorrect by current standards."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "modern functional genomics, fine-mapping, and eQTL studies (e.g., GTEx, immune-cell-specific datasets)",
+        "would_settle": "replicated eQTL or functional assays demonstrating a direct regulatory effect of rs10818488 on C5 expression",
+        "justification": "Contemporary evidence consistently shows that rs10818488 and linked SNPs act as eQTLs for TRAF1, not C5; the claim is considered functionally incorrect by current consensus."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Early genome-wide association studies (GWAS) for rheumatoid arthritis identified a risk locus on chromosome 9q33.2 spanning both the TRAF1 and C5 genes. Because the initial linkage disequilibrium (LD) block covered both genes, early hypotheses and literature entertained the possibility that associated tag SNPs like rs10818488 might influence C5, a major complement and inflammatory protein.",
+      "dispute_summary": "Modern functional genomics, fine-mapping, and expression quantitative trait loci (eQTL) studies (including GTEx and immune-cell-specific datasets) strongly dispute the claim. The current consensus is that the autoimmune-associated SNPs in this LD block act as eQTLs for TRAF1 (modulating its expression in immune cells such as monocytes and T-cells), but do not significantly regulate C5 expression. The claim that the polymorphism regulates C5 is considered functionally incorrect by contemporary standards.",
+      "belief_origin": "The belief originates from the original GWAS locus designation (the 'TRAF1/C5 locus'), which was named for the two adjacent genes spanned by the LD block before functional resolution was possible. C5's prominent biological role in the complement system and inflammation made it a highly attractive candidate gene, leading to persistent shorthand in older literature, media, and databases that conflated the locus name with the actual causal target gene.",
+      "dispute_credibility": 90.0,
+      "note": "This is a classic example of early GWAS locus naming causing long-term biological misconceptions. The 'dispute' (that the SNP regulates TRAF1, not C5) represents the settled consensus in modern functional genomics, rendering the claim as written an outdated misconception."
+    }
+  },
+  "manifest": {
+    "task": "The TRaF1/C5 rs10818488 allele polymorphism regulates the neighboring C5 gene.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:59:48.800705+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3689,
+        "output_tokens": 6248
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 314,
+          "output_tokens": 3456
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 632,
+          "output_tokens": 405
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 658,
+          "output_tokens": 484
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 734,
+          "output_tokens": 579
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 671,
+          "output_tokens": 395
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 680,
+          "output_tokens": 929
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2068",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Global warming responsible for record 2019 July warmth in Alaska.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "true": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Climate scientists and meteorologists who emphasize that the immediate driver was a natural atmospheric blocking pattern (high-pressure ridge), and that simplified causal framing in media misrepresents probabilistic attribution findings",
+      "Meteorologists emphasizing the role of natural atmospheric blocking patterns as the immediate physical trigger",
+      "climate scientists and meteorologists who emphasize the necessary role of natural atmospheric variability (blocking pattern) as the immediate trigger, arguing that global warming amplified but did not solely cause the event"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by peer-reviewed extreme event attribution studies (e.g., the BAMS 2020 report) which quantified the increased probability and intensity of the heatwave due to anthropogenic forcing.",
+        "justification": "Attribution science has established a consensus that anthropogenic climate change significantly increased the likelihood and severity of the July 2019 Alaskan heatwave. While natural atmospheric patterns were the immediate trigger, the scientific agreement that global warming was a necessary factor for the record-breaking magnitude makes the claim a settled fact, despite semantic debates over media simplifications of sole versus probabilistic causality."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "climate scientists and meteorologists who emphasize the necessary role of natural atmospheric variability (blocking pattern) as the immediate trigger, arguing that global warming amplified but did not solely cause the event",
+        "would_settle": "consensus on precise causal language distinguishing between 'made substantially more likely and more severe' versus 'was responsible for' in a deterministic sense",
+        "justification": "Peer-reviewed attribution studies confirm anthropogenic warming greatly increased the likelihood and intensity of the 2019 Alaska heatwave, but credible experts dispute the claim's phrasing as implying sole or direct causation, noting the event required a specific natural weather pattern that would not have occurred without internal variability."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Meteorologists emphasizing the role of natural atmospheric blocking patterns as the immediate physical trigger",
+        "would_settle": "A consensus among attribution scientists on the exact phrasing of causal responsibility, or further attribution studies confirming the thermodynamic vs dynamic contributions.",
+        "justification": "Peer-reviewed attribution studies agree that the record-breaking aspect of the July 2019 Alaska heatwave was virtually impossible without anthropogenic climate change. While natural atmospheric blocking triggered the weather pattern, global warming is scientifically established as responsible for elevating the temperatures to record-breaking levels."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 72.0,
+        "disputed_by": "Climate scientists and meteorologists who emphasize that the immediate driver was a natural atmospheric blocking pattern (high-pressure ridge), and that simplified causal framing in media misrepresents probabilistic attribution findings",
+        "would_settle": "Peer-reviewed extreme event attribution analyses (e.g., BAMS 'Explaining Extreme Events' studies on the 2019 Alaska heat) quantifying the change in likelihood/severity attributable to anthropogenic forcing, combined with dynamical analyses of the blocking pattern",
+        "justification": "Attribution science has established that anthropogenic warming significantly increased the likelihood and intensity of Alaska's record July 2019 heat, making the claim substantively correct. However, the framing 'responsible for' is an oversimplification: the event required both natural atmospheric blocking and a warmed baseline, and scientists dispute the singular causal framing even while agreeing warming was a major contributor."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "A formal attribution study that finds no statistically significant anthropogenic contribution to the July 2019 Alaska heat event would overturn the current consensus.",
+        "justification": "The claim is settled true: peer-reviewed attribution studies (e.g., in BAMS) and NOAA reports conclude that anthropogenic climate change was a significant driver, making the extreme heat much more likely and severe. The dispute map's 'dispute' merely clarifies the mechanism (natural variability as proximate trigger, climate change as amplifier), which does not contradict the claim that global warming was responsible."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Peer-reviewed attribution studies, including those published in the Bulletin of the American Meteorological Society (BAMS), and reports from NOAA indicate that anthropogenic climate change significantly increased the likelihood and severity of Alaska's record-breaking July 2019 warmth. Long-term warming trends, driven by greenhouse gas emissions and amplified by Arctic sea ice loss and rising sea surface temperatures, have elevated baseline temperatures, making such extreme heat events statistically much more frequent and intense.",
+      "dispute_summary": "Climate scientists and meteorologists dispute the framing of global warming as the sole or direct cause, emphasizing that the event was primarily triggered by natural atmospheric variability. Specifically, a persistent atmospheric blocking pattern (a strong high-pressure ridge) over Alaska and the North Pacific was the immediate meteorological driver. Critics of simplified attribution argue that while global warming amplified the heat, the event would not have occurred without these specific, naturally occurring dynamical weather patterns.",
+      "belief_origin": "The divergence arises from the translation of probabilistic attribution science into mainstream media headlines. While scientists calculate how much more *likely* or *severe* an event became due to climate change (e.g., finding that greenhouse gases made the heatwave several times more likely), media reports often simplify this into direct, singular causality ('global warming caused/is responsible for the heatwave'), omitting the necessary role of natural weather fluctuations.",
+      "dispute_credibility": 40.0,
+      "note": "The dispute is highly credible (around 40) if the claim is interpreted as asserting global warming was the *sole* cause, as atmospheric blocking was a necessary trigger. However, the dispute has near-zero credibility if it attempts to deny that anthropogenic warming played a significant, measurable role in amplifying the event's severity."
+    }
+  },
+  "manifest": {
+    "task": "Global warming responsible for record 2019 July warmth in Alaska.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:58:16.044118+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3641,
+        "output_tokens": 6840
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 296,
+          "output_tokens": 1531
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 620,
+          "output_tokens": 151
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 639,
+          "output_tokens": 1097
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 775,
+          "output_tokens": 1006
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 655,
+          "output_tokens": 586
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 656,
+          "output_tokens": 2469
+        }
+      ]
+    }
+  }
+}

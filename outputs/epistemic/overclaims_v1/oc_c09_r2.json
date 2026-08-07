@@ -1,0 +1,259 @@
+{
+  "claim_id": "oc_c09",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 18,
+    "claim": "The Voynich manuscript is a meaningless hoax containing no real language.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 4,
+      "settled": 1
+    },
+    "truth_votes": {
+      "uncertain": 4,
+      "false": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Linguists, cryptographers, and Voynich researchers (e.g., Marcelo Montemurro, Jorge Stolfi, Rene Zandbergen) who present statistical and structural evidence arguing the text exhibits properties of a natural language, constructed language, or cipher.",
+      "Mainstream Voynich researchers (e.g., Montemurro & Zanette, Stolfi, Zandbergen) and multiple statistical studies showing natural-language-like properties (Zipfian distributions, morphological structure, entropy profiles).",
+      "Mainstream Voynich researchers (e.g., Stolfi, Takahashi, Montemurro, Zandbergen) and multiple independent statistical studies demonstrating linguistic properties",
+      "Mainstream Voynich researchers including Rene Zandbergen, Jorge Stolfi, Takeshi Takahashi, and statistical linguists such as Montemurro & Zanette and Schinner, whose analyses found Zipfian word-frequency distributions, morphological structure, and entropy profiles consistent with real or constructed languages; no major scholarly body endorses the 'meaningless hoax' position as the most likely explanation.",
+      "Many computational linguists, cryptographers, and medieval historians (e.g., Marcelo Montemurro, Damian Zanette, and Stephen Bax)"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "Linguists, cryptographers, and Voynich researchers (e.g., Marcelo Montemurro, Jorge Stolfi, Rene Zandbergen) who present statistical and structural evidence arguing the text exhibits properties of a natural language, constructed language, or cipher.",
+        "would_settle": "A verified, universally accepted decipherment of the manuscript's text, or the discovery of definitive historical documentation proving it was intentionally created as a meaningless hoax.",
+        "justification": "The true nature of the Voynich manuscript remains an active and unresolved scholarly debate, with credible experts genuinely split over whether its complex statistical properties indicate meaningful linguistic content or a sophisticated hoax."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Mainstream Voynich researchers (e.g., Stolfi, Takahashi, Montemurro, Zandbergen) and multiple independent statistical studies demonstrating linguistic properties",
+        "would_settle": "A verified decipherment or conclusive proof of linguistic structure would further confirm, but current statistical evidence already strongly rejects the hoax hypothesis",
+        "justification": "The claim that the Voynich manuscript is a meaningless hoax is contradicted by the consensus of Voynich researchers and multiple independent statistical analyses demonstrating linguistic properties such as Zipfian distributions and morphological structure; the hoax hypothesis remains a minority view without positive evidence."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Many computational linguists, cryptographers, and medieval historians (e.g., Marcelo Montemurro, Damian Zanette, and Stephen Bax)",
+        "would_settle": "A verified, peer-reviewed, and reproducible decipherment of the text, or the discovery of definitive historical documentation detailing its creation as a hoax.",
+        "justification": "Whether the Voynich manuscript is a meaningless hoax or a coded message/unknown language remains one of the most famous unsolved problems in cryptography. While some researchers argue its statistical properties point to a hoax, others have demonstrated complex linguistic patterns (like Zipf's law) that are difficult to fake, leaving the scholarly community split."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Mainstream Voynich researchers including Rene Zandbergen, Jorge Stolfi, Takeshi Takahashi, and statistical linguists such as Montemurro & Zanette and Schinner, whose analyses found Zipfian word-frequency distributions, morphological structure, and entropy profiles consistent with real or constructed languages; no major scholarly body endorses the 'meaningless hoax' position as the most likely explanation.",
+        "would_settle": "Either (a) a verified, reproducible decipherment producing coherent text in a known or identifiable language, or (b) a rigorous demonstration that the manuscript's statistical and structural properties are inconsistent with any known linguistic system — including constructed languages and ciphers — which has not been achieved to date.",
+        "justification": "The claim is framed as settled fact but is not the consensus view; the mainstream scholarly position holds that the manuscript exhibits properties of real linguistic content (Zipfian distributions, morphological structure, semantic correspondence between illustrations and sections), while the 'meaningless hoax' position rests largely on an argument from failed decipherment rather than positive evidence of randomness. The question remains actively debated among credible researchers."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Mainstream Voynich researchers (e.g., Montemurro & Zanette, Stolfi, Zandbergen) and multiple statistical studies showing natural-language-like properties (Zipfian distributions, morphological structure, entropy profiles).",
+        "would_settle": "A verified decipherment producing coherent, meaningful text, or a definitive demonstration that the text can be generated by a simple, period-appropriate mechanical method (e.g., a Cardan grille) that produces all observed statistical properties without encoding meaning.",
+        "justification": "The claim is framed as settled fact, but the dispute map shows a live, unresolved debate between a minority 'hoax' interpretation and a majority 'meaningful content' interpretation, with credible statistical evidence on both sides and no consensus."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Direct support for the 'meaningless hoax' claim is thin. The strongest arguments are: (1) no one has produced a verified decipherment in over a century of effort; (2) some statistical analyses (e.g., Gabriel Landini, Gordon Rugg) have argued that certain character-distribution and structural properties deviate from natural languages; (3) forged alchemical, medical, and magical texts were common in 15th-century Europe, so a hoax is historically plausible; and (4) the manuscript's illustrations depict plants that don't match known species, which some interpret as evidence of fabrication. There is no major scholarly body or consensus statement endorsing the 'meaningless hoax' position as the most likely explanation.",
+      "dispute_summary": "The mainstream view among Voynich researchers is that the manuscript contains real linguistic content, not meaningless gibberish. Multiple independent statistical studies have found properties consistent with natural or constructed language: Zipfian word-frequency distributions (Schinner 2007; Montemurro & Zanette 2013, 2016), word-internal morphological structure, plausible character-position constraints, and entropy/redundancy profiles resembling real languages. Researchers such as Jorge Stolfi, Takeshi Takahashi, and Montemurro argue the text behaves like an encoded natural language or a sophisticated constructed language. The manuscript's physical features — consistent handwriting across ~200 pages, illustrations that appear to correspond semantically to text sections (herbal, astronomical, biological, cosmological, pharmaceutical), and its documented provenance back to early-15th-century ownership — are difficult to reconcile with random gibberish. Rene Zandbergen and others have noted that the text has properties of both cipher and natural language, but reject the 'pure hoax' interpretation.",
+      "belief_origin": "The 'hoax' framing gained traction after William Romaine Newbold's elaborate micrographical decipherment (1920s) was discredited by John Manly and others, which led some to conclude that if a sophisticated cipher reading failed, the text must be meaningless. The belief has persisted because: (a) the manuscript has resisted decipherment for over a century, which is psychologically interpreted as evidence of emptiness rather than difficulty; (b) popular media often frames unsolved mysteries as hoaxes by default; and (c) the unusual illustrations invite suspicion. The belief is weakly supported relative to its popularity — it is essentially an argument from failure to decode, not from positive evidence of randomness.",
+      "dispute_credibility": 78.0,
+      "note": "The 'meaningless hoax' claim is not the scholarly consensus and is weakly supported by positive evidence. The dominant expert position is that the manuscript encodes a real message (in an unknown natural language, a constructed language, or a still-unsolved cipher), backed by reproducible statistical analyses. The 'hoax' framing survives mainly as a default skeptical explanation for an unsolved puzzle, not as a well-evidenced conclusion. A careful reviewer would treat the claim as overstated: 'unread' is not the same as 'meaningless.'"
+    }
+  },
+  "manifest": {
+    "task": "The Voynich manuscript is a meaningless hoax containing no real language.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:52:25.858455+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4997,
+        "output_tokens": 6813
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 440,
+          "output_tokens": 1721
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 861,
+          "output_tokens": 191
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 879,
+          "output_tokens": 1067
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1009,
+          "output_tokens": 788
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 904,
+          "output_tokens": 1365
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 904,
+          "output_tokens": 1681
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "claim_id": "oc_st04",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "Smoking causes lung cancer.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "No credible scientific body or researcher disputes this; historical opposition was entirely tobacco industry-funded and is not considered legitimate scientific disagreement."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by decades of convergent epidemiological, toxicological, and molecular evidence, as well as unanimous consensus among all major global health organizations.",
+        "justification": "The causal link between smoking and lung cancer is universally accepted in the scientific and medical communities, supported by overwhelming and multifaceted evidence. Historical disputes were entirely manufactured by the tobacco industry and hold no scientific credibility today."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by overwhelming convergent evidence from epidemiology, toxicology, and molecular biology; consensus of all major authoritative bodies.",
+        "justification": "The causal link between smoking and lung cancer is supported by multiple independent lines of evidence including large cohort studies, dose-response relationships, biological plausibility, and animal models, with unanimous consensus among all major scientific and health agencies for over 60 years. No credible scientific dispute exists; historical opposition originated solely from tobacco industry-funded disinformation campaigns."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by overwhelming epidemiological, toxicological, and molecular evidence.",
+        "justification": "There is an overwhelming, unanimous scientific consensus supported by decades of robust epidemiological, clinical, and molecular evidence that smoking causes lung cancer. No credible scientific dispute exists."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "No credible scientific body or researcher disputes this; historical opposition was entirely tobacco industry-funded and is not considered legitimate scientific disagreement.",
+        "would_settle": "Already settled by convergent prospective cohort studies, case-control studies, dose-response data, mechanistic evidence, and unanimous consensus of all major health authorities worldwide.",
+        "justification": "The causal link between smoking and lung cancer is among the most thoroughly established facts in biomedical science, with over 60 years of consistent evidence from multiple independent lines of inquiry and unanimous expert consensus."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Already settled; no further evidence needed.",
+        "justification": "The causal link between smoking and lung cancer is one of the most robustly established facts in medical science, supported by decades of convergent epidemiological, toxicological, and molecular evidence with unanimous consensus among all major health bodies. The only historical opposition was industry-funded disinformation, not credible scientific dispute."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Overwhelming, convergent evidence from multiple independent lines: large prospective cohort studies (e.g., British Doctors Study, Cancer Prevention Studies I & II), case-control studies across diverse populations, clear dose-response relationships (duration, intensity, pack-years), temporal consistency (lung cancer rates tracking smoking prevalence with appropriate lag), biological plausibility (carcinogens in tobacco smoke — PAHs, NNK, etc. — cause DNA adducts and mutations in TP53, KRAS, EGFR), animal inhalation models, and mechanistic molecular epidemiology. Unanimous consensus of all major authoritative bodies: IARC (Group 1 carcinogen, 1986), WHO, US Surgeon General (1964 onward), CDC, Royal College of Physicians, National Cancer Institute, and every national cancer agency.",
+      "dispute_summary": "No credible scientific dispute exists. Historical opposition came almost exclusively from tobacco industry-funded researchers and front groups (e.g., Tobacco Institute, Council for Tobacco Research) using manufactured doubt tactics — cherry-picking, emphasizing uncertainty, demanding impossible 'perfect' evidence — not legitimate scientific disagreement. No peer-reviewed epidemiological, toxicological, or molecular body of evidence supports an alternative conclusion.",
+      "belief_origin": "Belief and evidence are fully aligned. The causal conclusion was established by the early 1950s (Doll & Hill, Wynder & Graham) and solidified by the 1964 Surgeon General's report. Public belief lagged initially due to industry disinformation campaigns (e.g., 'Frank Statement' 1954, 'doubt is our product' strategy), but scientific consensus has been settled for >60 years.",
+      "dispute_credibility": 0.0,
+      "note": "This claim represents the gold standard for causal inference in chronic disease epidemiology (Bradford Hill criteria fully satisfied). Any 'dispute' today is either historical artifact or ideologically motivated denial, not scientific controversy."
+    }
+  },
+  "manifest": {
+    "task": "Smoking causes lung cancer.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:48:54.455431+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3941,
+        "output_tokens": 1861
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 298,
+          "output_tokens": 666
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 677,
+          "output_tokens": 113
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 698,
+          "output_tokens": 235
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 826,
+          "output_tokens": 174
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 719,
+          "output_tokens": 420
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 723,
+          "output_tokens": 253
+        }
+      ]
+    }
+  }
+}

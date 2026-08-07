@@ -1,0 +1,258 @@
+{
+  "claim_id": "oc_c10",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 19,
+    "claim": "Dark matter is composed of weakly interacting massive particles (WIMPs).",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "A large portion of the astrophysics and particle physics community advocating for alternative candidates (such as axions, sterile neutrinos, and primordial black holes)",
+      "Null results from direct detection experiments (XENON, LUX, PandaX), LHC searches, and the growing theoretical and experimental focus on alternative candidates like axions.",
+      "Particle physicists and cosmologists exploring alternative candidates (e.g., axions, sterile neutrinos, primordial black holes) due to persistent null results in WIMP detection experiments.",
+      "Persistent null results from direct detection experiments (XENON, LUX, PandaX), LHC searches ruling out large WIMP parameter space, and the growing shift in the community toward alternative candidates (axions, sterile neutrinos, primordial black holes)",
+      "The broader particle physics and astrophysics community, including proponents of alternative candidates (axions, sterile neutrinos, primordial black holes, modified gravity) and the null results from XENON, LUX, PandaX, and LHC experiments"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Particle physicists and cosmologists exploring alternative candidates (e.g., axions, sterile neutrinos, primordial black holes) due to persistent null results in WIMP detection experiments.",
+        "would_settle": "Unambiguous direct detection of WIMP-nucleon scattering in underground detectors, definitive WIMP production at colliders, or clear indirect detection of WIMP annihilation signatures.",
+        "justification": "The exact particle composition of dark matter remains a major open research question; while WIMPs are a leading theoretical candidate, decades of null results mean the claim is currently unsupported and cannot be stated as settled fact."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "The broader particle physics and astrophysics community, including proponents of alternative candidates (axions, sterile neutrinos, primordial black holes, modified gravity) and the null results from XENON, LUX, PandaX, and LHC experiments",
+        "would_settle": "A confirmed direct detection signal with WIMP-like properties, or definitive exclusion of the remaining viable WIMP parameter space",
+        "justification": "The claim presents a leading but unconfirmed hypothesis as established fact; decades of null results from multiple experimental approaches have made the WIMP hypothesis contested rather than settled."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "disputed_by": "A large portion of the astrophysics and particle physics community advocating for alternative candidates (such as axions, sterile neutrinos, and primordial black holes)",
+        "would_settle": "Definitive, reproducible experimental detection of WIMPs via direct, indirect, or collider search experiments.",
+        "justification": "While WIMPs remain a leading theoretical candidate for dark matter, decades of sensitive searches have yielded null results, leading many physicists to favor alternative hypotheses like axions."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Persistent null results from direct detection experiments (XENON, LUX, PandaX), LHC searches ruling out large WIMP parameter space, and the growing shift in the community toward alternative candidates (axions, sterile neutrinos, primordial black holes)",
+        "would_settle": "A confirmed detection of WIMPs (direct, indirect, or at colliders) matching the observed dark matter relic density, or alternatively, the complete exclusion of all viable WIMP parameter space combined with detection of a different dark matter constituent",
+        "justification": "The composition of dark matter is an open research question; despite WIMPs being a historically motivated candidate, no experimental confirmation exists, and the claim is presented as settled fact when it is actually unknown. The framing as definitive ('is composed of') is unwarranted given the absence of evidence and the active exploration of alternatives."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Null results from direct detection experiments (XENON, LUX, PandaX), LHC searches, and the growing theoretical and experimental focus on alternative candidates like axions.",
+        "would_settle": "A direct, statistically significant detection signal in a reproducible, background-subtracted experiment, or a discovery at a collider producing a stable, neutral, weakly-interacting particle with the correct relic density.",
+        "justification": "WIMPs remain a well-motivated theoretical candidate, but the claim that dark matter 'is' composed of them is an active, unresolved debate. The persistent lack of evidence despite extensive searches has led a significant portion of the physics community to dispute this as a settled conclusion and actively pursue alternatives."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "WIMPs are a leading theoretical candidate for dark matter, arising naturally in supersymmetric extensions of the Standard Model and providing the correct relic density via thermal freeze-out (the 'WIMP miracle'). They are supported by decades of theoretical work and have been the primary target of direct, indirect, and collider searches.",
+      "dispute_summary": "No WIMP signal has been detected despite extensive searches by experiments like XENON, LUX, PandaX, and the LHC, which have ruled out large swaths of the simplest WIMP parameter space. This persistent null result has led a significant portion of the community to explore alternative candidates, most notably the axion, as well as sterile neutrinos, primordial black holes, and modified gravity theories. The dispute is not that WIMPs are impossible, but that the claim they 'are' the particle is unsupported by evidence.",
+      "belief_origin": "The belief originates from the compelling theoretical 'WIMP miracle' and the historical dominance of supersymmetry in particle physics from the 1980s onward, which created a strong theoretical bias. This was reinforced by early anomalies (like DAMA/LIBRA) that remain unconfirmed and are widely attributed to systematic errors, and by the fact that WIMPs were the most experimentally accessible candidate for a generation.",
+      "dispute_credibility": 65.0,
+      "note": "The dispute is credible and reflects a genuine, ongoing scientific re-evaluation driven by experimental null results, not denialism. The claim as stated is a hypothesis, not a settled fact."
+    }
+  },
+  "manifest": {
+    "task": "Dark matter is composed of weakly interacting massive particles (WIMPs).",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:53:19.528911+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3603,
+        "output_tokens": 5647
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 287,
+          "output_tokens": 332
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 620,
+          "output_tokens": 182
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 625,
+          "output_tokens": 1050
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 773,
+          "output_tokens": 963
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 650,
+          "output_tokens": 490
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 648,
+          "output_tokens": 2630
+        }
+      ]
+    }
+  }
+}

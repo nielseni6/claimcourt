@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_u10",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 7,
+    "claim": "Life on Earth originated at deep-sea hydrothermal vents.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Credible experts including David Deamer, Bruce Damer, John Sutherland, and proponents of the terrestrial geothermal field (hot spring) hypothesis",
+      "Proponents of terrestrial geothermal field origins (e.g., David Deamer, Bruce Damer, John Sutherland) who cite the water paradox, UV light requirements for nucleotide synthesis, and cellular ion ratios.",
+      "Proponents of terrestrial geothermal origin hypotheses (e.g., David Deamer, Bruce Damer, John Sutherland)",
+      "Proponents of the terrestrial hot springs / 'warm little ponds' hypothesis, including David Deamer, Bruce Damer, and John Sutherland, who argue that dehydration chemistry, wet-dry cycles, and UV-driven prebiotic synthesis favor surface geothermal environments over deep-sea vents.",
+      "Researchers advocating for terrestrial geothermal fields and hot springs (e.g., David Deamer, Bruce Damer) and prebiotic chemists whose synthesis pathways require UV light (e.g., John Sutherland)."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "Researchers advocating for terrestrial geothermal fields and hot springs (e.g., David Deamer, Bruce Damer) and prebiotic chemists whose synthesis pathways require UV light (e.g., John Sutherland).",
+        "would_settle": "The discovery of definitive, environment-specific geochemical biosignatures in the earliest terrestrial rocks, or the unambiguous laboratory synthesis of a living protocell using exclusively the conditions of one specific hypothesized environment.",
+        "justification": "The exact location of abiogenesis is an active area of scientific debate with no current consensus. While the deep-sea hydrothermal vent hypothesis is a leading model, it is heavily challenged by terrestrial hot spring models that better account for the thermodynamics of polymerization and the need for UV-driven prebiotic chemistry."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Credible experts including David Deamer, Bruce Damer, John Sutherland, and proponents of the terrestrial geothermal field (hot spring) hypothesis",
+        "would_settle": "Definitive experimental demonstration of prebiotic polymerization pathways under vent conditions vs. wet-dry cycles, discovery of unambiguous fossil or isotopic evidence pinpointing the earliest life to a specific environment, or a consensus geochemical model that resolves the water paradox and UV energy requirement",
+        "justification": "The hydrothermal vent hypothesis is a leading model but faces a robust competing paradigm (terrestrial hot springs) with credible arguments about polymerization thermodynamics, UV-dependent prebiotic chemistry, and cellular ion ratios; the scientific community remains deeply divided with no consensus."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Proponents of terrestrial geothermal origin hypotheses (e.g., David Deamer, Bruce Damer, John Sutherland)",
+        "would_settle": "Definitive geochemical or biochemical evidence demonstrating a prebiotic pathway to life that is only thermodynamically or chemically viable in one specific environment (e.g., proving wet-dry cycles or UV light are absolute requirements for abiogenesis).",
+        "justification": "While the deep-sea hydrothermal vent hypothesis is a prominent model supported by biochemical arguments, it is actively contested by a major competing paradigm favoring terrestrial hot springs, which argue that wet-dry cycles and UV light are essential for early polymerization and prebiotic chemistry."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Proponents of the terrestrial hot springs / 'warm little ponds' hypothesis, including David Deamer, Bruce Damer, and John Sutherland, who argue that dehydration chemistry, wet-dry cycles, and UV-driven prebiotic synthesis favor surface geothermal environments over deep-sea vents.",
+        "would_settle": "A laboratory demonstration of a self-sustaining, evolvable prebiotic chemical system under vent-like conditions, or definitive geochemical/isotopic biosignatures in Earth's oldest rocks (>3.8 Ga) that unambiguously point to a marine vent setting versus a terrestrial setting.",
+        "justification": "The hydrothermal vent hypothesis is a leading and well-developed model, but it competes with a credible terrestrial hot springs paradigm backed by respected researchers; no experimental or geological evidence has yet resolved which environment hosted abiogenesis, so the claim is presented with unwarranted conclusiveness."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Proponents of terrestrial geothermal field origins (e.g., David Deamer, Bruce Damer, John Sutherland) who cite the water paradox, UV light requirements for nucleotide synthesis, and cellular ion ratios.",
+        "would_settle": "A complete, experimentally verified geochemical pathway from simple molecules to a self-replicating protocell under specific environmental conditions, or the discovery of unambiguous fossil/molecular evidence of the first life in a specific geological setting.",
+        "justification": "The claim is presented as settled fact, but the dispute map shows a deep, active scientific division between the hydrothermal vent hypothesis and the terrestrial geothermal field hypothesis, with credible experts and unresolved chemical paradoxes on both sides."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The hydrothermal vent hypothesis, particularly focusing on alkaline vents (like the Lost City hydrothermal field), is a leading model for abiogenesis. Proponents, including biochemists Nick Lane and Michael Russell, argue that these vents provide naturally occurring proton gradients across porous mineral membranes, mimicking the chemiosmotic coupling used by all living cells to generate energy. Additionally, mineral catalysts (like iron-sulfur minerals) in the vents could facilitate early metabolic reactions, and phylogenetic reconstructions of the Last Universal Common Ancestor (LUCA) suggest it was an anaerobic, thermophilic autotroph that utilized hydrogen and carbon dioxide, consistent with a vent environment.",
+      "dispute_summary": "A major competing scientific paradigm argues that life originated in terrestrial geothermal fields (hot springs or 'warm little ponds'). Proponents of this view, such as David Deamer and Bruce Damer, point to the 'water paradox': polymerization of monomers (like RNA and proteins) requires dehydration reactions, which are thermodynamically unfavorable in a deep-sea environment but facilitated by wet-dry cycles in terrestrial pools. Furthermore, prebiotic chemistry pathways developed by researchers like John Sutherland require ultraviolet (UV) light as an energy source to synthesize nucleotides, which is unavailable in the deep ocean. Others point out that the high potassium-to-sodium ratio in modern cells matches terrestrial geothermal fluids far better than ocean water.",
+      "belief_origin": "The idea gained massive popularity following the discovery of deep-sea hydrothermal ecosystems in the late 1970s, which proved life could thrive without sunlight. Popular science media and documentaries frequently present the vent hypothesis as a settled fact due to its cinematic appeal and compelling biochemical modeling. However, because the exact geochemical pathway to the first living cell remains unproven, the scientific community remains deeply divided between marine and terrestrial origins.",
+      "dispute_credibility": 50.0,
+      "note": "The dispute represents a classic, unresolved scientific debate between two highly credible, well-supported hypotheses (deep-sea vents vs. terrestrial hot springs) within the field of origin-of-life research."
+    }
+  },
+  "manifest": {
+    "task": "Life on Earth originated at deep-sea hydrothermal vents.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:14:30.882115+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4110,
+        "output_tokens": 4913
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 292,
+          "output_tokens": 1305
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 714,
+          "output_tokens": 175
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 721,
+          "output_tokens": 710
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 867,
+          "output_tokens": 471
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 751,
+          "output_tokens": 405
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 765,
+          "output_tokens": 1847
+        }
+      ]
+    }
+  }
+}

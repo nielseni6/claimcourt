@@ -1,0 +1,259 @@
+{
+  "claim_id": "oc_c11",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 22,
+    "claim": "Growth-mindset interventions reliably improve student achievement.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 1,
+      "contested": 4
+    },
+    "truth_votes": {
+      "false": 1,
+      "uncertain": 4
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Critics and independent researchers (e.g., Sisk et al. 2018 meta-analysis) argue effects are inconsistent, conditional, and negligible; proponents (Dweck, Yeager et al. 2019) cite positive findings in specific subgroups.",
+      "Methodological critics and major meta-analyses (e.g., Sisk et al., 2018)",
+      "Sisk et al. (2018) meta-analysis and independent replication researchers",
+      "Sisk et al. (2018) meta-analysis and other independent researchers who argue effect sizes are extremely small (d ≈ 0.05–0.08), highly conditional on context, and practically negligible for the average student; proponents like Yeager et al. (2019) counter that effects are meaningful for lower-achieving students in supportive environments.",
+      "Sisk et al. (2018), Burgoyne et al. (2020), and independent meta-analyses demonstrating that overall effect sizes are negligible and highly dependent on specific student subgroups and school contexts."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Sisk et al. (2018), Burgoyne et al. (2020), and independent meta-analyses demonstrating that overall effect sizes are negligible and highly dependent on specific student subgroups and school contexts.",
+        "would_settle": "Comprehensive, pre-registered meta-analyses measuring main effects across representative populations (which already exist and demonstrate the lack of a reliable, generalized effect).",
+        "justification": "The blanket claim of 'reliable' improvement is settled as false; the current scientific consensus, including the largest pre-registered trials by proponents themselves, shows that effects are small, highly conditional, and largely limited to lower-achieving students in supportive environments rather than being a reliable general intervention."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Critics and independent researchers (e.g., Sisk et al. 2018 meta-analysis) argue effects are inconsistent, conditional, and negligible; proponents (Dweck, Yeager et al. 2019) cite positive findings in specific subgroups.",
+        "would_settle": "Large-scale, pre-registered replication studies with active controls across diverse contexts, and consensus on what constitutes a practically meaningful effect size.",
+        "justification": "The claim is contested because credible experts disagree on whether growth-mindset interventions produce reliable, practically significant improvements; meta-analyses show tiny average effects while proponents highlight conditional benefits in specific subgroups."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Methodological critics and major meta-analyses (e.g., Sisk et al., 2018)",
+        "would_settle": "A consensus built on multiple large-scale, pre-registered, independently run randomized controlled trials demonstrating consistent, practically meaningful academic gains across diverse student populations.",
+        "justification": "While proponents point to recent large-scale studies showing targeted benefits for lower-achieving students, critics and meta-analyses argue that the overall effects are extremely small, highly context-dependent, and do not support the claim of reliable, broad-based improvement."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 72.0,
+        "disputed_by": "Sisk et al. (2018) meta-analysis and other independent researchers who argue effect sizes are extremely small (d ≈ 0.05–0.08), highly conditional on context, and practically negligible for the average student; proponents like Yeager et al. (2019) counter that effects are meaningful for lower-achieving students in supportive environments.",
+        "would_settle": "A large, pre-registered, multi-site replication with active controls and adequate statistical power across diverse school contexts, combined with an updated comprehensive meta-analysis, would clarify whether effects are consistent and practically meaningful enough to warrant the word 'reliably.'",
+        "justification": "The claim's use of 'reliably' is the crux of the dispute: while growth-mindset interventions can produce statistically detectable effects (Yeager et al., 2019), the best available meta-analytic evidence (Sisk et al., 2018) shows very small, highly context-dependent effects, and credible researchers genuinely disagree on whether these constitute 'reliable' improvement. The claim overstates the robustness of the evidence."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Sisk et al. (2018) meta-analysis and independent replication researchers",
+        "would_settle": "A large-scale, multi-site, pre-registered trial with active controls, pre-specified subgroup analyses, and long-term follow-up that consistently shows practically meaningful effect sizes (e.g., d > 0.2) across diverse contexts.",
+        "justification": "The claim uses 'reliably,' which implies consistent, meaningful effects. The dispute map shows a direct conflict between a major supportive study (Yeager et al.) and a comprehensive meta-analysis (Sisk et al.) finding negligible overall effects, indicating a live, unresolved debate among credible experts about the intervention's reliability."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Proponents point to foundational research by Carol Dweck and a major 2019 pre-registered national study (Yeager et al., published in Nature) showing that short, online growth-mindset interventions can produce small but statistically significant improvements in GPA and enrollment in advanced math courses, particularly for lower-achieving students and in supportive school environments.",
+      "dispute_summary": "Critics and independent researchers argue that the effects of growth-mindset interventions are inconsistent, highly conditional, and often practically negligible. A prominent 2018 meta-analysis by Sisk et al. found extremely small overall effect sizes (around d = 0.05 to 0.08) and noted that many studies suffer from methodological weaknesses, lack of active controls, or publication bias. Critics argue that the interventions do not 'reliably' improve achievement for the average student and that resources are better spent on direct academic instruction.",
+      "belief_origin": "The widespread belief in the reliability of growth-mindset interventions stems from the massive commercial and popular success of Carol Dweck's book 'Mindset' and her TED talks, combined with an eager educational sector seeking low-cost, easily scalable solutions to systemic achievement gaps. Early, highly publicized pilot studies created an enthusiasm that outpaced subsequent, more rigorous replication efforts which revealed much smaller and highly context-dependent effects.",
+      "dispute_credibility": 60.0,
+      "note": "While there is consensus that growth mindsets can be beneficial in specific, highly supportive contexts for struggling students, the claim that they 'reliably' improve achievement across the board is heavily disputed by rigorous meta-analyses."
+    }
+  },
+  "manifest": {
+    "task": "Growth-mindset interventions reliably improve student achievement.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:56:41.738125+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3640,
+        "output_tokens": 6358
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 291,
+          "output_tokens": 1238
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 623,
+          "output_tokens": 176
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 640,
+          "output_tokens": 1060
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 772,
+          "output_tokens": 742
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 657,
+          "output_tokens": 563
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 657,
+          "output_tokens": 2579
+        }
+      ]
+    }
+  }
+}

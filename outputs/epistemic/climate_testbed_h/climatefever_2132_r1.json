@@ -1,0 +1,257 @@
+{
+  "claim_id": "climatefever_2132",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "Freedom of Information (FOI) requests were ignored",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 3,
+      "unresolvable": 2
+    },
+    "truth_votes": {
+      "false": 3,
+      "uncertain": 2
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Government agencies publishing compliance statistics; the claim's vagueness itself prevents resolution since no jurisdiction, time period, or scope is specified",
+      "Government agency compliance statistics, statutory reporting, and enforcement actions by information commissioners",
+      "Government compliance statistics (e.g., U.S. agencies reporting ~90%+ on-time response rates), court and information commissioner enforcement records ordering disclosure, and the dispute map's own concession that the blanket statement is false",
+      "Government compliance statistics and audit reports"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Aggregate government statistics and independent audits showing the fulfillment and response rates of FOI requests across jurisdictions.",
+        "justification": "As an unqualified blanket statement, the claim is demonstrably false because the vast majority of FOI requests globally are processed and responded to within statutory frameworks, even though a subset faces delays, denials, or non-compliance."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Government compliance statistics (e.g., U.S. agencies reporting ~90%+ on-time response rates), court and information commissioner enforcement records ordering disclosure, and the dispute map's own concession that the blanket statement is false",
+        "would_settle": "Already settled by existing compliance data, litigation outcomes, and audit reports showing most requests are processed within statutory timeframes, though systemic delays and improper denials persist for complex/controversial requests",
+        "justification": "The claim is an unqualified universal generalization contradicted by evidence that most FOI requests are fulfilled; documented non-compliance affects a subset of difficult or sensitive requests, not FOI requests as a whole."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Government compliance statistics and audit reports",
+        "would_settle": "Specific context identifying which particular FOI requests, agencies, or timeframes are being referred to, along with corresponding compliance audits or court rulings.",
+        "justification": "The claim is hopelessly vague as it lacks any context specifying which FOI requests, agencies, or timeframes are being referred to. While some requests are indeed ignored or delayed, many are successfully processed, making a blanket generalization unverifiable."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 88.0,
+        "disputed_by": "Government agencies publishing compliance statistics; the claim's vagueness itself prevents resolution since no jurisdiction, time period, or scope is specified",
+        "would_settle": "Specifying the jurisdiction, agency, time period, and operational definition of 'ignored' (e.g., no response within statutory deadline, improper denial, etc.) — then auditing actual response rates and outcomes against that benchmark",
+        "justification": "The claim is an unqualified, universal generalization with no specified jurisdiction, time frame, or scope, making it too vague to verify or falsify. While documented patterns of non-compliance, delay, and improper denial exist across multiple FOI regimes, agencies also report high on-time fulfillment rates and enforcement mechanisms (courts, information commissioners) regularly compel disclosure — so neither 'always ignored' nor 'generally complied with' can be concluded from the claim as written."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Government agency compliance statistics, statutory reporting, and enforcement actions by information commissioners",
+        "would_settle": "A comprehensive global audit showing that zero FOI requests across all jurisdictions received any response or acknowledgment",
+        "justification": "The claim is an unqualified universal generalization ('FOI requests were ignored'), which is demonstrably false because millions of requests are answered annually, and the dispute map confirms that agencies report high compliance rates and enforcement mechanisms exist."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The claim as stated is an unqualified generalization — 'FOI requests were ignored' — which cannot be supported as a universal fact. However, substantial evidence documents widespread non-compliance, delays, and improper denials across multiple jurisdictions: U.S. FOIA litigation data (TRAC, MuckRock) shows agencies frequently miss statutory deadlines and requesters often must sue; the U.K. Information Commissioner's Office regularly issues enforcement notices for failures; Canadian and Australian audits reveal systemic backlogs and overuse of exemptions. NGO reports (National Security Archive, Article 19, Centre for Law and Democracy) consistently rank many governments poorly on proactive disclosure and timely response. These are real, documented patterns — but they describe a subset of requests, not all.",
+      "dispute_summary": "Government agencies in FOI-implementing countries routinely assert compliance with legal obligations and publish statistics showing large majorities of requests answered within statutory timeframes (e.g., U.S. agencies report ~90%+ on-time responses, though critics argue metrics exclude complex requests). The dispute is not that ignoring never occurs, but that the claim as a blanket statement is false: many requests are fulfilled, and non-compliance is legally challengeable. Courts and information commissioners regularly order disclosure, demonstrating the system has enforcement mechanisms.",
+      "belief_origin": "The belief that 'FOI requests were ignored' as a general truth stems from high-profile investigative journalism (e.g., ProPublica, The Guardian) exposing egregious cases; advocacy groups highlighting worst performers; requester anecdotes amplified on social media; and the structural reality that requesters only 'see' the requests they file — which are disproportionately the difficult, sensitive ones agencies resist. The generalization conflates systemic problems in handling complex/controversial requests with universal failure.",
+      "dispute_credibility": 85.0,
+      "note": "The claim is too vague to be evaluated as a settled fact. It describes a real, serious, and well-documented problem — chronic non-compliance with FOI laws in many jurisdictions — but frames it as a universal. A careful expert would rate the dispute (that the claim overgeneralizes) as highly credible because the evidence shows a mixed landscape: compliance is common for routine requests; ignoring/stonewalling is concentrated in politically sensitive, complex, or high-volume cases. The dispute credibility is high (85) because the unqualified claim is demonstrably false as a universal, even though the underlying problem is real."
+    }
+  },
+  "manifest": {
+    "task": "Freedom of Information (FOI) requests were ignored",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:51:49.841530+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4085,
+        "output_tokens": 4625
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 302,
+          "output_tokens": 938
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 711,
+          "output_tokens": 126
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 725,
+          "output_tokens": 787
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 862,
+          "output_tokens": 862
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 746,
+          "output_tokens": 673
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 739,
+          "output_tokens": 1239
+        }
+      ]
+    }
+  }
+}

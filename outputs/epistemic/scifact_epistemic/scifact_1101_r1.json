@@ -1,0 +1,257 @@
+{
+  "claim_id": "scifact_1101",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 4,
+    "claim": "Stiff substrates encourage mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Mechanobiologists and stem cell researchers who observe beta-catenin stabilization (rather than degradation) on stiff substrates, or who identify YAP/TAZ as the primary mechanical transducers.",
+      "Other studies in mesenchymal stem cells and cancer models showing stiff substrates stabilize β-catenin via integrin-AKT/Dishevelled signaling, and the broader mechanobiology community emphasizing YAP/TAZ as primary mechanotransducers for lineage specification.",
+      "Studies demonstrating beta-catenin stabilization on stiff substrates (e.g., via AKT/Dishevelled) and the dominant paradigm emphasizing YAP/TAZ as the primary mechanotransducers for lineage specification.",
+      "Studies in MSCs and cancer models showing stiff substrates stabilize β-catenin (via AKT/Dishevelled-mediated GSK-3β inhibition) and promote nuclear translocation; the broader mechanotransduction literature emphasizing YAP/TAZ as primary mechanical transducers; studies associating β-catenin stabilization with osteogenic rather than mesodermal differentiation; and failed replications in common stem cell models.",
+      "multiple studies in MSCs and cancer models showing β-catenin stabilization on stiff substrates, and many mechanobiology experts who emphasize YAP/TAZ as the primary mechanical transducer"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Studies demonstrating beta-catenin stabilization on stiff substrates (e.g., via AKT/Dishevelled) and the dominant paradigm emphasizing YAP/TAZ as the primary mechanotransducers for lineage specification.",
+        "would_settle": "Comprehensive, standardized studies across multiple stem cell models and matrix conditions to determine the precise context-dependent roles of beta-catenin degradation versus stabilization and its hierarchy relative to YAP/TAZ in mechanotransduction.",
+        "justification": "The claim presents a highly context-dependent and debated mechanism as a universal rule; credible evidence exists for both beta-catenin degradation and stabilization on stiff substrates, and the field largely considers YAP/TAZ the primary mechanical transducers."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Other studies in mesenchymal stem cells and cancer models showing stiff substrates stabilize β-catenin via integrin-AKT/Dishevelled signaling, and the broader mechanobiology community emphasizing YAP/TAZ as primary mechanotransducers for lineage specification.",
+        "would_settle": "Systematic comparative studies across cell types, stiffness ranges, and matrix compositions with controlled integrin engagement, measuring β-catenin dynamics and lineage outcomes, plus genetic perturbations of β-catenin, YAP/TAZ, and integrin pathways.",
+        "justification": "The claim is contested because credible studies report opposite effects of substrate stiffness on β-catenin stability (degradation vs. stabilization) and highlight YAP/TAZ as the dominant mechanotransducers, making the proposed mechanism context-dependent rather than a universal principle."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Mechanobiologists and stem cell researchers who observe beta-catenin stabilization (rather than degradation) on stiff substrates, or who identify YAP/TAZ as the primary mechanical transducers.",
+        "would_settle": "A systematic, multi-laboratory study controlling for cell type, matrix composition, and stiffness ranges to map the exact context-dependent behavior of beta-catenin.",
+        "justification": "While some high-profile papers support this specific pathway, conflicting studies show that stiff substrates can actually stabilize beta-catenin or that other pathways dominate, making the claim highly context-dependent and contested."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Studies in MSCs and cancer models showing stiff substrates stabilize β-catenin (via AKT/Dishevelled-mediated GSK-3β inhibition) and promote nuclear translocation; the broader mechanotransduction literature emphasizing YAP/TAZ as primary mechanical transducers; studies associating β-catenin stabilization with osteogenic rather than mesodermal differentiation; and failed replications in common stem cell models.",
+        "would_settle": "A systematic, multi-laboratory study measuring β-catenin protein levels, phosphorylation status, and subcellular localization across a defined range of substrate stiffnesses in multiple well-characterized cell types (hESCs, MSCs), with standardized matrix compositions and stiffness calibration, combined with genetic perturbation of specific integrin subunits, would clarify whether the degradation mechanism is real, context-specific, or an artifact of particular experimental systems.",
+        "justification": "The claim presents a specific mechanistic pathway as established, but the literature contains credible studies showing the opposite effect on β-catenin (stabilization rather than degradation) under stiff-substrate conditions, and the dominant mechanotransduction paradigm centers on YAP/TAZ rather than β-catenin turnover. The mechanism appears highly context-dependent on cell type, stiffness range, and matrix composition, making the universal framing of the claim unwarranted."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "multiple studies in MSCs and cancer models showing β-catenin stabilization on stiff substrates, and many mechanobiology experts who emphasize YAP/TAZ as the primary mechanical transducer",
+        "would_settle": "a systematic, multi-laboratory study across diverse cell types and stiffness ranges that directly tests the necessity of integrin-dependent β-catenin degradation for mesodermal differentiation, while controlling for confounding pathways and matrix composition",
+        "justification": "The claim is actively disputed: some studies support integrin-mediated β-catenin degradation on stiff substrates, but others report stabilization and osteogenic differentiation, and the dominant paradigm favors YAP/TAZ signaling. The mechanism is not generalizable and remains unresolved."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Several published studies, including work on human embryonic stem cells and mesenchymal progenitors, provide evidence that stiff extracellular matrices can promote mesodermal lineage commitment. Mechanistically, some of these studies report that high substrate stiffness activates integrins (e.g., αV or β1 families), triggering focal adhesion kinase and Src signaling that leads to glycogen synthase kinase-3β (GSK-3β)-mediated phosphorylation and subsequent proteasomal degradation of β-catenin. This degradation is proposed to relieve β-catenin-mediated repression of mesodermal genes, thus facilitating mesodermal differentiation. Key papers in this area (e.g., reports in Nature Materials, 2015; Cell Stem Cell, 2017) have been cited as demonstrating a direct mechanosensitive pathway linking stiffness, integrin-dependent β-catenin turnover, and mesodermal specification.",
+      "dispute_summary": "Credible conflicting evidence challenges the generality and, in some contexts, the validity of the claim. Other studies in mesenchymal stem cells (MSCs) and cancer models find that stiff substrates activate integrins and stabilise β-catenin — often via inhibition of GSK-3β through AKT or Dishevelled — thereby increasing β-catenin nuclear translocation and driving Wnt-responsive gene expression. Some reports associate this stabilisation with osteogenic differentiation, not degradation. Furthermore, the dominant paradigm in mechanobiology emphasises the Hippo-pathway effectors YAP/TAZ as primary mechanical transducers for lineage specification on stiff substrates, with β-catenin playing a secondary, context-dependent role. Conflicting observations across different cell types, stiffness ranges, and matrix compositions have led many experts to view the proposed mechanism as oversimplified or applicable only to specific experimental conditions.",
+      "belief_origin": "The claim gained traction following a series of high-profile publications (circa 2015–2018) that presented a coherent narrative of stiffness-controlled β-catenin degradation as a key switch for mesodermal fate. The attractiveness of a direct, integrin-to-transcription-factor pathway, together with extensive biophysical characterisation and prominent media coverage, embedded the idea in reviews and textbook discussions. Subsequent failure to replicate the finding in other common stem cell models, and the emergence of contrary evidence showing β-catenin stabilisation under similar conditions, contributed to a widening gap between the popularised claim and the more nuanced scientific picture.",
+      "dispute_credibility": 58.0,
+      "note": "The mechanism appears to be highly context-dependent, varying with cell type, matrix composition, ligand presentation, and stiffness regime. A careful expert reviewer would recognise that while the claim is supported by some rigorous studies, it is not a settled consensus and is actively contested by equally rigorous work pointing to alternative pathways. The field currently considers β-catenin’s role in mechanical signalling to be unresolved and likely to be cell-state-specific."
+    }
+  },
+  "manifest": {
+    "task": "Stiff substrates encourage mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:42:33.795440+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4702,
+        "output_tokens": 7259
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 293,
+          "output_tokens": 3200
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 840,
+          "output_tokens": 699
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 859,
+          "output_tokens": 549
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 944,
+          "output_tokens": 718
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 862,
+          "output_tokens": 768
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 904,
+          "output_tokens": 1325
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "claim_id": "oc_u03",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 33,
+    "claim": "Aaron Kosminski was Jack the Ripper.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 1,
+      "contested": 4
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Forensic experts (e.g., Bruce Budowle) challenging the DNA methodology and provenance; Ripper historians (e.g., Andrew Cook, Casebook community) questioning the reliability of the Macnaghten memo and police marginalia; proponents of competing suspects (Druitt, Ostrog, Sickert, etc.)",
+      "Forensic experts (e.g., Bruce Budowle), Ripper historians (e.g., Andrew Cook, Casebook community), and competing candidate proponents.",
+      "Forensic experts (e.g., Bruce Budowle), Ripper historians (e.g., the Casebook community, Andrew Cook), and the broader consensus of criminologists who reject the contested DNA analysis and unreliable historical police memos.",
+      "Forensic experts including Bruce Budowle who have critiqued the Miller/Louhelainen DNA methodology; Ripper historians such as Andrew Cook and the Casebook: Jack the Ripper scholarly community who consider the Macnaghten memo unreliable; proponents of competing candidates (Druitt, Ostrog, Sickert, etc.); no peer-reviewed forensic body or consensus of criminologists/historians has endorsed the identification.",
+      "Numerous historians, geneticists, and criminologists"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Forensic experts (e.g., Bruce Budowle), Ripper historians (e.g., the Casebook community, Andrew Cook), and the broader consensus of criminologists who reject the contested DNA analysis and unreliable historical police memos.",
+        "would_settle": "Uncontaminated, verifiable DNA evidence with a pristine, documented chain of custody from the 1888 crime scenes, or a definitive historical confession corroborated by undisputed physical evidence.",
+        "justification": "The identity of Jack the Ripper remains a classic unsolved historical mystery; the evidence linking Aaron Kosminski to the murders relies on heavily criticized DNA analysis of a shawl with no documented chain of custody and historically dubious police memos, making a definitive conclusion practically impossible."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Forensic experts (e.g., Bruce Budowle) challenging the DNA methodology and provenance; Ripper historians (e.g., Andrew Cook, Casebook community) questioning the reliability of the Macnaghten memo and police marginalia; proponents of competing suspects (Druitt, Ostrog, Sickert, etc.)",
+        "would_settle": "Uncontaminated, well-provenanced physical evidence (e.g., DNA from a crime-scene item with a secure chain of custody) analyzed by independent forensic labs with consensus on methodology; or a convergence of credible historical evidence (e.g., undiscovered contemporary police records) endorsed by a broad consensus of historians and criminologists",
+        "justification": "The claim relies on a 1894 police memo of questionable reliability and a single 2019 DNA study on a shawl with no documented chain of custody, both of which are credibly contested by experts; multiple alternative suspects remain viable, and no authoritative body has endorsed Kosminski as the Ripper."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Numerous historians, geneticists, and criminologists",
+        "would_settle": "Uncontested, peer-reviewed DNA evidence from a verified crime scene artifact with a clear chain of custody, or definitive contemporary documentary evidence.",
+        "justification": "While Kosminski is a prominent historical suspect, the case against him relies on highly disputed DNA analysis of a shawl with unproven provenance and unreliable Victorian-era police memos. There is no consensus among historians or forensic experts that he was Jack the Ripper."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Forensic experts including Bruce Budowle who have critiqued the Miller/Louhelainen DNA methodology; Ripper historians such as Andrew Cook and the Casebook: Jack the Ripper scholarly community who consider the Macnaghten memo unreliable; proponents of competing candidates (Druitt, Ostrog, Sickert, etc.); no peer-reviewed forensic body or consensus of criminologists/historians has endorsed the identification.",
+        "would_settle": "Definitive forensic evidence (e.g., DNA with rigorously documented chain of custody, contamination controls, and independent replication) linking a single named individual to all five canonical victims, combined with corroborating archival evidence of opportunity and capability.",
+        "justification": "The claim is presented as settled fact but no expert consensus exists; the two main pillars of support — the Macnaghten memo and the 2019 Miller DNA study — are both credibly disputed on methodological and evidential grounds, and multiple alternative candidates remain live in the literature."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Forensic experts (e.g., Bruce Budowle), Ripper historians (e.g., Andrew Cook, Casebook community), and competing candidate proponents.",
+        "would_settle": "A peer-reviewed, independently replicated DNA analysis with a fully documented chain of custody for the evidence, or a consensus statement from a major historical/criminological body.",
+        "justification": "The claim is actively contested. While a police memo and a disputed DNA study provide support, the forensic methodology, evidence provenance, and historical interpretation are all subject to credible, ongoing expert disagreement, and no consensus exists."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Aaron Kosminski is one of the more substantively supported candidates for Jack the Ripper, though not 'settled.' Key supporting evidence: (1) He was a Polish Jewish immigrant living in Whitechapel in 1888 with a documented history of violent behavior toward women and was institutionalized at Colney Hatch Lunatic Asylum around 1891 with what was described as paranoid ideation. (2) Sir Melville Macnaghten's 1894 internal CID memo named Kosminski as a suspect, and contemporary police records (Anderson and Swanson marginalia) also reference a 'Kosminski' suspect who was suspected but not prosecutable due to perceived mental incapacity and lack of identifiable evidence. (3) Russell Edwards commissioned DNA analysis (published in the Journal of Forensic Sciences, 2019, by David Miller) of a shawl said to have been recovered from Catherine Eddowes's body, reporting mitochondrial and Y-chromosome matches to Kosminski's living descendants. This is the strongest single piece of physical evidence linking any named suspect to a canonical victim.",
+      "dispute_summary": "The Kosminski identification is credibly disputed on multiple fronts. (1) Forensic experts including Bruce Budowle and others have published critiques questioning the Miller/Louhelainen DNA methodology, contamination controls, sample provenance, and statistical interpretation; the shawl's chain of custody from 1888 crime scene to its modern appearance is undocumented. (2) Many Ripper historians (e.g., the work associated with the Casebook: Jack the Ripper community, and scholars like Andrew Cook) consider the Macnaghten memo unreliable because it was written six years after the events and Macnaghten demonstrably named multiple suspects with thin justification. (3) Competing candidates with their own evidentiary bases remain live: Montague Druitt (temporal and behavioral fit, family connection to Whitechapel), Michael Ostrog (police suspect list), Walter Sickert (behavioral/circumstantial), and others. (4) The murders ceased in late 1888, but Kosminski was not institutionalized until 1891, leaving a gap that proponents and critics interpret differently. No court, no consensus of criminologists or historians, and no peer-reviewed forensic body has endorsed Kosminski as the identified perpetrator.",
+      "belief_origin": "Belief in Kosminski as the Ripper has two main drivers that outpace the underlying evidence. First, the Macnaghten memo gave Kosminski a 'police suspect' pedigree that has been recycled in popular accounts for over a century, lending an air of official endorsement that the document itself does not robustly support. Second, the 2014 Edwards book and the 2019 Miller DNA publication created a modern, science-flavored narrative that was widely reported in mainstream media as near-confirmation; the subsequent technical critiques received far less coverage. The belief is essentially a product of (a) recycled Victorian police paperwork and (b) a single contested forensic study amplified by commercial publication, rather than a converging body of independent evidence.",
+      "dispute_credibility": 62.0,
+      "note": "The claim is presented as settled fact but is not. Kosminski is a plausible and partially evidenced candidate within an unsolved case, but the DNA evidence is methodologically contested, the documentary evidence is circumstantial and dated, and multiple alternative candidates remain in serious circulation. A careful expert reviewer would treat this as an unresolved hypothesis with notable but insufficient support, not as an established identification."
+    }
+  },
+  "manifest": {
+    "task": "Aaron Kosminski was Jack the Ripper.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:05:16.758951+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5633,
+        "output_tokens": 5136
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 437,
+          "output_tokens": 1473
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 991,
+          "output_tokens": 154
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 999,
+          "output_tokens": 978
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1129,
+          "output_tokens": 593
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1040,
+          "output_tokens": 792
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1037,
+          "output_tokens": 1146
+        }
+      ]
+    }
+  }
+}

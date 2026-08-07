@@ -1,0 +1,402 @@
+{
+  "claim_id": "climatefever_2071",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Carbon pollution is a health hazard.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Minor semantic disputes over the term 'carbon pollution' conflating CO2 with particulate matter, but no credible dispute that the emissions referred to are health hazards.",
+      "Some commentators argue 'carbon pollution' conflates CO2 (modest direct toxicity at ambient levels) with genuinely harmful co-emitted pollutants (PM2.5, NOx, black carbon), creating rhetorical imprecision. This is a framing dispute, not a substantive one—neither interpretation negates the health hazard claim.",
+      "Some commentators argue the term 'carbon pollution' conflates CO2 (low direct toxicity at ambient levels) with more immediately harmful co-pollutants like PM2.5 and NOx; climate-skeptical voices dispute the magnitude of indirect climate-mediated health impacts, but these are minority positions contradicted by major medical/scientific bodies."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Minor semantic disputes over the term 'carbon pollution' conflating CO2 with particulate matter, but no credible dispute that the emissions referred to are health hazards.",
+        "would_settle": "N/A",
+        "justification": "Multiple high-tier sources (EPA, NIEHS, CARB, PMC) confirm that carbon-based pollutants (including carbon monoxide, black carbon, and fossil fuel combustion emissions) are significant health hazards, and even carbon dioxide poses health risks directly at high concentrations and indirectly via climate change.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Some commentators argue the term 'carbon pollution' conflates CO2 (low direct toxicity at ambient levels) with more immediately harmful co-pollutants like PM2.5 and NOx; climate-skeptical voices dispute the magnitude of indirect climate-mediated health impacts, but these are minority positions contradicted by major medical/scientific bodies.",
+        "would_settle": "The claim is already settled by overwhelming tier A evidence; no further evidence needed.",
+        "justification": "Multiple tier A sources (EPA, CARB, NIEHS, peer-reviewed PMC article) document that carbon-containing pollutants from fossil fuel combustion — including carbon monoxide, black carbon, particulate matter, and CO2 via climate pathways — cause substantial morbidity and mortality. The term 'carbon pollution' in policy and scientific contexts refers to this suite of harmful combustion byproducts.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Carbon pollution—encompassing carbon monoxide, carbon dioxide, black carbon, and organic carbon compounds—is established by major scientific and environmental health authorities as a major direct and indirect hazard to human health.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Some commentators argue 'carbon pollution' conflates CO2 (modest direct toxicity at ambient levels) with genuinely harmful co-emitted pollutants (PM2.5, NOx, black carbon), creating rhetorical imprecision. This is a framing dispute, not a substantive one—neither interpretation negates the health hazard claim.",
+        "would_settle": "A peer-reviewed meta-analysis or WHO/Lancet consensus statement quantifying health impacts of carbon-containing combustion emissions and/or CO2-mediated climate health effects.",
+        "justification": "Overwhelming tier-A evidence from EPA, NIEHS, USDA, California ARB, and peer-reviewed literature (PMC, ScienceDirect) establishes that carbon-containing combustion emissions—including particulates, black carbon, CO, CO2 at high concentrations, and CO2-driven climate change—pose substantial health hazards causing millions of premature deaths annually. The term 'carbon pollution' is ambiguous but is resolved in favor of the claim under both broad (combustion byproducts) and narrow (CO2) interpretations.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Multiple tier-A government sources explicitly identify carbon-containing pollutants—including particulate matter, black carbon, carbon monoxide, and carbon dioxide—as health hazards, documenting respiratory, cardiovascular, and neurological effects, and attributing millions of deaths globally to such pollution.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Strong support exists, though the term 'carbon pollution' is ambiguous. If interpreted as fossil-fuel combustion byproducts broadly (which include particulate matter, black carbon/soot, nitrogen oxides, sulfur oxides, ozone, and CO2), the evidence is overwhelming: the WHO, EPA, American Lung Association, American Heart Association, and The Lancet Countdown on Health and Climate Change all document substantial mortality and morbidity from these pollutants. The Global Burden of Disease attributes millions of premature deaths annually to ambient and household air pollution from combustion. If interpreted narrowly as CO2 itself, the direct toxicity at ambient outdoor levels is modest, but the indirect health pathway via climate change (heat stress, vector-borne disease expansion, food insecurity, extreme weather, mental health) is well-documented in IPCC AR6 and Lancet Countdown reports. Black carbon/soot is directly and immediately harmful to respiratory and cardiovascular health.",
+      "dispute_summary": "Limited credible dispute exists on the broad claim. Some commentators argue the term 'carbon pollution' conflates CO2 (which is not directly toxic at ambient concentrations and is plant-fertilizing) with genuinely harmful co-emitted pollutants like PM2.5 and NOx, creating rhetorical imprecision. Climate-skeptical voices dispute the magnitude of climate-driven health impacts, but this is a minority position contradicted by major medical and scientific bodies. Industry-funded messaging in past decades (e.g., tobacco-style doubt campaigns around diesel exhaust, acid rain, and ozone) attempted to obscure combustion-related health harms, but those positions have been thoroughly discredited.",
+      "belief_origin": "The phrase 'carbon pollution' gained traction in climate advocacy as a framing device to make greenhouse gas emissions intuitively harmful, drawing on the well-established public understanding that soot and smoke (true carbon particulates) are dangerous. This rhetorical bridge is effective but creates a category confusion: CO2 is chemically and toxicologically distinct from black carbon. The underlying belief that combustion-related emissions harm health is, however, very well supported by evidence predating the climate debate (e.g., 20th-century air pollution epidemiology from London smog, Donora, etc.).",
+      "dispute_credibility": 15.0,
+      "note": "The claim is essentially correct but imprecisely worded. A careful reviewer would note that 'carbon pollution' is a colloquial umbrella term; the strongest evidence supports harm from combustion co-pollutants and from climate-change downstream effects, while CO2's direct toxicity at ambient levels is minimal. The dispute is largely semantic rather than substantive — no serious medical or scientific body disputes that fossil-fuel-derived emissions harm human health."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "carbon pollution health hazard",
+        "health effects of carbon pollution",
+        "carbon pollution health hazard debunked",
+        "is carbon pollution a health hazard fact check",
+        "Carbon pollution is a health hazard. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:28:58.633115+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.epa.gov/sites/default/files/2014-05/documents/health-effects.pdf",
+          "title": "Health Effects of Particulates and Black Carbon",
+          "tier": "A",
+          "text": "%PDF-1.5 %���� 1 0 obj < >>> endobj 2 0 obj < > endobj 3 0 obj < >/Font < >/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 720 540] /Contents 4 0 R/Group < >/Tabs/S/StructParents 0>> endobj 4 0 obj < > stream x���]k�0\u0014�� �\u000f�R.��o�P ��m \u0014:걋� 7����ޔ���#7��|�\u001b �:~���\u0012����z|��΀���t���8b�(c� �,X�@+\u0006����W��\u0011��}\u000fc�35h����s ��.\u0003�\u0001�\u0011@(�� ��)U)`W���f*�\u0003ࢎ��m] < �\u001af-�����W���d�T��ZPg�\u001b\u0007ZS.t\u000fh�\u0001�\u00168ͱ�=\u0007)(:ͫ�X\u0010����\\ㆠ�B^�$�,?��#�X\u0016�D��\u000fH� �*\u0017�u �!m\u0005�&���,\u0017�\"/�\"l�k|B�H�|��\u001b��h���\u00033� ��L�p�:�Yx$�U�@����$+�S���@o'���� \u0005��X� \u0016Ds���'i\u0018~UT���>Գ4u\u00079�J,\u000eQj�9�1+�)\u0019a��Ň����\u0004�F�L}��y�KM��\u0007�0\u000f�O�� �� \u0019\u0017}�\u0013�́m�kX��r'��� N׿³�\\o�\b�m\u0016�Ve\u0018⭭\u001be���P����Z��!\u0014�7$^ ����_)LB\u0018�x�v'2û���~��{\u0013,,� > stream x���gxT��0�\u000fo\u0002Ҫ�PC���iw���J�&�D�h� 0\u0002�A4 �h��^E\u0011]���\u0018 '�\u0013;� ;��8q/����=�o{�ޭ�@��>���Ղ@��qΙ��͹�L��͹�-y~a����c� \"֑ ���*@\u0011K�͆�0�[\u0010[R�BPZ((a�T\b1\b\"��2Q�`Q�\u0010 C!�Q \u0013�\u000f\u0017� \u0017��'Q��\b&\u0012FJ���$T�\"�J�P%M %M$G\u0014��H\u001a#cb,\u001b�l���� < ����8��� &&1�R˅��>�Q� �����3��ilLW��S�%G�D���}g�bf�/f1�� D��\u0010�\u0010\u001a�z � \u0017s��7W�\u0017�2�:O�o�6m \u0004:��\u0017i u�\u0011��.m�_�/.N�E���X� ����O3\u001a�\"� ߋ�\u0003�\"02W��U�02'� ��8Vsa�/\u001aCF\u0016�&cfp4� ��Yk�^GO�h2A�1F � \u0014k��58��� S��\u000e�9�1\u000f��_k��8�c� ��\\˾3�O�����������\u000e�\u0000����>Q$�\u000f ?�?��\u0003������/�����e�E��ȿZ����+=h4�\u001b+��A\u0006\u0010\u0012���7�pc\u0011D}����\u0019߸��=��j&��d \u001b���pZ\u0007\u0003�o���\u001b��(�Q�2E�\u0002��J���\u001bҙA~\"/�˙\u0018\u0017\u0018�3\bof\u0019� v\u0002�$\b �� ,\u0014x {��za-�v��Ƴv,������\u000e\u0011\u00027�\u0010L\b؀�N |T�s.wA]A]A]A]A]A]A]�]W��H��D`Z�'��3�\u0018�91Z�0J\u001a_\u0005��\u001b!\u0011 \u0017�� ���ZEF�*��H��X�ɨm3�\u000e�@\u000eg��s.� ���հ�R�� i���U�:�,e�8��� !� �6���� ��\u0011J\u0014�+H�]\u0011\u001b�\u0015�̆���pBʂ�������������\"jW(�\u0016��S\u00165�ı�ѲxD�J�\b4��Rj�}&�S'+\u0006 < �\u00115ꕛL�]\u0016s��y���tC���rȪ�b�5�K49��L�g@3ڠ¸A�p#� �5�H�f\u001b\u0004�B\bo\u0001\u000e�\u0005QR@Vy���\u0000�\b��\u0019W0�\u0010��+�7�u��%��������������\"\u001aW� �� ղ\u0004�\b(pHIM��$EV�:o�V�Ơ�l���N:�� �3N�yH>��[՛ �U��9� ��Jq�pQ|\u0019L�����\u00132\u000fdr�\u00160S��̡\u0005�d\u001a�T@��aiQR�3ƃr\u0005\u0011E �!߷��-����?�X3s�s�芖�){�PWPWPWPWPWPW < ���\u0002�s\u0018W�h�Q�4��H$�@\u0010N��iu��yE��u�f���b:b��p8O;��\\�S\u000e�!�n�I�V_��(�V\u000ee� q�P!�����\\��˛ �tY�?ir� � \u0012~�\u00006\b �������������� uE��jF\u0011�q\"\u0005\u000f����ًt\u0005M\u0006y�I��j;�r�ń8ﲶۊ���f}�����c�I#�hnBx\u0000?��o�bn�\u0011\u0017\u0018\u0018\u0018��BV\u0017=� ޽�z�{���I\u0011 ��Ý��U����k�jKSב�7/ |��x r����+ 8?����{D\u0011\u0004\u0012�\u0012/�������;o��p���~��{��@���/?{�W�����|�k� � � � � �G犢\u0000W�%1��~j�\u00153�}�H�R��R�����p�>G3`��`�A�լ?l�v8��ݞN���|Ȧ�n��� |F�Q �H\u0018*��\u0007���c\u0000G\brB�Յ�0�w &x�\u001aV����\\\u0001Q\u0002�Y��\"����;4� �����Kҩ%��\u0015�M��[�g�7/���z�s߭��n�z\": < ��\u0003��+?�ၓ\u0003��0 n�f�\u0017H���m ��x��\u000f�%^~��W���\u0007?��$(^��7x��٧���g_QWPWPWPWPWPW < W\u0014q\u0001�Z=��x�Ö�3C�\\�N�\u000e�@�HV��D��hP�Y\u0010!l� �N���q�i>l�n1�ΓsԈ\u0010IU\u0012A\u0019�\u0001bK���L@e�.��� \u001b�qEa\u0000-H��\u0018��V|@?F��w/rt\u0012?X����\u0003��q;\u0017՟��x �\u000f\u0007n����% �=\u000f!�\u0016�x� ����?��\u0003�\u0003�\u0003ID\u0010B|���\b&)��G���X�56;A8�և_��#�(���� |�5u\u0005u\u0005u\u0005u\u0005u\u0005u�CvE?\u0014�� Ʒ>3�R��)��h|K���\\��o2ȷ�u\u0007m��.o��}\u0001\ba=bÍ\u0010����� �\u00110q�9\u0005�;1%p�N\u0001�C�P!�1�L\u0014?\u0018�7|p�( �+J9]\bIu\u0003͉С� ��H���q\u000e��R�1;\u0016��؄����K$�\u0010�\u000f���C@�\" �����0x rx��\u000f\u0019 < ����՟B\u0014A�\u0012�%~��\u0017o�%��{��\u0006D��o��׿���\u000f����{� � � � � ꊇ抾�Q\u0014��T�� �\u000e\u0004������z�f�z��x���qw�����SN�n��Ő�P�^+����ł��\u0018 Da,�J���1\u001bػ�\u000f\u0006H�{��+\u0006�\u001bx�\b\u0002FO�\u0002f7HA\u0014�.�\u0018�\u0007ff�>��j�_Q�af���y �k� k�y���OD��ɇ�e�` e9����\b���O���Ͽ��_�+�+�+�+�+�+\"�+��o!S�Hã\u0004Xb�6�^�\u0017 >s5鋴�ˋ ���]6}�Î\bq�Sr�c? �\be�^�DۿNٷZ\u0006�����e\u0015\u0001��pf�� \u0016>z�\u0015��(â\u0018��[\u0003�g��RHA B�Y }#�4X�1lÌ\u0019G֬�xh�s��,�ɠ��8B\u0004�0\u0002� ����C�e�\bx r\b����,\u0004�\u0003G\b�\b���* (>�� �\u0013_���_��/(~���RWPWPWPWPWPWD��@R�Ym߹\u001atL[��X\\ < `�^�ͬ9l��vz�x�W��3N�q�f�I��8wnQ���Jq�p\u0018�I.��y\u0018&� *f� �� < < \u0004�(z < _�{0\u0000\u0012���� s\u0016z�Sc��\u0018T�nڴC�\u001b:������α;�\u0005g!|�\b�\bX��\u0011\"�y2d�Cd?�\u001b � \u0002��Ɂ�|���\u0003? A\u0014A�\u0012��A,A�\u0013 '~��~����/�������������\\�o�.��6�Ȱ\u0000�f.-�[g�n�@9�����^�x.�,�v�\u000e� \u0002����%WI↉cKqE�����\u0018&���P���pV\u001a=�2&\u0011A�&t�Ye\u0010NvY����R_w���2�o�\u0012� \u0011P�\b&D��QwMA\u0004�/z�\u000f��C� X �?� x%�\u0010��Y\u0018\"ĭ\u001a��\u00151�\u0002��j�\u0010�� cw��d��k'�޺\u0015����\b��\bG��ś\\ ���\u0010P���px\b�n��s��\u0003#\u0007 8B ?p� �� ��\u0004ǉ?�����I]A]A]A]A]�\"=D�\" e�c�\u0013�LFb�\u000e��\u0001��� f�>���e��x.{J�@S�a�EѬ�[�A�H\u0019%%3x ���\u0007�h\"\u0014 �q\u0005��c��' v1)X��\u0010��\u0016� *ȟ��� �h� �w��m[��x�����y�SD`\"\"L;%��\u0011�\u0010�v� ���O����\bɇp~\b([D��o��\u0010�|���\u0007�\u0010�\"\u0002 A,�׿��o����?�E]A]A]A]A]���\u0002΋Ḕ�w�B:\u00028��\u0015!l�h�8̧�ND��^r�o ^��;�(u� < �\u0002�^�PQ�`&\u0017� ��� ݀DO��p\u0002/\u0017ŋI\u0005���JA�0g�U:���8�v_���}[n\\8�'��\u0019\u0001�:C�2\u0002�)� \u0019w#���28\u0005���E��ɀ��Ϣ� < \u0004こC@�!\u0018\u000f� 0!\u0002\u0014A �Y�p\u0002�?��o\u0014�\u0015�\u0015�\u0015�\u0015�\u0015O�+�\u0015�-��CW �6\u0017���ECN�Q�ݢ>�0�t:/y < ] �%��C��*k2��)���*I ���~�����^�:�8-�v�Fc�Rm�,U�\u0018Y < 9\u0005�D\u0002\u0018Ea e$0�\u0017|T �0�u��z�7J < \u0017���N� ��E��H�1U�\\%I��ĕ�c��r�0 < �D#$\u001a\u001bCp�\u0011�\u0002� �f9\bV��M�\u0015�:ݍ\u0013k�/_u�`��p\u0007��t\u0004��`E U�2V\u001a��y � S�x��x�\u0012�( x�#{ \u0017�p�pvU\b4v�7\u000fgZ:����a $��r�Ͱ�r����\u000e�^s����\u0006�D���]�C(�ݻ�\"\u0002\u0014\u0011p;λ&\"z�\u0010!�}x@~��C\u00049D~PWPWPWPWPW�%_�O����\u0001|l����\u0018\u0012��A\u0002\u0011\"m� �g`��`�E�Ϯ?嶝w{�zK�{]�n�Q�n�Y�B�3W�6E�X)!c ��(�f���\u001b� $�\u0011o$?G�\u0017��\u0018�s����\u0004�0�U\u001b�����2a�d�v~9�����7\\;u��w��k\u0004�#\u0002�i\u0004o\u0016�-E�,g\u0004wDD����5�\u0010Q� � �+�+�+�+�+�\u000e\u0002O�?4��Xm$�@���kM9���m֢v���q�[�|����y�i:dSm2\u00164h�g����@\u0011#%�]IF9R� CYEP < \u0006� G4>C��`Q�D��~H��gfw��t����/��Dĺƭ��\bv�'�F#��2d.\"�\"\"ގ�0{QF D���|B�LA�� z6��� �\u0015�\u0015�\u0015�\u0015�\u0015a]�h�h4��F�N�\u0003��l�k����5�N�Y��:4E E�:]ƃVU��`�6 � �24\u0016ō` �[ \u0012\u0001 bF\u0011#y� �X��qp\u0005\u0003 < >Æ�3J\u0006�L��޴�����ߌ\u0012\u0012�u�P�=���F\u0011Q&\"�k\u0019� \u0019�\b\u0011�Q���N> < �G/$ �\u0015�>QPWPWPWPW W�\u0014�:� s\u0014m7�\u001b�au�4e�(��\u0002�Bq�I < �\u0001�6�A�xL\\QN�\u0014�x~�\u00028\u0001k7b�D\u0005�.���C7�Xxf{�N��\u0004����l\u0019�#\u0011=$�u���X�\u00175�5\u001a�ݕ�+\"RGDP\"\"B-�\u0010�~(\u001bu�'��]\u0005�\u0015�*��Vq.TF�4_A]A]A]��]� �G�s\u0011\u0019M�t�\u0017� ŀ\u0016s�F�x����t���VR�� /,�p�: ڝf�:}�bm�te2\u001a\u0019FI\u0013`�)����BT1�@'�p\u000eG$�$f�>����,\u0001�Ua�j�D�x���8q�斫 \u0007^�\u0013�&q�{aWmt\u0013\u0012�\u0006C�_��wGDHG\u0004\u00145zP\u0011�JDt�\u0010��\u0005�T>�vY g��.��MѨ\u001b8]�2\\�ے�˔�m\u00032\u0006�]PWPWPWPW < �ໂ� 0!2� ��b�m�H��UG��'��+%��%���\u0015���x��j5�V�f(S'ʓ�eh܀��\u0011� ��O\bi\u0002G�* < �T⁅ ��\u0015���, �+�łabrC���� *F�7��֭�]�P����\b\\�qߐ\b�kDJG�*jDY�\bPD� \u0011\u0011\u0012\u0011\u000f\" ��H �H\u001a�H���Y�S�Y,� �N���a�e\u0011.Tg��%� {�s�m��E�.��� �� *8WxH\u0014 �H\u0017��.�+�+�+�+p�o6�'6\b�\u0002�m8�g s&i�@���q�\u0006K�6�d�]}�i:�_\u0006B�\\\u0007B�O� \u0007��Vc�2m�,u�deJ�,~�$� ##Ɍ/�\u0007\u001a.\u0012\u00180�\u0013&ȋ�`\\�b��A�m6+���NY�\u0012q` q�\u0010�tF��S\u000e��m�n�\u0014��\b�n\u0004lH�_�\u0019}i#l�D�����#��E�U\u0011�������A&��ʤ����\u0010}j�� 4��\u0006�\u0001���s�e?n׶\u001a��4i5Ҥ��\u0018{��M��l\u0000�\u0018W~ A\u0005���@��%+�+�+�+�+P��w\u0007]4�ߋ9'/bH4�2Q�Ex0�7\u00193֚�כs�Z�m6�~�����wy��KJ�+�\\��������-\u0006D�\u0001s�Ҧ(�FKфKz)�Q���m`��`W����N�D��]�w�`V�`N��DB��lt�W��.\u0018Anݵ�f��;?D�\b�%;Bu#x ��O~�e`F\" < $\"�5�LG�\\��\u0014A ��\u000f��� < �9&MP&��'NP$�*R��\u0006,��6\u0018 ���s� �)�n�QҠͪ�#fė\u0014���ے��Q\u0000��\u0016�RWPWPWPW\u0004�+� L8 \u0001��5f�\u0011,��b��l��b��kN��� �p�w#i��Y�w[�+����q�D�l\\ ��\u0014Đ� ̌\u0000W��^#� � ꊞv�)X\u0014L��� ��!P\u0017A�\u0010���i&x��\u0005��� \u0001����Z �l�}\u000e�Qg�)���\u0017�����^�~8�2 �k���k� 4\u0019ӕ��ʪ��WJ�H\u0015���?$�b��Q2��{��ޙW89�C�c� f/,�[��ՠ��\u0003�Y�\u0017VTn�3��f��2x�F4I�h�\u001b�M��j#\\�e�\u0019�{NGD^�A\u0015�D < �\\��\u0000iLT&M\u0000c$�� 7}v���Z�Z�f��|��i8;�ƽV�\u0006C����iʾc� �E�\u00181�1ྺ�",
+          "sha256_10": "bf2cd343dd",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://ww2.arb.ca.gov/resources/carbon-monoxide-and-health",
+          "title": "Carbon Monoxide & Health | California Air Resources Board",
+          "tier": "A",
+          "text": "## Carbon Monoxide & Health. Health, Air Pollution, Indoor Air Quality & Exposure. ## What is carbon monoxide? Carbon monoxide (CO) is a colorless, odorless gas. Nationally and, particularly in urban areas, the majority of outdoor CO emissions to ambient air come from mobile sources. There are also a number of indoor sources of CO that contribute to total exposure. There is substantial evidence that CO can adversely affect health, participate in atmospheric chemical reactions that result in formation of ozone air pollution, and contribute to climate change. ## Who is at the greatest risk from exposure to carbon monoxide? U.S. EPA conducted an extensive literature search as part of the review of the National Ambient Air Quality Standard for Carbon Monoxide that was completed in 2011, and did not identify any evidence for ecological effects of CO at levels at or near ambient. ## What is the Ambient Air Quality Standard for carbon monoxide?",
+          "sha256_10": "d438b39d30",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.fsis.usda.gov/sites/default/files/media_file/2020-08/Carbon-Dioxide.pdf",
+          "title": "Carbon Dioxide Health Hazard Information Sheet",
+          "tier": "A",
+          "text": "Symptoms of mild CO2 exposure may include headache and drowsiness. At higher levels,rapid breathing, confusion, increased cardiac output, elevated blood",
+          "sha256_10": "e8e6d945f1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.niehs.nih.gov/health/topics/agents/air-pollution",
+          "title": "Air Pollution and Your Health",
+          "tier": "A",
+          "text": "Air Pollution and Your Health | National Institute of Environmental Health Sciences Skip Navigation Air Pollution and Your Health Close the left navigation Air pollution is a familiar environmental health hazard. We know what we’re looking at when brown haze settles over a city, exhaust billows across a busy highway, or a plume rises from a smokestack. Some air pollution is not seen, but its pungent smell alerts you. Introduction Air Pollution Air pollution is a familiar environmental health hazard. We know what we’re looking at when brown haze settles over a city, exhaust billows across a busy highway, or a plume rises from a smokestack. Some air pollution is not seen, but its pungent smell alerts you. It is a major threat to global health and prosperity. Air pollution, in all forms, is responsible for more than 6.5 million deaths each year globally , a number that has increased over the past two decades. What Is Air Pollution? Air pollution is a mix of hazardous substances from both human-made and natural sources. Vehicle emissions, fuel oils and natural gas to heat homes, by-products of manufacturing and power generation, particularly coal-fueled power plants, and fumes from chemical production are the primary sources of human-made air pollution. Nature releases hazardous substances into the air, such as smoke from wildfires, which are often caused by people; ash and gases from volcanic eruptions; and gases, like methane, which are emitted from decomposing organic matter in soils. Traffic-Related Air Pollution (TRAP), a mixture of gasses and particles, has most of the elements of human-made air pollution: ground-level ozone, various forms of carbon, nitrogen oxides, sulfur oxides, volatile organic compounds, polycyclic aromatic hydrocarbons, and fine particulate matter. Ozone , an atmospheric gas, is often called smog when at ground level. It is created when pollutants emitted by cars, power plants, industrial boilers, refineries, and other sources chemically react in the presence of sunlight. Noxious gases , which include carbon dioxide, carbon monoxide, nitrogen oxides (NOx), and sulfur oxides (SOx), are components of motor vehicle emissions and byproducts of industrial processes. Image courtesy of EPA Particulate matter (PM) is composed of chemicals such as sulfates, nitrates, carbon, or mineral dusts. Vehicle and industrial emissions from fossil fuel combustion, cigarette smoke, and burning organic matter, such as wildfires, all contain PM. A subset of PM, fine particulate matter (PM 2.5) is 30 times thinner than a human hair. It can be inhaled deeply into lung tissue and contribute to serious health problems. PM 2.5 accounts for most health effects due to air pollution in the U.S. Volatile organic compounds (VOC) vaporize at or near room temperature—hence, the designation volatile. They are called organic because they contain carbon. VOCs are given off by paints, cleaning supplies, pesticides, some furnishings, and even craft materials like glue. Gasoline and natural gas are major sources of VOCs, which are released during combustion. Polycyclic aromatic hydrocarbons (PAH) are organic compounds containing carbon and hydrogen. Of more than 100 PAHs known to be widespread in the environment, 15 are listed in the Report on Carcinogens . In addition to combustion, many industrial processes, such as iron, steel, and rubber product manufacturing, as well as power generation, also produce PAHs as a by-product. PAHs are also found in particulate matter. What is NIEHS Doing? Over its 50-plus year history, NIEHS has been a leader in air pollution research. The institute continues to fund and conduct research into how air pollution affects health and the population groups who are most affected. How does air pollution affect our health? When the National Ambient Air Quality Standards were established in 1970, air pollution was regarded primarily as a threat to respiratory health. In 1993, NIEHS researchers published the landmark Six Cities Study , which established an association between fine particulate matter and mortality. Air pollution exposure is associated with oxidative stress and inflammation in human cells, which may lay a foundation for chronic diseases and cancer. In 2013, the International Agency for Research on Cancer of the World Health Organization (WHO) classified air pollution as a human carcinogen . Many studies have established that short-term exposure to higher levels of outdoor air pollution is associated with reduced lung function, asthma, cardiac problems, emergency department visits, and hospital admissions . Mortality rates related to air pollution are also a concern. Exposure to the air pollutant PM2.5 is associated with an increased risk of death . A team of researchers, partially funded by NIEHS, found that deaths decreased after air pollution regulations were implemented and coal-powered plants were retired. The study data covered 21 years. More specifically, they found exposure to PM2.5 from coal was associated with a mortality risk that was twice as high as the risk from exposure to PM2.5 from all sources. PM2.5 from coal is high in sulfur dioxide, black carbon, and metals. Public health concerns related to high air pollution exposures include cancer, cardiovascular disease, respiratory diseases, diabetes mellitus, obesity, and reproductive, neurological, and immune system disorders. Research on air pollution and health effects continually advances. Cancer A large study of more than 57,000 women found living near major roadways may increase a woman’s risk for breast cancer . Occupational exposure to benzene, an industrial chemical and component of gasoline, can cause leukemia and is associated with non-Hodgkin’s Lymphoma . A long-term study, 2000-2016, found an association between lung cancer incidence and increased reliance on coal for energy generation. Using a national dataset of older adults, researchers found that 10-year long exposures to PM2.5 and NO2 in",
+          "sha256_10": "e084099ad2",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800116",
+          "title": "Pollution from Fossil-Fuel Combustion is the Leading ... - PMC",
+          "tier": "A",
+          "text": "Pollution from Fossil-Fuel Combustion is the Leading Environmental Threat to Global Pediatric Health and Equity: Solutions Exist - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Int J Environ Res Public Health . 2017 Dec 23;15(1):16. doi: 10.3390/ijerph15010016 Pollution from Fossil-Fuel Combustion is the Leading Environmental Threat to Global Pediatric Health and Equity: Solutions Exist Frederica Perera Frederica Perera 1 Columbia Center for Children’s Environmental Health, Department of Environmental Health Sciences, Mailman School of Public Health, Columbia University, 722 W. 168th Street, New York, NY 10032, USA; fpp1@cumc.columbia.edu Find articles by Frederica Perera 1 Author information Article notes Copyright and License information 1 Columbia Center for Children’s Environmental Health, Department of Environmental Health Sciences, Mailman School of Public Health, Columbia University, 722 W. 168th Street, New York, NY 10032, USA; fpp1@cumc.columbia.edu Received 2017 Nov 22; Accepted 2017 Dec 20; Issue date 2018 Jan. © 2017 by the author. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( http://creativecommons.org/licenses/by/4.0/ ). PMC Copyright notice PMCID: PMC5800116 PMID: 29295510 Abstract Fossil-fuel combustion by-products are the world’s most significant threat to children’s health and future and are major contributors to global inequality and environmental injustice. The emissions include a myriad of toxic air pollutants and carbon dioxide (CO 2 ), which is the most important human-produced climate-altering greenhouse gas. Synergies between air pollution and climate change can magnify the harm to children. Impacts include impairment of cognitive and behavioral development, respiratory illness, and other chronic diseases—all of which may be “seeded“ in utero and affect health and functioning immediately and over the life course. By impairing children’s health, ability to learn, and potential to contribute to society, pollution and climate change cause children to become less resilient and the communities they live in to become less equitable. The developing fetus and young child are disproportionately affected by these exposures because of their immature defense mechanisms and rapid development, especially those in low- and middle-income countries where poverty and lack of resources compound the effects. No country is spared, however: even high-income countries, especially low-income communities and communities of color within them, are experiencing impacts of fossil fuel-related pollution, climate change and resultant widening inequality and environmental injustice. Global pediatric health is at a tipping point, with catastrophic consequences in the absence of bold action. Fortunately, technologies and interventions are at hand to reduce and prevent pollution and climate change, with large economic benefits documented or predicted. All cultures and communities share a concern for the health and well-being of present and future children: this shared value provides a politically powerful lever for action. The purpose of this commentary is to briefly review the data on the health impacts of fossil-fuel pollution, highlighting the neurodevelopmental impacts, and to briefly describe available means to achieve a low-carbon economy, and some examples of interventions that have benefited health and the economy. Keywords: children’s health, fossil fuel emissions, air pollution, climate change, neurodevelopment, benefits of intervention, policy 1. Introduction Children, and especially the poor, bear a disproportionate burden of disease and developmental impairment from both environmental pollution and climate change due to the combustion of coal, oil, gasoline, diesel and natural gas. Assessments of the health and economic costs of the impacts of fossil-fuel combustion by-products on children have typically been fragmented, published in specialized journals and have separately considered air pollution and climate change. This silo effect has precluded a full reckoning of the harm to children that results from a carbon-based economy and has stymied the advancement of properly comprehensive policies to protect this vulnerable group. This commentary calls for a holistic accounting of the harm from fossil-fuel burning. Such an accounting is needed to spur the required global mitigation and action to reduce disparities between regions and socioeconomic classes and address the growing threat to future generations. Unless we act forcefully right now, our children and theirs will inherit an unsustainable world, lacking the essential ecological resources and social stability to support them. A major theme of this commentary is environmental injustice: the disproportionately heavy health and economic burden that falls on the young, the poor, and certain minorities, especially those in developing countries who are most vulnerable to the impacts of toxic air pollutants as well as CO 2 -driven climate change resulting from the combustion of fossil fuel. Alleviating this burden would bring great and lasting benefits to children and their progeny. In his Encyclical, Laudate Si , Pope Francis concluded that global capitalism, based on the burning of fossil fuels, has created unsustainable consumption and ",
+          "sha256_10": "720baf96f6",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0048969720372193",
+          "title": "Do carbon emissions impact the health of residents? ...",
+          "tier": "C",
+          "text": "by H Dong · 2021 · Cited by 294 — Carbon emissions have a long-term adverse impact on residents' health—a 1% rise in carbon emission adds 0.298% more outpatients and 0.162% more ...Read more",
+          "sha256_10": "e328cf1f02",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://hph.stanford.edu/focal_areas/pollution_health",
+          "title": "Pollution and Health | Human and Planetary Health",
+          "tier": "C",
+          "text": "Pollution and Health | Human and Planetary Health Pollution and Health Main navigation Skip to main content Main content start Understanding and reducing the harm from pollution on the health of humans and the environment by redesigning business models and processes to reduce air, ocean, and land pollution, support health, and build more resilient economies. Pollution causes an estimated 9 million premature deaths each year, linked to fossil fuel burning, vehicle emissions, lead exposure, contaminated water, coal-fired power plants, wildfire smoke, and more. Its health impacts are extensive, including respiratory and cardiovascular disease, neurotoxicity, cognitive impairment, and cancer. Stanford researchers strive to understand and mitigate the consequences of pollution on communities and the broader environment by redesigning key elements of pollutive industries, fostering more resilient economies while protecting health and preventing disease. Pollution and Health research highlights: Stanford’s Luby Lab advances strategies that address the human health and climate consequences of air pollution. Projects vary from new innovations that reduce black carbon emissions from South Asian brick kilns to optimizing windows to improve household ventilation in Dhaka slums. Stanford’s LaBeaud Lab advances research on plastic pollution that serves as a vector for arboviral viruses and increased transmission, creating initiatives to measure trash with drones and collect trash for profit to reduce vector breeding sites in Kenya. Stanford research is shedding light on the direct impact of wildfires on human health through air and soil pollution. Research conducted by the Burke Lab reveals that wildfire smoke has negated or even reversed progress towards healthier air in 35 states, effectively wiping out a quarter of the air quality improvements achieved over the past two decades. Additionally, research from Scott Fendorf and Human and Planetary Health postdoctoral fellow Alandra Lopez demonstrates that wildfires can convert a naturally occurring element in soils into chromium 6, a carcinogenic metal that can become airborne. The Center for Human and Planetary Health convenes a Plastics and Health Working Group. If you are interested in starting or joining a working group, please contact HPH Managing Director Allison Phillips: ap10@stanford.edu . Check out our new Plastics and Health Working Group page! Related News Clean air and power starts at home July 1, 2026 Electrification for Health is a new Stanford program that aims to accelerate the transition to safer, cleaner electric appliances to protect human health today and support sustainable energy for the future. Stanford Woods Institute for the Environment Electrification for Health Most pregnant women carry dozens of untested chemicals June 17, 2026 Stanford Report News: Pollution and Health High levels of carcinogen discovered in European gas supply March 25, 2026 Researchers discovered high levels of benzene in domestic gas in multiple Western European cities. Exposure through commonplace gas leaks reaches levels that breach safe limits for many residents, new measurement and modeling suggests. PSE Electrification for Health Image credit: Abir Abdullah / Climate Visuals Countdown Back to Top",
+          "sha256_10": "4a5a40311c",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://medsocietiesforclimatehealth.org/press-coverage/health-impacts-carbon-pollution-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.ccacoalition.org/short-lived-climate-pollutants/black-carbon",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://granthaminstitute.com/2015/10/19/carbon-dioxide-the-good-and-the-bad-the-right-and-the-wrong",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.un.org/en/climatechange/science/climate-issues/health",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://climatecommunication.yale.edu/publications/do-americans-understand-how-air-pollution-from-fossil-fuels-harms-health",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.who.int/publications/i/item/B09460",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Carbon pollution is a health hazard.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:29:31.270001+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 46285,
+        "output_tokens": 6343
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 382,
+          "output_tokens": 971
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8905,
+          "output_tokens": 1725
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9080,
+          "output_tokens": 866
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9035,
+          "output_tokens": 781
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9641,
+          "output_tokens": 1022
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9149,
+          "output_tokens": 761
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 93,
+          "output_tokens": 217
+        }
+      ]
+    }
+  }
+}

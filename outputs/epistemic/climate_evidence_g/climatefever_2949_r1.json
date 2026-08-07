@@ -1,0 +1,402 @@
+{
+  "claim_id": "climatefever_2949",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 3,
+    "claim": "There is no single continuous satellite measurement of Total Solar Irradiance (TSI).",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "None meaningfully. The composite nature of the TSI record is universally acknowledged in the solar physics community.",
+      "None; the composite nature of the TSI record is universally acknowledged in the solar physics community."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "The continuous record of Total Solar Irradiance (TSI) since 1978 is a composite stitched together from multiple satellite missions (such as Nimbus-7, SORCE, and TSIS-1), as no single satellite or instrument has operated continuously for the entire multi-decade duration.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "None; the composite nature of the TSI record is universally acknowledged in the solar physics community.",
+        "would_settle": "N/A — already settled by mission histories and composite data products.",
+        "justification": "NASA's mission list shows multiple successive satellites (Nimbus-7, SMM, UARS, ACRIMSat, SORCE, TCTE, TSIS-1/2) rather than a single instrument spanning 1978–present, and the science overview explicitly describes a continuous record built from multiple missions.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "While a continuous record of Total Solar Irradiance (TSI) has been maintained since 1978, this record is a composite stitched together from multiple different satellite missions with finite lifespans; no single satellite has measured it continuously over the entire period.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "None meaningfully. The composite nature of the TSI record is universally acknowledged in the solar physics community.",
+        "would_settle": "A peer-reviewed paper explicitly stating that the satellite TSI record is a composite of multiple instruments with documented gaps (e.g., Fröhlich 2006, Kopp & Lean 2011, Coddington et al. 2016) would settle this.",
+        "justification": "NASA's own documentation (items 0 and 2) describes the TSI record as captured by 'various satellites' since 1978, listing multiple distinct missions (Nimbus-7/ERB, SMM/ACRIM I, UARS/ACRIM II, SORCE/TIM, TSIS-1, etc.). The record is a composite stitched together from successive instruments with documented gaps, confirming that no single satellite has provided uninterrupted TSI coverage across the full era.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "NASA's own documentation states that 'various satellites have captured a continuous record' since 1978, explicitly confirming the record is a composite from multiple missions, not a single instrument. The evidence dossier contains no credible dispute to this technical fact.",
+        "cited_items": [
+          0,
+          2
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "The claim is well-supported by the documented history of TSI satellite instrumentation. No single instrument has provided continuous TSI measurements spanning the entire satellite era (1978–present). The official TSI composite records (e.g., PMOD/WRC, ACRIM, SATIRE-TIM, and the NASA SORCE/TSIS community consensus) explicitly stitch together data from multiple instruments: Nimbus-7/ERB (1978–1993), SMM/ACRIM I (1980–1989), UARS/ACRIM II (1991–2001), SOHO/VIRGO (1996–present, with operational interruptions), SORCE/TIM (2003–2020), and TSIS-1 TIM (2018–present). There are documented gaps between instruments (e.g., late 1989 to mid-1991 between ACRIM I and ACRIM II) and within individual missions due to calibration modes, eclipses, and instrument anomalies. The community treats the TSI record as a composite, not a single-instrument time series.",
+      "dispute_summary": "There is no meaningful scientific dispute that the long-term TSI record is a composite. However, one could quibble about the framing: SOHO/VIRGO has provided nearly continuous measurements since 1996 (over 25 years), and with overlapping instruments, the post-1996 record is effectively continuous at daily resolution. Some characterization of the claim as 'no continuous measurement' could be seen as slightly misleading if one considers the composite record itself as a continuous measurement product. But the literal claim — that no single satellite instrument has provided uninterrupted TSI coverage across the full era — is accurate.",
+      "belief_origin": "This is a straightforward technical fact about instrumentation history, not a contested belief. The composite nature of the TSI record is well-documented in peer-reviewed literature (e.g., Fröhlich 2006, Kopp & Lean 2011, Coddington et al. 2016) and is acknowledged by the solar physics and climate communities. The claim reflects the practical reality that satellite missions have finite lifespans and that instrument-to-instrument calibration continuity remains a known challenge.",
+      "dispute_credibility": 8.0,
+      "note": "The claim is essentially a settled technical fact about instrumentation. The TSI satellite record is a composite by necessity, not by choice, because no single instrument has spanned the full ~45-year satellite era. Any 'dispute' is semantic rather than substantive — the literal claim is accurate, though one might argue the post-1996 record is effectively continuous due to overlapping instruments. This is not a controversial scientific claim."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "continuous satellite measurement Total Solar Irradiance",
+        "single continuous TSI record",
+        "continuous Total Solar Irradiance measurement false",
+        "TSI satellite record gaps",
+        "There is no single continuous satellite measurement of Total Solar Irradiance (TSI). debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:08:24.998998+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/missions",
+          "title": "Solar Irradiance Missions | Earth",
+          "tier": "A",
+          "text": "Solar Irradiance Missions | Earth Skip to main content Solar Irradiance Missions Active TSIS-2 NASA's Total and Spectral Solar Irradiance Sensor-2 (TSIS-2) will measure the Sun's energy reaching Earth. This includes total solar irradiance (TSI), the overall Sun’s brightness, and spectral solar irradiance (SSI), the distribution of energy across different wavelengths. It is the latest mission for this important solar irradiance record that has been observed from space since 1978. Category: NASA Read more TSIS-1 NASA's Total and Spectral Solar Irradiance Sensor-1, or TSIS-1, a mission to measure the sun's radiative input to Earth, launched in late 2017 to the International Space Station ExPRESS logistics carrier (ELC)-3. Various satellites have captured a continuous record of this solar energy input since 1978. Category: NASA Read more TIMED TIMED is a mission to investigate and understand the energetics of the Mesosphere and Lower-Thermosphere/Ionosphere (MLTI), the region in the Earth's atmosphere from about 60 to 180 km in altitude. The measurements of TIMED will provide data defining the basic states of the MLTI region and its thermal balance. Category: NASA Read more Inactive TROPOMI TROPOMI is the satellite instrument on board the Copernicus Sentinel-5 Precursor satellite. The Sentinel-5 Precursor (S5P) is the first of the atmospheric composition Sentinels, launched on 13 October 2017, planned for a mission of seven years. Category: International Read more TCTE The Total solar irradiance Calibration Transfer Experiment (TCTE), is funded by NOAA's next-generation Joint Polar Satellite System (JPSS) and designed to continue measurements of the total solar energy input to Earth. Category: NASA Read more SORCE The Solar Radiation and Climate Experiment (SORCE) is a NASA-sponsored satellite mission that is providing state-of-the-art measurements of incoming x-ray, ultraviolet, visible, near-infrared, and total solar radiation. Category: NASA Read more OMI The Ozone Monitoring Instrument (OMI) is a contribution of the Netherlands's Agency for Aerospace Programs (NIVR) in collaboration with the Finnish Meteorological Institute (FMI) to the EOS Aura mission. Category: International Read more SCIAMACHY SCIAMACHY is a passive remote sensing spectrometer observing radiation that is backscattered, reflected, transmitted or emitted by the Earth's atmosphere and surface, in the wavelength range between 240 and 2380 nm. The instrument was launched on board the Envisat satellite which was operational from March 2002 until April 2012. Category: International Read more ACRIMSat ACRIMSAT is a small satellite mission to monitor the amount of total solar energy input to Earth. Its objective is to monitor the solar constant, or TSI (Total Solar Irradiation), with maximum precision and provide a long-term TSI data record. Category: NASA Read more ATLAS The ATLAS-1 solar science instruments and several of the atmospheric science instruments (MAS, ATMOS and SSBUV) flew on future ATLAS missions. Beyond its own science mission, a key goal of the ATLAS series was to provide calibration for NASA's Upper Atmosphere Research Satellite (UARS), launched from the Space Shuttle in September 1991. Two ATLAS-1 instruments, ACR and SUSIM, have direct counterparts aboard UARS, while other instruments aboard each mission were closely related. Category: NASA Read more UARS NASA's UARS satellite, launched in 1991 from the Space Shuttle, was the first multi-instrumented satellite to observe numerous chemical constituents of the atmosphere with a goal for better understanding atmospheric photochemistry and transport. Category: NASA Read more SMM SMM was launched on February 14, 1980, carrying several scientific instruments to study solar flares and the active solar atmosphere. Category: NASA Read more NIMBUS 7 The Earth Radiation Budget (ERB) experiment on the Nimbus 7 satellite is a multipurpose experiment used to measure the solar irradiance, the Earth's reflected solar radiation, and the Earth's emitted longwave radiation. Category: NASA Read more",
+          "sha256_10": "f3b3dee446",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Solar_irradiance",
+          "title": "Solar irradiance - Wikipedia",
+          "tier": "A",
+          "text": "Solar irradiance - Wikipedia Jump to content From Wikipedia, the free encyclopedia Measurement of electromagnetic radiation \"Insolation\" redirects here; not to be confused with insulation . Global distribution of incoming shortwave solar radiation averaged over the years 1981–2010 from the CHELSA-BIOCLIM+ data set [ 1 ] The shield effect of Earth's atmosphere on solar irradiation. The top image is the annual mean solar irradiation (or insolation) at the top of Earth's atmosphere (TOA); the bottom image shows the annual insolation reaching the Earth's surface after passing through the atmosphere. The two images use the same color scale. Solar irradiance is the power per unit area ( surface power density ) received from the Sun in the form of electromagnetic radiation in the wavelength range of the measuring instrument. Solar irradiance is measured in watts per square metre (W/m 2 ) in SI units . Solar irradiance is often integrated over a given time period in order to report the radiant energy emitted into the surrounding environment ( joule per square metre, J/m 2 ) during that time period. This integrated solar irradiance is called solar irradiation , solar radiation , solar exposure , solar insolation , or insolation . Irradiance may be measured in space or at the Earth's surface after atmospheric absorption and scattering . Irradiance in space is a function of distance from the Sun, the solar cycle , and cross-cycle changes. [ 2 ] Irradiance on the Earth's surface additionally depends on the tilt of the measuring surface, the height of the Sun above the horizon, and atmospheric conditions. [ 3 ] Solar irradiance affects plant metabolism and animal behavior. [ 4 ] The study and measurement of solar irradiance has several important applications, including the prediction of energy generation from solar power plants , the heating and cooling loads of buildings, climate modeling and weather forecasting, passive daytime radiative cooling applications, and space travel. Types [ edit ] Global map of global horizontal radiation [ 5 ] Global Map of Direct Normal Radiation [ 5 ] There are several measured types of solar irradiance. Total solar irradiance (TSI) is a measure of the solar power over all wavelengths per unit area incident on the Earth's upper atmosphere . It is measured facing (pointing at / parallel to) the incoming sunlight (i.e. the flux through a surface perpendicular to the incoming sunlight; other angles would not be TSI). [ 3 ] The solar constant is a conventional measure of mean TSI at a distance of one astronomical unit (AU). Direct normal irradiance (DNI) , or beam radiation , is measured perpendicularly to the Sun direction. [ 6 ] It excludes diffuse solar radiation (radiation that is scattered or reflected by atmospheric components). [ 6 ] Direct irradiance is equal to the extraterrestrial irradiance above the atmosphere minus the atmospheric losses due to absorption and scattering . Losses depend on time of day (length of light's path through the atmosphere depending on the solar elevation angle ), cloud cover , moisture content and other contents . The irradiance above the atmosphere also varies with time of year (because the distance to the Sun varies), although this effect is generally less significant compared to the effect of losses on DNI. Solar monitoring system for GHI, DHI and DNI https://eko-instruments.com/product/ms-80sh-plus/ Direct horizontal irradiance (DirHI) , or beam horizontal irradiance (BHI) , is the direct component of irradiance received on a horizontal surface as opposed to a surface perpendicular to the direct sunlight. [ 7 ] Diffuse horizontal irradiance (DHI) , or diffuse sky radiation , is the radiation at the Earth's surface from light scattered by the atmosphere. It is measured on a horizontal surface with radiation coming from all points in the sky excluding circumsolar radiation (radiation coming from the sun disk). There would be almost no DHI in the absence of atmosphere. [ 8 ] Global horizontal irradiance (GHI) is the total irradiance from the Sun on a horizontal surface on Earth. For instantaneous measurement, it is the sum of direct irradiance (after accounting for the solar zenith angle , z {\\displaystyle z} , of the Sun) and diffuse horizontal irradiance: [ 8 ] GHI = DHI + DNI × cos ⁡ ( z ) = DHI + DirHI {\\displaystyle {\\text{GHI}}={\\text{DHI}}+{\\text{DNI}}\\times \\cos(z)={\\text{DHI}}+{\\text{DirHI}}} Global tilted irradiance (GTI) is the total radiation received on a surface with defined tilt and azimuth, fixed or Sun-tracking. GTI can be measured [ 9 ] or modeled from GHI, DNI, DHI. [ 10 ] [ 11 ] [ 12 ] It is often a reference for photovoltaic power plants , while photovoltaic modules are mounted on the fixed or tracking constructions. Global normal irradiance (GNI) is the total irradiance from the Sun at the surface of Earth at a given location with a surface element perpendicular to the Sun. Spectral versions of the above irradiances (e.g. spectral TSI , spectral DNI , etc.) are any of the above with units divided either by meter or nanometer (for a spectral graph as function of wavelength), or per- Hz (for a spectral function with an x-axis of frequency). [ citation needed ] When one plots such spectral distributions as a graph, the integral of the function (area under the curve) will be the (non-spectral) irradiance. e.g.: Say one had a solar cell on the surface of the earth facing straight up, and had DNI in units of Wm − 2 nm −1 , graphed as a function of wavelength (in nm). Then, the unit of the integral (Wm −2 ) is the product of those two units. [ citation needed ] Units [ edit ] The SI unit of irradiance is watts per square metre (W/m 2 = Wm −2 ). The unit of insolation often used in the solar power industry is kilowatt hours per square metre (kWh/m 2 ). [ 13 ] The langley is an alternative unit of insolation. One langley is one thermochemical calorie per square centimetre or 41,840 J/m 2 . [ 14 ] At the top of Earth's at",
+          "sha256_10": "229c3efdf9",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science",
+          "title": "Solar Irradiance Science | Earth",
+          "tier": "A",
+          "text": "Solar Irradiance Science | Earth Skip to main content Solar Irradiance Science NASA’s observation of solar radiation Solar Irradiance Publications While the variable features of the Sun have been observed since ancient times, consistent observation of the solar radiation started in 1978 with satellite measurements. The total and spectral solar irradiance have been observed from space with unprecedented accuracy and stability for the last four solar cycles. These observations have provided new insights in solar variability and its influence on the terrestrial atmosphere. The total solar irradiance (TSI), or the so-called solar constant, is the integrated solar energy arriving at Earth. But it is not a constant. It changes by ~0.1% in an 11-year solar cycle. Prior to the measurements obtained by the SORCE, the TSIvalue was estimated at 1366 Wm-2. One of the major SORCE contributions was to establish a more accurate value at 1361 Wm-2, which leads to 340 W m-2 for the globally averaged solar input to Earth. The current TSI value from the TSIS-1 is 1361.6 ± 0.3 Wm-2 for the 2019 solar minimum. The 96% of spectral solar irradiance (SSI), over ultraviolet, visible, and near-infrared, have been measured by SORCEsince 2003. Significant progresses have been made in developing the reference spectrum and understanding spectral variability. It remains a great challenge to quantify solar spectral variability at each wavelength over the 11-year cycle, because it requires good instrument stability and reliable degradation correction methods. The TSIS-1 SSI measurements, which use a 3-channel degradation correction technique, can achieve an accuracy of 0.2% at wavelengths greater than 400 nm. The TSIS-1 SSI measurement is closely watching the phase and the magnitude of solar spectral variability at each wavelength, as the solar activities begin to increase in solar cycle 25. Sun-Climate connection The Solar-Terrestrial coupling an interdisciplinary research field involving atmospheric physics and chemistry, climate, and heliophysics. In particular, the solar insolation is an ultimate energy source for Earth’s climate system. Solar radiation drives daily weather and climate by forcing oceanic and atmospheric circulations and hydrologic cycle including clouds and precipitation. One of the most intriguing Solar-Terrestrial sciences is to understand effects of the solar variability on Earth’s climate. The Maunder minimum appears to be associated with unusually cold European winters when no sunspots were reported for several decades. The sunspot number is one of the major proxy data to infer the solar radiation in the past climate. Unlike the proxy data, total and spectral solar irradiance measurements are in fact the amount of light energy from the Sun, and they have been monitored from space continuously for more than four decades. The high-quality solar irradiance data from the space era provide the key record to study the Sun-Climate connection and its underlying coupling processes. Because of these accurate TSI measurements, it is found that the recent warming on Earth’s surfaces was NOT caused by the solar variability. Yet, it is still puzzling how long-term variabilities of the solar forcing are coupled to the Earth’s climate system (i.e., bottom-up vs top-down coupling processes) and what is the relative importance between natural and anthropogenic variabilities. In addition to its role in Earth’s radiation budget, solar radiation has a direct effect to human health. Excessive exposure to the solar ultraviolet (UV) radiation may increase the risk of various skin cancers. The atmospheric ozone layer shields us from excessive exposure to the harmful UV from the Sun. While UNEP sets a high priority to monitor the atmospheric total ozone worldwide, the natural variability induced by solar 11-year cycles has a significant contribution to the ozone loss and recover processes. Our research activities have been focused on understanding spectral variability over the solar cycles, the dominant processes and pathways of the UV forcing in the middle and upper atmosphere, and the tracer responses of the atmospheric dynamics and chemistry. Both satellite observations and Earth system model simulations are utilized to better characterize the underlying thermal, dynamical, and chemical mechanisms of the Solar-Terrestrial links. At shorter wavelengths, the effect of X-rays from the solar corona give rise to effects on Earth’s upper atmosphere by modulating highly variable atmospheric species such as nitric oxide radicals (NOx), which produces direct and indirect effects on ozone loss. In addition, the solar forcing in the E/D-region of ionosphere can modulate the atmosphere-ionosphere electrical coupling through the framework of global electric circuit (GEC), which is correlated well with global thunderstorm activities. The solar X-rays also play an important role on space weather in the ionosphere. Solar Irradiance Since the strength of solar radiation reaching Earth is not evenly distributed across the electromagnetic spectrum, in addition to the total solar irradiance (TSI), measurement of the spectral solar irradiance (SSI) is also essential, especially as it interacts with different materials and processes on the Earth’s surface and atmosphere in different ways. SSI will allow scientists to adequately understand and resolve the relationships between the different wavelengths of sunlight and the properties of the materials they interact with, and can serve as the basis for the retrieval of geophysical quantities of various materials and phenomena by remote sensing, as well as the calibration of many of the instruments used for such measurements. SSI measured at the top of the atmosphere (TOA) and integrated across 200–2400 nm represents 97% of the TSI. Simulated spectral solar irradiance at the top of the atmosphere (ToA) and the Earth's surface. The different regions of the spectrum include: ultraviolet (UV), vi",
+          "sha256_10": "3ed297cbf9",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://tea.texas.gov/student-readiness-and-high-school/college-career-and-military-prep/tsia-texas-success-initiative-assessment",
+          "title": "The TSIA (Texas Success Initiative Assessment)",
+          "tier": "A",
+          "text": "The TSIA (Texas Success Initiative Assessment) | Texas Education Agency Skip to main content The TSIA (Texas Success Initiative Assessment) Advanced Academics Kay Humes, Statewide Coordinator Advanced Academics Phone: (512) 463-8823 kay.humes@tea.texas.gov advancedacademics@tea.texas.gov Related Content House Bill 3 College Preparation Assessments Reimbursement How to Become a TSI Assessment Testing Site (contact Keylan Morgan at keylan.morgan@highered.texas.gov The TSI Assessment (TSIA) is the result of the Texas Success Initiative (TSI) mandated by the Texas State Legislature. The assessment is designed to guide Texas public institutions of higher education in helping them determine whether students are ready for entry-level college coursework in the areas of English Language Arts Reading (ELAR) and mathematics. Students are exempt from this assessment if they meet college readiness benchmarks on the SAT, ACT, STAAR English III or Algebra II EOCs, or successfully complete the high school College Preparatory Course. Click here for a complete list of TSI exemptions . TSIA scores and exemptions are valid five years from the date an assessment was taken documenting benchmarks were met. Students who do not meet a TSI exemption must take the TSI assessment before college enrollment. Students who do not meet one or more of the established TSI benchmarks are admitted, however, they are required to receive developmental education academic support as determined by the institution. For additional information, read the TSI Statute (Sec. 51.333) and Texas Administrative Code Rules for TSI, RULE §4.54. What are TSIA Benchmarks? Students scoring at or above the benchmarks are considered “college-ready” and eligible to enroll in any entry-level college course (for example, English composition, history, government, or college algebra) without remediation. Some college-level courses require passing scores in more than one area. TSIA benchmark scores are valid for five years from the date the assessment was taken. The validity period for the original TSIA scores, for tests taken before 1/11/21, has passed the five-year mark and can no longer be used for college enrollment. TSIA2 revised assessment benchmarks: tests taken on or after 01/11/21: Mathematics: a minimum score of 950 or less than 950 and a diagnostic level 6 ELAR (English language arts, writing and reading): a minimum score of 945 on the multiple-choice section with an essay score of 5-8, or less than 945 on the multiple-choice section, a diagnostic level of 5 or 6, and an essay score of 5-8 A student is exempt from taking the TSIA if the student met the following benchmarks before 2/15/23: scored an ACT college prep assessment composite score of 23 with a minimum of 19 on the English test. With these scores, the student shall exempt both reading and writing sections of the TSIA. scored an ACT college prep assessment composite score of 23 with a minimum of 19 on the mathematics test. With these scores, the student shall exempt the Math section of the TSIA. taken the SAT administered March 2016 and later and earned a minimum score of 530 in mathematics shall exempt the Math section of the TSIA. served for at least 3 years preceding enrollment, is a veteran, on active-duty, or a student who is or has served as a member of a reserve component of the U.S. armed services. transferred from another institution having satisfactorily completed college-level coursework; or enrolled in a certificate program of one year or less (Level One certificates) at a public institution. A student is exempt from taking the TSIA if the student meets the following benchmarks on or after 2/15/23: a combined score of 40 on the ACT English and Reading (E+R) tests shall exempt both reading and writing or ELAR sections of the TSI Assessment. a score of 22 on the ACT Mathematics test shall exempt the mathematics section of the TSI assessment with no composite score required. scores from both the ACT administered prior to February 15, 2023, and the ACT administered after February 15, 2023, are allowed to be used, as long as the benchmarks set forth in the first two bullets of this list are met. a minimum score of 530 on the SAT Mathematics test administered March 2016 and later shall exempt the Math section of the TSIA. a minimum score of 480 on the SAT Evidence-Based Reading and Writing test taken March 2016 and later earns an exemption for the reading and writing sections of the TSIA. served on active duty for at least 3 years preceding college enrollment, is a veteran, or a student who is or has served as a member of a reserve component of the U.S. armed services. transferred from another institution having satisfactorily completed college-level coursework; or enrolled in a certificate program of one year or less (Level One certificates) at a public institution. Student access to TSIA Scores A student can access their TSIA scores with an account in the TSIA2 Student Portal. TSIA2 Student Portal Resources for TSIA2 Student Informational Brochure (PDF) Interpreting Your Scores (PDF) Mathematics Sample Questions English Language Arts and Reading (ELAR) Sample Questions Essay (WritePlacer) Samples TSIA2 Learning Resources TSIA2 Student Portal Link TSIA2 Accommodations Guidelines TSIA2 Mathematics Test Specifications (v1.4) TSIA2 ELAR Test Specifications (v1.4) TSIA2 Learning Resources Webinar and Live Demonstration (YouTube) Standalone Retest Options for ELAR Tests (CRC and Essay) Use of Essay Score in Determining College Readiness with TSIA and TSIA2 score profiles",
+          "sha256_10": "a9d88a6c93",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.tsiscooters.com/products/zenith-raw-23-presale",
+          "title": "SAT 6 – TSI",
+          "tier": "C",
+          "text": "SAT 6 – TSI Menu Login | Register Cart ( 0 ) Login | Register Cart ( 0 ) Home Products Decks Forks Bars Fenders Shirts SCS Clamps Riders Blog About Us Videos Contact / Warranty Home » SAT 6 Tweet Fancy SAT 6 This product is unavailable Welcome to the Future! This is the New Satellite 6 from TSI. This is an upgrade from our V1. We have widened the deck to 6 Inches We have tightened the edge radius to .375 We have made it total flat bottom We made the blunt plate flat We have rounded the fluting on the inside and added a wider footing to the drop out rails to prevent caving on the bottom 83.5° HTA 21.8” – 22.25” – 22.8” (4 lbs with deck ends and axle) Fits 24mm–30mm wide wheels When I say “We,” I mean this was a joint effort between our guys in Portland and our guys in Utah. This is the return of TSI. We have received overwhelming support. This is our first product of what we hope is a long line of new products from TSI. We thank you for your order! Search | About Us | News Follow Us © 2026 TSI . Theme by Clean Themes . Powered by Shopify",
+          "sha256_10": "1ff58d63a7",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7tKe3kFfTCg",
+          "title": "TSI Satellite Deck",
+          "tier": "C",
+          "text": "TSI Satellite Deck - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "2c232d36b1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.instagram.com/tsiscooters/p/CC9an0fjSrp",
+          "title": "Raw Satellite decks in stock now! 5.75\" wide by 22\", 22.5\" & 23\" long 🛴🤘🖤 # ...",
+          "tier": "C",
+          "text": "Instagram Log In Sign Up",
+          "sha256_10": "72508fe132",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESZgHuR6pN6e5WcFO_ZRgWKrj7abX7FS4wU_qAmElLUxyxHke8s66mcXaGbO1FaSS1GQhavNHX2VoQCtF_wYJNyAcegumG3NTPApT3gN2VC1a5PyO6BRyXqrpzPiPeeaiNZHBMbR_lBg%3D%3D",
+          "title": "there - WordReference.com Dictionary of English",
+          "tier": "C",
+          "text": "adv. at that point in an action, speech, etc.: He stopped there for applause. in that particular matter or instance: Your anger was justified there.Read more",
+          "sha256_10": "70e5f65e57",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESYwHuR6pNHenD1_5XlhOAag0dNHQGnimjVhz2f_IROBczDkBgWWa_Wf3yQIgonery-DcV8W8oPdbz7Br_0Gatz6mdPN8oMrKT347Vmh0mb2HijXnxoRN46kvT_asxfuGE9Br6qw%3D%3D",
+          "title": "There - Definition, Meaning & Synonyms",
+          "tier": "C",
+          "text": "There is a noun meaning \"another place.\" So if you're not here, you can only be there. It can mean “at that point or place,”",
+          "sha256_10": "d21dd31fb6",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESdQHuR6pNOslTpnR3QMDxTiQMrKET4ZkZ5UQNfA4GxMsh33QbFf_fdQCyeL0TvECsav9UImrjV5P6RNsnZdLjrJwhnUsRwcYVc9n_75t_lHe0r-VTzatMbeqRTGvK-m5zImoGTjP831Iw2JtcT6_TZsp0sOF1Eg%3D%3D",
+          "title": "THERE definition in American English",
+          "tier": "C",
+          "text": "there in American English · 1. in or at that place (opposed to here) · 2. at that point in an action, speech, etc. · 3. in that matter, particular, or respect.Read more",
+          "sha256_10": "2a660225f4",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12254092",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.txst.edu/tsi/start-here.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://catalog.ctcd.edu/2026-2027-catalog/texas-success-initiative",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://lasp.colorado.edu/sorce/data/tsi-data",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "There is no single continuous satellite measurement of Total Solar Irradiance (TSI).",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:09:03.234292+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 34212,
+        "output_tokens": 4733
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 444,
+          "output_tokens": 1259
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6600,
+          "output_tokens": 98
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6720,
+          "output_tokens": 838
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6623,
+          "output_tokens": 475
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6913,
+          "output_tokens": 865
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6809,
+          "output_tokens": 981
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 103,
+          "output_tokens": 217
+        }
+      ]
+    }
+  }
+}

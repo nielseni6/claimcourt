@@ -1,0 +1,367 @@
+{
+  "claim_id": "climatefever_2935",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 3,
+    "claim": "Claims have recently surfaced in the blogosphere that an increasing number of scientists are warning of an imminent global cooling, some even going so far as to call it a \"growing consensus\".",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 3,
+      "true": 2
+    },
+    "status_agreement": 0.0,
+    "disputed_by": [
+      "IPCC, NASA, NOAA, WMO, U.S. National Academies, Royal Society, and the peer-reviewed climate literature (e.g., Cook et al. 2013, Lynas et al. 2021)",
+      "No credible dispute; the claim is a descriptive statement about blog content, and the existence of such blog claims is well-documented.",
+      "The entire institutional and peer-reviewed scientific community, including NASA, NOAA, the IPCC, and the World Meteorological Organization.",
+      "The overwhelming consensus of peer-reviewed climate science and major scientific institutions (NASA, NOAA, IPCC, WMO)."
+    ],
+    "flag_reason": "truth-polar-conflict",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The overwhelming consensus of peer-reviewed climate science and major scientific institutions (NASA, NOAA, IPCC, WMO).",
+        "would_settle": "Systematic reviews of peer-reviewed climate literature and official consensus statements from major scientific bodies.",
+        "justification": "The assertion that there is a growing scientific consensus warning of imminent global cooling is false; the established scientific consensus overwhelmingly supports ongoing anthropogenic global warming, and 'global cooling' consensus claims are widely debunked myths originating outside peer-reviewed literature.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC, NASA, NOAA, WMO, U.S. National Academies, Royal Society, and the peer-reviewed climate literature (e.g., Cook et al. 2013, Lynas et al. 2021)",
+        "would_settle": "Already settled by multiple independent lines of evidence including temperature records, peer-reviewed literature surveys, and statements from major scientific bodies.",
+        "justification": "The claim that a growing consensus of scientists warns of imminent global cooling is contradicted by overwhelming evidence that the scientific consensus supports anthropogenic global warming; the global cooling hypothesis is a discredited 1970s idea and current peer-reviewed literature shows effectively zero support for a cooling trajectory.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "It is a matter of record that claims of an imminent global cooling and a 'growing consensus' have surfaced in the blogosphere and popular media, even though the underlying assertions of global cooling are scientifically false and contradict the overwhelming scientific consensus on global warming.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 92.0,
+        "disputed_by": "No credible dispute; the claim is a descriptive statement about blog content, and the existence of such blog claims is well-documented.",
+        "would_settle": "A survey of blog content from the late 2000s onward showing posts claiming a 'growing consensus' on imminent global cooling would confirm the claim.",
+        "justification": "The claim is a factual description of a documented media/blog phenomenon: skeptic blogs, op-eds, and advocacy petitions have indeed promoted the framing of a 'growing consensus' on imminent global cooling. Evidence item [0] explicitly notes 'false claims that climate science subsequently reversed its consensus,' confirming such claims exist, while the dispute map documents the blog/op-ed channels through which this meme spread. The claim does not assert the cooling consensus is real—only that such claims have surfaced in the blogosphere—which is accurate.",
+        "cited_items": [
+          0
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "The entire institutional and peer-reviewed scientific community, including NASA, NOAA, the IPCC, and the World Meteorological Organization.",
+        "would_settle": "A peer-reviewed survey of climate scientists showing a significant and growing fraction endorsing imminent global cooling.",
+        "justification": "The claim of a 'growing consensus' on imminent global cooling is a myth. Evidence [0] and [3] explicitly state that the 1970s 'global cooling' was a discredited conjecture and that peer-reviewed literature was dominated by warming predictions. Evidence [1] and [2] confirm the overwhelming scientific consensus on anthropogenic global warming, with no credible support for a cooling consensus.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is no credible scientific support for the proposition that a 'growing consensus' of scientists is warning of imminent global cooling. Multiple quantitative studies of peer-reviewed climate literature (Cook et al. 2013, 2016; Lynas et al. 2021; Powell 2016) find that roughly 97% of actively publishing climate scientists endorse anthropogenic global warming, and the share endorsing a cooling trajectory is effectively zero in the peer-reviewed record. Major scientific bodies — the IPCC, the U.S. National Academies, the Royal Society, the WMO, and national meteorological services — have consistently affirmed a warming trend. The 'growing cooling consensus' framing originates almost entirely outside the peer-reviewed literature, primarily in opinion blogs, op-eds, and advocacy petitions (e.g., the Oregon/Global Warming Petition Project, which has been criticized for its loose signature-verification methods and inclusion of non-scientist signatories).",
+      "dispute_summary": "The claim is disputed by essentially the entire institutional and peer-reviewed scientific community. The IPCC's successive assessment reports (AR4, AR5, AR6) project continued warming under all but the most aggressive mitigation scenarios. NASA GISS, NOAA, the UK Met Office, and the Berkeley Earth surface temperature project all show continued warming through the most recent data. Studies specifically examining skeptic claims of a 'cooling consensus' (e.g., Cook et al. 2013's analysis of 'cooling' papers finding fewer than 1% of rejecting papers advocate cooling rather than natural-cycle skepticism) directly contradict the framing. The claim is also internally inconsistent: it conflates short-term regional cooling events, solar-cycle speculation, and cherry-picked data subsets with a global temperature trend that has continued upward.",
+      "belief_origin": "The 'global cooling consensus' meme gained traction in the late 2000s through several reinforcing channels: (1) the 2007–2008 Northern Hemisphere winter and the 2008 'global cooling' Newsweek cover, which was widely cited out of context; (2) confusion between short-term natural variability (La Niña, solar minimum) and long-term trend; (3) active promotion by skeptic blogs and commentators who aggregated marginal or non-peer-reviewed voices into a manufactured 'consensus'; (4) the Oregon Petition Project, which was circulated widely but whose scientific credibility was undermined by analyses showing signatories included many non-climate scientists, engineers, and unverifiable names; and (5) motivated messaging by fossil-fuel-adjacent advocacy groups. The belief is a textbook case of an astroturfed or manufactured consensus claim that does not reflect the underlying literature.",
+      "dispute_credibility": 97.0,
+      "note": "The claim is meta-level (about blogosphere claims of a cooling consensus) rather than about cooling itself, but the underlying assertion — that a scientific consensus on imminent cooling exists — is not supported by any major dataset of peer-reviewed climate literature. The 'dispute' against the claim is, in practical terms, the settled scientific consensus on warming. The framing of a 'growing cooling consensus' is best characterized as a disinformation artifact rather than a live scientific controversy."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "scientists warning imminent global cooling consensus",
+        "blogosphere claims global cooling growing consensus",
+        "global cooling consensus debunked",
+        "scientists warning global cooling fact check",
+        "Claims have recently surfaced in the blogosphere that an increasing number of scientists are warning of an imminent global cooling, some even going so far as to call it a \"growing consensus\". debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:40:51.795422+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Global_cooling",
+          "title": "Global cooling - Wikipedia",
+          "tier": "A",
+          "text": "Global cooling - Wikipedia Jump to content From Wikipedia, the free encyclopedia Discredited 1970s hypothesis of imminent cooling of the Earth For other uses, see Global cooling (disambiguation) . Mean temperature anomalies during the period 1965 to 1975 with respect to the average temperatures from 1937 to 1946. This dataset was not available at the time. Anthropogenic global warming —not global cooling or \"imminent ice ages\"—dominated peer-reviewed literature in the 1970s, contrary to false claims that climate science subsequently reversed its consensus. [ 1 ] Global cooling was a conjecture, especially during the 1970s, of imminent cooling of the Earth culminating in a period of extensive glaciation , due to the cooling effects of aerosols or orbital forcing . Some press reports in the 1970s speculated about continued cooling; these did not accurately reflect the scientific literature of the time, which was generally more concerned with warming from an enhanced greenhouse effect . [ 2 ] An overall warming trend from the late Industrial Revolution did slow and reverse slightly from the 1940s to the 1970s, but then continued sharply upward into the 2020s. Introduction: general awareness and concern [ edit ] By the 1970s, scientists were becoming increasingly aware that estimates of global temperatures showed cooling since 1945, as well as the possibility of large scale warming due to emissions of greenhouse gases. In the scientific papers which considered climate trends of the 21st century, fewer than 10% were inclined towards future cooling, while most papers predicted future warming. [ 2 ] The general public had little awareness of carbon dioxide's effects on climate, but Science News in May 1959 forecast a 25% increase in atmospheric carbon dioxide in the 150 years from 1850 to 2000, with a consequent warming trend. [ 3 ] The actual increase in this period was 29%. Paul R. Ehrlich mentioned global warming from greenhouse gases as a counterforce to the cooling effect of aerosols in 1968. [ 4 ] By the time the idea of global cooling reached the public press in the mid-1970s temperatures had stopped falling, and there was concern in the climatological community about carbon dioxide 's warming effects. [ 5 ] In response to such reports, the World Meteorological Organization issued a warning in June 1976 that \"a very significant warming of global climate\" was probable. [ 6 ] Currently, there are some concerns about the possible regional cooling effects of a slowdown or shutdown of thermohaline circulation , which might be provoked by an increase of fresh water mixing into the North Atlantic due to glacial melting . The probability of this occurring is generally considered to be very low, and the IPCC notes, \"even in models where the THC weakens, there is still warming over Europe. For example, in all AOGCM integrations where the radiative forcing is increasing, the sign of the temperature change over north-west Europe is positive.\" [ 7 ] Physical mechanisms [ edit ] The cooling period is reproduced by current (1999 on) global climate models that include the physical effects of sulfate aerosols , and there is now general agreement that aerosol effects were the dominant cause of the mid-20th century cooling. At the time there were two physical mechanisms that were most frequently advanced to cause cooling: aerosols and orbital forcing. Aerosols [ edit ] Main article: Particulates § Climate effects Human activity — mostly as a by-product of fossil fuel combustion , partly by land use changes — increases the number of tiny particles ( aerosols ) in the atmosphere. These have a direct effect: they effectively increase the planetary albedo , thus cooling the planet by reducing the solar radiation reaching the surface; and an indirect effect: they affect the properties of clouds by acting as cloud condensation nuclei . [ 8 ] In the early 1970s some speculated that this cooling effect might dominate over the warming effect of the CO 2 release: see discussion of Rasool and Schneider (1971), below. As a result of observations and a switch to cleaner fuel burning, this no longer seems likely; current scientific work indicates that global warming is far more likely. Although the temperature drops foreseen by this mechanism have now been discarded in light of better theory and the observed warming, aerosols are thought to have contributed a cooling tendency (outweighed by increases in greenhouse gases) and also have contributed to global dimming . Orbital forcing [ edit ] Main article: Orbital forcing CO 2 , temperature, and dust concentration measured by Petit et al. from Vostok ice core at Antarctica. Orbital forcing refers to the slow, cyclical changes in the tilt of Earth's axis and shape of its orbit . These cycles alter the total amount of sunlight reaching the Earth by a small amount and affect the timing and intensity of the seasons . This mechanism is thought to be responsible for the timing of the ice age cycles , and understanding of the mechanism was increasing rapidly in the mid-1970s. The paper of Hays, Imbrie, and Shackleton \"Variations in the Earth's Orbit: Pacemaker of the Ice Ages\" qualified its predictions with the remark that \"forecasts must be qualified in two ways. First, they apply only to the natural component of future climatic trends - and not to anthropogenic effects such as those due to the burning of fossil fuels . Second, they describe only the long-term trends, because they are linked to orbital variations with periods of 20,000 years and longer. Climatic oscillations at higher frequencies are not predicted ... the results indicate that the long-term trend over the next 20,000 years is towards extensive Northern Hemisphere glaciation and cooler climate\". [ 9 ] The idea that ice age cycles were predictable appears to have become conflated with the idea that another one was due \"soon\" - perhaps because much of this study was done by geologists, who are accustomed to dealin",
+          "sha256_10": "3e6657138c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://science.nasa.gov/climate-change/scientific-consensus",
+          "title": "Scientific Consensus",
+          "tier": "A",
+          "text": "Scientific Consensus - NASA Science Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 5 min read NASA Astronaut Chris Williams Closes Out Space Station Mission article 2 days ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Technology Technology Living in Space Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, or Speakers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago 5 min read NASA’s Juno Takes Temperature of Jupiter’s Fiery Moon Io article 3 days ago Highlights 5 min read Establishing Crew Exposure Limits of Martian Dust article 4 days ago 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 1 week ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 3 weeks ago Highlights 3 min read A Million-Panel Project article 2 days ago 7 min read Lucia S. Tsaoussi, Ph.D. article 2 days ago 4 min read Olympic Mountain Glory article 3 days ago Highlights 2 min read MCMC Science article 20 hours ago 1 min read MCMC Webserver article 23 hours ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 1 min read Exoplanet Travel Bureau: Proxima Centauri b article 3 days ago 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 1 week ago Highlights 2 min read MCMC Science article 20 hours ago 1 min read Amendment 66: B.2 Heliophysics Foundational Research Step-2 Due Date Announced and Correction article 21 hours ago 1 min read Request for Information – Potential [Placeholder for Prize] article 21 hours ago Highlights 2 min read Michael T. Lippert article 1 day ago 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 5 days ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 1 week ago Highlights 1 min read Request for Information – Potential [Placeholder for Prize] article 21 hours ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 2 min read Robotic Servicing Mission Launches with NASA Support article 3 days ago Highlights 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Highlights 5 min read NASA to Support Blue Origin New Glenn Rocket Testing, Advance Artemis article 1 day ago 2 min read Look for NASA+ Now Streaming on Amazon Fire TV article 2 days ago 2 min read NASA to Showcase Agency’s Newest Wind Tunnel in Virginia article 3 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago Explore This Section Scientific Consensus Temperature data showing rapid warming in the past few decades, the latest data going up through 2023. According to NASA, Earth’s average surface temperature in 2023 was the warmest on record since recordkeeping began in 1880, continuing a long-term trend of rising global temperatures. On top of that, the 10 most recent years have been the hottest. NASA's Goddard Institute for Space Studies It’s important to remember that scientists always focus on the evidence, not on opinions. Scientific evidence continues to show that human activities ( primarily the human burning of fossil fuels ) have warmed Earth’s surface and its ocean basins, which in turn have continued to impact Earth’s cl",
+          "sha256_10": "d033130e48",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climate.gov/news-features/features/short-term-cooling-warming-planet",
+          "title": "Short-term Cooling on a Warming Planet | NOAA Climate.gov",
+          "tier": "A",
+          "text": "Short-term Cooling on a Warming Planet | NOAA Climate.gov Skip to main content \"There IS a problem with global warming,\" one headline recently quipped, \"it stopped in 1998.\" Making the same argument about declining temperatures since 1998, another headline proclaimed, \"Alarmists still heated even as world cools.\" These articles suggest that climate scientists have misled the public. While climatologists warn that greenhouse gas emissions from burning fossil fuels are warming our planet, some people argue that Earth is actually cooling: they point to declining temperatures since 1998 as \"proof\" that global warming has stopped. But this argument about global cooling begs an important question: Why measure temperatures since 1998? Why not 1997 or 1999? Global temperature anomalies from 1992 through 2008 as estimated by the Hadley Centre. Temperatures are shown as the difference from the 1961-1990 average. The colored lines drawn on the graph illustrate how temperatures for 1997, 1998, and 1999 compare to 2008. The answer might lie in the fact that 1998 was arguably the warmest year on record. \"The reason we had such a warm 1998 is that we had a very, very strong El Niño, probably one of the strongest El Niños of the twentieth century,\" explains David Easterling, Chief of the Scientific Services Division at NOAA's National Climatic Data Center. \"If you have a very strong El Niño-an extensive swath of the ocean's surface with much-warmer-than-average temperatures-that tends to warm the globally averaged air surface temperature.\" David Easterling of NOAA’s National Climatic Data Center. If global temperatures from subsequent years are compared to those of 1998, warming since that time is certainly difficult to detect. Easterling himself pointed out in a 2009 paper that a linear trend line from 1998 to 2008 shows no statistically significant trend up or down. While a straight line drawn from 1998 to 2008 does indicate that 2008 was cooler, a line from 1999 to 2008 shows that the planet warmed, and a line from 1997 to 2008 is almost flat. But Easterling doesn't advocate starting the measurements from either of those years. Instead, he suggests looking at the bigger picture. \"The bottom line is that current temperatures are way above the long-term average,\" Easterling says. The United Kingdom's Met Office and the World Meteorological Organization concur; in December 2009, the organizations described the first decade of the twenty-first century as by far the warmest on record. Average global temperature anomalies by decade, estimated by the Hadley Centre, shown as the difference from the 1961 – 1990 average. Vertical lines indicate the upper and lower 95% uncertainty ranges for each decade. The cooling argument is challenged even further in that not every estimate pegs 1998 as the warmest year. One group of climate researchers instead finds 2005 to be the warmest year. The difference doesn't result from error or whim, but from the inherent difficulty in measuring global temperatures. The Challenge of Measuring the Past Michael Schlesinger, of the University of Illinois at Urbana-Champaign. Michael Schlesinger is a professor in the Department of Atmospheric Sciences at the University of Illinois at Urbana-Champaign, and he has devoted almost four decades to studying global climate. He has worked extensively with global temperature records, and he recognizes their limitations. \"The observations of temperature over Earth were not made for the purpose of climate, they were made for the purpose of weather,\" he says. People naturally built weather stations where weather conditions would affect human activity, which excluded sparsely populated or rarely traveled areas. The addition of new weather stations over the years has enhanced recent temperature records, but not historical records. Meanwhile, some older weather stations have been moved, for instance, from city centers to airports. More importantly, the weather stations have focused on land even though oceans cover 70 percent of our planet. \"Earth is unique in our solar system in that it has an ocean,\" Schlesinger explains. \"The atmosphere stirs the ocean by wind, and as warm surface waters mix with cooler waters below, they take heat away from the surface. This reduces the amount of surface warming that would occur if Earth were all land.\" This complicates the task of calculating a representative average temperature for the entire globe, and different research groups choose different methods to account for the complexities. \"If you had the ability to uniformly distribute thermometers over the planet, and gather measurements from this regular grid, then I think everybody would analyze the data in the same way,\" Schlesinger says. On our real world, however, climatologists must work with \"a hodgepodge of measurements over the continents.\" Not surprisingly, climatologists have developed more than one approach to understanding historical temperature records based on weather station measurements. Global temperature anomalies estimated by NASA’s Goddard Institute for Space Studies (GISTEMP) and the UK Met Office and the University of East Anglia’s Climatic Research Unit (HadCRUT3). The consistently higher temperature indicated by GISTEMP is the result of the two groups measuring anomalies from different base periods: GISTEMP values show how much the world has warmed compared to the average from 1951 – 1980 while HadCRUT3 values show the change from the 1961 – 1990 average. Differences in how each group calculates global temperature result in differences in each year’s ranking. HadCRUT3 lists 1998 as the warmest year, followed by 2005 and 2003. GISTEMP shows 2005 as the warmest year, followed by 2007 and 1998. Two of the world's foremost global temperature data sets are from the Hadley Centre in the United Kingdom, and the NASA Goddard Institute for Space Sciences (GISS) in the United States. Both groups use a combination of land-surface air temperature an",
+          "sha256_10": "cea83eaa50",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://cnslibrary.com/wp-content/uploads/Myth-of-1970s-global-cooling-scientific-consensus.pdf",
+          "title": "THE MYTH OF THE 1970s GLOBAL COOLING SCIENTIFIC CONSENSUS",
+          "tier": "C",
+          "text": "%PDF-1.6 %���� 20 0 obj < < /BitsPerComponent 8 /ColorSpace /DeviceRGB /Height 1267 /Interpolate true /Subtype /Image /Type /XObject /Width 1053 /Filter [/FlateDecode /DCTDecode] /DecodeParms [null < < /Quality 60 >>] /Length 179382 >> stream x���\u0005T�ϲ/ \u000f�@ \u0004\u0002�=�\u0004\b�\u0016�\u0007w\u000fn�%� \u0001�\u000eN���\u0010�]\u0006 �����;������s�{����GV���駻����W��\u000fO3O�\u0000q�+T��h/^�D{��� � \u0005�\u001bl�7t$d�\u0014, l�Y\u0018��q�� spK�c\u0016�\u0014�������.�c���YVYE�O#\b\u0018\u0018\u0018o������*r1s)����\u0000X/�ΑH\u0011\u0011(\u0001ϰ\u0010\u0010�\u0010��\u0000�\u0000\u0000�s��~\u0000��� \u0011�92� ���\u0015�_\u0003�! \">CB|� ��\u0007� ��� �-�\u0018�\u001be#\u0014JG v���\u0017T ��qUFO�9��\u0002P��� \b�hh��\u0019\u00189��yx���?JHJI�Ȫ��khji똘��[XZY;���}u�� �\u0016\u0014 �=4,6.>!1�����ܼ��¢�ʪ�ں���ή� ho_������������������������������ �\u0010\u0000�\b��7��� \u0011 �\u000f_\bϾ������-\u001b2��2���\u001bJv�\u00178 b���Q�8TNp��F��9WiN���\u0017g�9�\u0002�[������� \u0000 \u0011\u0001>y�X\u0000\u0011��bɮ��E^� q�\u000f�\\K� =B��Xdɮ�?\u0017q��\u0011k�%�\u0001��^����r�\u000f�e&\u0012�������Q�*O�?�@b��;U\u0017zN,����\u0005�-Y���9#�S Ж�,���~w�(�>�C� �\u0019�� 3QF%p\u0000��\u0005�D-v W��8�5 ��e D0��B\u000e���RW�\u0011ϝ�\\����n?[�\u0006�6E���۫\bt�V�\u0004h�}\u0002�� O < \u0001����3�����2V���w��\"uL��)���j�$�\u00066�b����],\b��L\u0018�i�9EV�'E��a��0�Zo�5�A�;K\u0016c < ��@\u0002�K�z�����i�{A�'��jN\u0000A�q��uB�g��\u001a)���\u0006�c=+�OQ�Y���mx��X���,yӋR~ �e�.�\u0013�mj��8�\\�� m\u0002�h\u0016tf�pL[���;ؾ\u0011�1��1��%F_p��t�a ��|eG̐]���K��߆tw�i��\u00145�i��\u0004���.��I6+\u0007㬏58*E��k~`��*H���\u0014�� ��s��}�\"�&g���d\\\u0013?؈t\u0014�������e����1ȹ����\u000e���6[�ƃ��(�h�;��\u0010�+/���֞f�Ʈ�F�1v �.�\u0004�F��8V�8�]��\u0015�ԁ\u000e}ni\u0018/j�=оH�e��\b�A��u\u0017\"ȠzA[��Ǌt�2$L,ڦ��ګ��F+j:q5Af7��ڛ ,����ė�� h�|1O%�\u0002�J�3+�`h$�\u0015B�q��a-o�'� S4G\u0018_�vվ�r��eh!��-r��{��sߪ�|C޹��;�����H3 G��@|N��;��,�׻���\u001bk�����0\u0004z�C��l�K�T냚���˯�\u0000ݚ9 �a�\u0013��\u0011a���E�a��\u0013&~W#�c�uG{s��\u0007��_\"�x�ם�H�t�\u0005r�q�#��)h\u0017=%H�\u000f�������Ė�8䤓%�m,�L�0��\u0001S�EsR�\u0006��V�o��¥���\u0015\\;xn�����E��\u0000U�J�\u001b�?\u0000���� U�>�'��)p�Y����,��B4�e?6P�4g\u0001jU\u000e1^�n%bG ]�+OM�4. ��\u0004��k� ����\u00162\b�� ���G O A5*��襁`�RE\\�Z\"� I�%�|�$�l�0�Z��.�[��'\u0000d�!�2\u0007�1��o\u0016ߛ�d��\u001b{إ�$7\u0005�M�\u0007�H\u0011l7��dc[�\u000e^� pO\u000fiIs/��B\" Q�P��� ?0oL9�XO5=�a�?�#Ul=�Ff���|��4x�۳ts�%IٳD ǋ��\\�W�\u0015p �\u0019��\u0011wm\"{A���i�B��V� �)q��� \u0004����Z\u001a\u0011\u00175��\u0019��g�\u0017��\b&�ާ��T\u0003�\u0004{\u001b}Q lj�����|h �dJ��~kR�qLG�fZH�\u0000\u0017�E>��\u0003F����c��w�KR2�-�\u001a{\u0017S�k���`�_= R�l�\\o�Z�>|r\u000fr4��}���ZR 7��%��LR�7\u0012�}\u0017�R��ݎ[)EH�@\b�tu}Q� 0@,�\u0004\u0000؟\u0016���>��\u001a^�\u0002�˔u\u0005�0/,���� WjYx�^9�y���\u000f��\u001a��� O� �=qK#�K�[\u0010��H �ӧ��$HU��o��\u000fE�\u0010p�� �-\\0W�\u0002���\u0017��\u0015��$�h�c8������t�\"s^���|���Q�� r�1O q�I��H��:�J� �dB\u0004�x�����W < \u0003[J�f���q����� < ϧx\u0015��7�7$ttϩ��9�+h[��O���'�mʝ�\u0012w��\"f/%��\u000f� �� �m��T��7�vf6\u0006|��F� �S\u0014�ˮ\u0015G4L \u0004&�� cQ��̓z\u0003Uo0%j�Ώ�FͰ��$$ܓ� < �O�E\u0016���� 洓31�i.\u0010��\u0017�%�1�ʪh֓����5z��c�0�] Oq�ֆ_�[�a� �� =G\u0010b\u001bG�&�\u0019d Z� ��j�^ڋ=\u000etµ;��V���=2X[�ÿ�vJ��'��{y�F\u0014 �͡ �BW�~��\u0007t�X�\u000e��ư[���\u000e�;\u0006�\\R�p|� �\u0012NG�\u000f�PU�T�DyD �a\u0007\u0014 �. < \u0001t�Rw�d\u0019�Y�\u0018�W\u0019�Y'C�^e��?wN� �*\u0000��C l�\u0007Ǎ��rJ����;\u000f9��h�( ƽC���a\u0016�\u001at���\u0013�bW�\u0015}��'�܄�d�At��LNЏ\u0001��\u001b��B\u0013D*��\u0001�PQ1����\u0011A�� �Q\u0016}�\u0019\u0000�ڼ��|- < \u0006� `�\u0007��\u0018IЮ S;���h�(�\\9\\%ʹ;; �\u0003W9FE��Z�wF�\u0000���%�wE�g�[O��~��Hx�\u0013���I��K�9� �'�\u000f�\u0006^�W����\u001be�S�\u0012���[�K���]\u0003�U\u001a�\u0012� �'���g���EA��t��̙г3�W�č� ���&�]����j\"S�2D.�6�L�%�\b#\u000f\"f�g�\"iۍ� ��կ}�H��e�~�\u0012���b1\u001b�������4=���!��5�ѣM֡�o_���\u0018Rӆ��F�\u0013Hz]��ȭ� �]�ʨ�uoN�;do+��q�\u0003ZC+ፋa�վ����� �\u0000 Pb�A�9֥+�\u0000\"ߞ\u0000�{���S�����`�s\u000e3V�J B��\u0019��ܪ���\u001a�hL\u0007\b 5ڕx�����\u001b��������N 1D����^ ��\u0007@\u0014Wg�gj� a�@���\u0012\u0014ի�d�Y���c)S���&��pi �� \u0010�q��\u0004k�=�\u0001��=\u0001B��.S�;�\u0019'\u0007��\u0000Ż\u001b����'��V\u000e�[wWW)�'@4���W+,��Ry� ���\u0003��\u0006>\"M��֝9�G�Nl�(��\u000fJ��^8�1$u�i-h�� ;\u000076��dx��S\\ < 5 _?j�\u0007\u0012\u0002������ ( < �v ������o����� ��0�@�LOxn�\u0004h5��m��,�>��4$Ŏ*�\u001a \u0005\u0010Y�\u0001����C�XNap\u0011\u0007\u0019�\u0014tLy ''iT* �}���\u0016�z T��H���\u0018�w51s\u0003WO \u001b���\u0013�\"l?�Ɖ-{�k菬\\��D©���bnB L�l\u000fۡi,�#��:HC���\u0013���JP#I���݄�ᡉCF\u0007�A�J�\b��v3�\u000e8K��d\u0003�ȭ.��d\u000fؽXFύ9�\u0004��[v\u0019���b\u0006�͉V�\u0007�K@\"D#x\u0013\u0007Q���WFO�GM�U������(��)�\"\u0007�\"yN�X,\u001a�*K�\u0018�ذ�5�D(��'���W\u001b� ���@ס\"S��O�Ǝ-���\u0016V\u0001AUw�Qx���� v���y�$�\u0004\u0000��h �U-� dz\u0012��' w \u0013u�w]��������Q6U(�% ,a1\u0002x���\u0000̔\u0019~�$_��i��r�BD����\u00121%}����j\u0017>C�7S� K K-�\u0017\u0003\u0010G4I5��c��x����K��VZ��lJH0bZ�q��\u0011Ni�]M��x�qG�`��\u0005 .-X\u0004'�I�\u0005O�\u000f\\�ZK��`�|�q� �E4[Z�m?Qx��f��$\\{R��^R@u#)�!��͐�|��9� \u0010��=�@9�u���B�x� sn?`�Pe�0�n�\u0015\u0011�#U���q��a�s�a���\u0014� �n\u0017x < �\u0003{��\u0006�%�G\u0013Մ\u0001c�\u000fM��60 `\u0007B�U]\u0003 �%=0 \u00185��N�O�MJ}�\u000eX~\u001b/7:�L\u0013�ԧ��\"\u001bſpQ�2�%^��j�1Y���|�!H�X� �G� �T�kk$��0n�E BO7X\u0014xJ =\u0007̧~\u0002�Z-\u0011�j���q������h����\u0018\b�YS��]�S|LLY}\u0002�؝K\u0007=�8[\b�^�.\u0005��� �{��@���~5�s_��;V��+=���=7�w�ּ�B�V9�_U���uTv��\u0013�=��\u000f7Gz��N�\b�N�K�h��`\u0013b�g5*��o�g���? k$��Op�\u001bK?~�L^��W��5j Ƕ8I�%\u0007�\u0014\u0000\u000f+���ki|�Bh��H�u1�#)�\u0001.ŶϘ\u0018\u0011���c :�}=��G�^5�� 0 XG],�7+���U)F)\u0007&pFϜ��]P^B��3��z.�Uf � C��|���wa \u0013�4��s.׵ < ��� ]�b&#���\u0010F\\��#�\u0002r� ^!\u0013\u000f����\u0010\u0016\u0004\u0000�:ms8��\u0012�x�̌9��\u0016����\u0003�D��:u}��ظ��$\u0005z� _\u0019�$]\\�0 \u0013\u0002� E�۝ �\u000eq�Er�\u0015��}�I޾���;\u0002�nk\u00011]��\u0006�~7Q�� �9�\u00029$0\u0017�] �Q�o\u0015���\u0004���\u0004Q�h�b\u0006�����=��_\u0017�� �l&��9�7n��\u0003�l��/�p��R�P�@�\u0010 hy�ɮ�\u0013�ݦ�\b�er����\u0016�PI�P�a A�kR\u0013E\u000f�rN���xbܴ\u00111���Ř���gB\u0012U����?T\u0016\u000epx�%�V�j\u001b�K��,�\u0010��LX[�?�4�Q� p��7P\u0018c�U�W��7�O�- �6èԻЊ�FY ����đF�RK�C�\b�֬:F���\\�Tȣ��\u0001\u0013BٗQ�#�\u0010�C�O��\u001b{\u0007i����]Pj��8@Ʉ}h�VW~V\b@�C�.+ؽj�-����\u0012���S��\u000e�i�����'�9���\u0015�u��b=���Ʉ��?�)�ZC=f^� Z��]qA����cLC�\u0001U8 ��!7/\u0017�_+\u001b [=�� %?�6\u0019?�!�\u000e�ճ\u0012�h�5w�hSV�D\u0010$\"\"�����s�\\�v��I��_c¾٘Wz YqE���8d�EJ��J +-\u0016\u0018�^�+�_\u0007��BZ���\u0004���f\\i�p� p09���#%�>5).{� �D�\u0014��^�}v|8ZL�fۉ�j!2�@�[*��c'���Q� �\u0014?�*L\u0003 ��/��{f{��� W!�Ǐ/&Y�,k�Zg���Z\u0013Z��0�.�4 ��\u0014�W x��d�[@\u0018֠m(�m\u00124�����:�U�lt\u0011\u0007_\u0017�'\u00002���\u0002 ���\u001aʧ��>%�\u001939�T��,� � �$W�\u0003O �-���\u001bP����\u00020҅���>�՚��1\u000f��}�����P\u0004\u0015qQ�J�� \u0004�D�/\bϚ�C`�m۹�\u0019��~�p�'�:��M\u0019����{��_� ��B+,~�#��*`� �!���/���� ��\u0001��`ϗg�(��\u0001�� 9��3�[k��d^�x�#f?\u001b5�\u0004jet���0�f2����䚼��7N\u001a� l\u001a+�t�9/���t��٣�\u0011j����Cz烍5{���6\u0016���H�j3��-�g^\u000e�a&���\u001b�\u001a�n ���P�o �ߌ�q��\u0006\u0019�\u0004Z����5���� ӗ���\u0013E �\u0003 7 Bs�hS��, < έ�������\u0002�r��^� < ��oUz��HA7�\u000f%u�ԏ� � ?�Y �\u000fg� kR�Ɗ@%Q$�zo����\u0013�v~�h\u0018\u0013*����\u0003���p < �S��LR��u �� LH'\u001b�A�\b7\u0015 lBo��% 9��Y\b>�Ɋ�X��\"C�\"�����\u0014Q \"O�:}[��91�\u000fo�����\u000eɑ;��v�\u0014��9\u001b��ꗝ�y 7�\"#�7E�a13�M��gR�;�OԊY����\u0015j������Rm�n�d �G�7 Q�\u0001b���\u001bbJgP�sr3k� q/먩I���x�Y����)�q�\u0002̊�\u0017ghu�.�Ͻ��y\u001aEЗ\u0000����ݐ�� < ��s����p����G�7��09C\\\"�-F�ЖJc�\u0006\u0018�/(\u0019����q�% �����ĝiZ!�z \u000eF�\u0012�\u0004οG.���Ć�,\u0001p��O$.�� u��\u0001��\u000f 0*�\u0014q��lT��=� ��R�?c\u0011�l?4�\u0014 ���\u000f��#i��_��HV\u0007�W�\b��`��u��\u0019��L����$N����?J����o��O�T,�\u0001:��!�3��\u0015]� (!Be�I�7c��j� � ��m`N�Nn����}θ�.dcC� q� < �#?��뚏��߾&-�\" -��h;Y2�g齡�s���p�f��Y\u0010�\u00106��r�NP�\u0013�(\u0011E��V3kw�6?��me��W�Ӳ�&#� 7�s)�������!x�\u0017�T����� f��h���O�X*��\\%w;F\u0003RzXFŶ(FR�ſ�3^u��=3?ǠU����� < �'-oE���,�ېؚ��.Þ&����-\u0016�G \\-\u0012X\u0006q}E0��\u0010�ȕD�І8V�K\u0005�e ��5\u001b�ÝO�[|У��\u0006���xM-� < �o���S2��Jy�Mx\u0011�c� 0�a� �h� �)�H�����\u0005W�[�t���Jλ�M$�\bs��J�P#&ƍݴ��i\u0002�n �\u0005��OH�\u001b��\b�|Ȳ8�BZ \u0014 gQ�#��r}.�,�=�+�\u0004TU�|�'5}*8]���w��a\\\u0017J �P� f� >ڮ%����\u0015bw�\\I�׷{�� ��֑�{M\u0019\u0003�50�Nm�� ",
+          "sha256_10": "3adbf84511",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.sciencenews.org/article/cooling-climate-consensus-1970s-never-was",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/future-global-cooling.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.realclearscience.com/blog/2014/01/the_myth_of_the_global_cooling_consensus.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.researchgate.net/publication/347966094_The_1970s_Global_Cooling_Consensus_was_not_a_Myth",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.reddit.com/r/climatechange/comments/egw2c5/debunking_climate_skeptics_part_4_the_global",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.aap.com.au/factcheck/scientists-never-warmed-to-the-idea-of-global-cooling",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://factcheck.afp.com/doc.afp.com.36EV7CC",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Claims have recently surfaced in the blogosphere that an increasing number of scientists are warning of an imminent global cooling, some even going so far as to call it a \"growing consensus\".",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:41:30.368862+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 48608,
+        "output_tokens": 7462
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 464,
+          "output_tokens": 1208
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9320,
+          "output_tokens": 186
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9493,
+          "output_tokens": 1667
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9404,
+          "output_tokens": 1008
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 10157,
+          "output_tokens": 1744
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9647,
+          "output_tokens": 1387
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 123,
+          "output_tokens": 262
+        }
+      ]
+    }
+  }
+}

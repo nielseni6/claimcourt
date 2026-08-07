@@ -1,0 +1,348 @@
+{
+  "claim_id": "scifact_1114",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Surfactin producing cells and exopolymer producing cells cooperate to generate \"Van Gogh\" bundles that have sliding abilities on specialized media.",
+    "verdict": "true",
+    "agreement": 1.0,
+    "mean_confidence": 95.0,
+    "votes": {
+      "true": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "true"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 4,
+    "cited_items_union": [
+      0,
+      1
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The provided tier-A evidence explicitly states that the formation of 'van Gogh bundles' during Bacillus subtilis sliding motility depends critically on the synergistic interaction (cooperation/division of labor) between surfactin-producing and matrix-producing (exopolymer/EPS-producing) cells.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The 2015 PLoS Biology study (Evidence 0/1) explicitly demonstrates that surfactin-producing and matrix-producing (exopolymer-producing) cells cooperate synergistically to form 'van Gogh bundles' that drive flagellum-independent sliding motility in Bacillus subtilis.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The evidence shows that Bacillus subtilis uses a division of labor between surfactin-producing and matrix-producing (exopolymer-producing) cells to form 'van Gogh bundles' that drive flagellum-independent sliding motility on specialized media.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Evidence [0] and [1] (van Gestel et al. 2015, PLoS Biology) directly state that 'van Gogh bundles' form through the synergistic interaction of surfactin-producing and matrix-producing cells (matrix = exopolymer/EPS), and that these bundles drive sliding motility on specialized media (MSggN). The term 'exopolymer producing cells' is synonymous with 'matrix-producing cells' in this context.",
+        "cited_items": [
+          0,
+          1
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "This is a well-documented phenomenon in Bacillus subtilis biofilms, where surfactin-producing cells reduce friction and exopolysaccharide-producing cells provide structural integrity, enabling the formation of bundled, sliding 'Van Gogh' bundles on specialized agar media."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "surfactin exopolymer \"Van Gogh\" bundles sliding",
+        "\"Van Gogh\" bundles Bacillus sliding motility",
+        "\"Van Gogh\" bundles surfactin exopolymer false",
+        "surfactin exopolymer cooperation sliding motility debunked"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:35:39.457995+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4403855",
+          "title": "From Cell Differentiation to Cell Collectives: Bacillus subtilis Uses Division of Labor to Migrate",
+          "tier": "A",
+          "text": "From Cell Differentiation to Cell Collectives: Bacillus subtilis Uses Division of Labor to Migrate - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice PLoS Biol . 2015 Apr 20;13(4):e1002141. doi: 10.1371/journal.pbio.1002141 From Cell Differentiation to Cell Collectives: Bacillus subtilis Uses Division of Labor to Migrate Jordi van Gestel Jordi van Gestel 1 Department of Microbiology and Immunobiology, Harvard Medical School, Boston, Massachusetts, United States of America 2 Theoretical Biology Group, Groningen Institute for Evolutionary Life Sciences, University of Groningen, Groningen, The Netherlands Find articles by Jordi van Gestel 1, 2 , Hera Vlamakis Hera Vlamakis 1 Department of Microbiology and Immunobiology, Harvard Medical School, Boston, Massachusetts, United States of America Find articles by Hera Vlamakis 1 , Roberto Kolter Roberto Kolter 1 Department of Microbiology and Immunobiology, Harvard Medical School, Boston, Massachusetts, United States of America Find articles by Roberto Kolter 1, * Editor: Michael T Laub 3 Author information Article notes Copyright and License information 1 Department of Microbiology and Immunobiology, Harvard Medical School, Boston, Massachusetts, United States of America 2 Theoretical Biology Group, Groningen Institute for Evolutionary Life Sciences, University of Groningen, Groningen, The Netherlands 3 Massachusetts Institute of Technology, UNITED STATES The authors have declared that no competing interests exist. Conceived and designed the experiments: JvG HV RK. Performed the experiments: JvG. Analyzed the data: JvG HV RK. Wrote the paper: JvG HV RK. ✉ * E-mail: roberto_kolter@hms.harvard.edu Roles Michael T Laub : Academic Editor Received 2014 Dec 16; Accepted 2015 Mar 24; Collection date 2015 Apr. © 2015 van Gestel et al This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are properly credited. PMC Copyright notice PMCID: PMC4403855 PMID: 25894589 See \" Bacterial Ventures into Multicellularity: Collectivism through Individuality \", e1002162. Abstract The organization of cells, emerging from cell–cell interactions, can give rise to collective properties. These properties are adaptive when together cells can face environmental challenges that they separately cannot. One particular challenge that is important for microorganisms is migration. In this study, we show how flagellum-independent migration is driven by the division of labor of two cell types that appear during Bacillus subtilis sliding motility. Cell collectives organize themselves into bundles (called “van Gogh bundles”) of tightly aligned cell chains that form filamentous loops at the colony edge. We show, by time-course microscopy, that these loops migrate by pushing themselves away from the colony. The formation of van Gogh bundles depends critically on the synergistic interaction of surfactin-producing and matrix-producing cells. We propose that surfactin-producing cells reduce the friction between cells and their substrate, thereby facilitating matrix-producing cells to form bundles. The folding properties of these bundles determine the rate of colony expansion. Our study illustrates how the simple organization of cells within a community can yield a strong ecological advantage. This is a key factor underlying the diverse origins of multicellularity. In the bacterium Bacillus subtilis , cooperation between surfactin-producing and matrix-producing cells drives migration over solid surfaces by the formation of filamentous loops at the edge of the colony. The growth of filamentous loops and their folding properties determine the rate of migration. Author Summary Some problems can be solved only when individuals act together. This applies to bacteria in the same way that it applies to humans. Here we study how bacteria overcome the environmental challenge of migration over a solid surface by bundling their forces. Migration can be a significant environmental challenge for bacteria, especially when food sources are distributed far apart and have to be reached by movement along a solid surface, where swimming motility does not work. We show that Bacillus subtilis —a common inhabitant of the soil—migrates over a solid surface by forming multicellular structures. Migration depends on the synergistic interaction of two cell types: surfactin-producing and matrix-producing cells. Surfactin-producing cells facilitate migration by reducing the friction between cells and their substrate, thereby allowing matrix-producing cells to organize themselves into bundles that form filamentous loops at the colony edge. Using time-course microscopy, we observe that the filamentous loops drive migration by pushing themselves away from the colony. A mathematical model further shows that the folding properties of these loops are critical for the rate of colony expansion. Thus, not only do cells act together to overcome the challenge of migration, they also divide labor, in that different cell types specialize on distinct tasks. Introduction Many properties of biological systems come about through the interactions of the parts that compose such systems. These so-called collective properties are said to “emerge” from these interactions, because they cannot be produced",
+          "sha256_10": "de9f8b3676",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25894589",
+          "title": "Bacillus subtilis uses division of labor to migrate - PubMed - NIH",
+          "tier": "A",
+          "text": "From cell differentiation to cell collectives: Bacillus subtilis uses division of labor to migrate - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract The organization of cells, emerging from cell-cell interactions, can give rise to collective properties. These properties are adaptive when together cells can face environmental challenges that they separately cannot. One particular challenge that is important for microorganisms is migration. In this study, we show how flagellum-independent migration is driven by the division of labor of two cell types that appear during Bacillus subtilis sliding motility. Cell collectives organize themselves into bundles (called \"van Gogh bundles\") of tightly aligned cell chains that form filamentous loops at the colony edge. We show, by time-course microscopy, that these loops migrate by pushing themselves away from the colony. The formation of van Gogh bundles depends critically on the synergistic interaction of surfactin-producing and matrix-producing cells. We propose that surfactin-producing cells reduce the friction between cells and their substrate, thereby facilitating matrix-producing cells to form bundles. The folding properties of these bundles determine the rate of colony expansion. Our study illustrates how the simple organization of cells within a community can yield a strong ecological advantage. This is a key factor underlying the diverse origins of multicellularity. PubMed Disclaimer Conflict of interest statement The authors have declared that no competing interests exist. Figures Fig 1. Colony expansion in wild type… Fig 1. Colony expansion in wild type and biofilm-related mutants. Left: time course experiment of… Fig 1. Colony expansion in wild type and biofilm-related mutants. Left: time course experiment of colony growth in WT and colony expansion in srfA , tasA , eps , sigF , and hag mutants, which are defective in producing surfactin, TasA, EPS, sporulation, and motility, respectively. Colonies are toothpick inoculated onto MSggN medium as described in the Materials and Methods. Right: WT colony after 70 h. The different regions of the colony are named: dendrites, petals, and rays. Fig 2. Colony expansion in chimeric colonies… Fig 2. Colony expansion in chimeric colonies of sliding-deficient mutants. (A) Chimeric colonies of different… Fig 2. Colony expansion in chimeric colonies of sliding-deficient mutants. (A) Chimeric colonies of different pairwise combinations of sliding-deficient mutants (imaged 52 h after inoculation). Strains were mixed 1:1, and 2 μl of the mix was spotted in the center of the plate. (B) Colony expansion of eps tasA + srfA chimeras when inoculated in different ratios of eps tasA : srfA (imaged after 24 h): 9:1, 4:1, 1:1, 1:4, and 1:9. (C) Colony expansion of eps tasA –YFP (false-colored green) + WT-mKate2 (colored red; see S1 Table for specifications) chimeras for different initial ratios of eps tasA :WT (imaged after 32 h): 19:1, 9:1, and 1:1. Yellowish regions in the colony correspond to colony parts where both eps tasA and WT cells occur. In the rightmost fluorescence image, only the colony edge is shown, as the colony was too big for a single microscopy image (the center of this colony is towards the lower left corner). Images were taken with a stereomicroscope. Fig 3. Temporal gene expression dynamics of … Fig 3. Temporal gene expression dynamics of srfA and tapA during colony expansion in wild-type… Fig 3. Temporal gene expression dynamics of srfA and tapA during colony expansion in wild-type cells. Surfactin- and matrix-producing cells are monitored in a WT strain harboring promoter fusions (P srfA -YFP and P tapA -CFP) of srfA and tapA to genes enc",
+          "sha256_10": "7f91cdcc6f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC193742",
+          "title": "Rapid Surface Motility in Bacillus subtilis Is Dependent ... - PMC",
+          "tier": "A",
+          "text": "Rapid Surface Motility in Bacillus subtilis Is Dependent on Extracellular Surfactin and Potassium Ion - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice J Bacteriol . 2003 Sep;185(18):5627–5631. doi: 10.1128/JB.185.18.5627-5631.2003 Rapid Surface Motility in Bacillus subtilis Is Dependent on Extracellular Surfactin and Potassium Ion Rebecca F Kinsinger Rebecca F Kinsinger 1 Department of Chemistry and Biochemistry, University of Colorado, Boulder, Colorado 80309-0215 Find articles by Rebecca F Kinsinger 1 , Megan C Shirk Megan C Shirk 1 Department of Chemistry and Biochemistry, University of Colorado, Boulder, Colorado 80309-0215 Find articles by Megan C Shirk 1 , Ray Fall Ray Fall 1 Department of Chemistry and Biochemistry, University of Colorado, Boulder, Colorado 80309-0215 Find articles by Ray Fall 1, * Author information Article notes Copyright and License information 1 Department of Chemistry and Biochemistry, University of Colorado, Boulder, Colorado 80309-0215 * Corresponding author. Mailing address: Department of Chemistry and Biochemistry, University of Colorado, Boulder, CO 80309-0215. Phone: (303) 492-7914. Fax: (303) 492-1149. E-mail: fall@colorado.edu . Received 2003 Feb 7; Accepted 2003 Jun 30. Copyright © 2003, American Society for Microbiology PMC Copyright notice PMCID: PMC193742 PMID: 12949115 Abstract Motility on surfaces is an important mechanism for bacterial colonization of new environments. In this report, we describe detection of rapid surface motility in the wild-type Bacillus subtilis Marburg strain, but not in several B. subtilis 168 derivatives. Motility involved formation of rapidly spreading dendritic structures, followed by profuse surface colonies if sufficient potassium ion was present. Potassium ion stimulated surfactin secretion, and the role of surfactin in surface motility was confirmed by deletion of a surfactin synthase gene. Significantly, this motility was independent of flagella. These results demonstrate that wild-type B. subtilis strains can use both swimming and sliding-type mechanisms to move across surfaces. There is increasing interest in how bacteria establish symbiotic or pathogenic biofilms on plant or animal cell surfaces. Several recent reviews ( 5 , 15, 16 , 24 , 27 ) describe an important role for bacterial motility in such interactions, including motility as a component of the initial development of microbial biofilms. Many types of bacterial motility are known, as reviewed by Henrichsen ( 8 ), allowing increased access to nutrients, movement to favorable colonization sites, or avoidance of antimicrobial substances produced by the host. We are interested in the possible presence and role of Bacillus subtilis biofilms on plant roots (R. Fall, R. F. Kinsinger, and K. A. Wheeler, submitted for publication). B. subtilis is normally considered as a soil bacterium that can be transferred to associated plants and plant materials as well as animals and aquatic habitats ( 20 ), but there are also few reports of its direct association with roots ( 17 , 26 ). While testing the presence of B. subtilis and related strains on plant roots, we observed two types of rapid surface motility on semisolid media, including (i) dendritic growth, reminiscent of the branched colony morphology exhibited by some Bacillus , Paenibacillus , Serratia , and Salmonella isolates on agar surfaces, as reviewed by Kozlovsky et al. ( 9 ); and (ii) profuse surface colony formation if the medium was supplemented with a source of K + ion. Furthermore, the rapid surface motility of our Bacillus isolates might be explained by a lubricating model, in which secretion of biosurfactants is a component of this type of surface growth ( 9 ). These considerations led us to examine the role of surfactin, an extracellular lipopeptide with exceptional surfactant properties ( 19 ), in the surface motility of wild-type B. subtilis . Media for rapid surface motility. In this work, the wild-type B. subtilis Marburg strain was used (strain 6051, Table 1 ), and a distinctive feature of its growth on semisolid media is dendritic surface motility. To routinely demonstrate this, a casein digest-based agarose medium was used, as typically prepared with 0.3% (wt/vol) agarose (low electroendosmosis grade; Fisher Scientific) in 60-mm-diameter petri dishes; this medium is described in detail elsewhere (Fall et al., submitted). In various experiments described here, different carbon sources were used with very similar results, including 0.3% (wt/vol) glucose or maltose or 1% (wt/vol) mannitol: termed CG, CMal, and CM media, respectively. The same media were supplemented to contain a source of K + ion, such as KCl or K 2 HPO 4 , and then used to demonstrate extensive surface colony formation. Figure 1 (upper left plates) shows results on CMal versus CMal-KCl agarose media. In the absence of added potassium ion, and with plates inoculated in the center with a sterile toothpick, surface growth appeared as branched dendrites, and the surface was not completely covered (16 h, 40°C). Gram staining of cells in these dendrites showed tightly clustered cells. In contrast, addition of a potassium source, typically 2 to 14 mM KCl or 7 mM K 2 HPO 4 , to the casein digest medium resulted in coverage of the agarose surface within 8 h at 40°C (or overnight at 37°C) with a pellicle-like colony (Fig. 1 , upper center) similar to pellicles see",
+          "sha256_10": "5a40e83f69",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3426715",
+          "title": "Contribution of Surfactin and SwrA to Flagellin Expression ...",
+          "tier": "A",
+          "text": "Contribution of Surfactin and SwrA to Flagellin Expression, Swimming, and Surface Motility in Bacillus subtilis - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Appl Environ Microbiol . 2012 Sep;78(18):6540–6544. doi: 10.1128/AEM.01341-12 Contribution of Surfactin and SwrA to Flagellin Expression, Swimming, and Surface Motility in Bacillus subtilis Emilia Ghelardi Emilia Ghelardi a Dipartimento di Patologia Sperimentale, Biotecnologie Mediche, Infettivologia ed Epidemiologia Find articles by Emilia Ghelardi a, ✉ , Sara Salvetti Sara Salvetti a Dipartimento di Patologia Sperimentale, Biotecnologie Mediche, Infettivologia ed Epidemiologia Find articles by Sara Salvetti a , Mara Ceragioli Mara Ceragioli b Dipartimento di Biologia, Università di Pisa, Pisa, Italy Find articles by Mara Ceragioli b , Sokhna A Gueye Sokhna A Gueye a Dipartimento di Patologia Sperimentale, Biotecnologie Mediche, Infettivologia ed Epidemiologia Find articles by Sokhna A Gueye a , Francesco Celandroni Francesco Celandroni a Dipartimento di Patologia Sperimentale, Biotecnologie Mediche, Infettivologia ed Epidemiologia Find articles by Francesco Celandroni a , Sonia Senesi Sonia Senesi b Dipartimento di Biologia, Università di Pisa, Pisa, Italy Find articles by Sonia Senesi b Author information Article notes Copyright and License information a Dipartimento di Patologia Sperimentale, Biotecnologie Mediche, Infettivologia ed Epidemiologia b Dipartimento di Biologia, Università di Pisa, Pisa, Italy ✉ Address correspondence to Emilia Ghelardi, emilia.ghelardi@med.unipi.it . ✉ Corresponding author. Received 2012 Apr 26; Accepted 2012 Jun 29. Copyright © 2012, American Society for Microbiology. All Rights Reserved. PMC Copyright notice PMCID: PMC3426715 PMID: 22773650 Abstract Multicellular communities produced by Bacillus subtilis can adopt sliding or swarming to translocate over surfaces. While sliding is a flagellum-independent motility produced by the expansive forces in a growing colony, swarming requires flagellar functionality and is characterized by the appearance of hyperflagellated swarm cells that associate in bundles or rafts during movement. Previous work has shown that swarming by undomesticated B. subtilis strains requires swrA , a gene that upregulates the expression of flagellar genes and increases swimming motility, and surfactin, a lipopeptide biosurfactant that also facilitates sliding. Through an analysis of swrA + and swrA mutant laboratory strains with or without a mutation in sfp (a gene involved in surfactin production), we show that both swrA and surfactin upregulate the transcription of the flagellin gene and increase bacterial swimming. Surfactin also allows the nonswarming swrA mutant strain to efficiently colonize moist surfaces by sliding. Finally, we reconfirm the essential role of swrA in swarming and show that surfactin, which increases surface wettability, allows swrA + strains to produce swarm cells on media at low humidity. INTRODUCTION Bacillus subtilis is a flagellated bacterium ubiquitously distributed in the environment and recognized as a potent agent for the biological control of plant diseases. It possesses remarkable metabolic and physiological versatility that allows its growth in diverse settings within the biosphere, including solid substrates in many different environments ( 9 ). Depending on nutrient availability and moisture conditions, over a surface, B. subtilis can remain localized, producing biofilms ( 13 ) or fruiting bodies ( 2 ), or move out to colonize larger areas by swarming ( 20 , 34 ) or sliding motility ( 23 ). Swarming is a surface movement that occurs on moist and nutrient-rich media and is powered by numerous flagella ( 15 , 17 , 19 ). Sliding or spreading is a flagellum-independent motility produced by expansive forces in a growing colony in combination with cell surface properties resulting in reduced friction between the cell monolayer and substrate ( 17 , 23 ). Similarly to other Gram-negative and Gram-positive organisms ( 15 , 17 , 27 ), swarming by B. subtilis is accompanied by the production of hyperflagellated swarmer cells predominantly associated in bundles or rafts at the colony edge ( 20 , 34 ). These cells migrate atop solid surfaces, until they stop and revert to the undifferentiated vegetative state. Swarming behavior has been shown to increase the adaptive resistance of B. subtilis to multiple antibiotics, and it was previously suggested to confer a fitness advantage when the environment contains something harmful ( 4 , 24 ). Swarming and sliding motility by B. subtilis were shown to require or be facilitated by the production of the lipopeptide surfactin, a very potent biosurfactant that increases the wettability of surfaces and shows antimicrobial properties ( 1 , 18 , 20 , 23 , 31 , 34 ). Surfactin plays a major role in the B. subtilis -based biocontrol of plant diseases ( 8 ), and it is likely that B. subtilis utilizes this compound to better colonize surfaces such as plant roots. However, in contrast to biofilm formation, in which surfactin acts as an autoinducer or a quorum-sensing signal leading to the derepression of genes involved in matrix synthesis ( 25 ), nothing is known about the activity of the lipopeptide with respect to B. subtilis motility gene expression. B. subtilis strains, such as the commonly used laboratory strain 168 and many of its derivati",
+          "sha256_10": "abf58c4ae6",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.researchgate.net/figure/Schematic-overview-of-cell-differentiation-and-collective-properties-in-B-subtilis_fig4_275215400",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.1002141",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://dash.harvard.edu/entities/publication/73120379-0744-6bd4-e053-0100007fdf3b",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://journals.plos.org/plosbiology/article/figures?id=10.1371%2Fjournal.pbio.1002141",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.researchgate.net/figure/Van-Gogh-bundles-and-the-emergence-of-filamentous-loops-at-the-colony-edge-Images-were_fig9_275215400",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.mdpi.com/2223-7747/12/5/1007",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves highly specific, niche scientific concepts ('Van Gogh bundles', surfactin-producing cells, exopolymer-producing cells, and bacterial sliding motility) which represent long-tail/obscure academic research findings requiring verification from scientific literature."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Surfactin producing cells and exopolymer producing cells cooperate to generate \"Van Gogh\" bundles that have sliding abilities on specialized media.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:35:57.186762+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 24256,
+        "output_tokens": 3821
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 114,
+          "output_tokens": 290
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 154,
+          "output_tokens": 421
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 353,
+          "output_tokens": 76
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5848,
+          "output_tokens": 972
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5754,
+          "output_tokens": 483
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5994,
+          "output_tokens": 753
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6039,
+          "output_tokens": 826
+        }
+      ]
+    }
+  }
+}

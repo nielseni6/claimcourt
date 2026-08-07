@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2047",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "contrary to the hypothesis that rising temperature is caused by increasing CO2.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "IPCC, NASA, NOAA, Royal Society, and the overwhelming consensus of atmospheric physicists and climate scientists",
+      "IPCC, NASA, NOAA, Royal Society, and the overwhelming consensus of the global scientific community",
+      "No credible scientific body disputes the causal link between rising CO2 and rising temperatures; the claim is contradicted by the IPCC, NASA, NOAA, the Royal Society, and the overwhelming consensus of climate scientists.",
+      "No credible scientific body; the claim is refuted by the overwhelming consensus of climate scientists and major scientific organizations (IPCC, NASA, NOAA, Royal Society).",
+      "The overwhelming consensus of the global scientific community, including the IPCC, NASA, NOAA, and major national academies of science."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "IPCC, NASA, NOAA, Royal Society, and the overwhelming consensus of the global scientific community",
+        "would_settle": "Already settled by direct satellite measurements of outgoing longwave radiation, isotopic analysis of atmospheric carbon, and climate modeling.",
+        "justification": "The claim contradicts the overwhelming scientific consensus and extensive empirical evidence demonstrating that increasing anthropogenic CO2 is the primary driver of recent global warming."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "No credible scientific body; the claim is refuted by the overwhelming consensus of climate scientists and major scientific organizations (IPCC, NASA, NOAA, Royal Society).",
+        "would_settle": "Already settled by multiple independent lines of evidence: satellite measurements of outgoing longwave radiation, carbon isotope analysis, fundamental physics of greenhouse effect, and climate model attribution studies.",
+        "justification": "The claim that rising temperatures are not caused by increasing CO2 is contradicted by an overwhelming scientific consensus and multiple independent lines of empirical evidence; it is a thoroughly debunked position."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The overwhelming consensus of the global scientific community, including the IPCC, NASA, NOAA, and major national academies of science.",
+        "would_settle": "It is already settled by direct satellite measurements of outgoing radiation, isotopic analysis of atmospheric CO2, and fundamental physics.",
+        "justification": "The claim that rising temperatures are not caused by increasing CO2 is factually incorrect and thoroughly debunked. There is an overwhelming scientific consensus supported by extensive empirical evidence that rising CO2 is the primary driver of modern global warming."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "No credible scientific body disputes the causal link between rising CO2 and rising temperatures; the claim is contradicted by the IPCC, NASA, NOAA, the Royal Society, and the overwhelming consensus of climate scientists.",
+        "would_settle": "The claim is already settled by multiple independent lines of evidence: satellite measurements of outgoing longwave radiation showing CO2 absorption band changes, isotopic fingerprinting of fossil-fuel-derived CO2, thermodynamic radiative transfer calculations, and climate models that fail to reproduce observed warming without anthropogenic greenhouse gas forcing.",
+        "justification": "The causal relationship between rising atmospheric CO2 and rising global temperatures is one of the most thoroughly established findings in modern climate science, supported by direct observational, theoretical, and modeling evidence. Contrarian arguments (CO2 lag in paleoclimate, saturation claims, solar forcing) have been examined and refuted in the peer-reviewed literature."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "IPCC, NASA, NOAA, Royal Society, and the overwhelming consensus of atmospheric physicists and climate scientists",
+        "would_settle": "A fundamental revision of radiative transfer physics showing CO2 does not absorb infrared radiation, or a validated climate model that reproduces 20th/21st-century warming without anthropogenic greenhouse gases.",
+        "justification": "The claim contradicts well-established physics of greenhouse gas absorption and is rejected by every major scientific body. The dispute map correctly identifies that contrary arguments rely on misinterpretations (e.g., paleoclimate lag) that have been thoroughly debunked, making this a settled fact."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "No credible scientific body supports the claim that rising temperatures are unrelated to increasing CO2. Arguments attempting to support this claim typically rely on paleoclimate data showing CO2 lagging temperature during historical deglaciations, or attribute warming to solar irradiance and natural ocean cycles. Some contrarian publications argue that the greenhouse effect of CO2 is saturated or that water vapor is the only significant greenhouse gas, but these assertions are widely rejected by atmospheric physicists.",
+      "dispute_summary": "The claim is refuted by an overwhelming consensus of the global scientific community, represented by organizations such as the IPCC, NASA, NOAA, and the Royal Society. The evidence disputing the claim includes direct satellite measurements of Earth's outgoing longwave radiation showing increased heat trapping at CO2 absorption bands, isotopic analysis confirming the rising CO2 is from fossil fuels, and the physical laws of thermodynamics. Climate models cannot replicate the observed warming of the past century without accounting for anthropogenic greenhouse gas emissions.",
+      "belief_origin": "The belief persists due to a combination of factors: the complexity of climate feedback systems (which leads to the misinterpretation of historical lag times), politically and economically motivated skepticism, and the cherry-picking of short-term temperature fluctuations or localized cooling trends to argue against a global warming trend.",
+      "dispute_credibility": 100.0,
+      "note": "The scientific consensus that rising CO2 is the primary driver of modern global warming is one of the most thoroughly tested and robustly supported conclusions in modern science."
+    }
+  },
+  "manifest": {
+    "task": "contrary to the hypothesis that rising temperature is caused by increasing CO2.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:56:29.420255+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3571,
+        "output_tokens": 4058
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 296,
+          "output_tokens": 1764
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 610,
+          "output_tokens": 159
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 619,
+          "output_tokens": 747
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 765,
+          "output_tokens": 445
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 642,
+          "output_tokens": 512
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 639,
+          "output_tokens": 431
+        }
+      ]
+    }
+  }
+}

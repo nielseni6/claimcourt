@@ -1,0 +1,358 @@
+{
+  "claim_id": "scifact_1090",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Smc5/6 engagment halts the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+    "verdict": "false",
+    "agreement": 0.75,
+    "mean_confidence": 91.0,
+    "votes": {
+      "false": 3,
+      "uncertain": 1
+    },
+    "checkability_votes": {
+      "well-established": 3,
+      "unverifiable": 1
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 8,
+    "cited_items_union": [
+      4,
+      5
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The provided evidence states that ATP-dependent remodeling of the Smc5/6 complex and subsequent DNA binding actually *promotes* (activates) the SUMO-E3 ligase activity of Nse2/Mms21, directly contradicting the claim that it halts activation.",
+        "cited_items": [
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 30.0,
+        "justification": "The claim describes a specific regulatory mechanism where Smc5/6 engagement halts Mms21 activation by ATP-dependent remodeling. The provided evidence includes a tier-C snippet (item 4) stating that ATP-dependent remodeling promotes Mms21 activity, which contradicts the claim, but the source is not peer-reviewed and higher-tier sources (items 1-2) are inaccessible. Item 5 indicates ATP hydrolysis does not affect sumoylation of Smc5/6 subunits, but does not directly address Mms21 activation. Insufficient reliable evidence to verify or refute.",
+        "cited_items": [
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "According to the evidence, ATP-dependent remodeling of the Smc5/6 complex and subsequent DNA binding promotes (rather than halts) the SUMO E3 ligase activity of Nse2/Mms21.",
+        "cited_items": [
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 88.0,
+        "justification": "Evidence [4] directly states that 'ATP-dependent remodelling of the SMC5/6 complex and subsequent binding to DNA also promotes the SUMO-E3 ligase activity of NSE2,' contradicting the claim that Smc5/6 engagement halts Mms21 activation. Evidence [5] further indicates that ATP binding/hydrolysis does not affect sumoylation. The claim reverses the actual relationship: ATP-dependent remodelling promotes, rather than halts, Mms21 SUMO E3 ligase activity.",
+        "cited_items": [
+          4,
+          5
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 0.0,
+        "justification": "The claim involves a highly specific molecular mechanism regarding Smc5/6, Mms21, and ATP-dependent remodeling that is not a widely established textbook fact, and I cannot reliably verify the precise details of this interaction from my knowledge base."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "Smc5/6 engagement Mms21 SUMO E3 ligase activation",
+        "Smc5/6 ATP-dependent remodeling Mms21 false",
+        "Smc5/6 complex Mms21 regulation mechanism"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:47:45.135980+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29505562",
+          "title": "SUMO E3 ligase Mms21 prevents spontaneous DNA damage ...",
+          "tier": "A",
+          "text": "SUMO E3 ligase Mms21 prevents spontaneous DNA damage induced genome rearrangements - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Mms21, a subunit of the Smc5/6 complex, possesses an E3 ligase activity for the Small Ubiquitin-like MOdifier (SUMO). Here we show that the mms21-CH mutation, which inactivates Mms21 ligase activity, causes increased accumulation of gross chromosomal rearrangements (GCRs) selected in the dGCR assay. These dGCRs are formed by non-allelic homologous recombination between divergent DNA sequences mediated by Rad52-, Rrm3- and Pol32-dependent break-induced replication. Combining mms21-CH with sgs1Δ caused a synergistic increase in GCRs rates, indicating the distinct roles of Mms21 and Sgs1 in suppressing GCRs. The mms21-CH mutation also caused increased rates of accumulating uGCRs mediated by breakpoints in unique sequences as revealed by whole genome sequencing. Consistent with the accumulation of endogenous DNA lesions, mms21-CH mutants accumulate increased levels of spontaneous Rad52 and Ddc2 foci and had a hyper-activated DNA damage checkpoint. Together, these findings support that Mms21 prevents the accumulation of spontaneous DNA lesions that cause diverse GCRs. PubMed Disclaimer Conflict of interest statement The authors have declared that no competing interests exist. Figures Fig 1. dGCR and uGCR rates caused… Fig 1. dGCR and uGCR rates caused by mutations of genes in the RAD52 epistasis… Fig 1. dGCR and uGCR rates caused by mutations of genes in the RAD52 epistasis group and the mms21-CH mutation, a SUMO E3 ligase-null allele. The number above each bar indicates the fold change normalized to the uGCR rate of wild-type strain. Detailed results used to generate the bar graph are shown in S1 Table. Fig 2. Analysis of the size of… Fig 2. Analysis of the size of the rearranged chromosome V selected in wild-type, mms21-CH … Fig 2. Analysis of the size of the rearranged chromosome V selected in wild-type, mms21-CH , mre11Δ , mre11-H125N , mms21-CH mre11Δ , and mms21-CH mre11-H125N uGCR strains. Chromosomes were separated by Pulsed-Field Gel Electrophoresis (PFGE) and Southern blotted using a probe for the essential chromosome V gene MCM3 . The size of chromosome V in the parental strain (P) is indicated by an arrow. The retention (+) or loss (-) of the hph marker inserted next to the telomere on the left end of chromosome V is indicated above each lane in the gel. Isolates selected for whole genome sequencing are indicated with their WGS data set name above each lane. Fig 3. Types of GCRs identified by… Fig 3. Types of GCRs identified by whole genome sequencing. Analysis of a microhomology-mediated translocation… Fig 3. Types of GCRs identified by whole genome sequencing. Analysis of a microhomology-mediated translocation ( A ) and hairpin-mediated inverted duplications that were resolved by homologous recombination between Ty-derived elements ( B ), the homology between URA3 and ura3-52 ( C ), and a microhomology-mediated translocation ( D ). Left . Copy number analysis of uniquely mapping regions along a portion of the left arm of the assay-containing chromosome V derived from the read depth of uniquely mapping regions of the genome. Middle . Copy number analysis that, if present, shows other copy number changes elsewhere in the genome. Left and Middle . The path describing the GCR-containing chromosome is illustrated by the hashed thick blue line; the thin dashed blue lines indicate the connectivity between individual fragments that are separated on the reference genome. Homology-mediated translocation junctions are depicted with filled in triangles that point in the direction in which homology element p",
+          "sha256_10": "ba6748e5a8",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5068852",
+          "title": "Mms21 SUMO Ligase Activity Promotes Nucleolar Function in ...",
+          "tier": "A",
+          "text": "Checking your browser - reCAPTCHA Checking your browser before accessing pmc.ncbi.nlm.nih.gov ... Click here if you are not automatically redirected after 5 seconds.",
+          "sha256_10": "03c517d95d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4357442",
+          "title": "ATPase-Dependent Control of the Mms21 SUMO Ligase during DNA Repair",
+          "tier": "A",
+          "text": "Checking your browser - reCAPTCHA Checking your browser before accessing pmc.ncbi.nlm.nih.gov ... Click here if you are not automatically redirected after 5 seconds.",
+          "sha256_10": "03c517d95d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://tdl-ir.tdl.org/items/6235d6d7-69e7-4137-ba0b-3de8fb33b0d2",
+          "title": "Mechanism of MMS21-Mediated Sumoylation within the ...",
+          "tier": "C",
+          "text": "DSpace",
+          "sha256_10": "2def1b1d2b",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/publication/325188344_DNA_activates_the_Nse2Mms21_SUMO_E3_ligase_in_the_Smc56_complex",
+          "title": "(PDF) DNA activates the Nse2/Mms21 SUMO E3 ligase in the Smc5/6 ...",
+          "tier": "C",
+          "text": "The ATP-dependent remodelling of the SMC5 / 6 complex and subsequent binding to DNA also promotes the SUMO-E3 ligase activity of NSE2 ( 83 ,137 )",
+          "sha256_10": "e03904b0d0",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://digital.library.txst.edu/items/901683df-49d6-4d8c-b27b-b51f86720d13",
+          "title": "Mechanism of MMS21-Mediated Sumoylation within the SMC5/6 Complex in DNA Damage Repair",
+          "tier": "C",
+          "text": "Mechanism of MMS21-Mediated Sumoylation within the SMC5/6 Complex in DNA Damage Repair Skip to main content Mechanism of MMS21-Mediated Sumoylation within the SMC5/6 Complex in DNA Damage Repair Loading... Files GALLEGOSELIAS-THESIS-2024.pdf (1.39 MB) Date 2024-08 Authors Gallegos Elias, Patricia Journal Title Journal ISSN Volume Title Publisher Embargo This thesis is under a 2-year embargo. The full-text (PDF) will be made available in August 2026. Abstract Homologous recombination is the most reliable method for DNA damage repair in both prokaryotes and eukaryotes; its efficiency and completion rely on the carefully coordinated and regulated activity of several proteins and complexes involved. The Sgs1-Top3-Rmi1 (STR) complex is involved in end resection and double Holliday Junction (dHJ) dissolution, and it is recruited and activated by protein sumoylation events mediated by the SUMO E3 ligase located within the Smc5/6 complex, a subunit known as Nse2 or Mms21. The study of the mechanism of Mms21-mediated sumoylation thus far has involved partial reconstructions of the Smc5/6 complex, which prevents a thorough understanding of the roles of other Smc5/6 subunits. These partial constructs have shown DNA binding and ATP hydrolysis activity, in the activity of the SUMO E3 ligase. In this study, we focused on understanding the mechanism of Mms21mediated sumoylation within the holo-Smc5/6 complex. We have purified three SUMO E3 ligase complexes: the Mms21/Smc5, the hexamer Smc5/6 and the holo-Smc5/6 complexes, and reconstituted the in vitro sumoylation system with these E3 ligases. We have shown that Mms21/Smc5 was significantly more efficient at Sgs1 sumoylation and overall total protein sumoylation compared to both the hexamer and the holo-Smc5/6 complex, indicating regulatory effects of the Nse components within the Smc5/6 complex. Importantly, our results have shown that Holliday Junction (HJ) DNA stimulates the sumoylation of Sgs1 and Smc5, Smc6, and different DNA structures have different effects on the sumoylation of Smc5 and Smc6 mediated by the hexamer Smc5/6 complex. In addition, we have shown that DNA binding mutants of the Smc5/6 complex are partially impaired for the stimulation effects of Smc5, Smc6 sumoylation by HJ DNA. Finally, we have found that the ATP binding and hydrolysis function of Smc5/6 does not affect the sumoylation of Smc5 and Smc6. Our study has provided a deeper understanding of the mechanism of Mms21-mediated protein sumoylation within the Smc5/6 complex. Description Keywords sumoylation , DNA , ATPase , binding , Smc5/6 , Mms21 Citation Gallegos Elías, P. (2024). Mechanism of MMS21-mediated sumoylation within the SMC5/6 complex in DNA damage repair [Master's thesis, Texas State University]. Rights Rights Holder Rights License Rights URI URI https://hdl.handle.net/10877/20417 DOI Related Items Collections Graduate Theses and Dissertations Endorsement Review Supplemented By Referenced By Full item page",
+          "sha256_10": "b07ff5faec",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://febs.onlinelibrary.wiley.com/doi/pdf/10.1016/j.febslet.2011.04.067",
+          "title": "The Nse2/Mms21 SUMO ligase of the Smc5/6 complex in ...",
+          "tier": "C",
+          "text": "by AK Stephan · 2011 · Cited by 71 — Smc5/6 regulates sister chromatid cohesion, homologous recombination and chromatin structure and conformation. currently unknown.",
+          "sha256_10": "d188ac2a56",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0014579311003371",
+          "title": "The Nse2/Mms21 SUMO ligase of the Smc5/6 complex in ...",
+          "tier": "C",
+          "text": "by AK Stephan · 2011 · Cited by 71 — Smc5/6 regulates sister chromatid cohesion, homologous recombination and chromatin structure and conformation. This review examines the",
+          "sha256_10": "cf1da5795e",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves highly specific, specialized molecular biology mechanisms and protein interactions (Smc5/6, SUMO E3 ligase Mms21, ATP-dependent remodeling) which represent long-tail scientific research findings requiring verification from academic literature."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Smc5/6 engagment halts the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:48:16.164446+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 13791,
+        "output_tokens": 6059
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 113,
+          "output_tokens": 385
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 154,
+          "output_tokens": 424
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 354,
+          "output_tokens": 79
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 3302,
+          "output_tokens": 786
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 3216,
+          "output_tokens": 587
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 3311,
+          "output_tokens": 3121
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 3341,
+          "output_tokens": 677
+        }
+      ]
+    }
+  }
+}

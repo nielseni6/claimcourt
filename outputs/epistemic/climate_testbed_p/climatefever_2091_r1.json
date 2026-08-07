@@ -1,0 +1,253 @@
+{
+  "claim_id": "climatefever_2091",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "Water vapor is the most powerful greenhouse gas",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate scientists (NASA, IPCC, NOAA) who emphasize the forcing/feedback distinction, noting that while water vapor contributes the most to the natural greenhouse effect, it is a feedback controlled by temperature rather than a forcing driven by human emissions. However, they do not dispute the underlying claim about water vapor's potency.",
+      "Climate scientists and organizations (NASA, IPCC, NOAA) dispute the *implication* that water vapor's dominance makes it the primary driver of current climate change, not the literal fact of its greenhouse effect magnitude."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "",
+        "would_settle": "Standardized definitions of 'powerful' in atmospheric physics (e.g., total radiative effect vs. per-molecule global warming potential vs. climate forcing).",
+        "justification": "It is a settled scientific fact that water vapor is the most abundant greenhouse gas and contributes the most to the total natural greenhouse effect. However, the phrase 'most powerful' is colloquial and slightly vague, and is frequently used in a misleading way to conflate natural atmospheric feedbacks with anthropogenic climate forcings like CO2."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Climate scientists and organizations (NASA, IPCC, NOAA) dispute the *implication* that water vapor's dominance makes it the primary driver of current climate change, not the literal fact of its greenhouse effect magnitude.",
+        "would_settle": "The claim is already settled by atmospheric physics and consensus assessments (e.g., IPCC AR6); further evidence would be redundant.",
+        "justification": "Water vapor contributes approximately 50% of the natural greenhouse effect — more than any other gas — making it the most powerful in total radiative forcing; the active scientific dispute concerns its role as a temperature-dependent feedback versus CO2's role as a primary forcing agent, not this factual contribution."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "A standard definition of 'powerful' in this context. When defined by its total contribution to Earth's greenhouse effect (accounting for roughly 50% of it), water vapor is undisputed as the most dominant and powerful greenhouse gas.",
+        "justification": "In terms of its total contribution to the natural greenhouse effect and overall heat absorption in the atmosphere, water vapor is scientifically recognized as the most powerful and abundant greenhouse gas. While other gases like carbon dioxide or methane are much more potent on a per-molecule basis (Global Warming Potential), water vapor's sheer volume makes its total greenhouse effect the largest."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 88.0,
+        "disputed_by": "Climate scientists (NASA, IPCC, NOAA) who emphasize the forcing/feedback distinction, noting that while water vapor contributes the most to the natural greenhouse effect, it is a feedback controlled by temperature rather than a forcing driven by human emissions. However, they do not dispute the underlying claim about water vapor's potency.",
+        "would_settle": "Radiative transfer calculations and spectroscopic measurements showing water vapor's absorption across infrared wavelengths, combined with atmospheric concentration data, confirm it contributes roughly 50% of the natural greenhouse effect—more than any other gas.",
+        "justification": "The claim is scientifically true in its narrow sense: water vapor is the most abundant greenhouse gas and contributes the largest share (~50%) to Earth's natural greenhouse effect, exceeding CO2's ~20%. The 'dispute' identified in the map concerns the framing and implications (forcing vs. feedback), not the underlying physics, which is well-established by radiative transfer theory and confirmed by IPCC, NASA, and NOAA."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Direct spectral measurements of atmospheric absorption and radiative transfer models already confirm water vapor's dominant contribution to the natural greenhouse effect.",
+        "justification": "The claim is a settled fact in atmospheric physics: water vapor is the most abundant and potent greenhouse gas by total effect, responsible for the largest share of the natural greenhouse effect. The dispute map confirms this is not scientifically contested, only that the claim is sometimes misused to imply a false conclusion about anthropogenic forcing, which is a separate issue."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Water vapor is indeed the most abundant greenhouse gas in the atmosphere and is responsible for the largest portion of the natural greenhouse effect, which keeps Earth habitable. It absorbs and re-emits infrared radiation across a wide range of wavelengths, making it a potent greenhouse gas by volume. Scientific consensus, as summarized by bodies like the IPCC and NASA, confirms that water vapor is the dominant contributor to the natural greenhouse effect, accounting for about half of the total effect, compared to CO2's roughly 20%.",
+      "dispute_summary": "The dispute is not about water vapor's potency as a greenhouse gas, but about the claim's framing as a settled fact that implies it is the primary driver of current climate change. Credible climate scientists and organizations (e.g., NASA, IPCC, NOAA) argue that water vapor acts as a feedback, not a forcing. Its atmospheric concentration is controlled by temperature, not direct human emissions. The primary dispute is that calling it 'the most powerful' without context is misleading, as it suggests it is the main cause of anthropogenic global warming, when in fact CO2 is the primary control knob on temperature, with water vapor amplifying the warming CO2 initiates.",
+      "belief_origin": "The belief that water vapor is the most powerful greenhouse gas originates from a correct but context-free understanding of atmospheric physics. It is often amplified by climate change skeptics who use the fact to downplay the role of CO2, arguing that since water vapor is more abundant and potent, CO2's impact is negligible. This talking point ignores the fundamental difference between a forcing and a feedback, a nuance lost in public discourse. The claim is scientifically true in a narrow sense but is widely used to imply a false conclusion about climate policy.",
+      "dispute_credibility": 85.0,
+      "note": "The claim is technically true in isolation but is almost always deployed in a misleading context. The dispute is highly credible because the scientific community overwhelmingly views the statement as a 'zombie argument'—a true fact used to draw a false equivalence. The real settled science is that CO2 is the primary driver of the enhanced greenhouse effect, with water vapor acting as a powerful amplifier, not an independent cause."
+    }
+  },
+  "manifest": {
+    "task": "Water vapor is the most powerful greenhouse gas",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:20:17.895566+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4004,
+        "output_tokens": 4633
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 281,
+          "output_tokens": 460
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 698,
+          "output_tokens": 138
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 714,
+          "output_tokens": 986
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 853,
+          "output_tokens": 785
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 730,
+          "output_tokens": 702
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 728,
+          "output_tokens": 1562
+        }
+      ]
+    }
+  }
+}

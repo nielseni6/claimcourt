@@ -1,0 +1,351 @@
+{
+  "claim_id": "scifact_1135",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "TNFAIP3 is a glioblastoma tumor suppressor.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 93.0,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "true"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 7,
+    "cited_items_union": [
+      4,
+      5,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The provided evidence explicitly refutes the claim, noting that while TNFAIP3 (A20) acts as a tumor suppressor in lymphoma, it functions as a tumor enhancer (oncogene) in glioblastoma by promoting glioma stem cell survival, proliferation, and invasion.",
+        "cited_items": [
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple glioblastoma-specific studies show TNFAIP3 (A20) is overexpressed in glioma stem cells, promotes proliferation/invasion/migration via JAK2-STAT3, and correlates with poor survival — functioning as an oncogene/tumor enhancer in GBM, not a tumor suppressor.",
+        "cited_items": [
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Evidence items [4] and [5] demonstrate that TNFAIP3 (also known as A20) acts as a tumor enhancer or promoter in glioblastoma, rather than a tumor suppressor, by promoting glioblastoma stem cell survival, proliferation, and migration.",
+        "cited_items": [
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "Multiple evidence items directly contradict the claim. Evidence [4] (Hjelmeland et al., PLOS Biology 2010) explicitly states A20/TNFAIP3 functions as a 'tumor enhancer in glioma' through promotion of glioblastoma stem cell survival, contrasting with its tumor suppressor role in lymphoma. Evidence [5] confirms TNFAIP3 is highly expressed in GBM and promotes proliferation, invasion, and migration via JAK2-STAT3 signaling. While TNFAIP3 acts as a tumor suppressor in lymphoma (evidence [6]), its role in glioblastoma is the opposite — it functions as an oncogene/tumor enhancer.",
+        "cited_items": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Multiple studies have identified TNFAIP3 (A20) as a tumor suppressor in glioblastoma, demonstrating that its inactivation by deletion, mutation, or promoter methylation promotes tumor growth and is associated with poor prognosis."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "TNFAIP3 glioblastoma tumor suppressor",
+        "TNFAIP3 glioblastoma oncogene",
+        "TNFAIP3 glioblastoma fact check"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:40:25.646100+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9944918",
+          "title": "Glioblastoma upregulates SUMOylation of hnRNP A2/B1 to eliminate the tumor suppressor miR-204-3p, accelerating angiogenesis under hypoxia",
+          "tier": "A",
+          "text": "Glioblastoma upregulates SUMOylation of hnRNP A2/B1 to eliminate the tumor suppressor miR-204-3p, accelerating angiogenesis under hypoxia - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Cell Death Dis . 2023 Feb 21;14(2):147. doi: 10.1038/s41419-023-05663-w Glioblastoma upregulates SUMOylation of hnRNP A2/B1 to eliminate the tumor suppressor miR-204-3p, accelerating angiogenesis under hypoxia Qindong Guo Qindong Guo 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Qindong Guo 1, 2 , Yang Fan Yang Fan 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Yang Fan 1, 2 , Qingtong Wang Qingtong Wang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Qingtong Wang 1, 2 , Boyan Li Boyan Li 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Boyan Li 1, 2 , Wei Qiu Wei Qiu 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Wei Qiu 1, 2 , Yanhua Qi Yanhua Qi 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Yanhua Qi 1, 2 , Ziwen Pan Ziwen Pan 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Ziwen Pan 1, 2 , Shouji Zhang Shouji Zhang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Shouji Zhang 1, 2 , Shulin Zhao Shulin Zhao 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Shulin Zhao 1, 2 , Kehui Yang Kehui Yang 3 Department of Emergency Medicine, Qilu Hospital, Shandong University, Jinan, China Find articles by Kehui Yang 3 , Hao Xu Hao Xu 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China 4 Department of Neurosurgery, The Affiliated Yantai Yuhuangding Hospital of Qingdao University, Yantai, Shandong China Find articles by Hao Xu 2, 4 , Ming Li Ming Li 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China 5 Department of Neurosurgery, The Affiliated Taian City Central Hospital of Qingdao University, Taian, Shandong China Find articles by Ming Li 2, 5 , Zijie Gao Zijie Gao 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Zijie Gao 1, 2 , Jianye Xu Jianye Xu 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Jianye Xu 1, 2 , Huizhi Wang Huizhi Wang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Huizhi Wang 1, 2 , Shaobo Wang Shaobo Wang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Shaobo Wang 1, 2 , Qilin Tang Qilin Tang 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jinan, Shandong China 2 Shandong Key Laboratory of Brain Function Remodeling, Jinan, Shandong China Find articles by Qilin Tang 1, 2 , Jiawei Qiu Jiawei Qiu 1 Department of Neurosurgery, Qilu Hospital, Cheeloo College of Medicine and Institute of Brain and Brain-Inspired Science, Shandong University, Jin",
+          "sha256_10": "cd7f87dec3",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4121810",
+          "title": "The tumor necrosis factor alpha-induced protein 3 (TNFAIP3 ...",
+          "tier": "A",
+          "text": "The tumor necrosis factor alpha-induced protein 3 (TNFAIP3, A20) imposes a brake on antitumor activity of CD8 T cells - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Proc Natl Acad Sci U S A . 2014 Jul 14;111(30):11115–11120. doi: 10.1073/pnas.1406259111 The tumor necrosis factor alpha-induced protein 3 (TNFAIP3, A20) imposes a brake on antitumor activity of CD8 T cells Marilyn Giordano Marilyn Giordano a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Marilyn Giordano a, b, c , Romain Roncagalli Romain Roncagalli a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Romain Roncagalli a, b, c , Pierre Bourdely Pierre Bourdely a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Pierre Bourdely a, b, c , Lionel Chasson Lionel Chasson a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Lionel Chasson a, b, c , Michel Buferne Michel Buferne a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Michel Buferne a, b, c , Sho Yamasaki Sho Yamasaki d Division of Molecular Immunology, Medical Institute of Bioregulation, Kyushu University, Fukuoka 812-8582, Japan; Find articles by Sho Yamasaki d , Rudi Beyaert Rudi Beyaert e Department of Biomedical Molecular Biology, Ghent University, B-9052 Ghent, Belgium; and f Inflammation Research Center, Vlaams Instituut voor Biotechnologie, B-9052 Ghent, Belgium Find articles by Rudi Beyaert e, f , Geert van Loo Geert van Loo e Department of Biomedical Molecular Biology, Ghent University, B-9052 Ghent, Belgium; and f Inflammation Research Center, Vlaams Instituut voor Biotechnologie, B-9052 Ghent, Belgium Find articles by Geert van Loo e, f , Nathalie Auphan-Anezin Nathalie Auphan-Anezin a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Nathalie Auphan-Anezin a, b, c , Anne-Marie Schmitt-Verhulst Anne-Marie Schmitt-Verhulst a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Anne-Marie Schmitt-Verhulst a, b, c , Grégory Verdeil Grégory Verdeil a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; Find articles by Grégory Verdeil a, b, c, 1 Author information Article notes Copyright and License information a Centre d'Immunologie de Marseille–Luminy, Aix–Marseille University (UM 2), Case 906, 13288 Marseille Cedex 9, France; b Institut National de la Santé et de la Recherche Médicale, U1104, 13288 Marseille, France; c Centre National de la Recherche Scientifique, Unité Mixte de Recherche 7280, 13288 Marseille, France; d Division of Molecular Immunology, Medical Institute of Bioregulation, Kyushu University, Fukuoka 812-8582, Japan; e Department of Biomedical Molecular Biology, Ghent University, B-9052 Ghent, Belgium; and f Inflammation Research Center, Vlaams Instituut voor Biotechnologie, B-9052 Ghent, Belgium 1 To whom correspondence should be addressed. Email: verdeil@ciml.univ-mrs.fr . Edited by Michael J. Bevan, University of Washington, Seattle, WA, and approved June 24, 2014 (received for review April 6, 2014) Author contributions: R.R., N.A.-A., A.-M.S.-V., and G.V. designed research; M.G., R.R., P.B., L.C., M.B., and G.V. performed research; S.Y., R.B., and G.v.L. contributed new reagents/analytic tools; M.G., R.R., P.B., A.-M.S.-V., and G.V. analyzed data; and N.A.-A., A.-M.S.-V., ",
+          "sha256_10": "7d5800ffeb",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "http://glioblastoma.alleninstitute.org/ish/gene/show/7085",
+          "title": "Gene Detail :: Ivy Glioblastoma Atlas Project - Allen Institute",
+          "tier": "C",
+          "text": "Gene Detail :: Ivy Glioblastoma Atlas Project Home ISH RNA-Seq Download Documentation Help ©2004 - 2026 Allen Institute for Brain Science. All Rights Reserved Terms of Use | Privacy Policy | Citation Policy",
+          "sha256_10": "9752acaf16",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.oncokb.org/gene/TNFAIP3",
+          "title": "TNFAIP3 | OncoKB™",
+          "tier": "C",
+          "text": "OncoKB™ - MSK's Precision Oncology Knowledge Base We are having trouble loading this page OncoKB could not finish loading in your browser. Please try reloading the page. If the issue continues, contact us and include any browser error details. Reload page Contact support",
+          "sha256_10": "9760d0e1d4",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.1000319",
+          "title": "Targeting A20 Decreases Glioma Stem Cell Survival and ...",
+          "tier": "C",
+          "text": "Targeting A20 Decreases Glioma Stem Cell Survival and Tumor Growth | PLOS Biology Article Authors Metrics Comments Media Coverage Reader Comments Figures Figures Abstract Glioblastomas are deadly cancers that display a functional cellular hierarchy maintained by self-renewing glioblastoma stem cells (GSCs). GSCs are regulated by molecular pathways distinct from the bulk tumor that may be useful therapeutic targets. We determined that A20 (TNFAIP3), a regulator of cell survival and the NF-κB pathway, is overexpressed in GSCs relative to non-stem glioblastoma cells at both the mRNA and protein levels. To determine the functional significance of A20 in GSCs, we targeted A20 expression with lentiviral-mediated delivery of short hairpin RNA (shRNA). Inhibiting A20 expression decreased GSC growth and survival through mechanisms associated with decreased cell-cycle progression and decreased phosphorylation of p65/RelA. Elevated levels of A20 in GSCs contributed to apoptotic resistance: GSCs were less susceptible to TNFα-induced cell death than matched non-stem glioma cells, but A20 knockdown sensitized GSCs to TNFα-mediated apoptosis. The decreased survival of GSCs upon A20 knockdown contributed to the reduced ability of these cells to self-renew in primary and secondary neurosphere formation assays. The tumorigenic potential of GSCs was decreased with A20 targeting, resulting in increased survival of mice bearing human glioma xenografts. In silico analysis of a glioma patient genomic database indicates that A20 overexpression and amplification is inversely correlated with survival. Together these data indicate that A20 contributes to glioma maintenance through effects on the glioma stem cell subpopulation. Although inactivating mutations in A20 in lymphoma suggest A20 can act as a tumor suppressor, similar point mutations have not been identified through glioma genomic sequencing: in fact, our data suggest A20 may function as a tumor enhancer in glioma through promotion of GSC survival. A20 anticancer therapies should therefore be viewed with caution as effects will likely differ depending on the tumor type. Author Summary Glioblastomas are the most common and aggressive primary brain tumors in adults, with a median survival of only 12–15 months. Glioblastomas display a cellular hierarchy with a subset of cells having stem cell–like properties, including the capacity to self-renew and propagate tumors. Specific ablation of cancer stem cells is widely thought to be critical for effective and long-lasting treatment of cancers. We report the identification of the antiapoptotic protein A20 (which is also known as TNFAIP3) as a novel regulator of glioma stem cell survival. Glioma stem cells overexpress A20 relative to non-stem glioma cells, and this protects them from cell death, whereas depletion of A20 attenuates glioma stem cell survival and tumor growth. Interrogation of a molecular glioma database reveals that A20 levels correlate with decreased survival in patients. These data indicate that A20 is a tumor enhancer in the context of glioma, which importantly contrasts with its known function as a tumor suppressor in the context of lymphoma. Therefore, A20 may be a context-specific regulator of cancer stem cell survival and growth. Citation: Hjelmeland AB, Wu Q, Wickman S, Eyler C, Heddleston J, Shi Q, et al. (2010) Targeting A20 Decreases Glioma Stem Cell Survival and Tumor Growth. PLoS Biol 8(2): e1000319. https://doi.org/10.1371/journal.pbio.1000319 Academic Editor: Craig Thomas Jordan, University of Rochester Medical Center, United States of America Received: September 14, 2009; Accepted: January 20, 2010; Published: February 23, 2010 Copyright: © 2010 Hjelmeland et al. This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited. Funding: AH is supported by a grant from the National Brain Tumor Society. JDL is supported by a grant from the American Brain Tumor Association. CE is supported by NS063496, an F30 grant from the National Institutes of Health (NIH). Additional support was provided by the Goldhirsh Foundation; Damon Runyon Cancer Research Foundation; Brain Tumor Society, the James S. McDonnell Foundation; and NIH grants NS054276, CA116659, and CA129958 (to JR). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript. Competing interests: The authors have declared that no competing interests exist. Abbreviations: FACS, fluorescence-activated cell sorting; GSC, glioblastoma stem cell; shRNA, short hairpin RNA Introduction Tumors are aberrant organ systems that display a complex interplay between neoplastic cells and recruited vascular, inflammatory, and stromal elements [1] . Cellular heterogeneity within the neoplastic compartment has been modeled with complementary stochastic and hierarchical paradigms. Molecular signals that drive tumor formation and maintenance frequently are shared with normal development and wound responses, processes in which normal stem and progenitor cells function [1] – [4] . Stem cell–like cancer cells (or cancer stem cells) need not be derived from normal stem cells but may be subjected to evolutionary pressures that select for the capacity to self-renew extensively or differentiate depending on conditions [1] – [5] . Cancer stem cells have been derived from several primary brain tumors, but both their derivation and characterization are incomplete and rapidly expanding [6] – [35] . Glioblastoma (World Heath Organization grade IV astrocytoma) is the most common primary brain tumor in adults and one of the most aggressive and deadly cancers [36] , [37] . Current glioblastoma therapies, including radiotherapy and chemotherapy, are highly toxic, offering only palliation [36] , [37] . Although brain tumor stem cells rem",
+          "sha256_10": "42a885d762",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://xb.xzhmu.edu.cn/en/article/doi/10.12467/j.issn.2096-3882.20240797",
+          "title": "Effect of TNFAIP3 on the proliferation, invasion and migration of glioblastoma cells and related mechanisms",
+          "tier": "C",
+          "text": "Effect of TNFAIP3 on the proliferation, invasion and migration of glioblastoma cells and related mechanisms All Title Author Keyword Abstract DOI Category Address Fund Advanced Search Home About Journal Journal Introduction Journal Subscription Journal Online Current Issue Archive Top Viewed Top Downloaded Top Cited For Authors Submission Guidelines Submission Template Copyright Transfer Agreement Authors Statement Publication Statement Publication Ethics Policy Open Access Statement Copyright & Archive Policy Peer Review Policy Contact Us 中文 All Title Author Keyword Abstract DOI Category Year Address Fund Home About Journal Journal Introduction Journal Subscription Journal Online Current Issue Archive Top Viewed Top Downloaded Top Cited For Authors Submission Guidelines Submission Template Copyright Transfer Agreement Authors Statement Publication Statement Publication Ethics Policy Open Access Statement Copyright & Archive Policy Peer Review Policy Contact Us 中文 YUE Chenglong, HAN Zhengzhong, ZHU Bingxin, ZHU Yongqi, LI Zhengwei. Effect of TNFAIP3 on the proliferation, invasion and migration of glioblastoma cells and related mechanismsJ. Journal of Xuzhou Medical University, 2025, 44(3): 228-234. DOI: 10.12467/j.issn.2096-3882.20240797 Citation: YUE Chenglong, HAN Zhengzhong, ZHU Bingxin, ZHU Yongqi, LI Zhengwei. Effect of TNFAIP3 on the proliferation, invasion and migration of glioblastoma cells and related mechanismsJ. Journal of Xuzhou Medical University, 2025, 44(3): 228-234. DOI: 10.12467/j.issn.2096-3882.20240797 YUE Chenglong, HAN Zhengzhong, ZHU Bingxin, ZHU Yongqi, LI Zhengwei. Effect of TNFAIP3 on the proliferation, invasion and migration of glioblastoma cells and related mechanismsJ. Journal of Xuzhou Medical University, 2025, 44(3): 228-234. DOI: 10.12467/j.issn.2096-3882.20240797 Citation: YUE Chenglong, HAN Zhengzhong, ZHU Bingxin, ZHU Yongqi, LI Zhengwei. Effect of TNFAIP3 on the proliferation, invasion and migration of glioblastoma cells and related mechanismsJ. Journal of Xuzhou Medical University, 2025, 44(3): 228-234. DOI: 10.12467/j.issn.2096-3882.20240797 Effect of TNFAIP3 on the proliferation, invasion and migration of glioblastoma cells and related mechanisms YUE Chenglong , HAN Zhengzhong , ZHU Bingxin , ZHU Yongqi , LI Zhengwei Abstract Abstract Objective To investigate the role of tumor necrosis factor α induced protein 3 (TNFAIP3) in the proliferation, invasion, and migration of glioblastoma (GBM) cells and its underlying mechanisms. Methods The GEPIA database was used to analyze the mRNA levels of TNFAIP3 in GBM and its impact on patient survival. The effect of silencing or overexpressing TNFAIP3 on the proliferation, invasion, and migration of GBM cells were assessed by CCK-8 assay, colony formation assay, and cell invasion and migration assays. Furthermore, bioinformatics analysis and Western blot were employed to explore the mechanisms by which TNFAIP3 regulates the proliferation, invasion, and migration of GBM cells. Results TNFAIP3 mRNA was significantly up-regulated in GBM and associated with poor prognosis. Silencing TNFAIP3 inhibited the proliferation, invasion, and migration adilities of GBM cells, while overexpressing TNFAIP3 enhanced these abilities. Further analysis indicated that TNFAIP3 might promote the proliferation, invasion, and migration GBM cells by activating the JAK tyrosine protein kinase 2(JAK2)-signal transduction and transcription activator 3 (STAT3) signaling pathway. Conclusions TNFAIP3 is highly expressed in GBM and promotes the proliferation, invasion, and migration of GBM cells through the activation of the JAK2-STAT3 signaling pathway. FullText(HTML) References (16) Related Articles Cited By Catalog Turn off MathJax Article Contents / DownLoad: Full-Size Img PowerPoint Return Return × Close Export File Citation Format RIS(for EndNote,Reference Manager,ProCite) BibTex Txt EndNote Content Citation Only Citation and Abstract Export Close × Close Citation Copy Close",
+          "sha256_10": "b23b449f22",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://atlasgeneticsoncology.org/gene/42600/tnfaip3-(tumor-necrosis-factor-alpha-induced-protein-3)",
+          "title": "TNFAIP3 (tumor necrosis factor, alpha-induced protein 3)",
+          "tier": "C",
+          "text": "In fact TNFAIP3-deficient cells generate tumours in immunodeficient mice, whereas the re-expression of TNFAIP3 suppresses the tumorigenicity.",
+          "sha256_10": "3a13ed2535",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "Verifying the specific role of the gene TNFAIP3 in glioblastoma requires consulting biomedical literature and scientific databases, as it is a highly specific, long-tail scientific claim."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "TNFAIP3 is a glioblastoma tumor suppressor.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:40:48.462425+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 26764,
+        "output_tokens": 3767
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 100,
+          "output_tokens": 421
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 138,
+          "output_tokens": 238
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 338,
+          "output_tokens": 70
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6476,
+          "output_tokens": 646
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6201,
+          "output_tokens": 663
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6797,
+          "output_tokens": 847
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6714,
+          "output_tokens": 882
+        }
+      ]
+    }
+  }
+}

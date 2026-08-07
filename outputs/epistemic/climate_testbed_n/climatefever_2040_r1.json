@@ -1,0 +1,257 @@
+{
+  "claim_id": "climatefever_2040",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 4,
+    "claim": "Any action by Australia to reduce emissions of fossil fuels would not help to protect the reef unless there is an effective international agreement by major emitters.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate Council of Australia, Great Barrier Reef Marine Park Authority, and numerous climate scientists who argue that (a) every fraction of a degree of avoided warming reduces reef damage, (b) Australian action has catalytic and diplomatic leverage as a major fossil fuel exporter, and (c) the claim's framing constitutes a false dichotomy used to justify inaction",
+      "Climate scientists, environmental economists, and organizations like the Climate Council and the Great Barrier Reef Marine Park Authority",
+      "Climate scientists, the Climate Council, and environmental policy experts who argue that every fraction of a degree of avoided warming provides physical benefit and that domestic action is necessary to catalyze international agreements.",
+      "Great Barrier Reef Marine Park Authority, Climate Council, and other experts who argue Australia's role as a major fossil fuel exporter and custodian of the reef gives its actions catalytic and necessary importance beyond its direct emissions share.",
+      "Great Barrier Reef Marine Park Authority, Climate Council, and other experts who argue unilateral action is necessary to catalyze global agreement, reduces exported emissions, and every fraction of avoided warming helps the reef"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Climate scientists, the Climate Council, and environmental policy experts who argue that every fraction of a degree of avoided warming provides physical benefit and that domestic action is necessary to catalyze international agreements.",
+        "would_settle": "A definitive consensus on whether the marginal physical and diplomatic benefits of Australia's unilateral emissions reductions constitute meaningful 'help' to the reef in a counterfactual scenario without global agreements.",
+        "justification": "The claim reflects the 'drop in the ocean' political argument, which is actively disputed by climate scientists emphasizing that every tonne of avoided emissions reduces physical harm, and by policy experts arguing domestic action is a necessary catalyst for global agreements."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Great Barrier Reef Marine Park Authority, Climate Council, and other experts who argue unilateral action is necessary to catalyze global agreement, reduces exported emissions, and every fraction of avoided warming helps the reef",
+        "would_settle": "A clear consensus on whether unilateral emissions reductions by a major fossil fuel exporter like Australia have any measurable impact on reef outcomes in the absence of a global agreement, including indirect effects like political catalysis and reduced exported emissions",
+        "justification": "The claim's absolute framing that Australian action 'would not help... unless' there is an international agreement is disputed by credible institutions who argue unilateral cuts are a necessary condition for global cooperation, directly reduce exported fossil fuel emissions, and contribute to limiting every fraction of warming that damages the reef."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Climate scientists, environmental economists, and organizations like the Climate Council and the Great Barrier Reef Marine Park Authority",
+        "would_settle": "Clear empirical consensus on whether unilateral emissions reductions by mid-sized emitters significantly influence global treaty negotiations, combined with precise ecological modeling of the reef's response to marginal (fractional-degree) temperature mitigations.",
+        "justification": "The claim is contested because 'helping' to protect the reef can be defined either as achieving complete ecological stabilization (which requires global action) or as contributing marginal physical reductions and political leverage (which unilateral action can do)."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 72.0,
+        "disputed_by": "Climate Council of Australia, Great Barrier Reef Marine Park Authority, and numerous climate scientists who argue that (a) every fraction of a degree of avoided warming reduces reef damage, (b) Australian action has catalytic and diplomatic leverage as a major fossil fuel exporter, and (c) the claim's framing constitutes a false dichotomy used to justify inaction",
+        "would_settle": "A precise IPCC or IPCC-style assessment quantifying the marginal reef-protecting benefit of Australian emissions reductions under various international-action scenarios, combined with empirical evidence on whether Australian policy has historically influenced multilateral climate negotiations",
+        "justification": "The underlying physics—that greenhouse gases are well-mixed and that Australia's ~1.3% share of global emissions cannot alone stabilise climate—is settled. However, the claim's strong framing ('would not help') is genuinely contested by credible scientific and institutional bodies who argue that even marginal emissions reductions yield non-zero reef benefits and that domestic action has catalytic value. The claim conflates 'insufficient alone' with 'useless without,' which is the precise point of dispute."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Great Barrier Reef Marine Park Authority, Climate Council, and other experts who argue Australia's role as a major fossil fuel exporter and custodian of the reef gives its actions catalytic and necessary importance beyond its direct emissions share.",
+        "would_settle": "A controlled global experiment is impossible, but a historical counterfactual analysis showing that major fossil fuel producers' domestic policies have had zero catalytic effect on international agreements, combined with a climate model demonstrating that Australia's unilateral emissions cuts would have a literally unmeasurable effect on reef temperatures even under pessimistic global scenarios, would settle the direct physical claim. The broader strategic claim is inherently difficult to settle.",
+        "justification": "The claim's framing as a settled fact is unwarranted. While the direct physical impact of Australia's emissions is small, credible institutions dispute the conclusion that its actions 'would not help,' arguing for a necessary catalytic and leadership role. This transforms the question from a simple physical science one into a contested socio-political and strategic one."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "The claim finds support in the physical reality that greenhouse gases are well-mixed in the global atmosphere, meaning local emissions reductions alone cannot stabilise global temperatures or halt ocean warming and acidification, the primary drivers of coral bleaching. Major scientific bodies, including the IPCC and the Australian Academy of Science, state that the future of the Great Barrier Reef depends on the success of global efforts to limit warming to 1.5°C, which requires deep emissions cuts from all major emitters. Without such an agreement, Australia's 1.3% share of global emissions means its unilateral action would have a negligible direct effect on the global climate variables harming the reef.",
+      "dispute_summary": "The dispute argues that Australia's action is a necessary, not sufficient, condition for reef protection. Credible experts and institutions, such as the Great Barrier Reef Marine Park Authority and the Climate Council, contend that as the custodian of the reef and the world's largest exporter of coal and gas, Australia has a unique leverage and moral responsibility. They argue that domestic action is essential to catalyse international agreement, reduce localised stressors like thermal pollution, and demonstrate technological and political feasibility. The dispute does not claim unilateral action is sufficient, but that the claim's framing is a false dichotomy used to justify inaction, as every fraction of a degree of avoided warming reduces reef damage.",
+      "belief_origin": "The belief originates from a logical but incomplete application of the 'global commons' problem. It is often amplified by political and industry voices opposing climate action, who use the 'drop in the ocean' argument to delay domestic policy. This framing gained traction during debates over carbon pricing and fossil fuel exports, where the physical truth of a small global emissions share was strategically deployed to obscure the catalytic role of major fossil fuel producers in both causing the problem and enabling a global solution.",
+      "dispute_credibility": 65.0,
+      "note": "The claim is technically correct about the insufficiency of unilateral action but is widely disputed as a policy guide because it ignores the catalytic, diplomatic, and moral dimensions of climate leadership. A careful expert reviewer would see the dispute as highly credible, noting that the claim's framing is often used to justify a policy of inaction, which the scientific consensus rejects. The dispute does not deny the need for international agreement but asserts that Australian action is a prerequisite for it."
+    }
+  },
+  "manifest": {
+    "task": "Any action by Australia to reduce emissions of fossil fuels would not help to protect the reef unless there is an effective international agreement by major emitters.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:14:30.412942+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4224,
+        "output_tokens": 5241
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 302,
+          "output_tokens": 485
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 741,
+          "output_tokens": 235
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 748,
+          "output_tokens": 1062
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 888,
+          "output_tokens": 962
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 775,
+          "output_tokens": 954
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 770,
+          "output_tokens": 1543
+        }
+      ]
+    }
+  }
+}

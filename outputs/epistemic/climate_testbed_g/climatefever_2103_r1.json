@@ -1,0 +1,259 @@
+{
+  "claim_id": "climatefever_2103",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 5,
+    "claim": "IPCC were wrong about Amazon rainforests",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 3,
+      "contested": 2
+    },
+    "truth_votes": {
+      "false": 3,
+      "uncertain": 2
+    },
+    "status_agreement": 0.4,
+    "disputed_by": [
+      "Climate change skeptics and contrarians",
+      "Climate skeptics who extrapolate a specific 2007 AR4 citation error to argue that the broader scientific consensus on Amazonian tipping points is invalid.",
+      "Earth system scientists and subsequent IPCC reports (AR5, AR6) dispute the broader implication that the IPCC's fundamental assessment of Amazon vulnerability is 'wrong' or debunked.",
+      "Earth system scientists and subsequent IPCC reports (AR5, AR6); researchers including Nobre, Lovejoy, and Lenton whose work on Amazon tipping points, dieback, and savannification remains robust and widely cited",
+      "Earth system scientists, subsequent IPCC reports (AR5, AR6), and peer-reviewed research on Amazon tipping points"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Climate skeptics who extrapolate a specific 2007 AR4 citation error to argue that the broader scientific consensus on Amazonian tipping points is invalid.",
+        "would_settle": "Reviewing current peer-reviewed earth system science and subsequent IPCC reports (AR5, AR6), which already demonstrates that the underlying consensus on Amazon vulnerability is robust.",
+        "justification": "While the IPCC made an acknowledged procedural citation error in its 2007 AR4 report, the broader claim that the IPCC is fundamentally 'wrong' about Amazon rainforest vulnerability is false. Current scientific consensus and subsequent IPCC reports strongly support the reality of Amazonian dieback risks and tipping points."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Earth system scientists and subsequent IPCC reports (AR5, AR6) dispute the broader implication that the IPCC's fundamental assessment of Amazon vulnerability is 'wrong' or debunked.",
+        "would_settle": "A precise specification of which IPCC statement(s) and what 'wrong' means; if referring to the AR4 40% savanna citation, that error is acknowledged; if referring to overall Amazon vulnerability consensus, the scientific literature would settle it.",
+        "justification": "The claim is ambiguous: a specific 2007 citation error is acknowledged, but the broader assertion that the IPCC was wrong about Amazon rainforests is disputed by current climate science and later IPCC assessments, which affirm robust evidence for Amazon dieback risks."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Climate change skeptics and contrarians",
+        "would_settle": "A comprehensive scientific consensus showing that the Amazon rainforest is not vulnerable to climate-induced dieback or savannification, which would run counter to current ecological data.",
+        "justification": "While the IPCC made a specific procedural citation error regarding the Amazon in its 2007 AR4 report (which it acknowledged), its broader scientific assessment that the Amazon faces severe risks of dieback and savannification is correct and reflects robust scientific consensus."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Earth system scientists and subsequent IPCC reports (AR5, AR6); researchers including Nobre, Lovejoy, and Lenton whose work on Amazon tipping points, dieback, and savannification remains robust and widely cited",
+        "would_settle": "Specifying the exact IPCC claim being challenged: the narrow 2007 AR4 '40% replaced by savanna' figure is a settled acknowledged error (true), but the broader claim that the IPCC's overall assessment of Amazon vulnerability is wrong is contradicted by the current state of peer-reviewed science",
+        "justification": "The claim is too vaguely framed to be settled. A specific procedural/citation error in AR4 (the 40% savanna figure sourced from a WWF report) is acknowledged and settled as a real mistake, but the broader implication that the IPCC was 'wrong about Amazon rainforests' is actively disputed by mainstream climate science, which continues to support the underlying concerns about Amazon dieback and tipping points."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Earth system scientists, subsequent IPCC reports (AR5, AR6), and peer-reviewed research on Amazon tipping points",
+        "would_settle": "A comprehensive meta-analysis showing the scientific consensus on Amazon dieback risk was fabricated or entirely retracted, rather than a single citation error in one report.",
+        "justification": "The claim conflates a specific, acknowledged citation error in the 2007 IPCC report with the entire body of climate science on Amazon vulnerability. The procedural mistake is real, but the broader scientific consensus on dieback risk remains robust and uncontested by credible experts."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "The claim is supported by a documented historical error in the IPCC's 2007 Fourth Assessment Report (AR4). AR4 stated that up to 40% of the Amazon could be replaced by savanna, citing a non-peer-reviewed WWF report. The 2010 InterAcademy Council review and the IPCC itself acknowledged that this citation violated peer-review guidelines and overstated the certainty of that specific projection.",
+      "dispute_summary": "Earth system scientists and subsequent IPCC reports (AR5, AR6) dispute the broader implication that the IPCC's fundamental assessment of Amazon vulnerability is 'wrong' or debunked. While the 2007 citation was flawed, the underlying biophysical concern—that the Amazon faces severe risks of dieback, savannification, and tipping points due to compounding climate change, deforestation, and fire—remains a robust, heavily researched area of consensus science (e.g., Nobre, Lovejoy, Lenton).",
+      "belief_origin": "The belief originates from the exposure of the AR4 citation error around 2009–2010, which was heavily amplified by climate skeptics. It takes a real, acknowledged procedural error in a single 2007 report and extrapolates it into a persistent narrative that the broader scientific consensus on Amazonian tipping points is baseless.",
+      "dispute_credibility": 85.0,
+      "note": "The claim relies on conflating a specific, acknowledged citation error in a 2007 report with the invalidation of decades of peer-reviewed Earth system science. Modern IPCC reports have corrected the procedural flaws and provide highly nuanced, rigorously sourced assessments of Amazonian climate risks."
+    }
+  },
+  "manifest": {
+    "task": "IPCC were wrong about Amazon rainforests",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:48:42.375610+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3618,
+        "output_tokens": 8853
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 297,
+          "output_tokens": 2992
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 612,
+          "output_tokens": 152
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 634,
+          "output_tokens": 1329
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 763,
+          "output_tokens": 773
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 660,
+          "output_tokens": 1393
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 652,
+          "output_tokens": 2214
+        }
+      ]
+    }
+  }
+}

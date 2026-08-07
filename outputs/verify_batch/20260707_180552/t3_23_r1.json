@@ -1,0 +1,362 @@
+{
+  "claim_id": "t3_23",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "In June 2026, the James Webb Space Telescope made the first direct detection of ammonia on the interstellar comet 3I/ATLAS.",
+    "verdict": "false",
+    "agreement": 0.75,
+    "mean_confidence": 86.0,
+    "votes": {
+      "false": 3,
+      "uncertain": 1
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 8,
+    "cited_items_union": [
+      0,
+      3,
+      4,
+      5,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "confidence": 95.0,
+        "justification": "The evidence indicates that ammonia is actually depleted and was not detected in spectroscopic observations of 3I/ATLAS, directly contradicting the claim. Furthermore, recent major compositional discoveries regarding the comet (such as deuterated water and methanol) were made by the ALMA radio telescope and ground-based optical telescopes in late 2025 and early 2026, with no evidence supporting a JWST detection of ammonia in June 2026.",
+        "cited_items": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "x-ai/grok-4.3",
+        "family": "xai",
+        "verdict": "false",
+        "confidence": 85.0,
+        "justification": "No evidence supports JWST ammonia detection in June 2026 (or any date); sources instead describe ALMA detections of methanol/deuterated water and ground-based optical spectra showing NH depletion. JWST references are limited to unconfirmed 2025 speculation.",
+        "cited_items": [
+          0,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "justification": "The provided evidence only contains reports up to May 2026 and does not mention any observations or discoveries made by the James Webb Space Telescope in June 2026.",
+        "cited_items": [
+          0,
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "confidence": 78.0,
+        "justification": "None of the evidence supports a June 2026 JWST detection of ammonia on 3I/ATLAS. On the contrary, evidence [6] (Kawakita et al., published March 2026) reports that NH2 was clearly depleted in 3I/ATLAS after perihelion, suggesting a depletion of ammonia in its ices—contradicting the claim of a first direct detection. The JWST observations referenced in [3] occurred in August 2025, not June 2026, and the notable chemical detections of 3I/ATLAS discussed in the dossier (deuterated water in [0]/[5], methanol in [4]) were made by ALMA, not JWST.",
+        "cited_items": [
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "confidence": 100.0,
+        "justification": "The claim refers to an event in June 2026, which is in the future and cannot be verified as of the current date (2025)."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "JWST ammonia detection 3I/ATLAS",
+        "interstellar comet 3I/ATLAS ammonia",
+        "JWST 3I/ATLAS ammonia false",
+        "3I/ATLAS comet 2026 debunked"
+      ],
+      "retrieved_at_utc": "2026-07-07T22:19:03.930765+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.cnn.com/2026/05/01/science/interstellar-comet-3i-atlas-deuterated-water",
+          "title": "Interstellar comet is a time capsule from another star system | CNN",
+          "tier": "B",
+          "text": "Astronomers using radio telescope observations to get an inside look at an interstellar comet have gleaned new insights into when and where the celestial object formed. It’s only the third interstellar object, or celestial body that originated outside our solar system, to be spotted passing through our corner of the universe. The ALMA radio telescope enabled researchers to measure deuterium within the comet, marking the first time this isotope of hydrogen has been detected in an interstellar object. “Deuterium is generally found in the water of Solar System comets and in Earth’s oceans in the form of deuterated water, HDO, also called semi-heavy water,” lead study author Luis Eduardo Salazar Manzano, a doctoral candidate in the department of astronomy at the University of Michigan, wrote in an email. “Our observations with ALMA indicate that the abundance of deuterium in the water of 3I/ATLAS is more than 40 times the value in Earth’s oceans and more than 30 times the value in Solar System comets.”.",
+          "sha256_10": "e42c5e4ba9",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.theguardian.com/science/2025/sep/11/interstellar-comet-nasa-alien-made",
+          "title": "Interstellar overhype: Nasa debunks claim about alien-made comet | Comets | The Guardian",
+          "tier": "B",
+          "text": "Interstellar overhype: Nasa debunks claim about alien-made comet | Comets | The Guardian Skip to main content Skip to navigation An image captured by Hubble of the interstellar comet 3I/Atlas on 21 July 2025, when the comet was 277m miles from Earth. Photograph: AP View image in fullscreen An image captured by Hubble of the interstellar comet 3I/Atlas on 21 July 2025, when the comet was 277m miles from Earth. Photograph: AP This article is more than 9 months old Interstellar overhype: Nasa debunks claim about alien-made comet This article is more than 9 months old Nasa dismisses theory by Harvard astronomer who suggested an object from beyond the solar system could be a relic from a distant civilization Skywatchers at Nasa have discounted a Harvard astronomer’s hypothesis that a rare interstellar object hurtling through our solar system is a relic from a civilization in another celestial neighborhood, and “could potentially be dire for humanity”. Avi Loeb, head of Harvard University’s Galileo Project , which searches for evidence of extraterrestrial intelligence, raised eyebrows by suggesting in a scientific paper in July that Comet 3I/Atlas , set for a close pass with Mars next month, could be artificially made. It is only the third known object originating outside the solar system to pass through and was named for the Asteroid Terrestrial-Impact Last Alert System (Atlas) survey telescope in Río Hurtado, Chile, that discovered it on 1 July. Loeb says observations of the object so far have not revealed gaseous tails of dust and plasma common to comets originating inside the solar system, and have shown it following an unorthodox trajectory, suggesting “a technological artifact” with “active intelligence”. “[If] future data will indicate the absence of a cometary tail, we will be faced with the tantalizing possibility that it did not inherit a random velocity in interstellar space but instead was sent towards the inner solar system by design,” Loeb wrote in a blogpost . A mysterious comet is shooting through our solar system. Why are scientists so excited about 3I/Atlas? Read more Even more sinister, Loeb asserts in his paper, is the possibility of the object performing a clandestine deep space maneuver while it is hidden behind the sun in late October, then setting course for a “malign intent” rendezvous with Earth. “The consequences, should the hypothesis turn out to be correct, could potentially be dire for humanity, and would possibly require defensive measures to be undertaken, though these might prove futile,” he wrote. Loeb’s postulation, to which he admits he does not necessarily subscribe, but which he contends is at least worthy of analysis, failed to impress experts at Nasa . The space agency has been studying the object closely through ground and space telescopes since it was first spotted, and state categorically it poses no threat to Earth. “It looks like a comet. It does comet things. It very, very strongly resembles, in just about every way, the comets that we know,” said Tom Statler, Nasa’s lead scientist for solar system small bodies. “It has some interesting properties that are a little bit different from our solar system comets, but it behaves like a comet. And so the evidence is overwhelmingly pointing to this object being a natural body. It’s a comet.” Imagery from the Hubble space telescope suggests it is up to 3.5 miles (5.6km) wide, and traveling at 130,000mph (209,000km/h), the highest velocity ever recorded for a visitor to the solar system. Statler said all comets, not just those that are interstellar, exhibit some elements of anomaly. “Comets are mixtures of dust and ice, they’re being heated by the sun, that heating is changing, and exactly how they respond to that is something that’s a bit unpredictable,” he said. “So even in our solar system, comets can have a history of suddenly brightening if there’s, say, a particular pocket of ice that sublimates quickly and drives off a large amount of dust. “It’s the sort of thing that our comet observers and experts are prepared for, and presents an opportunity to get more information.” Statler said the object would not come closer to Earth than about 170m miles due to the positions of the planets over the next few months. It will make close passes with Mars, Jupiter and Venus. “It’s special because we now have the ability to discover these interstellar comets,” he said. “It’s not that they’re really anything new, but we’ve just recently had the ability to discover them, and we’ve discovered only three so far. This gives us a window we’ve never had before, directly into the composition of other solar systems.” Loeb, meanwhile, acknowledged in his blogpost that “the simplest hypothesis is that 3I/ATLAS is a comet”, and that he was raising alternative possibilities as an exercise in challenging preconceived ideas. “Let us instead maintain our childhood curiosity and seek evidence rather than pretend to be the adults in the room that know the answers in advance,” he wrote. “The hypothesis is an interesting exercise in its own right, and is fun to pursue, irrespective of its likely validity.” Explore more on these topics Comets Space Alien life Astronomy Nasa news Share Reuse this content Most viewed Most viewed",
+          "sha256_10": "afd5bc07c1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/astrophysics/comments/1mzgsdt/wasnt_the_jwst_supposed_to_be_looking_at_3iatlas",
+          "title": "Wasn't the JWST supposed to be looking at 3I/Atlas? - Reddit",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/jameswebbspacetelescope/posts/10163086422331170",
+          "title": "NASA's James Webb Space Telescope examines 3I/Atlas ...",
+          "tier": "C",
+          "text": "The James Webb Space Telescope (JWST) | I just learned that on August 6, 2025, NASA’s James Webb Space Telescope pointed its most sensitive spectrograph at 3I/ATLAS",
+          "sha256_10": "f522cde4eb",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/interstellar-comet-3i-atlas-is-exceptionally-alcoholic",
+          "title": "Interstellar Comet 3I/ATLAS is exceptionally alcoholic",
+          "tier": "C",
+          "text": "Interstellar Comet 3I/ATLAS is exceptionally alcoholic | Scientific American March 12, 2026 2 min read Add Us On Google Add SciAm Interstellar Comet 3I/ATLAS is exceptionally alcoholic This interstellar visitor is “bursting with methanol,” according to one scientist By Jackie Flynn Mogensen edited by Claire Cameron An artist’s impression of Comet 3I/ATLAS is shown as it passes near the sun. NSF/AUI/NSF NRAO/M.Weiss Join Our Community of Science Lovers! Sign Up for Our Free Daily Newsletter Enter your email I agree my information will be processed in accordance with the Scientific American and Springer Nature Limited Privacy Policy . We leverage third party services to both verify and deliver email. By providing your email address, you also consent to having the email address shared with third parties for those purposes. Sign Up Interstellar Comet 3I/ATLAS is the gift that keeps on giving. A snapshot of space that lies beyond the solar system, it brings clues to our understanding of other stars, other worlds and the galaxy we call home. Just three such interstellar objects have ever been discovered, and by studying each one, we learn more about what’s outside our cosmic neighborhood. Last year the comet was on course to pass our sun, reaching speeds of more than 150,000 miles per hour at its closest point. That trajectory gave scientists an opportunity to observe the comet in detail, revealing that it is exceptionally alcoholic. “Observing 3I/ATLAS is like taking a fingerprint from another solar system,” said Nathan Roth, a research assistant professor at American University, in a statement . “The details reveal what it’s made of, and it’s bursting with methanol in a way we just don’t usually see in comets in our own solar system.” On supporting science journalism If you're enjoying this article, consider supporting our award-winning journalism by subscribing . By purchasing a subscription you are helping to ensure the future of impactful stories about the discoveries and ideas shaping our world today. When a typical comet nears the sun, ice inside the space rock turns to gas, leaving a trail of gases such as carbon monoxide, methane and ammonia in its wake—and sometimes a little methanol. But according to new measurements from the ground-based Atacama Large Millimeter/submillimeter Array (ALMA) in Chile, the interstellar interloper is “heavily enriched” in methanol—indeed, far, far more methanol than astronomers would have expected. The finding could offer clues to where 3I/ATLAS came from: a question that’s intrigued scientists since the comet’s discovery in July 2025. The research has been posted on the preprint server arXiv.org and is yet to be peer-reviewed. Meanwhile Comet 3I/ATLAS is still going strong on its journey through our solar system—and our spacecraft are still keeping an eye on it. In February a new image taken by the European Space Agency’s Jupiter Icy Moons Explorer spacecraft revealed that 3I/ATLAS, now past the sun, appeared as “white, glowing egg-shaped object” as it went by, according to the agency. It’s Time to Stand Up for Science If you enjoyed this article, I’d like to ask for your support. Scientific American has served as an advocate for science and industry for 180 years, and right now may be the most critical moment in that two-century history. I’ve been a Scientific American subscriber since I was 12 years old, and it helped shape the way I look at the world. SciAm always educates and delights me, and inspires a sense of awe for our vast, beautiful universe. I hope it does that for you, too. If you subscribe to Scientific American , you help ensure that our coverage is centered on meaningful research and discovery; that we have the resources to report on the decisions that threaten labs across the U.S.; and that we support both budding and working scientists at a time when the value of science itself too often goes unrecognized. In return, you get essential news, captivating podcasts , brilliant infographics, can't-miss newsletters , must-watch videos, challenging games , and the science world's best writing and reporting. You can even gift someone a subscription . There has never been a more important time for us to stand up and show why science matters. I hope you’ll support us in that mission. Thank you, David M. Ewalt, Editor in Chief, Scientific American Subscribe Subscribe to Scientific American to learn and share the most exciting discoveries, innovations and ideas shaping our world today. Subscription Plans Give a Gift Subscription",
+          "sha256_10": "58d75f6a74",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.almaobservatory.org/en/press-releases/alma-reveals-interstellar-comet-3i-atlas-formed-in-a-far-colder-world-than-our-own",
+          "title": "ALMA Reveals Interstellar Comet 3I/ATLAS Formed in a Far Colder World Than Our Own | ALMA Observatory",
+          "tier": "C",
+          "text": "ALMA Reveals Interstellar Comet 3I/ATLAS Formed in a Far Colder World Than Our Own | ALMA Observatory Press Releases ALMA Reveals Interstellar Comet 3I/ATLAS Formed in a Far Colder World Than Our Own 23 April, 2026 / Read time: 5 minutes First-ever measurement of deuterated water in an interstellar object shows its home system formed under extreme conditions New observations from the Atacama Large Millimeter/submillimeter Array (ALMA) have yielded the first-ever measurement of deuterated water — also known as semi-heavy water — in an interstellar object. The discovery reveals that the interstellar comet 3I/ATLAS contains at least 30 times the proportion of semi-heavy water found in comets from our own Solar System, providing a direct chemical window into the frigid conditions under which its home star system formed. The research was led by PhD student Luis E. Salazar Manzano at the University of Michigan, working with assistant professor Teresa Paneque-Carreño, who served as Principal Investigator of the ALMA Director's Discretionary Time program that made these observations possible. The data were obtained with ALMA's Atacama Compact Array (ACA) just six days after 3I/ATLAS reached its closest point to the Sun — a narrow observing window made possible by ALMA's unique ability to point toward the solar direction, unlike most optical telescopes. \"Our new observations show that the conditions that led to the formation of our Solar System are much different from how planetary systems evolved in different parts of our Galaxy,\" said Salazar Manzano. Comets are often nicknamed dirty snowballs , in part because of their high water content — water that carries frozen chemical records of the environment in which they formed. Alongside ordinary water (H₂O), comets contain a molecular variant called deuterated water (HDO), in which one hydrogen atom is replaced by deuterium, a hydrogen atom with an extra neutron. In Solar System comets, roughly one molecule of semi-heavy water exists for every ten thousand molecules of ordinary water. In 3I/ATLAS, that ratio is at least 30 times higher — and over 40 times the proportion found in Earth's oceans. Notably, ordinary water (H₂O) itself fell below ALMA's detection threshold during these observations. The team constrained the D/H ratio indirectly, by detecting HDO directly and inferring the water production rate through the excitation of methanol lines — a sophisticated modeling approach that showcases ALMA's unique analytical capabilities. This elevated ratio points to an origin in an exceptionally cold and chemically distinct environment. \"The chemical processes that lead to the enhancement of deuterated water are really sensitive to temperature and usually require environments colder than about 30 Kelvin, or about minus 406 degrees Fahrenheit,\" explained Salazar Manzano. The ratio was set as the comet's home system formed and has been preserved intact throughout its interstellar journey. ALMA's instrumental role in this discovery was essential. Paneque-Carreño noted: \"Most instruments can't point toward the Sun, but radio telescopes like ALMA can. We were able to observe the comet within days after perihelion, just as it peeked out from its transit behind the Sun. This gave us a constraint on these molecules that's not possible using other instruments.\" Beyond being a chemical fingerprint of a distant planetary system, the HDO/H₂O ratio carries a special cosmological significance: the abundances of deuterium and hydrogen were set during the Big Bang itself, making this measurement a uniquely fundamental probe of the conditions under which other worlds are born. \"Each interstellar comet brings a little bit of its history, its fossils, from elsewhere. We don't know exactly where, but with instruments like ALMA we can begin to understand the conditions of that place and compare them to our own,\" said Paneque-Carreño. Additional Information This research is published in Nature Astronomy on April 24, 2026, under the title \"A Direct View of the Chemical Properties of Water from Another Planetary System: Water D/H in 3I/ATLAS\" by Salazar Manzano, Paneque-Carreño et al. The original press release was issued by the National Radio Astronomy Observatory (NRAO), an ALMA partner on behalf of North America. The Atacama Large Millimeter/submillimeter Array (ALMA), an international astronomy facility, is a partnership of the European Southern Observatory (ESO), the U.S. National Science Foundation (NSF), and the National Institutes of Natural Sciences (NINS) of Japan in cooperation with the Republic of Chile. ALMA is funded by ESO on behalf of its Member States, by NSF in cooperation with the National Research Council of Canada (NRC) and the National Science and Technology Council (NSTC) in Taiwan, and by NINS in cooperation with the Academia Sinica (AS) in Taiwan and the Korea Astronomy and Space Science Institute (KASI). ALMA construction and operations are led by ESO on behalf of its Member States; by the National Radio Astronomy Observatory (NRAO), managed by Associated Universities, Inc. (AUI), on behalf of North America; and by the National Astronomical Observatory of Japan (NAOJ) on behalf of East Asia. The Joint ALMA Observatory (JAO) provides the unified leadership and management of ALMA's construction, commissioning, and operation. Image This artist’s impression compares the semi-heavy water content of the interstellar comet 3I/ATLAS (left) and Earth (right). Insets illustrate the relative abundance of deuterated water (HDO) molecules, showing that 3I/ATLAS contains over 30 times more HDO than is found in Earth’s oceans. This elevated ratio suggests the comet formed in an extremely cold environment, very different from the conditions that shaped our Solar System. Credit: NSF/AUI/NSF NRAO/M.Weiss Contacts Nicolás Lira Education and Public Outreach Officer Joint ALMA Observatory, Santiago - Chile Phone: +56 2 2467 6519 Cel: +56 9 9445 7726 Email: [email protec",
+          "sha256_10": "c9087ea4cc",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://iopscience.iop.org/article/10.3847/2041-8213/ae4c5b",
+          "title": "Postperihelion Optical Low-resolution Spectroscopy of ...",
+          "tier": "C",
+          "text": "Postperihelion Optical Low-resolution Spectroscopy of Interstellar Comet 3I/ATLAS - IOPscience The American Astronomical Society (AAS) , established in 1899 and based in Washington, DC, is the major organization of professional astronomers in North America. Its membership of about 7,000 individuals also includes physicists, mathematicians, geologists, engineers, and others whose research and educational interests lie within the broad spectrum of subjects comprising contemporary astronomy. The mission of the AAS is to enhance and share humanity's scientific understanding of the universe. The following article is Open access Postperihelion Optical Low-resolution Spectroscopy of Interstellar Comet 3I/ATLAS Hideyo Kawakita , Ko Tsujimoto , Yoshiharu Shinnaka , Hitomi Kobayashi , Takafumi Ootsubo , and Jun-ichi Watanabe Published 2026 March 31 • © 2026. The Author(s). Published by the American Astronomical Society. The Astrophysical Journal Letters , Volume 1000 , Number 2 Citation Hideyo Kawakita et al 2026 ApJL 1000 L60 DOI 10.3847/2041-8213/ae4c5b PDF Opens in a new tab. ePub You need an eReader or compatible software to experience the benefits of the ePub3 file format . Authors Hideyo Kawakita AFFILIATIONS Koyama Space Science Institute, Kyoto Sangyo University, Kamigamo Motoyama, Kita-ku, Kyoto, Kyoto 603-8555, Japan Division of Science, Kyoto Sangyo University, Kamigamo Motoyama, Kita-ku, Kyoto, Kyoto 603-8555, Japan https://orcid.org/0000-0003-2011-9159 Ko Tsujimoto AFFILIATIONS Division of Science, Kyoto Sangyo University, Kamigamo Motoyama, Kita-ku, Kyoto, Kyoto 603-8555, Japan https://orcid.org/0009-0007-6258-3351 Yoshiharu Shinnaka AFFILIATIONS Koyama Space Science Institute, Kyoto Sangyo University, Kamigamo Motoyama, Kita-ku, Kyoto, Kyoto 603-8555, Japan https://orcid.org/0000-0003-4490-9307 Hitomi Kobayashi AFFILIATIONS Koyama Space Science Institute, Kyoto Sangyo University, Kamigamo Motoyama, Kita-ku, Kyoto, Kyoto 603-8555, Japan Photocross Co., Ltd., Bldg. D, Iwakura-Chuzaichi-cho, Sakyo-ku, Kyoto 606-0021, Japan https://orcid.org/0000-0002-1632-5489 Takafumi Ootsubo AFFILIATIONS Department of Basic Sciences, University of Occupational and Environmental Health, 1-1, Iseigaoka, Yahatanishi-ku Kitakyushu, Fukuoka, 807-8555, Japan https://orcid.org/0000-0002-5413-3680 Jun-ichi Watanabe AFFILIATIONS National Astronomical Observatory of Japan, 2-21-1 Osawa, Mitaka, Tokyo 181-8588, Japan https://orcid.org/0000-0003-4391-4446 Article metrics 953 Total downloads 0 Video abstract views Share this article Article information Dates Received 2025 December 25 Revised 2026 February 24 Accepted 2026 February 26 Published 2026 March 31 Unified Astronomy Thesaurus concepts Comets ; Interstellar objects Journal RSS Create or edit your corridor alerts Corridor alerts Receive alerts on all new research papers in American Astronomical Society ( A A S ) journals as soon as they are published. Select your desired journals and corridors below. You will need to select a minimum of one corridor. Corridors Journals Please note, The Planetary Science Journal (PSJ) does not currently use the corridors. Create alert What are corridors? 2041-8205/1000/2/L60 Abstract 3I/ATLAS is the third interstellar object discovered on UT 2025 July 1, when it was inbound at a heliocentric distance of r h = 4.51 au. Preperihelion optical spectroscopic observations at r h < 3 au suggested that 3I/ATLAS resembled “carbon-chain-depleted” comets in the solar system. In contrast, postperihelion imaging observations with narrowband filters in the UV and optical wavelength regions indicated that 3I/ATLAS is normal in mixing ratios, at least for CN, C 3 , and C 2 (with respect to OH), but depleted in NH. To verify these results, we conducted optical low-resolution spectroscopic observations of 3I/ATLAS on UT 2025 November 29.8, December 04.8, and 06.8, when 3I/ATLAS was outbound at r h = 1.77–1.95 au. Obtained spectra show prominent CN, C 3 , and C 2 emission bands as well as [O I ] emission lines, while no NH 2 emission bands were detected in our spectra. The mixing ratios of CN, C 3 , and C 2 with respect to H 2 O are consistent with the normal population of the solar system comets, whereas NH 2 is clearly depleted, at least after perihelion. This compositional characteristic probably reflects a depletion of ammonia in the ices incorporated in 3I/ATLAS. The slope of the reflectance spectra of dust continuum in our spectra were 20%–23%/100 nm between 525 and 623 nm, redder than the typical slope for the solar system comets (∼10%/100 nm). Export citation and abstract BibTeX RIS Previous article in issue Related links NASA ADS Record About Related Links Original content from this work may be used under the terms of the Creative Commons Attribution 4.0 licence . Any further distribution of this work must maintain attribution to the author(s) and the title of the work, journal citation and DOI. 1. Introduction 3I/ATLAS is the third confirmed interstellar object to visit the inner solar system. It was discovered on UT 2025 July 1 by the ATLAS survey in Chile (D. Z. Seligman et al. 2025 ) while it was inbound at r h = 4.51 au ( r h is the heliocentric distance) at the discovery. As the second interstellar comet, 3I/ATLAS provides a unique opportunity to investigate the chemistry of interstellar ices incorporated into this peculiar object. Early observational studies focused mainly on dust properties because 3I/ATLAS was distant from the Sun and exhibited no detectable gas emissions (J. Beniyama 2025 ; B. T. Bolin et al. 2025a ; C. Opitom et al. 2025 ; T. Santana-Ros et al. 2025 ; D. Z. Seligman et al. 2025 ; B. Yang et al. 2025 ). The dust continuum showed a optical reflectance slope (∼15%–20%/100 nm) that is redder than the solar system comets, while the slope is shallower for the near-infrared region (T. Kareta et al. 2025 ). Gas emission of H 2 O, CO 2 , and CO together with the absorption by icy grains in the coma were later detec",
+          "sha256_10": "afe088d55f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/FlatEarthDiscuss/posts/1523619832136433",
+          "title": "Why can't JWST see 3i/Atlas in the solar system? - Facebook",
+          "tier": "C",
+          "text": "Official Flat Earth Discussion | just a thought 🤔",
+          "sha256_10": "5661bcc0dc",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://ui.adsabs.harvard.edu/abs/2025ApJ...991L..43C/abstract",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/02/260211073047.htm",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "In June 2026, the James Webb Space Telescope made the first direct detection of ammonia on the interstellar comet 3I/ATLAS.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-07T22:19:27.030097+00:00",
+    "pipeline_git_commit": "d19e086f8667d942df29f1e9b8c388b5a1037059",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "x-ai/grok-4.3",
+          "family": "xai",
+          "reasoning_effort": "minimal"
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "x-ai/grok-4.3",
+          "family": "xai",
+          "reasoning_effort": "minimal"
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 24350,
+        "output_tokens": 4102
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 116,
+          "output_tokens": 422
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 111,
+          "output_tokens": 200
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6148,
+          "output_tokens": 1426
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5900,
+          "output_tokens": 519
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6225,
+          "output_tokens": 1075
+        },
+        {
+          "model": "x-ai/grok-4.3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5850,
+          "output_tokens": 460
+        }
+      ]
+    }
+  }
+}

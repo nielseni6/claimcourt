@@ -1,0 +1,381 @@
+{
+  "claim_id": "scifact_1141",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Taking 400mg of α-tocopheryl acetate in combination with vitamin C reduces the risk of prostate cancer.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 95.0,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "contested"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 10,
+    "cited_items_union": [
+      2,
+      6,
+      9
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Large-scale randomized controlled trials, such as the Physicians' Health Study II, have conclusively demonstrated that supplementation with vitamin E (400 IU) and vitamin C does not reduce the risk of prostate or total cancer in men.",
+        "cited_items": [
+          2,
+          6,
+          9
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The Physicians' Health Study II randomized trial (item 2) directly tested 400 IU of vitamin E (α-tocopheryl acetate) every other day combined with 500 mg vitamin C daily and found no reduction in prostate cancer risk (HR 0.97, 95% CI 0.85–1.09). Post-trial follow-up (item 9) confirmed no long-term effect. The claim that this combination reduces risk is contradicted by high-quality RCT evidence.",
+        "cited_items": [
+          2,
+          9
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "A large-scale randomized controlled trial (the Physicians' Health Study II) demonstrated that supplementation with 400 IU of vitamin E and vitamin C, whether alone or in combination, does not reduce the risk of prostate cancer.",
+        "cited_items": [
+          2,
+          6,
+          9
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The Physicians' Health Study II (PHS II) randomized trial tested exactly this combination (400 IU vitamin E every other day + 500 mg vitamin C daily) in 14,641 men and found no reduction in prostate cancer risk (vitamin E HR 0.97, 95% CI 0.85-1.09, P=0.58; vitamin C HR 1.02, 95% CI 0.90-1.15, P=0.80). Posttrial follow-up confirmed no long-term protective effect.",
+        "cited_items": [
+          2,
+          6,
+          9
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "The claim is contested because large-scale randomized controlled trials, notably the Selenium and Vitamin E Cancer Prevention Trial (SELECT), found that vitamin E supplementation (including α-tocopheryl acetate) did not reduce prostate cancer risk and may even increase it, while some earlier observational studies suggested a potential benefit, leading to genuine disagreement in the scientific community."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "α-tocopheryl acetate vitamin C prostate cancer risk",
+        "vitamin E vitamin C prostate cancer prevention trial",
+        "α-tocopheryl acetate vitamin C prostate cancer debunked",
+        "vitamin E and C prostate cancer risk fact check"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:44:53.784313+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4169010",
+          "title": "Vitamin E and the Risk of Prostate Cancer - PMC - NIH",
+          "tier": "A",
+          "text": "Checking your browser - reCAPTCHA Checking your browser before accessing pmc.ncbi.nlm.nih.gov ... Click here if you are not automatically redirected after 5 seconds.",
+          "sha256_10": "03c517d95d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4100069",
+          "title": "Vitamin E: A Dark Horse at the Crossroad of Cancer Management",
+          "tier": "A",
+          "text": "Checking your browser - reCAPTCHA Checking your browser before accessing pmc.ncbi.nlm.nih.gov ... Click here if you are not automatically redirected after 5 seconds.",
+          "sha256_10": "03c517d95d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19066368",
+          "title": "Vitamins E and C in the prevention of prostate and total cancer in men",
+          "tier": "A",
+          "text": "Vitamins E and C in the prevention of prostate and total cancer in men: the Physicians' Health Study II randomized controlled trial - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Context: Many individuals take vitamins in the hopes of preventing chronic diseases such as cancer, and vitamins E and C are among the most common individual supplements. A large-scale randomized trial suggested that vitamin E may reduce risk of prostate cancer; however, few trials have been powered to address this relationship. No previous trial in men at usual risk has examined vitamin C alone in the prevention of cancer. Objective: To evaluate whether long-term vitamin E or C supplementation decreases risk of prostate and total cancer events among men. Design, setting, and participants: The Physicians' Health Study II is a randomized, double-blind, placebo-controlled factorial trial of vitamins E and C that began in 1997 and continued until its scheduled completion on August 31, 2007. A total of 14,641 male physicians in the United States initially aged 50 years or older, including 1307 men with a history of prior cancer at randomization, were enrolled. Intervention: Individual supplements of 400 IU of vitamin E every other day and 500 mg of vitamin C daily. Main outcome measures: Prostate and total cancer. Results: During a mean follow-up of 8.0 years, there were 1008 confirmed incident cases of prostate cancer and 1943 total cancers. Compared with placebo, vitamin E had no effect on the incidence of prostate cancer (active and placebo vitamin E groups, 9.1 and 9.5 events per 1000 person-years; hazard ratio [HR], 0.97; 95% confidence interval [CI], 0.85-1.09; P = .58) or total cancer (active and placebo vitamin E groups, 17.8 and 17.3 cases per 1000 person-years; HR, 1.04; 95% CI, 0.95-1.13; P = .41). There was also no significant effect of vitamin C on total cancer (active and placebo vitamin C groups, 17.6 and 17.5 events per 1000 person-years; HR, 1.01; 95% CI, 0.92-1.10; P = .86) or prostate cancer (active and placebo vitamin C groups, 9.4 and 9.2 cases per 1000 person-years; HR, 1.02; 95% CI, 0.90-1.15; P = .80). Neither vitamin E nor vitamin C had a significant effect on colorectal, lung, or other site-specific cancers. Adjustment for adherence and exclusion of the first 4 or 6 years of follow-up did not alter the results. Stratification by various cancer risk factors demonstrated no significant modification of the effect of vitamin E on prostate cancer risk or either agent on total cancer risk. Conclusions: In this large, long-term trial of male physicians, neither vitamin E nor C supplementation reduced the risk of prostate or total cancer. These data provide no support for the use of these supplements for the prevention of cancer in middle-aged and older men. Trial registration: clinicaltrials.gov Identifier: NCT00270647 . PubMed Disclaimer Figures Figure 1 Figure 1 Figure 1 Figure 2 Figure 2 Figure 2 Figure 2 Figure 2 Figure 2 Figure 3 Figure 3 Figure 3 See this image and copyright information in PMC Comment in Randomized trials of antioxidant supplementation for cancer prevention: first bias, now chance--next, cause. Gann PH. Gann PH. JAMA. 2009 Jan 7;301(1):102-3. doi: 10.1001/jama.2008.863. Epub 2008 Dec 9. JAMA. 2009. PMID: 19066369 No abstract available. ACP Journal Club. Vitamin E and vitamin C, alone or together, did not prevent prostate or total cancer in men. Hoffman RM. Hoffman RM. Ann Intern Med. 2009 Mar 17;150(6):JC3-10, JC3-11. doi: 10.7326/0003-4819-150-6-200903170-02011. Ann Intern Med. 2009. PMID: 19306493 No abstract available. References AICR. Food, Nutrition, Physical Activity, and the Prevention of Cancer. World Cancer Re",
+          "sha256_10": "d835f60528",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://medicaljournalssweden.se/actaoncologica/article/download/25548/30162/77302",
+          "title": "Dietary vitamins E and C and prostate cancer risk",
+          "tier": "C",
+          "text": "%PDF-1.3 %���� 25 0 obj < < /Linearized 1 /O 27 /H [ 1340 375 ] /L 66350 /E 33135 /N 5 /T 65732 >> endobj xref 25 43 0000000016 00000 n 0000001207 00000 n 0000001715 00000 n 0000001922 00000 n 0000002136 00000 n 0000002813 00000 n 0000003223 00000 n 0000003753 00000 n 0000004053 00000 n 0000004725 00000 n 0000004924 00000 n 0000005602 00000 n 0000005641 00000 n 0000005662 00000 n 0000006462 00000 n 0000006483 00000 n 0000007396 00000 n 0000007417 00000 n 0000008485 00000 n 0000008560 00000 n 0000008737 00000 n 0000008981 00000 n 0000009383 00000 n 0000009404 00000 n 0000010363 00000 n 0000010384 00000 n 0000011412 00000 n 0000011433 00000 n 0000012421 00000 n 0000013012 00000 n 0000013254 00000 n 0000013276 00000 n 0000014381 00000 n 0000014402 00000 n 0000015180 00000 n 0000015258 00000 n 0000018072 00000 n 0000018988 00000 n 0000023618 00000 n 0000029490 00000 n 0000032164 00000 n 0000001340 00000 n 0000001694 00000 n trailer < < /Size 68 /Info 23 0 R /Root 26 0 R /Prev 65722 /ID[ < 3668dae9049ff8b93fb241bd816a2569> < 3668dae9049ff8b93fb241bd816a2569>] >> startxref 0 %%EOF 26 0 obj < < /Type /Catalog /Pages 24 0 R /OpenAction [ 27 0 R /FitH 804 ] /PageMode /UseOutlines /PageLabels 22 0 R >> endobj 66 0 obj < < /S 191 /L 298 /Filter /FlateDecode /Length 67 0 R >> stream H�b```f``�a`c`\u0010_��π\u0000� �@Q\u0016\u0006� @Α\u000f�S\u0018\u0018�\u001474,ɝ��� \u0004 ZUR�]\u0015NL�P�h2Q�a¶WYs&�*X$7Er ( ���˲r��,�Μ6�\u0007\u000e\u0005->An�\u0002 � �\u0019���:::� AA��\u000e��i &��k(\u0010@�\u0019\u0018@�\b�\u0000\u0005x\u0019\u0018> < \u0000��@�\u000fV\"���z��UA\"�_KL`�&�\u000e�\u0006\u0006� � \u0018X�\u00197�3�\u0013�������=\u0003��#%�\u0017\u0018&|``��xj��\u0005�ܕ%�\u000fV�D�0=�7�jx��\u0000��(\u0003�ߋ@� ��\u0001\u0002 \u0000?aPl endstream endobj 67 0 obj 262 endobj 27 0 obj < < /Type /Page /Parent 24 0 R /Resources 28 0 R /Contents [ 38 0 R 40 0 R 42 0 R 48 0 R 50 0 R 52 0 R 56 0 R 58 0 R ] /MediaBox [ 0 0 609 794 ] /CropBox [ 0 0 609 794 ] /Rotate 0 >> endobj 28 0 obj < < /ProcSet [ /PDF /Text /ImageB ] /Font < < /F1 33 0 R /F2 29 0 R /F3 35 0 R /F4 44 0 R /F5 53 0 R >> /XObject < < /Im1 65 0 R >> /ExtGState < < /GS1 59 0 R >> /ColorSpace < < /Cs6 36 0 R >> >> endobj 29 0 obj < < /Type /Font /Subtype /Type1 /FirstChar 30 /LastChar 177 /Widths [ 572 572 281 291 406 666 552 906 750 177 385 385 500 666 291 364 291 281 552 552 552 552 552 552 552 552 552 552 291 291 666 666 666 385 916 718 687 781 843 677 656 833 854 375 354 802 677 1010 843 812 635 812 718 593 760 833 708 1000 781 718 677 375 281 375 468 500 333 479 562 468 572 468 312 500 562 270 260 510 270 864 572 541 562 562 375 395 333 572 479 729 500 479 437 479 531 479 468 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 291 291 0 0 0 0 0 0 0 0 0 0 0 0 0 281 0 552 677 0 0 0 0 0 0 0 0 0 364 0 0 0 666 ] /Encoding 34 0 R /BaseFont /DPJAEH+AdvPL /FontDescriptor 31 0 R >> endobj 30 0 obj < < /Type /FontDescriptor /Ascent 693 /CapHeight 682 /Descent -190 /Flags 32 /FontBBox [ -145 -208 1114 739 ] /FontName /DPJAFJ+AdvPLI /ItalicAngle 0 /StemV 0 /XHeight 444 /CharSet (/i/d/L/semicolon/N/y/zero/M/z/n/A/k/O/two/m/quoteright/x/grave/parenleft\\ /o/R/p/E/S/parenright/T/quoteleft/U/g/B/r/V/C/s/a/c/l/comma/D/t/eight/e/\\ G/u/nine/f/I/v/period/h/P/J/F) /FontFile3 62 0 R >> endobj 31 0 obj < < /Type /FontDescriptor /Ascent 695 /CapHeight 682 /Descent -190 /Flags 34 /FontBBox [ -125 -208 1052 729 ] /FontName /DPJAEH+AdvPL /ItalicAngle 0 /StemV 0 /XHeight 450 /CharSet (/F/five/w/quoteleft/L/percent/d/y/six/M/b/ampersand/z/seven/O/c/quoterig\\ ht/eight/Q/e/parenleft/nine/R/f/fi/colon/S/parenright/h/fl/semicolon/i/U\\ /g/j/V/k/K/W/comma/m/l/X/hyphen/o/Y/period/p/n/Z/P/at/slash/bracketleft/\\ T/q/B/zero/r/A/C/one/s/bracketright/a/D/two/t/G/three/x/u/N/H/I/E/four/v\\ /J) /FontFile3 63 0 R >> endobj 32 0 obj < < /Type /FontDescriptor /Ascent 693 /CapHeight 682 /Descent -187 /Flags 34 /FontBBox [ -72 -218 1145 708 ] /FontName /DPJAEF+AdvPLB /ItalicAngle 0 /StemV 0 /XHeight 450 /CharSet (/a/i/L/t/M/T/u/A/k/O/g/v/m/b/C/w/o/d/R/c/D/l/N/y/p/E/e/G/n/f/I/r/h/s) /FontFile3 60 0 R >> endobj 33 0 obj < < /Type /Font /Subtype /Type1 /FirstChar 32 /LastChar 177 /Widths [ 281 343 552 666 520 916 781 281 416 416 510 666 343 458 343 281 520 520 520 520 520 520 520 520 520 520 343 343 666 666 666 458 927 781 781 802 875 750 687 843 875 406 406 781 687 1010 791 875 729 864 770 656 739 833 729 1031 781 729 687 395 281 395 583 500 333 562 604 520 614 520 354 552 625 333 312 552 312 979 625 572 614 614 479 458 375 625 541 770 552 541 510 395 583 395 520 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 520 510 0 0 0 0 0 0 0 0 0 0 0 0 0 666 ] /Encoding /WinAnsiEncoding /BaseFont /DPJAEF+AdvPLB /FontDescriptor 32 0 R >> endobj 34 0 obj < < /Type /Encoding /BaseEncoding /WinAnsiEncoding /Differences [ 19 /Lslash /lslash /minus /fraction /breve /caron /dotlessi /dotaccent /hungarumlaut /ogonek /ring /fi /fl ] >> endobj 35 0 obj < < /Type /Font /Subtype /Type1 /FirstChar 32 /LastChar 177 /Widths [ 281 312 416 666 489 875 947 218 447 437 520 666 312 364 312 281 520 520 520 520 520 520 520 520 520 520 312 312 666 666 666 406 916 729 697 708 781 656 635 791 822 375 479 770 645 979 812 791 614 791 697 604 666 770 718 979 781 718 625 375 281 375 427 500 333 520 468 385 500 385 281 447 520 270 239 520 239 770 531 447 489 447 343 333 291 531 520 687 489 479 489 395 531 395 427 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 312 312 0 0 0 0 0 0 0 0 0 0 0 0 0 281 0 385 645 0 0 0 0 0 0 0 0 0 364 0 0 0 666 ] /Encoding /WinAnsiEncoding /BaseFont /DPJAFJ+AdvPLI /FontDescriptor 30 0 R >> endobj 36 0 obj [ /ICCBased 64 0 R ] endobj 37 0 obj 722 endobj 38 0 obj < < /Filter /FlateDecode /Length 37 0 R >> stream H��T]o�@\u0010|�W��,5�} < :�!��]�&R\u0013�\u0001Ѵ�Uh\u0015P���Ν��+ EH��zgvvv�����' < �?� < �F���u ���K�\u0018��B%��l� L�=�4� ���|����aƒ~\u001b�~� IӖ���QA�:C@��JJN �RFڔ+�}�WE����qI��\u0003�9� �8�\u0006\u0001� �b�tܼ�\u0018C�ߡ�%?w���n\b�\u0014U�\u0018�\u0004��?�P� < |\b�ϿX�?^� ���S��S��~�\u0014*k�\u0011pA � �E��\u001b1��\u0019��\u000fL��L\u0014o�[n\u0006�Eߧ�\u0015H\u0001>�;�.\u0017MU�z��{ �X*�FuèṚ��NY �\u0010��_/`r��e���B3��\u0005D��j�7��&��ZA�*[��\u0014\u0003�4e�����'��\u0013 �:voIS\u0017U�\u0005\u00014yX���I\u0017E� \u0016JctV�7�P\u0018��Q�,@\u0002�\u0018$5���*ԃ��\u0005��m��ѓ�\u001b\bt�t`49\u0013��y�h�@%�����8I���\u0018eB� \u0005\\�\u0002ѓ\bm!M],��Q�/�  �О:!�ed\u0018�,�&�\u0000;Q�\u001b���'�%� � \u0001� �\u0019�\"��\u0012p�.�eݜ�]��P\u0019׿\u001a�A�U�M�",
+          "sha256_10": "3d34514c10",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://academic.oup.com/jnci/article/98/4/245/2521960",
+          "title": "Supplemental and Dietary Vitamin E, β-Carotene, and Vitamin C Intakes ...",
+          "tier": "C",
+          "text": "by VA Kirsh · 2006 · Cited by 361 — α-tocopherol daily had a significantly lower incidence of prostate cancer compared with those not receiving α-tocopherol. Dietary and",
+          "sha256_10": "f8b2e174ac",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/196991",
+          "title": "Incidence of Cancer and Mortality Following α-Tocopherol and β ...",
+          "tier": "C",
+          "text": "α-tocopherol supplementation decreased prostate cancer incidence, whereas β-carotene increased the risk of lung cancer and total mortality.",
+          "sha256_10": "5541b7fe08",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/183162",
+          "title": "Vitamins E and C in the Prevention of Prostate and Total Cancer in Men",
+          "tier": "C",
+          "text": "by JM Gaziano · 2009 · Cited by 752 — In this large, long-term trial of male physicians, neither vitamin E nor C supplementation reduced the risk of prostate or total cancer.",
+          "sha256_10": "0b8e869154",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0002916523047585",
+          "title": "Vitamin E and C supplementation and risk of cancer in men: posttrial follow- ...",
+          "tier": "C",
+          "text": "by L Wang · 2014 · Cited by 149 — Recent posttrial analysis of a completed randomized trial found an increased risk of prostate cancer among healthy men taking high-dose vitamin E supplements.",
+          "sha256_10": "7d1d94480d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.urologytimes.com/view/channing-j-paller-md-on-vitamin-c-and-prostate-cancer",
+          "title": "Channing J. Paller, MD, on vitamin C and prostate cancer",
+          "tier": "C",
+          "text": "Paller, MD, on vitamin C and prostate cancer. \"I think we're learning slowly—I hope faster—how to use these agents as any other drug that a pharmaceutical company would study,\" says Channing J. Paller, MD,**discusses vitamin C’s role in prostate cancer management. You can only absorb so much of it in your intestines, but if you take it intravenously at higher doses, you can get to super high levels that become an oxidant and have a different mechanism of action. So this study that I just finished, in [patients with] metastatic castrate-resistant prostate cancer who were eligible for docetaxel chemotherapy, we gave them placebo with their chemotherapy, or ascorbic acid, and it was actually negative. The reason I point that out is before I write off all of vitamin C for prostate cancer, I want to point out there was another study just published around the same time in pancreas cancer that was positive.",
+          "sha256_10": "d87266c594",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.urotoday.com/recent-abstracts/urologic-oncology/prostate-cancer/74322-vitamin-e-and-c-supplementation-and-risk-of-cancer-in-men-posttrial-follow-up-in-the-physicians-health-study-ii-randomized-trial-abstract.html",
+          "title": "Vitamin E and C supplementation and risk of cancer in men",
+          "tier": "C",
+          "text": "Vitamin E and C supplementation and risk of cancer in men: Posttrial follow-up in the Physicians' Health Study II randomized trial - Abstract This website uses cookies to ensure you get the best experience on our website. Privacy Policy I Agree UroToday Home Recent Abstracts Urologic Oncology Prostate Cancer BACKGROUND: Recent posttrial analysis of a completed randomized trial found an increased risk of prostate cancer among healthy men taking high-dose vitamin E supplements. Trials that examined the effect of vitamin C supplements on cancer risk are few. OBJECTIVE: We examined whether vitamin E or vitamin C supplementation affects the risk of cancer events during posttrial follow-up of the Physicians' Health Study II. DESIGN: Beginning in 1997, a total of 14,641 US male physicians aged ≥50 y were randomly assigned to receive 400 IU of vitamin E every other day, 500 mg of vitamin C daily, or their respective placebos. The vitamin E and vitamin C treatment ended in 2007, and observational follow-up continued through June 2011. RESULTS: This study included an additional 356 cases of incident prostate cancer and 771 total cancers that developed during a mean (maximum) of 2.8 (3.8) y of posttrial observation. During an overall mean of 10.3 (13.8) y, there were a total of 1373 incident prostate cancers and 2669 total cancers documented. In comparison with placebo, vitamin E supplementation had no effect on the incidence of prostate cancer (HR: 0.99; 95% CI: 0.89, 1.10) or total cancers (HR: 1.02; 95% CI: 0.95, 1.10). There was also no effect of vitamin C supplementation on total cancers (HR: 1.02; 95% CI: 0.94, 1.10) or incident prostate cancer (HR: 1.03; 95% CI: 0.93, 1.15). Neither vitamin E nor vitamin C supplementation had effects on other site-specific cancers overall. Stratification by known cancer risk factors, history of cancer, other randomized treatment, and follow-up time showed no significant interactions. CONCLUSION: In this large-scale randomized trial in men, vitamin E and C supplementation had no immediate or long-term effects on the risk of total cancers, prostate cancer, or other site-specific cancers. This trial was registered at clinicaltrials.gov as NCT00270647. Written by: Wang L, Sesso HD, Glynn RJ, Christen WG, Bubes V, Manson JE, Buring JE, Gaziano JM. Are you the author? Divisions of Preventive Medicine, Aging, Department of Medicine, Brigham and Women's Hospital and Harvard Medical School, Boston, MA; Massachusetts Veterans Epidemiology Research and Information Center, VA Boston Healthcare System, Boston, MA; Department of Ambulatory Care and Prevention Harvard Medical School, Boston, MA; Department of Epidemiology, Harvard School of Public Health, Boston, MA. Reference: Am J Clin Nutr. 2014 Jul 9. pii: ajcn.085480. doi: 10.3945/​ajcn.114.085480 PubMed Abstract PMID: 25008853 UroToday.com Prostate Cancer Section × Login Login to update email address, newsletter preferences and use bookmarks. Email Password Login Forgot Password? Sign Up Free",
+          "sha256_10": "82cf7f2c44",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "Verifying the medical efficacy of specific dietary supplements (α-tocopheryl acetate and vitamin C) on prostate cancer risk requires consulting clinical trial data, medical literature, and scientific consensus."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Taking 400mg of α-tocopheryl acetate in combination with vitamin C reduces the risk of prostate cancer.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:45:12.935958+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 31706,
+        "output_tokens": 4292
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 110,
+          "output_tokens": 348
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 151,
+          "output_tokens": 266
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 350,
+          "output_tokens": 98
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8186,
+          "output_tokens": 766
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6676,
+          "output_tokens": 675
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8179,
+          "output_tokens": 1266
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8054,
+          "output_tokens": 873
+        }
+      ]
+    }
+  }
+}

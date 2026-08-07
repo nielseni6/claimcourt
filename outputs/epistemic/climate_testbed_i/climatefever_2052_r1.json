@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2052",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 3,
+    "claim": "Nor is there any evidence that levels as high as 7,000 ppm of CO2 did or could cause ocean acidity.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "No credible scientific body or peer-reviewed research disputes the causal link between elevated CO2 and ocean acidification; the claim originates from climate-contrarian blogs and misrepresents paleoceanographic data.",
+      "Only climate-contrarian blogs and rhetoric; no peer-reviewed oceanographic, geochemical, or relevant scientific body disputes CO2-driven ocean acidification.",
+      "The entire mainstream oceanographic and geochemical community, including the IPCC (AR5, AR6), NOAA, the Royal Society, and all major oceanographic bodies; no credible expert or society endorses the claim.",
+      "The global scientific consensus, including oceanographers, geochemists, the IPCC, NOAA, and major scientific societies.",
+      "The overwhelming consensus of oceanographers, geochemists, and scientific organizations such as the IPCC, NOAA, and the Royal Society."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The global scientific consensus, including oceanographers, geochemists, the IPCC, NOAA, and major scientific societies.",
+        "would_settle": "Basic aqueous carbonate chemistry equations and paleoceanographic proxy records, which already definitively settle the matter.",
+        "justification": "The chemical mechanism by which dissolved CO2 lowers ocean pH is a fundamental, textbook scientific fact, and paleoceanographic evidence confirms that past high-CO2 periods caused ocean acidification. The claim that there is 'no evidence' is demonstrably false and contradicts established chemistry and geology."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The entire mainstream oceanographic and geochemical community, including the IPCC (AR5, AR6), NOAA, the Royal Society, and all major oceanographic bodies; no credible expert or society endorses the claim.",
+        "would_settle": "Already settled by over a century of carbonate chemistry, laboratory experiments, natural CO2 seep observations, paleoceanographic records (e.g., PETM), and modern pH measurements; no further evidence is needed to refute the claim.",
+        "justification": "The claim that there is no evidence that 7,000 ppm CO2 did or could cause ocean acidification is contradicted by overwhelming, consilient evidence from fundamental chemistry, direct experiments, natural analogs, paleorecords, and modern observations, all confirming that elevated CO2 drives ocean acidification at any concentration."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The overwhelming consensus of oceanographers, geochemists, and scientific organizations such as the IPCC, NOAA, and the Royal Society.",
+        "would_settle": "It is already settled by fundamental laws of chemical equilibrium (CO2 hydration and dissociation) and paleoceanographic evidence of ocean acidification during past high-CO2 periods.",
+        "justification": "Basic chemistry dictates that dissolving CO2 in water increases hydrogen ion concentration (acidity), and paleoclimate records from high-CO2 eras show clear evidence of ocean acidification."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Only climate-contrarian blogs and rhetoric; no peer-reviewed oceanographic, geochemical, or relevant scientific body disputes CO2-driven ocean acidification.",
+        "would_settle": "The underlying carbonate chemistry is textbook and experimentally verified; paleoceanographic records from high-CO2 intervals (e.g., PETM, early Eocene) already show dissolution horizons, shoaled lysoclines, and benthic extinctions consistent with acidification, directly refuting the claim.",
+        "justification": "The claim contradicts well-established aqueous CO2 chemistry, modern observational records of declining surface-ocean pH, and paleoceanographic evidence from past high-CO2 intervals, all of which confirm that elevated CO2 — including at 7,000 ppm — drives ocean acidification. It is a contrarian talking point with no credible scientific support."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "No credible scientific body or peer-reviewed research disputes the causal link between elevated CO2 and ocean acidification; the claim originates from climate-contrarian blogs and misrepresents paleoceanographic data.",
+        "would_settle": "A peer-reviewed study demonstrating that seawater chemistry fundamentally changes at 7,000 ppm CO2 to prevent the formation of carbonic acid, or a replicated experiment showing no pH decline at that concentration, would be required to overturn the established chemistry.",
+        "justification": "The fundamental carbonate chemistry linking CO2 to ocean acidification is a century-old, textbook-settled fact, and paleoceanographic records from high-CO2 periods like the PETM show clear acidification signatures, not their absence."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is overwhelming evidence that elevated atmospheric CO2 causes ocean acidification. The underlying chemistry (CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−) has been understood for over a century and is textbook. Laboratory experiments directly demonstrate pH decline with rising dissolved CO2. Natural CO2 seep sites (e.g., Ischia, Italy; Papua New Guinea) show in-situ acidification and associated biotic impacts. Paleoceanographic records from the Paleocene-Eocene Thermal Maximum (~56 Mya, when CO2 rose to roughly 1,000–2,000 ppm) show clear geochemical signatures of ocean acidification, including carbonate dissolution horizons and carbon isotope excursions. Modern observations document a surface-ocean pH decline of approximately 0.1 units since pre-industrial times, consistent with anthropogenic CO2 uptake. This is affirmed across IPCC AR5 and AR6, the U.S. National Oceanic and Atmospheric Administration, the Royal Society, and consensus statements from major oceanographic bodies. Even at 7,000 ppm — a level not seen on Earth for hundreds of millions of years — the carbonate chemistry would predict substantial acidification; no credible mechanism has been proposed that would prevent this.",
+      "dispute_summary": "The claim itself originates from climate-contrarian literature and is not supported by any peer-reviewed oceanographic or geochemical body. Specific contrarian arguments have cited the early Eocene or other warm intervals, sometimes claiming CO2 reached 7,000 ppm without acidification; these claims misrepresent the paleoceanographic literature, which actually documents dissolution events, shoaled lysoclines, and benthic foraminiferal extinctions coincident with those CO2 rises. No working oceanographer, geochemist, or relevant scientific society endorses the proposition that high CO2 does not acidify seawater.",
+      "belief_origin": "The claim appears to be a contrarian talking point circulated in skeptic blogs and certain political discourse, often tied to attempts to dismiss modern ocean acidification concerns. It likely stems from cherry-picked or misread paleoclimate literature, confusion between 'acidic' (low pH) and 'less alkaline' (still above pH 7), and a rhetorical strategy of citing extreme past CO2 levels to imply modern concerns are overblown. The 7,000 ppm figure is sometimes invoked from speculative early-Eocene reconstructions, but the actual evidence from those intervals supports, rather than refutes, CO2-driven acidification.",
+      "dispute_credibility": 3.0,
+      "note": "This claim denies well-established aqueous chemistry and a phenomenon confirmed by laboratory, observational, and geological evidence. It carries essentially no credibility within the relevant scientific communities and functions as a denialist framing rather than a genuine scientific dispute."
+    }
+  },
+  "manifest": {
+    "task": "Nor is there any evidence that levels as high as 7,000 ppm of CO2 did or could cause ocean acidity.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:57:28.852538+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5080,
+        "output_tokens": 3887
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 452,
+          "output_tokens": 1403
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 872,
+          "output_tokens": 183
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 886,
+          "output_tokens": 602
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1025,
+          "output_tokens": 455
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 925,
+          "output_tokens": 760
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 920,
+          "output_tokens": 484
+        }
+      ]
+    }
+  }
+}

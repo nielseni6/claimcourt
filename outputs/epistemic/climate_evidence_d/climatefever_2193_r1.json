@@ -1,0 +1,394 @@
+{
+  "claim_id": "climatefever_2193",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "In the last 35 years of global warming, the sun has shown a slight cooling trend.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "No credible scientific dispute exists; the claim aligns with established climate science and satellite TSI measurements.",
+      "None in the reliable evidence.",
+      "no credible scientific dispute"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "None in the reliable evidence.",
+        "would_settle": "Continuous satellite measurements of Total Solar Irradiance (TSI) since the late 1970s.",
+        "justification": "Reliable scientific consensus and satellite data confirm that solar energy output has not increased over the past few decades, instead showing a flat to slightly cooling trend while global temperatures have risen rapidly.",
+        "cited_items": [
+          1
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "no credible scientific dispute",
+        "would_settle": "already settled by satellite TSI records and IPCC assessments",
+        "justification": "NOAA Climate.gov states there has been no significant net change in the Sun's energy output from the late 1970s to present, and multiple satellite-based total solar irradiance composites show a slight decline or flat trend during the period of rapid global warming.",
+        "cited_items": [
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Satellite measurements of solar irradiance show that while global temperatures have rapidly risen over the last several decades, solar activity has shown no significant net increase and has instead exhibited a slight cooling or downward trend.",
+        "cited_items": [
+          1,
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 92.0,
+        "disputed_by": "No credible scientific dispute exists; the claim aligns with established climate science and satellite TSI measurements.",
+        "would_settle": "A direct citation of satellite-era TSI composite data (e.g., PMOD, ACRIM, or SORCE) showing the trend from ~1990 to present, combined with IPCC AR6 radiative forcing assessment, would conclusively settle this.",
+        "justification": "NOAA (tier A) explicitly states there has been no significant net change in the Sun's energy output since the late 1970s, and multiple satellite TSI composites show a flat-to-slightly-declining trend over the past ~35 years, consistent with IPCC AR6 finding of slightly negative solar radiative forcing over recent decades.",
+        "cited_items": [
+          1
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "NOAA Climate.gov explicitly states there has been no significant net change in the Sun's energy output from the late 1970s to the present, and the IPCC reports a negligible or slightly negative solar radiative forcing in recent decades, confirming a slight cooling or flat trend in solar activity during a period of rapid global warming.",
+        "cited_items": [
+          1
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Multiple satellite-based total solar irradiance (TSI) composites, including PMOD and ACRIM, show no significant positive trend in solar output since the late 1970s. The Intergovernmental Panel on Climate Change (IPCC) AR6 and predecessor reports conclude that changes in solar irradiance have contributed a negligible or slightly negative radiative forcing over recent decades, making the sun an extremely unlikely driver of the observed surface warming since the 1980s.",
+      "dispute_summary": "There is no credible scientific dispute to the claim. While some older or non-specialist arguments attempt to attribute modern warming to solar activity, the instrumental record of TSI from space-borne radiometers consistently shows a slight decline or flat trend during a period of rapid global temperature increase. The scientific consensus, as reflected in IPCC assessments, is that solar variability has played a minimal role in recent warming.",
+      "belief_origin": "The persistent public belief that the sun is responsible for modern warming likely originates from a conflation of timescales: solar variability was a significant driver of pre-industrial climate changes (e.g., the Little Ice Age). Additionally, early satellite records (pre-PMOD adjustments) initially suggested a rising TSI trend, which was later corrected. Motivated messaging from climate-skeptic groups has amplified these outdated or misinterpreted data points.",
+      "dispute_credibility": 0.0,
+      "note": "The claim is a settled scientific fact. The 'dispute' exists only in non-expert public discourse and is not supported by the instrumental record or the consensus of climate science bodies."
+    },
+    "dossier": {
+      "claim_id": 4,
+      "queries": [
+        "solar activity trend last 35 years",
+        "sun cooling trend during global warming",
+        "solar forcing increased global warming fact check",
+        "sun warming trend last 35 years debunked",
+        "In the last 35 years of global warming, the sun has shown a slight cooling trend. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:51:26.122353+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.climate.gov/news-features/features/short-term-cooling-warming-planet",
+          "title": "Short-term Cooling on a Warming Planet | NOAA Climate.gov",
+          "tier": "A",
+          "text": "Short-term Cooling on a Warming Planet | NOAA Climate.gov Skip to main content \"There IS a problem with global warming,\" one headline recently quipped, \"it stopped in 1998.\" Making the same argument about declining temperatures since 1998, another headline proclaimed, \"Alarmists still heated even as world cools.\" These articles suggest that climate scientists have misled the public. While climatologists warn that greenhouse gas emissions from burning fossil fuels are warming our planet, some people argue that Earth is actually cooling: they point to declining temperatures since 1998 as \"proof\" that global warming has stopped. But this argument about global cooling begs an important question: Why measure temperatures since 1998? Why not 1997 or 1999? Global temperature anomalies from 1992 through 2008 as estimated by the Hadley Centre. Temperatures are shown as the difference from the 1961-1990 average. The colored lines drawn on the graph illustrate how temperatures for 1997, 1998, and 1999 compare to 2008. The answer might lie in the fact that 1998 was arguably the warmest year on record. \"The reason we had such a warm 1998 is that we had a very, very strong El Niño, probably one of the strongest El Niños of the twentieth century,\" explains David Easterling, Chief of the Scientific Services Division at NOAA's National Climatic Data Center. \"If you have a very strong El Niño-an extensive swath of the ocean's surface with much-warmer-than-average temperatures-that tends to warm the globally averaged air surface temperature.\" David Easterling of NOAA’s National Climatic Data Center. If global temperatures from subsequent years are compared to those of 1998, warming since that time is certainly difficult to detect. Easterling himself pointed out in a 2009 paper that a linear trend line from 1998 to 2008 shows no statistically significant trend up or down. While a straight line drawn from 1998 to 2008 does indicate that 2008 was cooler, a line from 1999 to 2008 shows that the planet warmed, and a line from 1997 to 2008 is almost flat. But Easterling doesn't advocate starting the measurements from either of those years. Instead, he suggests looking at the bigger picture. \"The bottom line is that current temperatures are way above the long-term average,\" Easterling says. The United Kingdom's Met Office and the World Meteorological Organization concur; in December 2009, the organizations described the first decade of the twenty-first century as by far the warmest on record. Average global temperature anomalies by decade, estimated by the Hadley Centre, shown as the difference from the 1961 – 1990 average. Vertical lines indicate the upper and lower 95% uncertainty ranges for each decade. The cooling argument is challenged even further in that not every estimate pegs 1998 as the warmest year. One group of climate researchers instead finds 2005 to be the warmest year. The difference doesn't result from error or whim, but from the inherent difficulty in measuring global temperatures. The Challenge of Measuring the Past Michael Schlesinger, of the University of Illinois at Urbana-Champaign. Michael Schlesinger is a professor in the Department of Atmospheric Sciences at the University of Illinois at Urbana-Champaign, and he has devoted almost four decades to studying global climate. He has worked extensively with global temperature records, and he recognizes their limitations. \"The observations of temperature over Earth were not made for the purpose of climate, they were made for the purpose of weather,\" he says. People naturally built weather stations where weather conditions would affect human activity, which excluded sparsely populated or rarely traveled areas. The addition of new weather stations over the years has enhanced recent temperature records, but not historical records. Meanwhile, some older weather stations have been moved, for instance, from city centers to airports. More importantly, the weather stations have focused on land even though oceans cover 70 percent of our planet. \"Earth is unique in our solar system in that it has an ocean,\" Schlesinger explains. \"The atmosphere stirs the ocean by wind, and as warm surface waters mix with cooler waters below, they take heat away from the surface. This reduces the amount of surface warming that would occur if Earth were all land.\" This complicates the task of calculating a representative average temperature for the entire globe, and different research groups choose different methods to account for the complexities. \"If you had the ability to uniformly distribute thermometers over the planet, and gather measurements from this regular grid, then I think everybody would analyze the data in the same way,\" Schlesinger says. On our real world, however, climatologists must work with \"a hodgepodge of measurements over the continents.\" Not surprisingly, climatologists have developed more than one approach to understanding historical temperature records based on weather station measurements. Global temperature anomalies estimated by NASA’s Goddard Institute for Space Studies (GISTEMP) and the UK Met Office and the University of East Anglia’s Climatic Research Unit (HadCRUT3). The consistently higher temperature indicated by GISTEMP is the result of the two groups measuring anomalies from different base periods: GISTEMP values show how much the world has warmed compared to the average from 1951 – 1980 while HadCRUT3 values show the change from the 1961 – 1990 average. Differences in how each group calculates global temperature result in differences in each year’s ranking. HadCRUT3 lists 1998 as the warmest year, followed by 2005 and 2003. GISTEMP shows 2005 as the warmest year, followed by 2007 and 1998. Two of the world's foremost global temperature data sets are from the Hadley Centre in the United Kingdom, and the NASA Goddard Institute for Space Sciences (GISS) in the United States. Both groups use a combination of land-surface air temperature an",
+          "sha256_10": "cea83eaa50",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climate.gov/news-features/climate-qa/couldnt-sun-be-cause-global-warming",
+          "title": "Couldn't the Sun be the cause of global warming? | NOAA Climate.gov",
+          "tier": "A",
+          "text": "Couldn't the Sun be the cause of global warming? | NOAA Climate.gov Skip to main content If the Sun were to intensify its energy output then, yes, it would warm our world. Indeed, sunspot data indicate there was a small increase in the amount of incoming sunlight between the late 1800s and the mid-1900s that experts estimate contributed to at most up to 0.1°C of the 1.0°C (1.8°F) of warming observed since the pre-industrial era. However, there has been no significant net change in the Sun’s energy output from the late 1970s to the present, which is when we have observed the most rapid global warming. Learn more . The peaks and valleys in solar geomagnetic activity since 1900, based on the number of sunspots observed on the face of the Sun each day (orange dots). The Sun's activity increased in the early half of the twentieth century, but it can't be responsible for warming over the past 50 years. Graph by NOAA Climate.gov, based on data from the WDC-SILSO, Royal Observatory of Belgium. A second reason that scientists have ruled out a significant role for the Sun in global warming is that if the Sun’s energy output had intensified, we would expect all layers of Earth’s atmosphere to have warmed. But we don’t see that. Rather, satellites and observations from weather balloons show warming in the lower atmosphere (troposphere) and cooling in the upper stratosphere (stratosphere)—which is exactly what we would expect to see as a result of increasing greenhouse gases trapping heat in the lower atmosphere. Scientists regard this piece of evidence as one of several “smoking guns” linking today’s global warming to human-emitted, heat-trapping gases. References Kopp, G., Krivova, N., Wu, C. J., & Lean, J. (2016). The Impact of the Revised Sunspot Record on Solar Irradiance Reconstructions. Solar Physics, 291(9–10), 2951–2965. https://doi.org/10.1007/s11207-016-0853-x Aquila, V., Swartz, W. H., Waugh, D. W., Colarco, P. R., Pawson, S., Polvani, L. M., & Stolarski, R. S. (2016). Isolating the roles of different forcing agents in global stratospheric temperature changes using model integrations with incrementally added single forcings. Journal of Geophysical Research: Atmosphere s, 121(13), 8067–8082. https://doi.org/10.1002/2015JD023841 NEWS & FEATURES Climate Change: Incoming Sunlight 08/30/2009 Climate change: atmospheric carbon dioxide 08/28/2009 Which emits more carbon dioxide: volcanoes or human activities? 06/13/2016 If carbon dioxide hits a new high every year, why isn’t every year hotter than the last? 09/07/2019 MAPS & DATA Climate Forcing 11/19/2014 Projecting Future Climate 11/19/2014 SST - Sea Surface Temperature 03/03/2015 TEACHING CLIMATE Toolbox for Teaching Climate & Energy 02/24/2018 How Low Can You Go Challenge? Energy Efficiency 11/22/2015 U. S. Federal Crowdsourcing and Citizen Science Toolkit 11/22/2015 CLIMATE RESILIENCE TOOLKIT Arctic Oceans, Sea Ice, and Coasts 10/10/2016 Wicked Joe Coffee Goes Solar 01/10/2017 Climate Change 2023 - AR6 Synthesis Report 07/01/2024",
+          "sha256_10": "b56fbe16ec",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://science.nasa.gov/climate-change/evidence",
+          "title": "Evidence - NASA Science",
+          "tier": "A",
+          "text": "Evidence - NASA Science Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 5 min read NASA Astronaut Chris Williams Closes Out Space Station Mission article 2 days ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Technology Technology Living in Space Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, or Speakers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago 5 min read NASA’s Juno Takes Temperature of Jupiter’s Fiery Moon Io article 3 days ago Highlights 5 min read Establishing Crew Exposure Limits of Martian Dust article 4 days ago 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 1 week ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 3 weeks ago Highlights 3 min read A Million-Panel Project article 2 days ago 7 min read Lucia S. Tsaoussi, Ph.D. article 2 days ago 4 min read Olympic Mountain Glory article 3 days ago Highlights 2 min read MCMC Science article 20 hours ago 1 min read MCMC Webserver article 23 hours ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 1 min read Exoplanet Travel Bureau: Proxima Centauri b article 3 days ago 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 1 week ago Highlights 2 min read MCMC Science article 20 hours ago 1 min read Amendment 66: B.2 Heliophysics Foundational Research Step-2 Due Date Announced and Correction article 21 hours ago 1 min read Request for Information – Potential [Placeholder for Prize] article 21 hours ago Highlights 2 min read Michael T. Lippert article 1 day ago 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 5 days ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 1 week ago Highlights 1 min read Request for Information – Potential [Placeholder for Prize] article 21 hours ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 2 min read Robotic Servicing Mission Launches with NASA Support article 3 days ago Highlights 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Highlights 5 min read NASA to Support Blue Origin New Glenn Rocket Testing, Advance Artemis article 1 day ago 2 min read Look for NASA+ Now Streaming on Amazon Fire TV article 2 days ago 2 min read NASA to Showcase Agency’s Newest Wind Tunnel in Virginia article 3 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago Explore This Section Evidence There is unequivocal evidence that Earth is warming at an unprecedented rate. Human activity is the principal cause. En español Takeaways While Earth’s climate has changed throughout its history , the current warming is happening at a rate not seen in the past 10,000 years. According to the Intergovernmental Panel on Climate Change ( IPCC ), \"Since systematic scientific assessments began in the 1970s, the influence of human activity on the warming of the climate system has evolved from theory to established fact.\" 1 Scientific information taken from natural sources (such as ice cores, rocks, and tree rings) and from modern equipment (like satellites and instruments) all show the signs of a changing climate",
+          "sha256_10": "4eadcfac02",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://weather.plus/sun-1700.html",
+          "title": "The solar activity since 1700 - weather.plus",
+          "tier": "C",
+          "text": "﻿ The solar activity since 1700 - weather.plus 72.76.96.172 ▸ Current sunspots ▸ Annual solar activity ▸ Solar cycles ▸ Solar activity since 1700 ▸ Historical solar activity ▸ Predicting the sun activity ▸ Solar irradiance Climate anomaly: ▸ June 2026: 0.78°C Sunspots: ▸ 24th Jul: 107 25th Jul: ca. 103 Current solar activity, sunspot index and sunspot numbers, Observation of sunspots and solar activity forecast, prediction of the solar activity. Sunspots in the northern hemisphere and sunspots of the southern hemisphere. sunspot numbers since 1700, daily sunspot numbers since 1818. solar activity diagram, sun cycle diagrams, strong sun cycle, weak sun cycle. historical solar activity, old solar activity, new definition of solar activity. Galileo Galilei and Wolf. forecast of the next sun cycle, forecast of the next solar cycle, comparing the sun cycles. 22 year Hale cycle, 11 year Schwabe cycle, magnetic polarity, 2300 - 2400 years Hallstatt cycle, 55 years Yoshimura, 85 years Gleißberg cycle, 180 - 210 years Seuss cycle, 180 - 210 years de-Vries cycle, 1470 years cycle of Bond- and Dansgaard-Oeschger events, intensity of the solar wind, solar activity of suns backside. Maunder Minimum, Dalton Minimum, Modern Maximum, Oort Minimum, Mittelalterliches Maximum, Wolf Minimum, Spoerer Minimum. Flares and aurora, space weather, Observatory, solar telescope, SDO, Satellites, brightness of the sun, geomagnetical storms. The Zeeman Effect describes the solar magnetic field as the driver of the sunspots. Royal Observatory of Belgium by the World Data Center. The solar activity since 1700 The last solar cycles The following diagram shows the solar activity for the last 30 years. Note: On 1st July 2015, the sunspot index has been replaced by a homogenized version ( ▸ comparing old and new ). For more information, see ▸ SIDC/SILSO . Fig.1: The daily sunspot index and its monthly and annual average. The solar activity since 1820 This diagram shows the index of the solar activity since 1820 (Source: ▸ SIDC ). The light green line displays the daily values. The green and dark green line shows the monthly and annual average. Also added the average for 5.5 years (red) and 30 years (blue). Fig.2: Solar activity since 1820 and its daily, monthly, annual, 5.5 years and 30 years smoothing average. The solar activity since 1700 For a historical overview the following diagram shows the solar activity since 1700. The monthly average is available since 1749. Fig.3: Solar activity since 1700. ﻿ ← Back ↑ Top of the page MORE THEMES WEATHER GLOBAL WEATHER CLIMATE SUN Weather observations Extreme weather Global temperatures Current sunspots Water temperature Extreme heat Troposphere Annual solar activity Storm glass Extreme cold Weather history Solar activity since 1700 Station Niederlemp Extreme storms Climate of the decades Historical solar activity Station Ziegelhausen Extreme rain Climate anomalies Predicting the sun activity Wind scales Tropopause NAO Index Solar irradiance Ozon AMO Index AO Index More on our sitemap... weather.plus P.O.Box 1206, 55280 Nierstein, Germany Email: in f o@ wea ther .p l u s © tempsvrai.com 1992-2026 All rights reserved.",
+          "sha256_10": "a144427552",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://medium.com/data-science/the-solar-cycle-s-history-data-analysis-and-trend-forecasting-644bf33b7ed7",
+          "title": "The Solar Cycle(s): History, Data Analysis and Trend Forecasting",
+          "tier": "C",
+          "text": "# The Solar Cycle(s): History, Data Analysis and Trend Forecasting. ## A brief article on the Solar Cycles, the history behind their observation, data analysis and time series forecasting for the incoming solar maximum in 2025–2026 and the next decades. You have probably heard about the 11-year Solar Cycle and about solar maximums and minimums at some point in your life — every 11 years, solar activity peaks, with more auroras in the poles and more noise to electronic devices. A solar cycle: a montage of ten years’ worth of Yohkoh SXT images, demonstrating the variation in solar activity during a solar cycle, from after August 30, 1991, to September 6, 2001. This article aims to cover the background and history of solar observation, overview current methods and models, perform data analysis and model fittings on a publicly available (NOAA’s Solar Flare Index) dataset, and forecast future trends.",
+          "sha256_10": "26cec0b4ae",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.spaceweatherlive.com/en/solar-activity/solar-cycle/historical-solar-cycles.html",
+          "title": "Historical solar cycles | Solar activity | SpaceWeatherLive.com",
+          "tier": "C",
+          "text": "Historical solar cycles | Solar activity | SpaceWeatherLive.com SpaceWeatherLive .com Real-time auroral and solar activity No ads with Pro! Subscribe now Historical solar cycles The chart on this page shows the sunspot numbers since 1749. That's when the extensive recording of solar sunspot activity began. You can zoom in on this plot by selecting a time period that you wish to view. Every dataset can be toggled on or off by clicking on the corresponding description under each graph and it can be exported as a JPG, PNG, PDF or SVG file. Comparing solar cycles The chart below lets you compare several solar cycles with each other to see how the several solar cycles differ with each other and see how the current solar cycle progresses in relation to other solar cycles. The chart is shown with the current and last solar cycle, you can show/hide any solar cycle by clicking/tapping in the legend below the chart. Back to top Latest news Wednesday, 1 July 2026 X1.1 solar flare, G2 watch Thursday, 4 June 2026 G3 geomagnetic storm watch for 4 and 5 June Wednesday, 13 May 2026 Coronal hole faces Earth Previous Next More news Latest forum messages Internet Outage 3 Incoming & Unnumbered Active Regions 569 SWL site and app frozen since july 21th 18z 17 GoPro tips -which model, what settings etc 11 AR4496 2 More topics Support SpaceWeatherLive.com! A lot of people come to SpaceWeatherLive to follow the Solar activity or if there is a chance to see the aurora, but with more traffic comes higher costs to keep the servers online. If you like SpaceWeatherLive and want to support the project you can choose a subscription for an ad-free site or consider a donation. With your help we can keep SpaceWeatherLive online! No Ads on SWL Pro! Subscriptions Donations Donate Check out our merchandise Latest alerts Get instant alerts! Space weather facts Last X-flare 2026/07/04 X1.3 Last M-flare 2026/07/22 M3.6 Last geomagnetic storm 2026/07/23 Kp5+ (G1) Spotless days Last 365 days 3 days 2026 3 days (1%) Last spotless day 2026/02/24 Monthly mean Sunspot Number June 2026 94.4 -7.1 July 2026 73.1 -21.3 Last 30 days 81.9 -26.7 This day in history* Solar flares 1 2000 X1.15 2 2004 X1.02 3 2000 M5.31 4 1999 M3.44 5 2004 M3.22 Dst G 1 1981 -226 G4 2 2004 -136 G4 3 1970 -108 G4 4 1980 -88 G3 5 1972 -62 G1 *since 1994 Aurora on this day in history No observations submitted for this day in history. If you've observed the aurora and you have some amazing photos to show off, submit your observations now! Submit your aurora observation Social networks SpaceWeatherLive",
+          "sha256_10": "c6d9e259dd",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.talkingclimate.ca/p/were-in-an-ice-age-the-sun-is-cooling",
+          "title": "We're in an ice age. The sun is cooling. So what's heating the planet?",
+          "tier": "C",
+          "text": "We’re in an ice age. The sun is cooling. So what’s heating the planet? Talking Climate Subscribe Sign in Playback speed × Share post Share post at current time 0:00 / Paid episode The full episode is only available to paid subscribers of Talking Climate Subscribe to watch We’re in an ice age. The sun is cooling. So what’s heating the planet? Why orbital cycles, solar activity, and space weather don’t explain today’s warming Katharine Hayhoe Dec 12, 2025 ∙ Paid 9 1 2 Share If you’ve ever heard that today’s climate change is natural—driven by changes in the Earth’s orbit, the sun, or even “space weather”—you’re not alone. These excuses show up everywhere, from comment sections of my Facebook page to dinner table conversations. On the surface, these sciencey-sounding arguments can even sound reasonable. So in this episode o… Continue reading this post for free, courtesy of Katharine Hayhoe. Claim my free post Or purchase a paid subscription. Talking Climate Subscribe to Talking Climate for a clear-eyed and hopeful look at climate science and solutions. Receive weekly climate updates on good news, not-so-good news, ideas on things to do, and ways to join the conversation. Subscribe to Talking Climate for a clear-eyed and hopeful look at climate science and solutions. Receive weekly climate updates on good news, not-so-good news, ideas on things to do, and ways to join the conversation. Subscribe Listen on Substack App RSS Feed Appears in episode Katharine Hayhoe Recent Episodes Climate denial goes global Jul 11 • Katharine Hayhoe The Green Scam Jun 12 • Katharine Hayhoe What Earth's past tells us about our climate future Jun 5 • Katharine Hayhoe The Books That Changed How I See Climate Communication May 16 • Katharine Hayhoe When trolls explain science to scientists May 6 • Katharine Hayhoe When did caring about the planet become “un-Christian”? Mar 21 • Katharine Hayhoe The U.S. has stepped back - but global climate action is moving forward Mar 3 • Katharine Hayhoe If We Miss 1.5°C, Do We Give Up? Feb 18 • Katharine Hayhoe © 2026 Katharine Hayhoe · Privacy ∙ Terms ∙ Collection notice Start your Substack Get the app Substack is the home for great culture",
+          "sha256_10": "8ae54d6ca7",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/katharine.hayhoe/posts/the-sun-controls-our-climate-if-the-internet-says-so-it-must-be-true-rightwrongi/1569820424508004",
+          "title": "\"The sun controls our climate.\" If the internet says so, it ...",
+          "tier": "C",
+          "text": "\"The sun controls our climate.\" If the... - Katharine Hayhoe",
+          "sha256_10": "c330ffcbce",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/askscience/comments/d0gfhl/family_members_are_posting_on_facebook_that_there",
+          "title": "Family members are posting on Facebook that there has been no ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://scied.ucar.edu/learning-zone/sun-space-weather/sun-and-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.carbonbrief.org/factcheck-why-the-recent-acceleration-in-global-warming-is-what-scientists-expect",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/solar-activity-sunspots-global-warming.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.facebook.com/groups/453353528124367/posts/25689387100760995",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.neefusa.org/story/sustainability/scientific-evidence-shows-solar-energy-not-key-factor-increased-warming-over",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "In the last 35 years of global warming, the sun has shown a slight cooling trend.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:51:56.103435+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 34678,
+        "output_tokens": 4731
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 292,
+          "output_tokens": 335
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6603,
+          "output_tokens": 110
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6942,
+          "output_tokens": 1291
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6588,
+          "output_tokens": 517
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7158,
+          "output_tokens": 999
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6990,
+          "output_tokens": 1247
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 105,
+          "output_tokens": 232
+        }
+      ]
+    }
+  }
+}

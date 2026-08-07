@@ -1,0 +1,257 @@
+{
+  "claim_id": "scifact_1073",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 5,
+    "claim": "Sepsis related mortality has risen from 2009 to 2014.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Clinical researchers and epidemiologists using EHR data (e.g., Rhee et al., JAMA 2017)",
+      "Clinical researchers and epidemiologists using electronic health record (EHR) data (e.g., Rhee et al.)",
+      "Clinical researchers and epidemiologists using electronic health record data (e.g., Rhee et al., JAMA 2017) who found that when applying objective clinical criteria, sepsis incidence was stable and mortality declined, attributing the claims-based rise to upcoding.",
+      "Epidemiologists, clinical researchers, and major health agencies (e.g., the CDC)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Clinical researchers and epidemiologists using electronic health record (EHR) data (e.g., Rhee et al.)",
+        "would_settle": "Analysis of objective clinical criteria from EHRs rather than administrative billing codes to distinguish true clinical outcomes from upcoding artifacts.",
+        "justification": "While administrative billing data showed an increase due to upcoding and financial incentives, objective clinical data from electronic health records demonstrates that true sepsis incidence remained stable and in-hospital mortality actually declined from 2009 to 2014."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Clinical researchers and epidemiologists using EHR data (e.g., Rhee et al., JAMA 2017)",
+        "would_settle": "Consensus on the validity of clinical criteria vs. administrative codes for sepsis surveillance; the Rhee et al. study using objective clinical criteria directly addressing 2009-2014 largely resolved this.",
+        "justification": "Administrative claims data showed a rise in sepsis-coded mortality, but this is attributed to upcoding artifacts from financial incentives and awareness campaigns; rigorous clinical criteria demonstrate stable incidence and declining in-hospital mortality over the same period."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Epidemiologists, clinical researchers, and major health agencies (e.g., the CDC)",
+        "would_settle": "A comparison of trends using objective clinical surveillance criteria (such as electronic health record data) versus administrative billing codes.",
+        "justification": "While administrative billing data showed an increase, landmark epidemiological studies using objective clinical criteria have settled that actual sepsis-related mortality declined or remained stable during this period, with the apparent rise being a coding artifact."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "",
+        "would_settle": "Population-level sepsis mortality trends using clinical criteria (e.g., Sepsis-3 definitions applied to EHR data) rather than administrative billing codes, as demonstrated by Rhee et al. JAMA 2017 and subsequent studies.",
+        "justification": "The clinical epidemiology community has largely resolved this: the apparent rise in sepsis mortality from 2009–2014 reflected upcoding driven by financial incentives and awareness campaigns, not a true worsening of outcomes. EHR-based studies (Rhee et al., JAMA 2017) showed stable incidence and declining case-fatality rates during this period, establishing that the billing-code-based rise was a surveillance artifact."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Clinical researchers and epidemiologists using electronic health record data (e.g., Rhee et al., JAMA 2017) who found that when applying objective clinical criteria, sepsis incidence was stable and mortality declined, attributing the claims-based rise to upcoding.",
+        "would_settle": "A prospective, multi-center study applying uniform clinical sepsis criteria to all hospitalizations from 2009 to 2014, or an independent audit of death certificates and medical records to determine true sepsis-attributable mortality trends.",
+        "justification": "The claim is actively contested: administrative billing data show a rise, but clinical studies using consistent EHR-based criteria indicate no increase in incidence and a decline in mortality, suggesting the apparent rise is a surveillance artifact from changing coding practices."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Administrative claims data (e.g., ICD billing codes from databases like the National Inpatient Sample) from 2009 to 2014 showed a marked increase in sepsis-coded incidence and sepsis-related mortality. This data was widely cited in public health reports, advocacy campaigns, and media during that era, supporting the claim if interpreted strictly through the lens of hospital billing records and death certificates.",
+      "dispute_summary": "Clinical researchers and epidemiologists dispute this claim based on electronic health record (EHR) data. Landmark studies (most notably Rhee et al., JAMA 2017, which specifically analyzed the 2009-2014 timeframe) found that when using objective clinical criteria rather than billing codes, sepsis incidence remained stable and in-hospital mortality (the case-fatality rate) actually declined. Experts attribute the claims-based rise to 'upcoding' driven by financial incentives, quality reporting mandates (like CMS core measures), and heightened awareness, rather than a true worsening of patient outcomes.",
+      "belief_origin": "The belief originates from a heavy reliance on administrative billing data, which is highly sensitive to changes in coding practices. As sepsis awareness campaigns grew and hospitals faced financial penalties and rewards tied to sepsis coding, the frequency of sepsis diagnoses in claims databases artificially inflated. This created a surveillance artifact that mimicked a worsening epidemic, even as actual improvements in critical care and early recognition were driving survival rates up.",
+      "dispute_credibility": 90.0,
+      "note": "The claim represents a classic epidemiological surveillance artifact. While the absolute number of billing records mentioning sepsis rose, the actual clinical risk of dying once sepsis develops (case-fatality rate) decreased during this period. The dispute is considered the settled consensus among modern critical care researchers and clinical epidemiologists."
+    }
+  },
+  "manifest": {
+    "task": "Sepsis related mortality has risen from 2009 to 2014.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:54:33.754657+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3729,
+        "output_tokens": 9898
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 308,
+          "output_tokens": 2919
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 639,
+          "output_tokens": 773
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 666,
+          "output_tokens": 652
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 742,
+          "output_tokens": 535
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 681,
+          "output_tokens": 3917
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 693,
+          "output_tokens": 1102
+        }
+      ]
+    }
+  }
+}

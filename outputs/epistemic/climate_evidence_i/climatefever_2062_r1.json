@@ -1,0 +1,400 @@
+{
+  "claim_id": "climatefever_2062",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Global warming is increasing the magnitude and frequency of droughts and floods.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "true": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "IPCC AR6 (low confidence in global-scale trends for fluvial flood magnitude/frequency and meteorological drought trends); peer-reviewed studies showing regionally mixed flood trends (Blöschl et al. 2019; Gudmundsson et al. 2021) and dataset-sensitive drought trends; hydrologists noting observational records are too short and confounded by land-use change to detect a global climate signal for floods and droughts uniformly.",
+      "IPCC AR6 and hydrological research (e.g., Blöschl et al., Gudmundsson et al.)",
+      "IPCC AR6 assigns only low confidence to global-scale trends in fluvial flood magnitude/frequency and notes regionally mixed drought trends (increases in Mediterranean, western North America, southern Africa; decreases in northern Eurasia, parts of Australia). Peer-reviewed work (Blöschl et al. 2019; Gudmundsson et al. 2021) shows flood trends are regionally heterogeneous. Observational drought datasets are sensitive to methodology (PDSI vs SPI).",
+      "Nuances in IPCC confidence levels regarding global-scale fluvial flood trends and meteorological droughts, which show regional heterogeneity and are confounded by land-use changes.",
+      "The dispute map notes that IPCC AR6 assigns low confidence to global-scale trends in river flood magnitude/frequency and global meteorological drought trends, citing regional heterogeneity. However, the claim is about increasing magnitude and frequency of droughts and floods generally, which is supported by the physical mechanism and heavy precipitation trends."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "Nuances in IPCC confidence levels regarding global-scale fluvial flood trends and meteorological droughts, which show regional heterogeneity and are confounded by land-use changes.",
+        "would_settle": "Longer, high-resolution global observational records and hydrological modeling that cleanly isolate climate signals from land-use and infrastructure confounders for specific flood and drought subtypes.",
+        "justification": "Major scientific institutions and peer-reviewed studies confirm that global warming intensifies the hydrological cycle, leading to more frequent and severe extreme wet events (pluvials/heavy precipitation) and evapotranspiration-driven droughts, despite regional heterogeneity in specific river-flood trends.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          7
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "IPCC AR6 (low confidence in global-scale trends for fluvial flood magnitude/frequency and meteorological drought trends); peer-reviewed studies showing regionally mixed flood trends (Blöschl et al. 2019; Gudmundsson et al. 2021) and dataset-sensitive drought trends; hydrologists noting observational records are too short and confounded by land-use change to detect a global climate signal for floods and droughts uniformly.",
+        "would_settle": "Longer, homogeneous global hydrological records; improved attribution studies that separate climate signals from land-use change, reservoir construction, and urbanization; consistent regional-scale assessments aggregated with standardized methodologies.",
+        "justification": "While heavy precipitation events are increasing globally (high confidence) and NASA confirms more frequent major droughts and pluvials, IPCC assigns low confidence to global trends in river flood magnitude/frequency and meteorological droughts due to strong regional heterogeneity and confounding factors. The claim oversimplifies regionally divergent trends.",
+        "cited_items": [
+          0,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "IPCC AR6 and hydrological research (e.g., Blöschl et al., Gudmundsson et al.)",
+        "would_settle": "A clear global scientific consensus or updated IPCC assessment establishing a uniform, monotonic global increase in both fluvial floods and meteorological droughts rather than highly regionalized and heterogeneous trends.",
+        "justification": "While NASA and some studies report increases in extreme wet and dry events globally, the IPCC and broader hydrological literature indicate low confidence in global-scale increases in river floods and meteorological droughts due to strong regional variation.",
+        "cited_items": [
+          0,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 55.0,
+        "disputed_by": "IPCC AR6 assigns only low confidence to global-scale trends in fluvial flood magnitude/frequency and notes regionally mixed drought trends (increases in Mediterranean, western North America, southern Africa; decreases in northern Eurasia, parts of Australia). Peer-reviewed work (Blöschl et al. 2019; Gudmundsson et al. 2021) shows flood trends are regionally heterogeneous. Observational drought datasets are sensitive to methodology (PDSI vs SPI).",
+        "would_settle": "A more precise claim — e.g., that climate change is intensifying heavy precipitation and 'hot droughts' via increased evapotranspiration, and is increasing flood/drought frequency in specific regions — would be settled. The unqualified global claim as written is not.",
+        "justification": "The NASA-led study (Tier A) and multiple Tier C sources support the directional claim, but the dispute map accurately reflects that IPCC AR6 gives only low confidence to global-scale flood trends and mixed regional drought trends. The claim's strong, unqualified form outpaces the actual scientific consensus, which is regionally and category-specific.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "The dispute map notes that IPCC AR6 assigns low confidence to global-scale trends in river flood magnitude/frequency and global meteorological drought trends, citing regional heterogeneity. However, the claim is about increasing magnitude and frequency of droughts and floods generally, which is supported by the physical mechanism and heavy precipitation trends.",
+        "would_settle": "A global meta-analysis of flood and drought trends that explicitly separates meteorological, agricultural, and hydrological drought types and fluvial vs. pluvial flooding, with clear attribution to anthropogenic forcing.",
+        "justification": "The claim is broadly supported by the physical mechanism (Clausius-Clapeyron) and evidence that heavy precipitation events and 'hot droughts' are increasing. NASA-led study [0] confirms major droughts and pluvials are occurring more often. While regional variability exists, the directional claim is settled by consensus science.",
+        "cited_items": [
+          0,
+          2,
+          3,
+          5,
+          7
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "The claim has strong partial support but is oversimplified. IPCC AR6 (2021) states with high confidence that heavy precipitation events have become more frequent and more intense since the 1950s over most land areas, and with medium confidence that anthropogenic climate change has increased the proportion of the most intense river floods globally. The physical mechanism (Clausius-Clapeyron: ~7% more atmospheric moisture per °C of warming) is well-established. For droughts, IPCC AR6 finds medium confidence that meteorological and agricultural droughts have increased in some regions (Mediterranean, western North America, southern Africa, parts of South America) and decreased in others (northern Eurasia, parts of Australia), with high confidence that climate change is intensifying 'hot droughts' through increased evapotranspiration even where precipitation is stable. Major scientific bodies (WMO, NOAA, NASA, national academies) broadly endorse the directional claim, particularly for heavy precipitation and compound flooding.",
+      "dispute_summary": "The dispute is not about whether climate change affects extremes, but about the precision of the claim. IPCC AR6 explicitly assigns 'low confidence' to global-scale trends in the magnitude and frequency of fluvial (river) floods, citing strong regional heterogeneity and confounding from land-use change, reservoir construction, urbanization, and natural variability. For meteorological droughts globally, IPCC also gives low confidence in a clear monotonic trend. Peer-reviewed work (e.g., Blöschl et al. 2019 in Nature; Gudmundsson et al. 2021) shows flood trends are regionally mixed — increasing in parts of Europe, Asia, and the Arctic, but decreasing or unchanged in parts of North America, Australia, and Africa. Some hydrologists argue that observational flood records are too short and confounded to detect a climate signal at the global scale. The drought literature (e.g., Sheffield et al. 2012; Dai 2013) has long shown that global drought trends in observational datasets are sensitive to the dataset and methodology used (e.g., PDSI vs. SPI).",
+      "belief_origin": "The simplified 'more floods and more droughts' framing has been amplified by media coverage of individual extreme events (often with attribution studies cited out of context), political messaging on both sides, and the intuitive appeal of a single-cause narrative. The underlying science is more nuanced: climate change is shifting the probability distribution of extremes (making the tails fatter) and changing their character (e.g., flash droughts, compound events, rainfall intensity), but it is not uniformly increasing flood or drought frequency everywhere. The belief that the claim is fully settled in its strong form outpaces the IPCC's actual confidence assessments, which are regionally and category-specific.",
+      "dispute_credibility": 42.0,
+      "note": "The claim is directionally correct for heavy precipitation and for drought intensification via evapotranspiration, but is oversimplified as stated. A careful expert reviewer would distinguish: (1) heavy precipitation events — well-supported increase; (2) river floods globally — low confidence in uniform trend, medium confidence in intensification of the most extreme; (3) meteorological droughts globally — low confidence in uniform trend, medium confidence in regional increases; (4) 'hotter' droughts — high confidence. The dispute is genuine but narrow: it concerns the global uniformity and the confounded observational record, not the underlying physics or the regional directional findings."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "global warming increasing droughts and floods",
+        "climate change drought flood frequency magnitude",
+        "global warming droughts floods debunked",
+        "global warming not increasing droughts and floods",
+        "Global warming is increasing the magnitude and frequency of droughts and floods. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:52:56.365259+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.nasa.gov/centers-and-facilities/goddard/warming-makes-droughts-extreme-wet-events-more-frequent-intense",
+          "title": "Warming Makes Droughts, Extreme Wet Events More ...",
+          "tier": "A",
+          "text": "Warming Makes Droughts, Extreme Wet Events More Frequent, Intense - NASA Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Featured 5 min read NASA Astronaut Chris Williams Closes Out Space Station Mission article 2 days ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-Rex Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Energy Dark Matter Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Research Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Living in Space Lunar Surface Technology Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, Speakers & Flyovers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events News Releases Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Events Upcoming Launches & Landings Virtual Guest Program Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Featured 3 min read Hubble Spies One-Sided Spiral article 1 day ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago 5 min read NASA’s Juno Takes Temperature of Jupiter’s Fiery Moon Io article 3 days ago Highlights 5 min read Establishing Crew Exposure Limits of Martian Dust article 4 days ago 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 1 week ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 3 weeks ago Highlights 3 min read A Million-Panel Project article 2 days ago 7 min read Lucia S. Tsaoussi, Ph.D. article 2 days ago 4 min read Olympic Mountain Glory article 3 days ago Highlights 2 min read MCMC Science article 24 hours ago 1 min read MCMC Webserver article 1 day ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago Featured 3 min read Hubble Spies One-Sided Spiral article 1 day ago 1 min read Exoplanet Travel Bureau: Proxima Centauri b article 3 days ago 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 1 week ago Highlights 2 min read MCMC Science article 24 hours ago 1 min read Amendment 66: B.2 Heliophysics Foundational Research Step-2 Due Date Announced and Correction article 1 day ago 1 min read Request for Information – Potential [Placeholder for Prize] article 1 day ago Highlights 2 min read Michael T. Lippert article 1 day ago 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 5 days ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 1 week ago Highlights 1 min read Request for Information – Potential [Placeholder for Prize] article 1 day ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 2 min read Robotic Servicing Mission Launches with NASA Support article 3 days ago Featured 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Featured 5 min read NASA to Support Blue Origin New Glenn Rocket Testing, Advance Artemis article 1 day ago 2 min read Look for NASA+ Now Streaming on Amazon Fire TV article 2 days ago 2 min read NASA to Showcase Agency’s Newest Wind Tunnel in Virginia article 3 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago 5 min read Warming Makes Droughts, Extreme Wet Events More Frequent, Intense Kathryn Cawdrey Mar 13, 2023 Article Scientists have predicted that droughts and floods will become more frequent and severe as our planet warms and climate changes, but detecting this on regional and continental scales has proven difficult. Now a new NASA-led study confirms that major droughts and pluvials – periods of excessive precipitation and water storage on land – have indeed been occurring more often. In the study published March 13, 2023, in the journal Nature Water , two NASA scientists examined 20 years of data from the NASA/German ",
+          "sha256_10": "e0a6a50245",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.americanprogress.org/article/how-climate-change-is-fueling-more-deadly-and-destructive-floods",
+          "title": "How Climate Change Is Fueling More Deadly and Destructive Floods",
+          "tier": "C",
+          "text": "How Climate Change Is Fueling More Deadly and Destructive Floods - Center for American Progress Center for American Progress How Climate Change Is Fueling More Deadly and Destructive Floods Sections Sections Share Share Twitter Facebook LinkedIn Bluesky Email Print Twitter Facebook LinkedIn Bluesky Email Print Media Contact Sam Hananel Senior Director, Media Relations [email protected] Government Affairs Doug Molof Director, Government Affairs [email protected] Part of a Series Climate Disasters Everywhere: How Climate Change Is Fueling Extreme Weather Climate Disasters Everywhere: How Climate Change Is Fueling Extreme Weather In this article A large truck is impaled on a tree on the bank of the Guadalupe River on July 5, 2025, after flash flooding in Center Point, Texas. (Getty/Jim Vondruska) Introduction and summary In July 2025, a devastating flood in Central Texas claimed the lives of at least 135 people when the Guadalupe River rose 31 feet in 90 minutes, becoming the deadliest inland U.S. flooding event in almost 50 years. 1 Floods can be life-changing, and they are becoming more frequent and severe as fossil-fueled climate change is making rainfall heavier and flooding events more intense in many areas. 2 As of mid-November, more than 5,000 flash flood warnings have been issued across all weather-forecasting offices nationwide—the first time the number has crossed the 5,000-warning mark in a year, and 2025 is not over yet. 3 The total annual economic burden of flooding in the United States totals between $179.8 billion and $496 billion when factoring in a broader spectrum of impacts, such as annual loss in tax revenue, increases in insurance premiums, damage to ecosystem services, and damage to transit infrastructure from flooding. 4 Floods can also lead to serious and often-overlooked risks to public health, upend lives, cause infrastructure damage, and bring contamination and disease—especially for those already vulnerable. 5 Working-class, low-income, Black, Latino, Indigenous, and other underserved communities experience disproportionately high impacts from flooding and take longer to recover. 6 Stay informed on Climate Impacts Email Address (Required) This field is hidden when viewing the form Default Opt Ins This field is hidden when viewing the form C3 General This field is hidden when viewing the form C3 Events This field is hidden when viewing the form C3 Fundraising This field is hidden when viewing the form C3 Cultivation This field is hidden when viewing the form C3 InProgress This field is hidden when viewing the form C3 Digital Contact This field is hidden when viewing the form Variable Opt Ins This field is hidden when viewing the form Redirect url This field is hidden when viewing the form Post url This field is hidden when viewing the form utm_source This field is hidden when viewing the form utm_medium This field is hidden when viewing the form utm_campaign This field is hidden when viewing the form utm_content This field is hidden when viewing the form utm_term This field is hidden when viewing the form en_txn1 This field is hidden when viewing the form en_txn2 This field is hidden when viewing the form en_txn3 This field is hidden when viewing the form en_txn4 This field is hidden when viewing the form en_txn5 This field is hidden when viewing the form en_txn6 This field is hidden when viewing the form en_txn7 This field is hidden when viewing the form en_txn8 This field is hidden when viewing the form en_txn9 This field is hidden when viewing the form en_txn10 This field is hidden when viewing the form extra_note This field is hidden when viewing the form Opt-in ID CAPTCHA Δ Climate change and the built environment contribute to increased flooding As the Earth warms up due to fossil-fueled climate change, flooding becomes increasingly destructive. 7 A warmer world means increased evaporation, which supercharges storms to produce more rain, resulting in higher chances of flooding. 8 In the United States, nine of the top 10 years for extreme one-day precipitation have occurred since 1995. 9 Looking forward, one study found that extreme rainfall events in the United States could become three times more likely and up to 20 percent more severe within the next 45 years. 10 Other conditions—such as drought or a recent wildfire, which climate change has also made more frequent—can make it harder for the ground to absorb water, making flooding impacts even more devastating for Americans. 11 Twitter Bluesky Extreme rainfall events in the United States could become three times more likely and up to 20 percent more severe within the next 45 years. Whether the environment is built or natural also determines how severe flooding will be and how quickly communities can build back. Hardened shorelines—those reinforced with artificial structures such as bulkheads and seawalls—can cause shoreline erosion, making the risks of coastal flooding higher over time. 12 Impermeable surfaces such as asphalt and concrete can also significantly increase the risk of flooding. When 10 to 20 percent of a watershed has impervious cover, the amount of runoff doubles. 13 Short bursts of intense rainfall over major metropolitan areas can rapidly create flash flood conditions that overwhelm sewer systems when trash and debris clog drains. 14 For example, a recent October storm in New York City broke three daily rainfall records, triggered numerous flash flood warnings that led to two deaths, left 1,500 residents without electricity, and flooded roads. 15 In comparison, natural environments and ecosystems such as floodplains can reduce the impacts of flooding by providing natural flood and erosion control and by slowing runoff. 16 Flooding risks vary in the United States by region and type of weather event Flooding can occur in a variety of ways, and different regions of the United States will experience distinct climate change impacts. In the Northeast, river flooding may become larger and more fr",
+          "sha256_10": "794674b785",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.c2es.org/content/drought-and-climate-change",
+          "title": "Drought and Climate Change",
+          "tier": "C",
+          "text": "Drought and Climate Change - Center for Climate and Energy SolutionsCenter for Climate and Energy Solutions Climate 101 » Climate Science Share Drought and Climate Change Background on Drought A drought is “a deficiency of precipitation over an extended period of time (usually a season or more), resulting in a water shortage. ” Indicators of drought include precipitation, temperature, streamflow, ground and reservoir water levels, soil moisture, and snowpack. Drought and Climate Change Climate change increases the odds of worsening drought in many parts of the United States and the world. Regions such as the U.S. Southwest , where droughts are expected to get more frequent, intense, and longer lasting, are at particular risk. How climate change contributes to drought: Warmer temperatures enhance evaporation, which reduces surface water and dries out soils and vegetation. This makes periods with low precipitation drier than they would be in cooler conditions. Climate change is also altering the timing of water availability. Warmer winter temperatures are causing less precipitation to fall as snow in the Northern Hemisphere, including in key regions like the Sierra Nevada of California . Decreased snowpack can be a problem , even if the total annual precipitation remains the same. This is because many water management systems rely on spring snowpack melt . Likewise, certain ecosystems also depend on snowmelt, which supplies cold water for species like salmon. Because snow acts as a reflective surface, decreasing snow area also increases surface temperatures, further exacerbating drought. Some climate models find that warming increases precipitation variability, meaning there will be more periods of both extreme precipitation and drought. This creates the need for expanded water storage during drought years and increased risk of flooding and dam failure during periods of extreme precipitation. Climate change is making certain regions drier For example, the Southwestern United States has already seen a decrease in annual precipitation since the beginning of the 20 th century, and that trend is expected to continue. Estimates of future changes in seasonal or annual precipitation in a particular location are less certain than estimates of future warming, and are active areas of research. However, at the global scale, scientists are confident that relatively wet places, such as the tropics and higher latitudes, will get wetter, while relatively dry places in the subtropics (where most of the world’s deserts are located) will become drier. In some areas , droughts can persist through a vicious cycle , in which very dry soils and diminished plant cover absorb more solar radiation and heat up, encouraging the formation of high pressure systems that further suppress rainfall, leading an already dry area to become even drier. Recent U.S. droughts have been the most expansive in decades. At the peak of the 2012 drought, the most extensive drought since the 1930s, an astounding 81 percent of the contiguous United States was under at least abnormally dry conditions. California experienced a particularly drawn-out drought from December 2011 to March 2019, broken in part by the wettest winter in the United States . 2020 saw widespread, prolonged drought that was exacerbated by heat waves in more than a dozen Western and Central states. The intense drought and heat combined to wither vegetation, intensifying Western wildfires that burned record acreage. Nationwide, conditions reached their peak in December 2020, when the greatest extent of land since 2012 was under extreme drought conditions. In the West, drought has continued and intensified in 2021, and has been exacerbated in the Pacific Northwest by record heat. Threats Posed by Drought The United States is historically susceptible to drought. Paleoclimate studies show major droughts in the distant past, with more recent dry periods still within living memory, such as the Dust Bowl of the 1930s or the drought of the 1950s. These historic examples serve as guideposts to highlight our vulnerabilities to drought as we move into a warmer and, in some places, drier future. Severe drought can affect: Water supply: Droughts are defined by their lack of available water. During droughts, communities may have limited access to water for household use, including drinking, cooking, cleaning, and watering plants, as well as for agriculture, transportation, and power generation. Droughts may lead to higher water costs, rationing, or even the decimation of important water sources like wells, as a drought did in a rural California community in 2021. Agriculture: Droughts affect livestock and crops, including corn, soybeans, and wheat. At the height of the 2012 drought, the U.S. Department of Agriculture declared a natural disaster over 2,245 counties, 71 percent of the United States. Globally, drought struck several major breadbasket regions simultaneously in 2012, adding to food price instability . In countries already facing food insecurity, cost spikes can lead to social unrest, migration, and famine. Transportation: Droughts can lower river water levels, threatening commerce on rivers like the Mississippi. Transport barges need at least nine feet of water to operate, and to maintain this level, the U.S. Army Corps of Engineers had to blast, dredge, and clear obstructions on a key stretch of the Mississippi in 2013. Drought is also often accompanied by extreme heat, which can buckle roadways, ground planes, and warp public transit cables. Drought-fueled wildfires also have repercussions for travel by closing roadways and railroads and grounding planes when smoke is thick. Energy: Droughts can raise concerns about the reliability of electricity production from plants that require cooling water to maintain safe operations. Hydroelectric power may also become unavailable during droughts. When heat waves coincide with droughts, electricity demands can grow, compoundin",
+          "sha256_10": "4725672558",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022169425008200",
+          "title": "How could climate change affect the magnitude, duration and frequency ...",
+          "tier": "C",
+          "text": "by J Ekolu · 2025 · Cited by 8 — Climate change is manifested by global increases in the frequency and magnitude of hydrological extremes (i.e., floods and droughts), with severe impacts on",
+          "sha256_10": "8a34019675",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301479724016657",
+          "title": "Climate change impacts on magnitude and frequency of urban ...",
+          "tier": "C",
+          "text": "by L Wang · 2024 · Cited by 18 — Many studies have confirmed that climate change leads to frequent urban flooding, which can lead to significant socioeconomic repercussions.",
+          "sha256_10": "441e9686d4",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.worldwildlife.org/resources/explainers/is-climate-change-increasing-the-risk-of-disasters",
+          "title": "Is climate change increasing the risk of disasters?",
+          "tier": "C",
+          "text": "# Is climate change increasing the risk of disasters? Facts about floods, fires, hurricanes, and tornadoes. A street that's broken floods during a storm. From deadly wildfires in California to devastating floods in North Carolina, disasters have wreaked havoc across the US over the past year, the world’s hottest on record. They shook millions of lives1 and caused billions of dollars in damage.2 As climate change intensifies, there is no question that the intensity and frequency of extreme weather—often resulting in disasters—is increasing. Here’s the thing—a natural hazard, such as a flood or wildfire, does not have to become a disaster. By proactively taking measures to reduce the risk posed by hazards, the impacts can be managed while strengthening resilience. ##### Here are four natural hazards that are impacted by our changing climate, along with ways to reduce risk for each. Wetlands, for example, can absorb water and reduce the risk of a flood disaster.",
+          "sha256_10": "b0d193bdae",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/ClimateOffensive/comments/1e6hm1q/why_does_global_warming_cause_more_droughts",
+          "title": "Why Does Global Warming Cause More Droughts Despite Increased ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://royalsociety.org/news-resources/projects/climate-change-evidence-causes/question-13",
+          "title": "13. How does climate change affect the strength and frequency of floods ...",
+          "tier": "C",
+          "text": "Climate warming also increases evaporation on land, which can worsen drought and create conditions more prone to wildfire and a longer wildfire season.",
+          "sha256_10": "4c44f78c8d",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://journals.ametsoc.org/downloadpdf/journals/hydr/15/3/jhm-d-13-0126_1.pdf",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.quora.com/How-does-global-warming-cause-floods-and-droughts",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/amp/science/scientists-confirm-global-floods-and-droughts-worsened-by-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.cbsnews.com/amp/news/floods-droughts-climate-change-global-warming",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Global warming is increasing the magnitude and frequency of droughts and floods.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:53:53.272117+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 27649,
+        "output_tokens": 7683
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 440,
+          "output_tokens": 1404
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5285,
+          "output_tokens": 227
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5385,
+          "output_tokens": 1585
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5336,
+          "output_tokens": 1040
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5623,
+          "output_tokens": 1356
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5480,
+          "output_tokens": 1861
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 100,
+          "output_tokens": 210
+        }
+      ]
+    }
+  }
+}

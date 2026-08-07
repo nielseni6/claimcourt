@@ -1,0 +1,374 @@
+{
+  "claim_id": "climatefever_2127",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Over 31,000 scientists signed the OISM Petition Project",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 2,
+      "uncertain": 1,
+      "true": 2
+    },
+    "status_agreement": 0.2,
+    "disputed_by": [
+      "Critics (Skeptical Science, NAS) dispute whether the ~31,487 signatories are meaningfully 'scientists' in the climate-science sense, noting many had unrelated degrees, were deceased, or were fictional (Darwin, Geri Halliwell, Star Wars characters). However, the literal numerical claim is not in serious dispute.",
+      "Mainstream scientific bodies (National Academy of Sciences, AAAS), climate researchers, and journalists dispute whether the signatories qualify as 'scientists' in a meaningful sense, citing lack of verification, inclusion of fake names, and irrelevance of most signatories' expertise to climate science.",
+      "Oregon Institute of Science and Medicine (OISM)",
+      "The Oregon Institute of Science and Medicine (OISM) and petition organizers, who broadly classify signatories with various non-research degrees (e.g., engineering, medicine) as 'scientists'.",
+      "The claim is technically true in a literal sense, but critics argue the signatories' credentials are often irrelevant or unverified, and the framing is misleading."
+    ],
+    "flag_reason": "truth-polar-conflict",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The Oregon Institute of Science and Medicine (OISM) and petition organizers, who broadly classify signatories with various non-research degrees (e.g., engineering, medicine) as 'scientists'.",
+        "would_settle": "Independent, rigorous verification of the signatories' actual credentials, active research status, and fields of expertise.",
+        "justification": "While the petition did collect over 31,000 signatures, reliable sources and investigations demonstrate that many signatories were not scientists (including engineers, medical professionals, and even fictional characters like Charles Darwin and the Spice Girls), rendering the specific framing of 31,000 'scientists' a debunked myth.",
+        "cited_items": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Mainstream scientific bodies (National Academy of Sciences, AAAS), climate researchers, and journalists dispute whether the signatories qualify as 'scientists' in a meaningful sense, citing lack of verification, inclusion of fake names, and irrelevance of most signatories' expertise to climate science.",
+        "would_settle": "An independent audit of the signatory list verifying credentials, field of expertise, and consent would settle whether over 31,000 actual scientists signed.",
+        "justification": "The petition organizers published a list of ~31,487 names with science-related degrees, but credible sources contest the 'scientists' label due to minimal verification, inclusion of non-scientists and fictitious names, and the fact that few signatories have climate science expertise.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Oregon Institute of Science and Medicine (OISM)",
+        "would_settle": "independent verification of the professional scientific credentials of all 31,000+ signatories",
+        "justification": "While the petition contains over 31,000 signatures, the claim that they are 'scientists' is false; the list consists primarily of graduates in engineering, medicine, and other non-research fields, alongside numerous fake, fictional, or unverifiable names.",
+        "cited_items": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 92.0,
+        "disputed_by": "Critics (Skeptical Science, NAS) dispute whether the ~31,487 signatories are meaningfully 'scientists' in the climate-science sense, noting many had unrelated degrees, were deceased, or were fictional (Darwin, Geri Halliwell, Star Wars characters). However, the literal numerical claim is not in serious dispute.",
+        "would_settle": "The petition project's own published list (31,487 signatories with claimed scientific credentials) and corroborating sources confirm the count.",
+        "justification": "Multiple sources, including the petition organizers' own website and Wikipedia, confirm the petition collected 31,487 signatories with self-reported scientific credentials. The literal claim that 'over 31,000 scientists signed' is accurate, though 'scientists' is broadly defined (including BS, MS, MD, DVM holders, mostly in non-climate fields). The number itself is settled; only its rhetorical implications are contested.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "The claim is technically true in a literal sense, but critics argue the signatories' credentials are often irrelevant or unverified, and the framing is misleading.",
+        "would_settle": "A complete, independently audited verification of every signatory's identity and credentials at the time of signing.",
+        "justification": "The OISM project itself claims over 31,000 signatories, and even critical sources like Wikipedia [0] and Skeptical Science [1][4] acknowledge this number exists, while disputing the signatories' relevance and verification. The literal count of names on the list is not contested.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "The Oregon Institute of Science and Medicine (OISM) Petition Project, organized in 1998 by biochemist Arthur B. Robinson, did collect and publish a list of approximately 31,000 signatories with claimed scientific credentials (broadly defined to include engineers, medical doctors, veterinarians, etc.). The petition was mailed to U.S. senators and publicized in advance of Senate debate on the Kyoto Protocol. The numerical claim itself is sourced from the petition organizers' own published list.",
+      "dispute_summary": "The petition has been extensively criticized by mainstream scientific bodies and climate researchers. Key criticisms: (1) the signatories are not predominantly climate scientists — many have no relevant expertise; (2) investigations by journalists and organizations (e.g., Cooler Heads Coalition analyses, media reports) found that many listed signatories were deceased, had no scientific credentials, or were unaware their names were used; (3) the petition was presented in a layout deliberately mimicking a National Academy of Sciences report, which the NAS publicly objected to; (4) the AAAS, NAS, and major climate science bodies have stated the petition does not represent scientific consensus, which holds that human-caused climate change is occurring; (5) the accompanying Robinson/Singer-style mini-essay was not peer-reviewed. The literal count of ~31,000 names is not seriously contested; what is contested is whether 'scientists signed' is meaningful given the credentialing and the implied framing about climate consensus.",
+      "belief_origin": "The petition was constructed as a political advocacy tool timed to the 1998 Kyoto Protocol debate, designed to manufacture an appearance of broad scientific dissent from the emerging climate consensus. Its rhetorical power comes from the juxtaposition of a large number with the word 'scientists,' which lay audiences interpret as 'climate scientists.' The number has been recycled in climate-denial advocacy for decades, often without the contextual caveats about credentialing or the petition's non-peer-reviewed status. The belief that '31,000 scientists reject climate change' is a textbook case of a number that is technically defensible at the literal level but misleading in framing.",
+      "dispute_credibility": 78.0,
+      "note": "The literal claim (over 31,000 signatories on the OISM list) is roughly accurate as a count of names collected. The dispute is not about the number but about whether the claim, as typically deployed, honestly represents scientific opinion on climate change. Expert reviewers would treat the petition as a misleading advocacy artifact rather than evidence of scientific dissent — the underlying climate consensus (e.g., IPCC AR6, NAS, AAAS statements) is overwhelming and the petition does not meaningfully challenge it."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "OISM Petition Project 31000 scientists",
+        "OISM Petition Project debunked",
+        "Global Warming Petition Project signatories fact check",
+        "Over 31,000 scientists signed the OISM Petition Project debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:55:46.203959+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Oregon_Petition",
+          "title": "Oregon Petition",
+          "tier": "A",
+          "text": "Oregon Petition - Wikipedia Jump to content From Wikipedia, the free encyclopedia Controversial 1998 petition skeptical of global warming This article's lead section may be too short to adequately summarize the key points . Please consider expanding the lead to provide an accessible overview of all important aspects of the article. ( July 2021 ) ( Learn how and when to remove this message ) The Global Warming Petition Project , also known as the Oregon Petition , is a group which urges the United States federal government to reject the Kyoto Protocol of 1997 and similar policies. Their petition challenges the scientific consensus on climate change . Though the group claims more than thirty-thousand signatories across various scientific fields, the authenticity and methods of the petitioners as well as the signatories' credentials have been questioned, and the project has been characterized as a disinformation campaign engaged in climate change denial . [ 1 ] [ 2 ] [ 3 ] The petition was organized and circulated by Arthur B. Robinson , president of the Oregon Institute of Science and Medicine in 1998, and again in 2007. [ 4 ] Robinson asserted in 2008 that the petition has over 31,000 signatories, with 9,000 of these holding a PhD degree. [ 4 ] Most signatories with a PhD hold their degree in engineering . [ 5 ] The list has been criticized for its lack of verification, with pranksters successfully submitting as signatories the names of the long-dead English naturalist Charles Darwin , the English musician Geri Halliwell (a member of the English girl group Spice Girls ), and fictional characters from the media franchise Star Wars . All of these names were briefly included on the list. [ 6 ] [ 7 ] Robinson remarked that \"When we're getting thousands of signatures there's no way of filtering out a fake\". [ 8 ] History and signatories [ edit ] The petition was organized and circulated by Arthur B. Robinson , president of the Oregon Institute of Science and Medicine (described as \"a small independent research group\") in 1998, and again in 2007. [ 4 ] Frederick Seitz , then chairman of the George C. Marshall Institute , wrote a supporting cover letter, signed as \"Past President National Academy of Sciences USA, President Emeritus Rockefeller University \". [ 9 ] [ 10 ] [ 11 ] \"In a highly unusual move, the National Academy held a press conference to disclaim the mailing and distance itself from its former president.\" [ 11 ] Robinson asserted in 2008 that the petition has over 31,000 signatories, with 9,000 of these holding a PhD degree. [ 4 ] Most signatories with a PhD hold their degree in engineering. [ 12 ] The 2009 report of the Nongovernmental International Panel on Climate Change (NIPCC) — a group that \"disputes the reality of man-made climate change\" [ 13 ] — lists 31,478 degreed signatories, including 9,029 with PhDs. [ 14 ] The list has been criticized for its lack of verification, with pranksters successfully submitting the names of Charles Darwin , a member of the Spice Girls and characters from Star Wars , and getting them briefly included on the list. [ 15 ] Petition text [ edit ] The text of the Global Warming Petition Project reads, in its entirety: [ 16 ] We urge the United States government to reject the global warming agreement that was written in Kyoto, Japan in December, 1997, and any other similar proposals. The proposed limits on greenhouse gases would harm the environment, hinder the advance of science and technology, and damage the health and welfare of mankind. There is no convincing scientific evidence that human release of carbon dioxide, methane, or other greenhouse gases is causing or will, in the foreseeable future, cause catastrophic heating of the Earth's atmosphere and disruption of the Earth's climate. Moreover, there is substantial scientific evidence that increases in atmospheric carbon dioxide produce many beneficial effects upon the natural plant and animal environments of the Earth. Along with the cover letter from Seitz (see above), the petition was circulated with a manuscript plus a reprint of a December 1997 Wall Street Journal op-ed (\"Science Has Spoken: Global Warming Is a Myth\") by Arthur and Zachary Robinson. The current version of Seitz's letter describes the summary as \"a twelve page review of information on the subject of 'global warming'.\" [ 17 ] The article is titled \"Environmental Effects of Increased Atmospheric Carbon Dioxide\" by Arthur B. Robinson , Noah E. Robinson, Sallie Baliunas and Willie Soon . [ 18 ] [ 19 ] [ 20 ] As of October 2007, the petition project website includes an article by Arthur Robinson, Noah E. Robinson and Willie Soon, published in 2007 in the Journal of American Physicians and Surgeons . [ 21 ] The publication, which is not indexed alongside peer-reviewed journals, is the outlet of the Association of American Physicians and Surgeons , which is a libertarian political organization, and is associated with the Oregon Institute, which sponsored the petition. [ 22 ] Signatories [ edit ] The Oregon Petition Project clarified their verification process as follows: The petitioners could submit responses only by physical mail, not electronic mail , to limit fraud. Older signatures submitted via the web were not removed. The verification of the scientists was listed at 95%, [ 23 ] but the means by which this verification was done was not specified. Signatories to the petition were requested to list an academic degree . [ 24 ] The petition sponsors stated that approximately two thirds held higher degrees. [ 23 ] As of 2013, the petition's website states, \"The current list of 31,487 petition signers includes 9,029 PhD; 7,157 MS; 2,586 MD and DVM; and 12,715 BS or equivalent academic degrees. Most of the MD and DVM signers also have underlying degrees in basic science.\" [ 25 ] Petitioners were also requested to list their academic discipline. As of 2007, about 2,400 people in addition to the original 17,100 signatories were \"tra",
+          "sha256_10": "109d9467a8",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?r=23",
+          "title": "The tricks employed by the flawed OISM Petition Project to cast doubt on the scientific consensus on climate change",
+          "tier": "C",
+          "text": "The tricks employed by the flawed OISM Petition Project to cast doubt on the scientific consensus on climate change The tricks employed by the flawed OISM Petition Project to cast doubt on the scientific consensus on climate change What The Science Says: The 'OISM petition' was signed by only a few climatologists. Climate Myth: Over 31,000 scientists signed the OISM Petition Project The Petition Project features over 31,000 scientists signing the petition stating \"there is no convincing scientific evidence that human release of carbon dioxide will, in the forseeable future, cause catastrophic heating of the Earth's atmosphere\". ( OISM ) At a glance Do you think that, just like politics, the laws of physics can be overturned by polls and petitions? Quick answer: no they cannot. But didn't you, or someone you know, read about a petition signed by thousands of scientists who disagreed with manmade global warming? The petition actually exists, but it changes nothing about the physical reality of the world. Below we explain why this is a flawed exercise and a \"good\" example for the denial techniques of fake experts and magnified minorities. The petition was organised by the self-styled \"Oregon institute for Science and Medicine\" (OISM). OISM is a non-profit organisation, based at a location in rural Oregon, USA. The petition had two launches, initially in 1998 and again in 2007. People were invited to sign by self-certification, meaning anyone who said they were qualified in the physical sciences at a USA institution could take part. The initial release of the petition was done as a response to the Kyoto Protocol, signed the year before. Kyoto was explicitly mentioned in the petition text. The petition text also claims that there is, \"no convincing scientific evidence that human release of carbon dioxide, methane, or other greenhouse gases is causing or will, in the foreseeable future, cause catastrophic heating of the Earth's atmosphere and disruption of the Earth's climate\". There are some fairly obvious problems with the petition. To begin with, what guarantee is there that a graduate in engineering or medicine will know anything about climatology? None. We need to pause here and consider for a moment the term 'scientist'. Science is a broad field. One scientist may work in immunology, another in engineering. Would you go to the engineer if your immune system started playing up? If the answer is 'no', then good for you and you can likely see this major problem with the petition. But there's worse to come. The documents accompanying the petition included a 'research paper' dressed up to look convincingly like official material from the National Academy of Sciences (NAS). Normally, we say, \"imitation is the sincerest form of flattery\". Not in this case. It was flat-out deceit. So misleading was this document that the NAS issued a press-release in April 1998, stating the following: \"The petition was mailed with an op-ed article from The Wall Street Journal and a manuscript in a format that is nearly identical to that of scientific articles published in the Proceedings of the National Academy of Sciences. The NAS Council would like to make it clear that this petition has nothing to do with the National Academy of Sciences and that the manuscript was not published in the Proceedings of the National Academy of Sciences or in any other peer-reviewed journal.” Who signed? Some 31,487 people eventually - not necessarily all scientists as multiple enquiries have demonstrated - and even if they were that would still only represent 0.25% of all USA physical science graduates over the preceding 43 years. That's a prime example of the phenomenon of 'magnified minority', if there ever was one! In the light of those figures, the key question would have to be, \"so what do the other 99.75% of scientists think?\" Please use this form to provide feedback about this new \"At a glance\" section. Read a more technical version below or dig deeper via the tabs above! Further details Over the years since the threat of climate change emerged, there have been various moves by corporations and their think-tanks to downplay the perceived risk. Such moves have included making claims that large numbers of scientists disagree with the basic principles behind human-caused climate change. One of the most notorious such exercises manifested itself as a petition organised by the so-called 'Oregon Institute of Science and Medicine' (OISM), launched in 1998 and revived in 2007. This petition has apparently been signed by thousands of people with a self-certified BSc or higher science qualification. Signatories were invited to agree with the statements on display in fig. 1. Fig. 1: The OISM petition, archived by Brian Angliss in 2015. Accompanying the petition was a bizarre article, initially dressed up to resemble a scientific paper from the journal 'Proceedings of the National Academy of Sciences' (PNAS). In response, the NAS put out an official statement putting as much distance as possible between it and the OISM. The 'paper' was nothing of the kind. In fact, a cursory look at its content indicates the presence of fundamental errors in almost every paragraph. Desmog describes a 2007 version of the 'paper' thus: \"This exercise is so flawed that it’s hard to know what demands criticism the most. First, the whole exercise is being pushed by Arthur B. Robinson, the survivalist, Darwin skeptic and proprietor of something called the Oregon Institute of Science and Medicine. The “scientific” article on which the petition rests is authored by Robinson, his son Noah, and the American Petroleum Industry-funded Willie Soon, none of whom could hope to get their climate work published in a peer-reviewed science journal.\" As to the statements that form the backbone of the petition, they are fundamentally flawed. There is no great debate on the core principles of human-caused climate change - in the professional field of climate science. Huma",
+          "sha256_10": "d66f560f4a",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.oism.org/pproject",
+          "title": "Home - Global Warming Petition Project",
+          "tier": "C",
+          "text": "Home - Global Warming Petition Project Additional information available from: Petition Project PO Box 1925 La Jolla, CA 92038 Fax: 541-592-2597 Ph: 541-592-4142 Petition Project Home Letter from Frederick Seitz Environmental Effects of Increased Atmospheric Carbon Dioxide Signers of the Petition Information Signers A Signers B Signers C Signers D Signers E Signers F Signers G Signers H Signers I Signers J Signers K Signers L Signers M Signers N Signers O Signers P Signers Q Signers R Signers S Signers T Signers U Signers V Signers W Signers X Signers Y Signers Z Listing By State Home Global Warming Petition We urge the United States government to reject the global warming agreement that was written in Kyoto, Japan in December, 1997, and any other similar proposals. The proposed limits on greenhouse gases would harm the environment, hinder the advance of science and technology, and damage the health and welfare of mankind. There is no convincing scientific evidence that human release of carbon dioxide, methane, or other greenhouse gasses is causing or will, in the foreseeable future, cause catastrophic heating of the Earth's atmosphere and disruption of the Earth's climate. Moreover, there is substantial scientific evidence that increases in atmospheric carbon dioxide produce many beneficial effects upon the natural plant and animal environments of the Earth. This petition has been signed by over 31,000 American scientists. To sign this petition. Click here to sign a mail-in copy of this petition. It cannot be signed by Internet. Letter from Frederick Seitz Research Review of Global Warming Evidence Enclosed is a twelve-page review of information on the subject of \"global warming,\" a petition in the form of a reply card, and a return envelope. Please consider these materials carefully. The United States is very close to adopting an international agreement that would ration the use of energy and of technologies that depend upon coal, oil, and natural gas and some other organic compounds. This treaty is, in our opinion, based upon flawed ideas. Research data on climate change do not show that human use of hydrocarbons is harmful. To the contrary, there is good evidence that increased atmospheric carbon dioxide is environmentally helpful. Click here to see the rest of this letter from the past president of the National Academy of Sciences. Environmental Effects of Increased Atmospheric Carbon Dioxide A review of the research literature concerning the environmental consequences of increased levels of atmospheric carbon dioxide leads to the conclusion that increases during the 20th Century have produced no deleterious effects upon global weather, climate, or temperature. Increased carbon dioxide has, however, markedly increased plant growth rates. Predictions of harmful climatic effects due to future increases in minor greenhouse gases like CO2 are in error and do not conform to current experimental knowledge. Click here to see this peer reviewed research paper. Note: The Petition Project has no funding from energy industries or other parties with special financial interests in the \"global warming\" debate. Funding for the project comes entirely from private non-tax deductible donations by interested individuals. See Dr. Noah Robinson's Video Presentation: http://www.discovery.org/v/30 Download Dr. Art Robinson's Power Point Presentation: http://www.oism.org/pproject/ARPresentation/Presentations.zip Copyright 1998-2008 © OISM",
+          "sha256_10": "64cc13c126",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.tandfonline.com/doi/full/10.1080/16000870.2021.1875727",
+          "title": "Evaluating the scientific credentials of the supporters of public petitions ...",
+          "tier": "C",
+          "text": "by S Caserini · 2021 · Cited by 6 — Skeptical Science. 2010. Scrutinising the 31,000 Scientists in the OISM Petition Project. Last retrieved on August 5th, 2020 from: https://www",
+          "sha256_10": "957e50ec07",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/fact-brief-oism.html",
+          "title": "Fact brief - Do the 31,000 signatures of the OISM Petition Project invalidate the scientific consensus on climate change?",
+          "tier": "C",
+          "text": "Fact brief - Do the 31,000 signatures of the OISM Petition Project invalidate the scientific consensus on climate change? Look up a Term Close Panel CLAM Bake Close Clams Climate Science Glossary Term Lookup Enter a term in the search box to find its definition. Settings Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off). Term Lookup Term: Define Settings Beginner Intermediate Advanced No Definitions Definition Life: 5 seconds 10 seconds 20 seconds 30 seconds 1 minute Until closed All IPCC definitions taken from Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Annex I, Glossary, pp. 941-954. Cambridge University Press. Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Skeptical Science New Research for Week #30 2026 Canada's boreal wildfires aren't just bad forest management Dangerous and historic wildfire smoke pollution event engulfs the U.S. and Canada The Strongest El Niño Ever 2026 SkS Weekly Climate Change & Global Warming News Roundup #29 Skeptical Science New Research for Week #29 2026 Home batteries could become the next must-have household appliance Fact brief - Do electric vehicles stop working in extreme heat? Deadly heat wave in France shows the future of climate risk 2026 SkS Weekly Climate Change & Global Warming News Roundup #28 Skeptical Science New Research for Week #28 2028 Six charts show how clean power was world’s largest source of new energy in 2025 Eastern U.S. broils after heat wave kills over 1,300 in Europe How climate change influences extreme weather 2026 SkS Weekly Climate Change & Global Warming News Roundup #27 Skeptical Science New Research for Week #27 2026 Climate Adam - Is Climate Change Ramping Up El Niño Risks? Fact brief - Are injuries from wind turbines common? How bad is AI for the environment? 2026 SkS Weekly Climate Change & Global Warming News Roundup #26 Skeptical Science New Research for Week #26 2026 What Americans can learn from London’s war on cars New Publication: Identifying Flawed Reasoning in Contrarian Claims about Climate Change The Merchants of Doubt are coming for Extreme Event Attribution science 2026 SkS Weekly Climate Change & Global Warming News Roundup #25 Cooking up the Climate Stripes, with Ed Hawkins Skeptical Science New Research for Week #25 2026 How ‘balcony solar’ could help fight rising utility costs Fact brief - Does solar energy need subsidies to compete with fossil fuels? Plateauing CO2 emissions have slowed atmospheric growth Archives Fact brief - Do the 31,000 signatures of the OISM Petition Project invalidate the scientific consensus on climate change? Posted on 26 April 2025 by Sue Bin Park Skeptical Science is partnering with Gigafact to produce fact briefs — bite-sized fact checks of trending claims. You can submit claims you think need checking via the tipline . Do the 31,000 signatures of the OISM Petition Project invalidate the scientific consensus on climate change? Climatologists made up only 0.1% of signatories to a 1998 petition denying human-caused climate change — the consensus among qualified scientists stands. Anyone claiming they had a science degree could sign the petition without expertise in climate science. There is a strong consensus among actively publishing climate scientists on the existence of human-made climate change that has only grown since 1998. The 31,487 signatures, many found to be fictional or unverifiable, would represent 0.25% of all U.S. science graduates. Holding a science degree does not indicate expertise in scientific fields outside one’s specialty. The petition was accompanied by a manuscript deceptively formatted to resemble the Proceedings of the National Academy of Sciences. PNAS disavowed any affiliation with the manuscript and rejected its conclusions. A 2021 review of 88,125 peer-reviewed climate change papers published since 2012 found that the climate change consensus exceeded 99%. Go to full rebuttal on Skeptical Science or to the fact brief on Gigafact This fact brief is responsive to quotes such as this one . Sources Media Matters for USA 700 Club anchor touted global warming skeptics' petition reportedly signed by non-scientists, fictitious characters HuffPost The 30,000 Global Warming Petition Is Easily-Debunked Propaganda National Academy of Sciences Statement of the Council of the NAS Regarding Global Change Petition The Seattle Times Jokers Add Fake Names To Warming Petition Scientific American SKEPTICISM ABOUT SKEPTICS DeSmog Oregon Petition Scholars & Rogues Federal education data shows OISM’s climate change denying Petition Project actually a tiny minority NASA Scientific Consensus Environmental Research Letters Consensus revisited: quantifying scientific agreement on climate change and climate expertise among Earth scientists 10 years later About fact briefs published on Gigafact Fact briefs are short, credibly sourced summaries that offer “yes/no” answers in response to claims found online. They rely on publicly available, often primary source data and documents. Fact briefs are created by contributors to Gigafact — a nonprofit project looking to expand participation in fact-checking and protect the democratic process. See all of our published fact briefs here . 0 0 Printable Version | Link to this page Comments There have been no comments posted yet. You need to be logged in to post a comment. Login via the left margin or if you're new, register here . The Consensus Project Website THE ESCALATOR (fre",
+          "sha256_10": "b3c2035209",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.merriam-webster.com/dictionary/global",
+          "title": "GLOBAL Definition & Meaning",
+          "tier": "C",
+          "text": "a\n\n: of, relating to, or involving the entire world : worldwide\n\na global system of communication\n\nglobal economic problems\n\nglobal warfare\n\n  see also global village, global warming\n\nb\n\n: of or relating to a spherical celestial body (such as the moon)\n\nFor the Moon, the early formation of global crust was accompanied and succeeded for several hundred million years by a massive influx of projectiles …—James W. Head\n\n2 [...] Copy Citation\n\n## Kids Definition\n\nglobal\n\nadjective\n\nglob·​al\n\nˈglō-bəl\")\n\n1\n\n: spherical\n\n2\n\n: worldwide\n\nglobal war\n\n3\n\n: of, relating to, or applying to the whole of something (as a computer program)\n\na global search through the data\n\nglobally\n\n-bə-lē\")\n\nadverb\n\n## Medical Definition\n\nglobal\n\nadjective\n\nglob·​al\n\nˈglō-bəl\")\n\n1\n\n: having the shape of a globe\n\n2\n\na\n\n: of, relating to, or involving the entire world\n\nglobal health conditions\n\nb [...] b\n\n: of, relating to, or involving the globe of the eye\n\nglobal anesthesia in cataract surgery\n\n3\n\nof a medical condition \n\n: being particularly severe or encompassing in nature : having or exhibiting a broad or nearly complete effect\n\n… West suffered a stroke that left him with global aphasia: an inability to produce words or to understand words spoken to him.—Alison McCulloch\n\n4\n\na\n\n: being comprehensive, all-inclusive, or complete\n\nglobal obstetric care\n\ntransient global amnesia",
+          "sha256_10": "57a54508a8",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://globalgoals.org",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.collinsdictionary.com/us/dictionary/english/global",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://cleanet.org/clean/community/activities/myth_d.html",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Over 31,000 scientists signed the OISM Petition Project",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:56:34.925543+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 30847,
+        "output_tokens": 8079
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 439,
+          "output_tokens": 1485
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5844,
+          "output_tokens": 177
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6092,
+          "output_tokens": 1727
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5890,
+          "output_tokens": 813
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6304,
+          "output_tokens": 1749
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6179,
+          "output_tokens": 1913
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 99,
+          "output_tokens": 215
+        }
+      ]
+    }
+  }
+}

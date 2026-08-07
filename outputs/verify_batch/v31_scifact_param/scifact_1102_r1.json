@@ -1,0 +1,230 @@
+{
+  "claim_id": "scifact_1102",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verdict": "false",
+    "agreement": 0.6,
+    "mean_confidence": 88.3,
+    "votes": {
+      "false": 3,
+      "uncertain": 1,
+      "contested": 1
+    },
+    "checkability_votes": {
+      "well-established": 3,
+      "outside-my-knowledge": 1,
+      "contested": 1
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Stiff substrates generally promote, rather than inhibit, mesodermal (e.g., osteogenic) differentiation. Mechanistically, integrin-mediated mechanotransduction on stiff matrices typically stabilizes beta-catenin by preventing its degradation (often via FAK/Akt-mediated inhibition of GSK-3β), which is the exact opposite of the claim."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The claim contradicts the foundational mechanobiology consensus (e.g., Engler et al., Cell 2006) that stiff substrates generally *promote* mesodermal lineages such as osteogenesis and myogenesis. Furthermore, the proposed mechanism—inhibition via integrin-dependent beta-catenin degradation—is inconsistent with the established pro-differentiation roles of both integrin signaling and beta-catenin stabilization in canonical mesodermal commitment."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Stiff substrates generally promote, rather than inhibit, mesodermal differentiation, and they do so by stabilizing (rather than degrading) beta-catenin through integrin-mediated mechanotransduction pathways like FAK/GSK-3beta signaling."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 35.0,
+        "justification": "This is a specific mechanistic claim about mechanotransduction in stem cell biology. While substrate stiffness is known to influence differentiation and integrin signaling can affect beta-catenin, I cannot reliably verify whether stiff substrates specifically inhibit mesodermal differentiation via integrin-dependent beta-catenin degradation as a general mechanism, as the literature on stiffness-dependent lineage specification is context-dependent and the specific mechanism described would require checking primary sources."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "While stiff substrates are known to influence stem cell differentiation and integrin-mediated mechanotransduction can regulate beta-catenin, the specific claim that stiff substrates inhibit mesodermal differentiation by degrading beta-catenin is not a universally established consensus. Some studies show stiff substrates promote osteogenic (mesodermal) differentiation via beta-catenin stabilization, directly contradicting this claim, indicating genuine disagreement in the literature."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:04:58.818852+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1967,
+        "output_tokens": 5625
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 347,
+          "output_tokens": 113
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 362,
+          "output_tokens": 1051
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 505,
+          "output_tokens": 1079
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 376,
+          "output_tokens": 1816
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 377,
+          "output_tokens": 1566
+        }
+      ]
+    }
+  }
+}

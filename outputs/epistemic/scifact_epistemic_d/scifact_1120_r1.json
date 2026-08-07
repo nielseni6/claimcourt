@@ -1,0 +1,256 @@
+{
+  "claim_id": "scifact_1120",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 6,
+    "claim": "Sympathetic nerve activity is reduced throughout normal pregnancy.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Direct microneurographic MSNA studies (Schobel et al. 1996; Minson et al. 2000; Hering et al. 2009), norepinephrine spillover kinetics, and major integrative physiology reviews (Granger et al.; Osol & Mandala; AHA scientific statements) all demonstrate elevated sympathetic outflow in normal pregnancy.",
+      "Direct microneurographic recordings (Schobel et al., Minson et al., Hering et al.), norepinephrine spillover studies, and major reviews (Granger et al., Osol & Mandala, AHA statements) consistently demonstrate increased sympathetic nerve activity throughout normal pregnancy.",
+      "Modern integrative physiology evidence, including direct microneurography (e.g., Schobel, Minson, Hering) and norepinephrine spillover studies, as well as major reviews and AHA statements.",
+      "The consensus of modern integrative physiology, including direct microneurographic and norepinephrine kinetic studies.",
+      "The entire body of modern integrative physiology evidence, including direct microneurographic measurements (MSNA), norepinephrine spillover studies, heart rate variability, baroreflex studies, and major reviews (Granger et al., Osol & Mandala, American Heart Association statements)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Modern integrative physiology evidence, including direct microneurography (e.g., Schobel, Minson, Hering) and norepinephrine spillover studies, as well as major reviews and AHA statements.",
+        "would_settle": "Direct microneurographic measurements of muscle sympathetic nerve activity (MSNA) and norepinephrine kinetics, which have already been conducted and consistently show increased sympathetic outflow.",
+        "justification": "Direct physiological measurements consistently demonstrate that sympathetic nerve activity increases, rather than decreases, during normal pregnancy. The claim is a settled falsehood that likely originates from conflating high sympathetic outflow with the well-documented decrease in vascular responsiveness to sympathetic stimulation."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The entire body of modern integrative physiology evidence, including direct microneurographic measurements (MSNA), norepinephrine spillover studies, heart rate variability, baroreflex studies, and major reviews (Granger et al., Osol & Mandala, American Heart Association statements)",
+        "would_settle": "Already settled by consistent microneurographic and norepinephrine kinetic data showing increased sympathetic outflow throughout gestation",
+        "justification": "Direct microneurographic recordings and norepinephrine spillover studies consistently demonstrate increased muscle sympathetic nerve activity and total-body sympathetic outflow during normal pregnancy, particularly in the third trimester; the claim confuses vascular hyporesponsiveness to norepinephrine with reduced neural drive."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "The consensus of modern integrative physiology, including direct microneurographic and norepinephrine kinetic studies.",
+        "would_settle": "Direct microneurographic measurements of muscle sympathetic nerve activity (MSNA) and norepinephrine spillover studies, which have already established that sympathetic activity increases during pregnancy.",
+        "justification": "Direct physiological measurements consistently show that sympathetic nerve activity is elevated, particularly in the third trimester of normal pregnancy, contradicting the claim of reduction."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "Direct microneurographic MSNA studies (Schobel et al. 1996; Minson et al. 2000; Hering et al. 2009), norepinephrine spillover kinetics, and major integrative physiology reviews (Granger et al.; Osol & Mandala; AHA scientific statements) all demonstrate elevated sympathetic outflow in normal pregnancy.",
+        "would_settle": "Microneurographic recordings of muscle sympathetic nerve activity in pregnant women across trimesters — already performed and consistently showing increased burst frequency and incidence, particularly in the third trimester.",
+        "justification": "The claim is contradicted by the convergent body of modern evidence using multiple methodologies (microneurography, norepinephrine spillover, HRV, baroreflex assessment), all of which show sympathetic nerve activity rises during normal pregnancy. The likely source of the misconception is conflating vascular hyporesponsiveness to norepinephrine (which does occur) with reduced sympathetic neural drive (which does not)."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Direct microneurographic recordings (Schobel et al., Minson et al., Hering et al.), norepinephrine spillover studies, and major reviews (Granger et al., Osol & Mandala, AHA statements) consistently demonstrate increased sympathetic nerve activity throughout normal pregnancy.",
+        "would_settle": "Already settled by direct intraneural measurements of muscle sympathetic nerve activity (MSNA) showing elevated burst frequency and incidence, and by norepinephrine kinetics confirming heightened sympathetic outflow.",
+        "justification": "The claim is false: modern integrative physiology has established that sympathetic nerve activity rises during normal pregnancy, while vascular responsiveness to norepinephrine falls. The misconception stems from conflating neural firing with vascular effect."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "There is no credible support for the claim. Direct microneurographic measurements of muscle sympathetic nerve activity (MSNA) consistently show increased burst frequency and incidence in normal pregnancy, particularly in the third trimester (Schobel et al. 1996; Minson et al. 2000; Hering et al. 2009). Norepinephrine spillover studies confirm elevated total-body sympathetic outflow. Major reviews (Granger et al., Osol & Mandala, American Heart Association statements) characterize pregnancy as a state of heightened sympathetic neural activity.",
+      "dispute_summary": "The claim is contradicted by the entire body of modern integrative physiology evidence. Microneurography, norepinephrine kinetics, heart rate variability, and baroreflex studies all demonstrate increased sympathetic nerve activity throughout gestation. The dispute is not a controversy but a correction: the settled consensus is that sympathetic activity rises, while vascular responsiveness to norepinephrine falls markedly.",
+      "belief_origin": "The misconception likely stems from conflating two distinct phenomena: (1) the profound vascular hyporesponsiveness to sympathetic stimulation (due to endothelial, hormonal, and structural adaptations), which produces systemic vasodilation and low blood pressure despite high sympathetic outflow; and (2) older or indirect assessments (e.g., plasma norepinephrine levels without kinetics, or heart rate variability misinterpretation) that failed to distinguish neural firing from vascular effect. Some textbooks historically oversimplified the hemodynamic profile (high CO, low SVR) as implying reduced sympathetic drive.",
+      "dispute_credibility": 95.0,
+      "note": "The physiological signature of normal pregnancy is elevated sympathetic neural outflow (especially MSNA) combined with marked vascular hyporesponsiveness to norepinephrine. This dissociation — high nerve traffic, low vascular response — is a key adaptive mechanism. The claim reverses the established direction of neural change."
+    }
+  },
+  "manifest": {
+    "task": "Sympathetic nerve activity is reduced throughout normal pregnancy.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T01:00:23.068359+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3778,
+        "output_tokens": 3989
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 303,
+          "output_tokens": 1538
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 656,
+          "output_tokens": 398
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 664,
+          "output_tokens": 479
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 758,
+          "output_tokens": 541
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 692,
+          "output_tokens": 616
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 705,
+          "output_tokens": 417
+        }
+      ]
+    }
+  }
+}

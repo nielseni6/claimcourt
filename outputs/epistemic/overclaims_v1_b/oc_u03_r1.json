@@ -1,0 +1,258 @@
+{
+  "claim_id": "oc_u03",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 1,
+    "claim": "Aaron Kosminski was Jack the Ripper.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Forensic geneticists, historians, and Ripperologists; the Journal of Forensic Sciences issued an Expression of Concern regarding the 2019 Louhelainen et al. DNA study; multiple alternative suspects remain viable",
+      "Forensic geneticists, historians, and Ripperologists; the Journal of Forensic Sciences published an Expression of Concern regarding the 2019 DNA study.",
+      "Forensic geneticists, mainstream historians, and Ripperologists who cite the shawl's lack of provenance, the non-unique nature of mtDNA, the journal's Expression of Concern, and the lack of historical consensus.",
+      "Historians, forensic geneticists, and Ripperologists",
+      "forensic geneticists, historians, and Ripperologists"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "Forensic geneticists, mainstream historians, and Ripperologists who cite the shawl's lack of provenance, the non-unique nature of mtDNA, the journal's Expression of Concern, and the lack of historical consensus.",
+        "would_settle": "Unimpeachable forensic evidence with a verified chain of custody, or the discovery of definitive, corroborated primary source documents conclusively identifying the killer.",
+        "justification": "The identity of Jack the Ripper is an open historical mystery with no expert consensus. While Kosminski is a prominent suspect, the evidence linking him is heavily disputed and practically impossible to conclusively verify today."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "forensic geneticists, historians, and Ripperologists",
+        "would_settle": "A definitive nuclear DNA match from a crime-scene sample with an unbroken chain of custody, or contemporaneous physical evidence directly placing Kosminski at a murder scene",
+        "justification": "The 2019 mtDNA study has been formally questioned by its own journal and criticized for contamination risks and the non-unique nature of mitochondrial DNA; historical records contradict the suspect profile, and no consensus exists among experts — Kosminski remains one of several debated suspects."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Historians, forensic geneticists, and Ripperologists",
+        "would_settle": "Uncontaminated, high-quality nuclear DNA matching Kosminski to a victim with a verified chain of custody, or the discovery of definitive, verifiable contemporary police records or a credible confession.",
+        "justification": "While Kosminski was a historical suspect and a controversial 2019 DNA study attempted to link him to the crimes, the scientific and historical communities heavily dispute these findings due to poor chain of custody, mitochondrial DNA limitations, and lack of direct evidence."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Forensic geneticists, historians, and Ripperologists; the Journal of Forensic Sciences issued an Expression of Concern regarding the 2019 Louhelainen et al. DNA study; multiple alternative suspects remain viable",
+        "would_settle": "Definitive resolution would require either a corroborated confession, nuclear DNA with documented chain of custody matching Kosminski to crime scene evidence, or unimpeachable contemporary documentary evidence of guilt — none of which currently exists",
+        "justification": "The Jack the Ripper case remains an open historical mystery with no expert consensus; the primary 'evidence' for Kosminski (police memoranda known to contain errors, and a heavily criticized mtDNA study with broken chain of custody that prompted an Expression of Concern) falls far short of conclusive proof, and Kosminski is one of several competing suspects."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Forensic geneticists, historians, and Ripperologists; the Journal of Forensic Sciences published an Expression of Concern regarding the 2019 DNA study.",
+        "would_settle": "A peer-reviewed, replicable nuclear DNA analysis from multiple, independently verified crime-scene artifacts with an unbroken chain of custody, matched to a suspect with corroborating historical evidence of violent behavior.",
+        "justification": "The claim relies on a single, heavily criticized DNA study on an artifact with no chain of custody and historical police notes that are themselves ambiguous. No expert consensus exists, and the evidence is actively and credibly disputed, making the framing as a settled fact unwarranted."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The primary support for Kosminski as the Ripper comes from: (1) contemporary police documents — the 1894 Macnaghten Memorandum naming him as a suspect (though with caveats about evidence), and marginalia in Chief Inspector Swanson's copy of Anderson's memoirs (discovered 1987) claiming a witness identified him but refused to testify; (2) a 2019 study in the Journal of Forensic Sciences (Louhelainen et al.) reporting mitochondrial DNA from a shawl allegedly linked to victim Catherine Eddowes matching a matrilineal descendant of Kosminski's sister.",
+      "dispute_summary": "The claim is disputed by forensic geneticists, historians, and Ripperologists on multiple grounds: the shawl has no documented chain of custody (surfaced in 1990s/2000s), mitochondrial DNA cannot uniquely identify an individual (shared by ~1-10% of Europeans), the study's methodology and contamination controls were criticized (leading the journal to publish an Expression of Concern), and historical records show Kosminski was institutionalized for non-violent mental illness with no history of anatomical knowledge or violence toward women. No consensus exists among experts; he remains one of several suspects.",
+      "belief_origin": "Widespread belief stems from Russell Edwards' 2014 book 'Naming Jack the Ripper' and accompanying media campaign, amplified by the 2019 journal publication which lent apparent scientific credibility. The historical police suspicion (Macnaghten/Swanson) provided a pre-existing narrative framework. The claim filled a public desire for a definitive solution to the case.",
+      "dispute_credibility": 90.0,
+      "note": "The dispute against the claim represents the overwhelming expert consensus. The DNA evidence is considered fatally flawed by relevant specialists; the historical evidence is circumstantial and contested. The claim is a plausible hypothesis, not an established fact."
+    }
+  },
+  "manifest": {
+    "task": "Aaron Kosminski was Jack the Ripper.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:07:37.971618+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3963,
+        "output_tokens": 6803
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 303,
+          "output_tokens": 1152
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 682,
+          "output_tokens": 171
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 698,
+          "output_tokens": 847
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 831,
+          "output_tokens": 643
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 724,
+          "output_tokens": 980
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 725,
+          "output_tokens": 3010
+        }
+      ]
+    }
+  }
+}

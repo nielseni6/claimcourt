@@ -1,0 +1,368 @@
+{
+  "claim_id": "scifact_1084",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Side effects associated with antidepressants increases risk of stroke.",
+    "verdict": "true",
+    "agreement": 1.0,
+    "mean_confidence": 92.5,
+    "votes": {
+      "true": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "true"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 7,
+    "cited_items_union": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple systematic reviews, meta-analyses, and large cohort studies confirm that the use of antidepressants, particularly SSRIs, is associated with an increased risk of stroke, potentially driven by pharmacological side effects such as reduced platelet clotting ability.",
+        "cited_items": [
+          1,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "A systematic review and meta-analysis of 31 observational studies found antidepressant use associated with a 41% increased risk of stroke (RR 1.41, 95% CI 1.13-1.69), which persisted after adjusting for depression. Additional sources corroborate an increased risk, particularly for hemorrhagic stroke with SSRIs.",
+        "cited_items": [
+          1,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "A systematic review and meta-analysis, as well as multiple cohort studies, confirm that the use of antidepressants is associated with an increased risk of stroke, even after adjusting for underlying depression.",
+        "cited_items": [
+          1,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "A tier-A systematic review and meta-analysis of 31 observational studies (Evidence 1) found that antidepressant use was associated with a significantly increased risk of stroke (meta-RR 1.41, 95% CI 1.13-1.69), with the association persisting even after adjusting for depression. This is corroborated by additional evidence from the American Academy of Neurology (Evidence 4) showing ~40-50% increased risk of hemorrhagic stroke with SSRIs, the American Heart Association (Evidence 5) showing 45% greater hemorrhagic stroke risk in young adults with PTSD taking SSRIs, and a nationwide cohort study (Evidence 6) confirming increased stroke risk in young adults.",
+        "cited_items": [
+          1,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple large-scale observational studies and meta-analyses have found a modest but statistically significant association between the use of certain antidepressants, particularly SSRIs, and an increased risk of hemorrhagic and ischemic stroke, though the absolute risk remains low."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "antidepressants stroke risk",
+        "do antidepressants increase stroke risk",
+        "antidepressants stroke risk debunked"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:39:19.934905+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.cdc.gov/nchs/products/databriefs/db377.htm",
+          "title": "Products - Data Briefs - Number 377",
+          "tier": "A",
+          "text": "A .gov website belongs to an official government organization in the United States. *   Vital and Health Statistics Series. **Data from the National Health and Nutrition Examination Survey**. Percentage of adults aged 18 and over who used antidepressant medication over past 30 days, by age and sex: United States, 2015–2018. Image 6: Figure 1 shows the percentage of adults aged 18 and over who used antidepressant medication over the past 30 days, by age and sex in the United States from 2015 through 2018. Image 7: Figure 2 shows the percentage of adults aged 18 and over who used antidepressant medication over the past 30 days, by race and Hispanic origin and sex in the United States from 2015 through 2018. Image 8: Figure 3 shows the percentage of adults aged 18 and over who used antidepressant medication over the past 30 days, by education level and sex in the United States from 2015 through 2018.",
+          "sha256_10": "3f26f27cf0",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31216542",
+          "title": "Use of Antidepressants and Risk of Incident Stroke: A Systematic Review and Meta-Analysis - PubMed",
+          "tier": "A",
+          "text": "Use of Antidepressants and Risk of Incident Stroke: A Systematic Review and Meta-Analysis - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Background: Both depression and use of antidepressants have been reported to be risk factors for stroke, but results from the literature are still not conclusive regarding the risk attributable to antidepressants rather than to the underlying disease. Objective: To estimate the risk of incident stroke associated with use of antidepressants, a meta-analysis was performed. Methods: PubMed, Medline, Cochrane, ProQuest, Scopus, and bibliographies of articles were searched up to September 2018. The final meta-analysis included 31 observational studies. STROBE statement-checklist and GRADE guidelines were used for quality assessment. Results: The random-effects meta-analysis on the association between use of any antidepressant and risk of any stroke resulted in meta-risk ratio (RR) of 1.41 (95% CI 1.13-1.69, I2 = 93, 7%). The pooled estimate for selective serotonin reuptake inhibitors (SSRIs) resulted in a meta-RR of 1.41 (95% CI 1.13-1.69, I2 = 94, 5%) and for tricyclic antidepressants (TCAs) of 1.08 (95% CI 0.93-1.22, I2 = 0%). SSRI users displayed a higher risk of ischemic (1.57, 95% CI 1.06-2.09, I2 = 96.4%) than hemorrhagic stroke (1.34, 95% CI 1.15-1.53, I2 = 72.9%). Meta-RRs were lower for TCA, although with smaller heterogeneity (ischemic 1.22, 95% CI 0.97-1.46; I2 = 0%; hemorrhagic: 1.00, 95% CI 0.83-1.18, I2 = 0%). Restricting to studies on depressed individuals, both SSRI and TCA remained associated with an increased risk of any stroke type (meta-RR for SSRI: 1.27, 95% CI 1.11-1.43, I2 = 76.6%; meta-RR for TCA: 1.21 (95% CI 1.02-1.40, I2 = 47, 3%). Conclusions: Despite the high heterogeneity, these results demonstrate that even after adjusting for depression, use of antidepressants retains an independent increased risk of stroke. Keywords: Antidepressants; Meta-analysis; Selective serotonin reuptake inhibitors; Stroke; Tricyclic antidepressants. © 2019 S. Karger AG, Basel. PubMed Disclaimer Publication types Meta-Analysis Actions Search in PubMed Search in MeSH Add to Search Systematic Review Actions Search in PubMed Search in MeSH Add to Search MeSH terms Antidepressive Agents / adverse effects* Actions Search in PubMed Search in MeSH Add to Search Depression / complications Actions Search in PubMed Search in MeSH Add to Search Depression / drug therapy Actions Search in PubMed Search in MeSH Add to Search Depressive Disorder / complications Actions Search in PubMed Search in MeSH Add to Search Depressive Disorder / drug therapy* Actions Search in PubMed Search in MeSH Add to Search Humans Actions Search in PubMed Search in MeSH Add to Search Incidence Actions Search in PubMed Search in MeSH Add to Search Risk Factors Actions Search in PubMed Search in MeSH Add to Search Stroke / chemically induced* Actions Search in PubMed Search in MeSH Add to Search Stroke / epidemiology* Actions Search in PubMed Search in MeSH Add to Search Substances Antidepressive Agents Actions Search in PubMed Search in MeSH Add to Search LinkOut - more resources Full Text Sources S. Karger AG, Basel, Switzerland Other Literature Sources figshare - Access datasets and other research materials. Medical MedlinePlus Health Information Full text links [x] S. Karger AG, Basel, Switzerland [x] Cite Copy Download .nbib .nbib Format: AMA APA MLA NLM Send To Clipboard Email Save My Bibliography Collections Citation Manager [x] NCBI Literature Resources MeSH PMC Bookshelf Disclaimer The PubMed wordmark and PubMed logo are registered trademarks of the U.S. Department of Health and Human Services (HHS). Unauthorized use of these",
+          "sha256_10": "74e797c8d9",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hKfol2AXBoo&vl=en",
+          "title": "Antidepressants Made Simple: SSRIs, MAOIs, TCAs ...",
+          "tier": "C",
+          "text": "Antidepressants Made Simple: SSRIs, MAOIs, TCAs, SNRIs, & NCLEX Safety Tips for Nursing - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "7f8c8a1577",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.communitycarenc.org/sites/default/files/2018-09/CCNC_Adult_Depression_Quick_Guide_Common_Antidepressants_Apr2017.pdf",
+          "title": "Quick Guide to Common Antidepressants-Adults",
+          "tier": "C",
+          "text": "%PDF-1.6 %���� 594 0 obj < > endobj 617 0 obj < >/Filter/FlateDecode/ID[ < 1141F751242C984C904286CAFFD3DDC1> < 19E558B81F5EC348BF2645A4CA5473AC>]/Index[594 57]/Info 593 0 R/Length 113/Prev 394560/Root 595 0 R/Size 651/Type/XRef/W[1 3 1]>>stream h�bbd`\u0010``b``�\u0006� � ��4�4~\u0003f?\u0001�l� �Q �f{\b\"Y��l%09\u001b,\u0012\u000f\"gy\u0001IF�� �f\u0012� < �\u0003\u0012W8\u0000\"]߁�J\u0006�\u0019 \"=���_o\u000e\u0006&F\u0006&��@�!I�g`8�\u0010 �\u0000��\u0013� endstream endobj startxref 0 %%EOF 650 0 obj < >stream h�b```f``Z���� ��A�\u0001\u0001�\u0018X��, \u0013\u0018 \u0018��e�� \"\u0010��i�\u0001\u0006�y�j j >/Metadata 31 0 R/Pages 592 0 R/StructTreeRoot 60 0 R/Type/Catalog>> endobj 596 0 obj < >/MediaBox[0 0 792 612]/Parent 592 0 R/Resources < >/Font < >/ProcSet[/PDF/Text/ImageC]/XObject < >>>/Rotate 0/StructParents 0/Tabs/S/Type/Page>> endobj 597 0 obj < >stream h޴�Y�%Ǒ���}��!3|w \b\u0004�[��Vk R���}(\u0015���\u0014�\b2������yd-jJꞞ���\u0019�����-ǎ�4/ǥ�uIǼ�|\\ri:�K�K�|))�X.�W Ͽv�� 5�\u001a��1.�w���:�O��RWՙr\\Z꺹�K+��d5\u0012gʥU��KUc&5ڥ��=��G�\u001a�ޣV�k�T���\u001aC��!σ�T z���jV�L=Q�Z#��Z՚�G}�ut}�\u0006�W=xB�X�\u0015��5\u0006W��5���~������ş4Y_��~������_��'/�����˯��_ ��g�K[��� |p�髗\u000f��������y�� .m� ����ŗ�_o |�\u001b���������/~����ɳ��^��O�~x�������~�٫o�����\u000f? < {����g�����\u000f?�ӿ� tz�w���pM�x_����U3�K}j���+������\u0003����/��_��/����w� < }\u0011���/\u000f����Ӈ��gO/�;>zrI� �э� ��W�}y��f�'�}y��A�������� ���'O�|����j\u0000�~���\u001b]��3O��?����>���A\u0002Z �|/�y�鋧_}������W��W���K�\u0012=����O�y�⇟������ϟ����q���{��d�7q�_�~s�����'���g�̽�㳇�/�?��� ��x��9\u0019��]�� �]����W/�/�|����7���\u001a��͌����>�������Zi1�O��� {=���������������_����>���o�� ���w�t���7zO�̹�z�;\u0018\\~=Ļ�]�k?� {X;��O�]f��i-]�Ү\u0019:��M���{M�vm-���-�\u0016��^� 7)\u001b�����#Χ �@�J�V)�� ٚ��ְ����6u_ٙC�]{�Hy��}R>�^ث��\u0017�O��q\\��s�B -s� ,q���4���|lRKeI\u001bIߴ�2Rߺ��b�z�H�Sw:�u��:��S\u0003����m\u0016}����Z�t�>��8U��Fb���* U�sb\u0012����\u0005D~}. M/� �&-R��Ǆ2�>� ^c��&���*}EJ��/�Ⱥf���G�\"��~nI:=i\u0005Fe1�uH�kEnIK�Pύ��W�ZVF��t/���y��++�j��jZ�[Ҭ�\u0016+�\u001a��h�\u0012}�X����+�Jkv��\u0004��*�>�>������Q�\u001aI���\u001a$-�W�g��a�Ƥ��},H��V�fZ�ʼ�kai������\u0004�ȱ�x ��R��� �b$�Ǐ3��GK���� \u001b�}����m�2�Lc !�wk޸� %\u001b����Ļ�=bC �y���:N����;\u0010����e�G��X�ʻG�b��?vd��ϐ-�����w��.��εGƑ����n��*{\u000f�\"y�����7,[3� ����\u0007\u0015� �� 5_��{�2�y��ц����[����*ߡ=��0N���h>���\u000f�e�K^��QN�7�y��zCc ����or�jh:�w�\u001a��c���k�ok�F�C��d\u0005]R��Cs��h#��r�*�Q��\b�#I_J��~W�q�O��}�7ki�o\u0015 �B�״��������[�3� ��u���#K�������Yqp���\u000e�Y �և�N �\u0016\u0005K��ѻ�s_�yܚ��|����ͫ:7= �v��\u0015w@�[���\b,�oYV�13/����7& W�x�~k\u000e\u001b�\u0015T�M@ɳ\u0011e�� < &ۛ���ȱ� \u0011�\u0004r����\u0013� �L��>,�l$���\u0014����w�#\u0010� ��\u0016�*��Y�Xh/��I\u0003�d���M �E )6�]\b\u0019�C >�}����`�� gM@����]v�V���;�3��X�bkc��!�GM�k{��k�h\u001b �ʶ ���;n8�]�E�����z-(��Q�� ?n��e < ;��ܶY�\u0005�k��\u0004`��ɵ�#3Bɰ�O�ٖ��yLXg}$���;�m=��Ѽ ��q�\u0012�\u001aԪw� \u0015����F�);u� W� �[M��x�\u0018�� �\b�\u0012�9ק l�\u0015*����7 .��5\u001b6��(��:H��� ��+�o\u000f�@ �)2��Ǐ�u�]�������ۏ���=���� �u��>��ǿ���(w\u001b 3\u00154�:�����UZ8�2�2.e��T\u0014�,� �w�\u0014�C�\u0014�@pS�0x^�i=�Qڎ�m%�LH��l� 0�s Rx�t�#'b\u00190*�\u000f>�\u0002V)Ƚ�\u0003\u0011u� _>}��]�۴\u0013 �x�c@��/ cf����W�y�\\7���������\u0015\u0003YG�{�~��ˇ�57�M\u0000$�7\u0000�tl\u0000��7\u0000\u0010�8�aR\u000e����t o# O�{���{ �z��/�x\u0013�\u0018�\u0019�ݿ�?5�U��/��%F����q��71\u000e�;-�q�ݽɮ ��ɆP���>L_�I.Z���r�$��29 �7�Ҳ�Z}wU��n��|!�\u0017%�ҭ\u0013�v\u0003 �8���o#������>��'���}�\u0012�;N����{AA��x�;/}GdJ�ϋL��(�׎q�&��ږ�0yhվU\u0002� �\\2^� [U�\u0019\u0007(��e6��& �p|���\u0010�I.\u0016,9@����ʥ�\u0001��A\u00109u=� 3�'���kJ�p�\u001b��E-��hV����\u0019n �ވ�R���r|�q2\u0000��C �U\u000e�m\u0012>:R���e'\u0016&�a���Z\u000ez\u0003p#� \u0006�\u0012^\u0018�Vj��G�j�pЕ�R�SF�z < ��\u00000\u0003�#F\u0001 ��n�,\u0000�$�� �\u0001���K\u0000|LFe�5�\u0006p\u0000�X\u0002�G�����E������ \u0010hɦ\u0002���,�_�nk��U�#k� �\u0001T\u0010(�y�5����K�X3G�8\u0018w�tK+b\u0013b�|���[� ��\u0000\u0002d4(\u0001��X� < �5o\u0019��g�3\u0014�\u0011�e\u0016���41g܇=g�,]���^t���k�\u0000W2��ƞ+As���։�\u0010\u0000 ^ < ��\u0000���N&+k���3\u000f�;�9�U&JȜ��EL�dp�[��0 ��� ��l�c�V\u0000\u0003y�V)ʚ�'\u0019�%J\u0006=�?�rl\u0018� �,\u0006qLA��n\"�B?\u0015GN�\u001b�R��^�w43>O\u000e���� �9\u0007d$�E�� < ��uuHʧ `Ty�)̕�E�\u0015k7p�bW+\u0019�*lA}Bє6�Ԕ\u0016��>\u0015h�s��:������{ ���\u0012\u0011Q\b �w�궖Hj@\u000e���#1��34N\u00026Mg�\u0004\u0001ˎzA�֞\u0018�ԉ{�� ��s\u0012������m��|��V��#qN߀\u0018�Q\u0015���#� ,IK�k\u0004{�yN\u0016�� ���Bw�9��Y�u����`G:H�ķ�*8_;[=�Z�Q� ��\u0007�+�\"�G�>'/��\u0011,;��6�ƭ�}�0�V��Ȼ!g���v�=�X�Q�\u0010嬹(�\u0015�E�\u001a\u0016�\u0005�N��}Ź�\u0003 / y�x ���\u00150��+��+�k�3 ��\u0017ܨq\u0015�{���4V�P��N+�,�� �'x��wr>�m�%�=�! d.� ��l�Z�3\u001a��*\u0003�Lo\"4��q�D� �\u0006��0��a\u0015Z��h�P/��[#�n�n\"5�1UPr-���/��y�\u001b\u0010@ �\u0006~�z\u001a9h%ך�T,��������S�\u000eU�2=�\u0000ʶnR��j�\u0018\u0019�Vi\u0005o� H�Pj���\u0007�22�?� J��z[��8�(Yоn�S�0��\u0014������r\u0005d�ᐗ&��o�8�\bc� ��Թj�\bc\u0001\\d�Q�9��\"\u0007�\u0002�@|�]\u0003:\u0001�](m]\u000f \u0001ʸ�(��\u0002�t��I\u001bh�Q9\b\u0003 Ϝ�\u0018\u0001�;� � \b\u0006W�0�4�4� b�!\u0014P�\"W����\u0001/8�?���zWvR�\u001aG��:��/��u\u0005����0`\u0001?\u0018�H���0�b\u0017\u0002n�G�\\!�\u0019�I�\u0006\u0001 � ֻ @�]&i�a�;���Fk��݌k4�| �C�!��@�� O�k�+ښ��� ��� �%��F��޾\u0000����v2��F�і8\u00182N\u0004(F�[�\\s��P_��y\u0006:��:�\u000e�|���9B+K�^\u0001! \u0003���Xc��)��\u0001��#P�:��77\u001a�� � �XF�n��ޙJg#�\u0019���\";1,�C�#P�ڷAf�f� p\u0010�|��v���u|��\u0003\u000f,��ɲ+\u0019\u0019\u0000��A�\u0016�i���v < ��\u0001�km�yѺ��\b� ��ƢQ\u0007�g_Bz!��,��� �j�9���:�Hp�z݋\u0011o�o�1fX��5.-��3=қc\u0005ċ�1��~�����\u000e�\u0002\u0000�ז���۲�7deb}px��@�m�>��\b�g~ZVL��$;7\u0000������ ��\u0001 N[�)�n���\u001aԝ����\u001a\u0003\u0000�aJ����\u001aQ�� gD �� ]\u0013\u0017\u0018L> ( \u00062'yp��)�\u000e �� < �ò �.��y�Ўa$�]p(:��t�>��k� �O����I@�VJ��a˴��d�!��;�U'�� [�\u000eXaぢ��۔���h��� p��}秚w�\\���\u0000�+��4,��W�qBeX���p ��\u0014� �4\u0019.[G1Ca �}��\u0002\b=�٥]����V ���.459�r�\u0016�\u0019���c\u001b��\u0003'1�M\u0014t0�z[Z\u0007`6\u0000b�l�YG�v`�� �: c�\u0019�7ݖ$��:���Hڱ5���y[Zcxb���\u000e#��t�5�pr�n �$�*A[\u0003�s�)Pk�ܥ\u0005^�\u0006�-�F� \u0017��I�0��X�E�s�)!�Tl��%W�\u0001-=w�[���~��6�o�[1c&p��;���\u0014�WCv��� i\u000f�P �L2�\u0016^N?v�U���H򀷕�X��n\b < \u000f\"(w�г�O6\u0017��>;-ajȍ�,��v-����#�G��H��G\u0018$L�\u0011:�;��͸��P7�� `�BC��ع#�C�\u000f2\u0006�'�J����.��z���X!_j�M*A��- \u0007*\b�Mw�k��lAZQ,�HH�. Dr�Fޑ �`�$>� < \u000eO&>��\u0014�M�n�Z- �D\b��0\u000f)u�Y\u0005q��g�\u0004���8 ��i0\u0000O\u000f�`\u0012�i��\u0006�[��ę+�s5 � �g�081l\u0018��T�lH\"\u0018Oَ(�3 � j\\���t�,��%\u0012�j�M���gI]B\u0010 i �)�p�$6��af$7����j�g�cH��)��h��P,!\\\u001b�P�}I�?�Ms�.�jx��T$)-��Q\u0018 < �� \u0014 < �\u0001������\u001a@7��g�Tr� �� < 2��I�|��z�M��J8C�K\u0000[ �p[0�� \u0017�;��k~\u001bX �&\u0015;ÙF��o�\u0007�\u0006��Q\u0019 \u0000*�qbp \u0014 �q?e�/����ŏےu/�F0� ��)�; +��� �O*��#r�xx�\u001a�p_B�$k\u000f��;�\u0015\u0014U\u0013\u0010��S��\u00105��?nfTX�\u0005;ld�\u0015H��ⱌ-���� \u001aBbJ\u0013�@{z\u0018�Oo�W�\u0007�� �QX-s3�\u0007\u001a\u0000�v�gߧ����nJ�V\u0002� �\u0014Ak�f�� ��rշ�\u0004&���\u0001l�\u001a�r���\u00153 ��8��,�i�lh�|D��ix\u0018g8���st��� �;2u\u000e��\u0005q^�j��5Dٜ$���f\">�~\u0004m]��5�\u0005�.��jp�����8�^\u000e3���x�O�K�����\u000f7�\u0005\u00055��v� �x5~�A�\u0004�%\u0001s����0\u0006�`����65�G'�z\u0012}�����r��3�k�?}�� �4b� \u0014��&�m$`�\u001b#p�>�\u0004⸩\u0006{�ϊ��\u0016g\u0006\u0018�������N�� \u0003��\u001bM�x\u000f?�\u0018\u0011v$��\u0014^ g �nȐ-�3\u000e �\b \u0003E�� \u0012�?�ǫ\u0007hӚ����¥\u0001x`c�F\u0007��d���/3R\b#��_\u0006ޖ�-;\u001b�wO,�� �4���\u0004iЏ�H7�=9�1' �\u0004F\u0011�,�/� s���\u0014����Ɣ�+m�jb���2I� Y�v�̈́ձ g�\u0007�\u0019;3Ȇ\u0019,��À����k��#\u0002e�\u0004��|�^|5�� 9i�z�S�څ\u0013\u00183\u0001��pnF7N3��\u0011�;��q�N �qm�g���\u0003�\u001b��-T�t�\u0013@R�x�ә\u000f��T�K�TOL�̑\u0000H̑~�'-9�2-;40��^) \u0014�\u00040��R�� N�� �Ux;Y F> Gs,H��%�ӥB��\\ð`���\u0001f�$\u0000F�Q�G�\u0005�,�Zr�\u000f�H� �z��\u0007�ŶW�p�=g���LL �\b��%(M\u000e��Ƨ�\u000f6�v\u0006;�A+�_� i\u001a�p�bZ���T�ь\u0017�ZL� �\u0000�n�C `\u0004��K{�\u000fJ4؋�ԻBB�\u000f�Y��J۝_�E��~/7#,a�%U�dV޹υR]y\u0007 +��\u000e\u0014\u0018f\u0002j���o�� �G?i�X���ƛ�k�PcFA \u0013�CZ� $������\u001bʱ�^ %z27",
+          "sha256_10": "acbbd67a49",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.aan.com/PressRoom/Home/PressRelease/1110",
+          "title": "American Academy of Neurology: Neurology Resources | AAN",
+          "tier": "C",
+          "text": "American Academy of Neurology: Neurology Resources | AAN AAN Publications Explore the latest content from across our publications Log In Email or 6-digit member ID Password Remember me Forgot Password? Log In Create New Account Loading... please wait We’re experiencing unusually high levels of traffic. Thank you for your patience. EMBARGOED FOR RELEASE UNTIL 4 PM ET, October 17, 2012 Antidepressants Linked to Increased Risk of Stroke, But Risk Is Low MINNEAPOLIS - Research shows that use of popular antidepressants is linked to an increased risk of some strokes caused by bleeding in the brain, but that the risk is low, according to a multi-study analysis published in the October 17, 2012, online issue of Neurology® , the medical journal of the American Academy of Neurology . For the research, scientists analyzed all of the studies that have looked at antidepressant use and stroke, which included 16 studies with more than 500,000 total participants. They found that people taking selective serotonin reuptake inhibitors (SSRIs), which are the most commonly used antidepressants, were 50 percent more likely to have an intracranial hemorrhage than those not taking the antidepressants and about 40 percent more likely to have an intracerebral hemorrhage. But study author Daniel G. Hackam, MD, PhD, FRCPC, of Western University in London, Ontario, said the findings should be viewed with caution. “Because these types of strokes are very rare, the actual increased risk for the average person is very low,” he said. An estimated 24.6 of these strokes occur per 100,000 people per year. According to the research, the use of SSRIs would increase the risk by one additional stroke per 10,000 people per year. “Overall, these results should not deter anyone from taking an SSRI when it is needed,” Hackam said. “In general these drugs are safe, and obviously there are risks to having depression go untreated. But doctors might consider other types of antidepressants for people who already have risk factors for these types of strokes, such as those taking blood thinners, people who have had similar strokes already or those with severe alcohol abuse.” To learn more about stroke, visit http://www.aan.com/patients . GET A DOSE OF BRAIN HEALTH Dive into a wealth of information by visiting Brain & Life® , where you can explore the freshest updates, tips, and neurologist expert perspectives on brain disease and preventive brain health. DISCOVER MORE Subscribe to our email newsletter The American Academy of Neurology, an association of more than 25,000 neurologists and neuroscience professionals, is dedicated to promoting the highest quality patient-centered neurologic care. A neurologist is a doctor with specialized training in diagnosing, treating and managing disorders of the brain and nervous system such as Alzheimer’s disease, stroke, migraine, multiple sclerosis, brain injury, Parkinson’s disease and epilepsy. For more information about the American Academy of Neurology, visit http://www.aan.com or find us on Facebook , Twitter , Google+ and YouTube . For More Information* Email media@aan.com *While content of the American Academy of Neurology (AAN) press releases is developed by the AAN along with research authors and Neurology ® editors, we are unable to provide medical advice to individuals. Please contact your health care provider for questions specific to your individual health history or care. For more resources, visit the AAN's patient and caregiver website, Brain & Life ® .",
+          "sha256_10": "5f26e40adf",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.heart.org/en/news/2020/12/10/certain-antidepressants-might-increase-stroke-risk-for-young-adults-with-ptsd",
+          "title": "Certain antidepressants might increase stroke risk for young adults with PTSD | American Heart Association",
+          "tier": "C",
+          "text": "Certain antidepressants might increase stroke risk for young adults with PTSD | American Heart Association Please note: This article was published more than two years ago, so some information may be outdated. If you have questions about your health, always contact a health care professional. (Hiroshi Watanabe/DigitalVision, Getty Images) Certain types of antidepressants might be better than others for treating PTSD because they carry a lower risk of stroke, according to a new study. The research, published Thursday in the American Heart Association journal Stroke , looked at data from 1.1 million U.S. veterans. It's the largest-ever investigation of post-traumatic stress disorder and antidepressant-associated stroke risk in young adults, according to the study authors. Past research shows young adults with PTSD may be more likely to have a major stroke or a transient ischemic attack, called a TIA, by middle age. Even though strokes are often considered an older person's disease, for adults younger than 45, nearly half of all strokes are hemorrhagic, which occur when a weakened blood vessel ruptures and bleeds into the brain. \"Unfortunately, stroke cases among young adults are on the rise,\" said lead author Allison Gaffey. \"Traditional risk factors for stroke, such as hypertension or high blood pressure, may relate to some of the increase, but it is also important to examine if other underappreciated factors could uniquely impact young adults.\" The study looked at 13 years of data from young and middle-aged veterans who served in the most recent wars in Iraq and Afghanistan. Researchers then zeroed in on the stroke risks, independently and combined, among participants who had PTSD and those who took two types of medications commonly used to treat PTSD – selective serotonin reuptake inhibitors, or SSRIs, and serotonin and norepinephrine reuptake inhibitors, or SNRIs. The results showed taking SSRI medication carried a 45% greater risk of hemorrhagic stroke. A strong association wasn't shown between stroke risk and using SNRI medication or for those who had a diagnosis of PTSD, independent of taking medicine for it. \"These results suggest that SSRI use may be a potent risk factor for developing hemorrhagic stroke at young ages,\" said Gaffey, a clinical psychologist and postdoctoral associate in cardiovascular medicine at Yale School of Medicine in New Haven, Connecticut. \"We know that people with a history of trauma may be more likely to engage in unhealthy lifestyle behaviors, such as smoking, or have other traditional risk factors for stroke, such as obesity. Even when we account for these risk factors and frequency of visits to a health care provider, use of SSRIs remains a primary predictor of hemorrhagic stroke in young people.\" Although the study couldn't answer why SSRIs might increase stroke risk, Gaffey said possible causes could be that the medication can reduce the ability of platelets to clot, can decrease platelet count, and has been associated with bleeding in the stomach. Platelets are specialized disk-shaped cells in the bloodstream and are involved in the formation of blood clots, which play an important role in heart attacks, strokes and peripheral vascular disease. \"Health care providers might consider prescribing other classes of antidepressants, such as SNRIs, or other treatments, such as cognitive behavior therapies, among younger patients who have other risk factors for hemorrhage,\" Gaffey said. \"These (cognitive behavioral) therapies offer excellent but comparatively underused tools for the integrated treatment of PTSD, other mental health conditions, and behavioral risk factors for stroke.\" Overall, clinicians should adopt a personalized, tailored approach for discussing and managing individual risk of stroke with younger patients, she said. Gaffey also called for more in-depth studies that look at stroke risk and SSRI use among non-veterans, including older adults and women. Most of the veterans in the new study were men. Laura Kubzansky, who was not involved in the research, said the study adds a new layer of understanding to an important issue. \"Its findings provide some additional clues as to whether and when apparent effects of PTSD on cardiovascular endpoints may be driven by medication.\" But she said the research was limited because it was observational and didn't prove a cause-and-effect between SSRIs and stroke. \"Because medications are typically provided when psychological distress is most severe, the findings could suggest either the severe psychological distress is the primary driving factor or that the drug itself is the causal factor. Or both could be true,\" said Kubzansky, professor of social and behavioral sciences at Harvard University's T.H. Chan School of Public Health in Cambridge, Massachusetts. \"It's a persistent and particularly challenging question.\" If you have questions or comments about this story, please email [email protected] . American Heart Association News Stories American Heart Association News covers heart disease, stroke and related health issues. Not all views expressed in American Heart Association News stories reflect the official position of the American Heart Association. Statements, conclusions, accuracy and reliability of studies published in American Heart Association scientific journals or presented at American Heart Association scientific meetings are solely those of the study authors and do not necessarily reflect the American Heart Association’s official guidance, policies or positions. Copyright is owned or held by the American Heart Association, Inc., and all rights are reserved. Permission is granted, at no cost and without need for further request, for individuals, media outlets, and non-commercial education and awareness efforts to link to, quote, excerpt from or reprint these stories in any medium as long as no text is altered and proper attribution is made to American Heart Association News. Other uses, includin",
+          "sha256_10": "e25e0feaaf",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0149291825002206",
+          "title": "A Nationwide Cohort Study on Antidepressant Use and ...",
+          "tier": "C",
+          "text": "by LH Wu · 2025 · Cited by 1 — In this nationwide population-based cohort study, the use of antidepressants increased the risk of stroke in adults aged 18–44 years.",
+          "sha256_10": "903db8059e",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.cbsnews.com/news/popular-antidepressants-may-raise-stroke-risk",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2012/10/121017160827.htm",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim relates to medical research and drug side effects, specifically the association between antidepressants and stroke risk, which requires consulting scientific literature and clinical studies."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Side effects associated with antidepressants increases risk of stroke.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:39:35.508164+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 36895,
+        "output_tokens": 3441
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 97,
+          "output_tokens": 177
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 138,
+          "output_tokens": 150
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 337,
+          "output_tokens": 74
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8921,
+          "output_tokens": 575
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8846,
+          "output_tokens": 579
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 9503,
+          "output_tokens": 1226
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 9053,
+          "output_tokens": 660
+        }
+      ]
+    }
+  }
+}

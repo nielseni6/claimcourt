@@ -1,0 +1,255 @@
+{
+  "claim_id": "climatefever_2120",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "Phil Jones says no global warming since 1995",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Phil Jones himself, climate scientists, and statisticians",
+      "Phil Jones himself, climate scientists, and statisticians who have clarified that Jones acknowledged a positive warming trend of 0.12°C/decade from 1995–2009 and was answering specifically about statistical significance over a short 15-year window, not asserting that warming had stopped",
+      "Phil Jones himself, climate scientists, and statisticians who note the claim misrepresents his qualified statement about short-term statistical significance versus the measured warming trend of 0.12°C per decade.",
+      "Phil Jones, climate scientists, and the verbatim transcript of the 2010 BBC interview"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "The transcript and audio of the February 2010 BBC interview with Phil Jones.",
+        "justification": "Phil Jones explicitly acknowledged a positive warming trend since 1995, clarifying that his 'yes' referred only to the lack of 95% statistical significance over that brief 15-year window, not an absence of physical warming."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Phil Jones himself, climate scientists, and statisticians",
+        "would_settle": "The full transcript of the February 2010 BBC interview with Phil Jones, which shows he acknowledged a positive warming trend (0.12°C/decade) that fell just short of statistical significance over the short 1995–2009 period, not that global warming had stopped.",
+        "justification": "The claim misrepresents Jones's qualified statement about statistical significance over a brief interval as an admission that global warming had ceased; the complete interview context confirms he affirmed a warming trend."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Phil Jones, climate scientists, and the verbatim transcript of the 2010 BBC interview",
+        "would_settle": "Reviewing the actual transcript of the February 2010 BBC interview, which shows Jones agreed only that the warming was not 'statistically significant' due to the short timeframe, while confirming a positive warming trend of 0.12°C per decade existed.",
+        "justification": "Phil Jones did not state that global warming had stopped or was not occurring; he agreed to a highly specific technical question about 'statistically significant' warming over a short 15-year period, while explicitly confirming that a warming trend did exist."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "Phil Jones himself, climate scientists, and statisticians who have clarified that Jones acknowledged a positive warming trend of 0.12°C/decade from 1995–2009 and was answering specifically about statistical significance over a short 15-year window, not asserting that warming had stopped",
+        "would_settle": "The full transcript of the February 2010 BBC interview, which shows Jones's qualified response acknowledging a warming trend and explaining the statistical significance threshold; subsequent temperature data (including 2010 onward) which brought the 1995–onward trend to full statistical significance",
+        "justification": "The claim mischaracterizes Jones's statement. He answered 'Yes, but only just' to a question specifically about statistical significance over a brief 15-year period, while simultaneously noting a positive warming trend of 0.12°C per decade. Jones and the broader scientific community have consistently disputed the characterization that he said 'no global warming since 1995.'"
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Phil Jones himself, climate scientists, and statisticians who note the claim misrepresents his qualified statement about short-term statistical significance versus the measured warming trend of 0.12°C per decade.",
+        "would_settle": "The original BBC interview transcript and Jones's immediate clarifications already settle this; the claim is a verifiable misquote of a qualified scientific statement.",
+        "justification": "The claim is a settled misrepresentation. Jones's 'yes' was a narrow answer about statistical significance over a specific short window, not an assertion that warming stopped; he simultaneously stated the positive 0.12°C/decade trend, and the full context definitively refutes the claim."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Proponents of the claim point to a February 2010 BBC interview in which climatologist Phil Jones was asked, \"Do you agree that from 1995 to the present there has been no statistically-significant global warming?\" Jones responded, \"Yes, but only just.\" Skeptics and various media outlets cited this direct \"Yes\" as an admission from a leading climate scientist that global warming had stopped.",
+      "dispute_summary": "Climate scientists, statisticians, and Jones himself dispute this characterization as a fundamental misunderstanding of scientific terminology. Jones did not say global warming had stopped; he explicitly noted in the same response that there was a positive warming trend of 0.12°C per decade between 1995 and 2009, but that it fell just short of the 95% statistical significance threshold due to the brief 15-year timeframe. Experts point out that short-term noise makes statistical significance difficult to achieve over brief periods, and when subsequent data (such as the year 2010) was added, the warming trend from 1995 onward did indeed achieve full statistical significance.",
+      "belief_origin": "The belief arose in the wake of the late-2009 \"Climategate\" email controversy, a period of intense public skepticism and motivated messaging targeting climate scientists. Media outlets and climate change skeptics cherry-picked the word \"Yes\" from Jones's highly qualified scientific answer, conflating the mathematical concept of \"statistical significance\" over a short interval with the physical reality of whether warming was occurring.",
+      "dispute_credibility": 98.0,
+      "note": "The dispute is the settled consensus. The claim that Phil Jones said there has been 'no global warming' is a thoroughly debunked mischaracterization of a standard statistical caveat."
+    }
+  },
+  "manifest": {
+    "task": "Phil Jones says no global warming since 1995",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:21:09.457363+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3859,
+        "output_tokens": 4830
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 291,
+          "output_tokens": 1762
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 659,
+          "output_tokens": 176
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 689,
+          "output_tokens": 631
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 814,
+          "output_tokens": 546
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 704,
+          "output_tokens": 512
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 702,
+          "output_tokens": 1203
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "claim_id": "t3_25",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "The Artemis III crew announced by NASA in June 2026 is scheduled to fly no earlier than 2030.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 94.2,
+    "votes": {
+      "false": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 8,
+    "cited_items_union": [
+      0,
+      3,
+      5,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "confidence": 100.0,
+        "justification": "The evidence indicates that the Artemis III mission is scheduled to launch in late 2027, not 2030.",
+        "cited_items": [
+          0,
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "x-ai/grok-4.3",
+        "family": "xai",
+        "verdict": "false",
+        "confidence": 90.0,
+        "justification": "All evidence items (0, 3, 5, 6) consistently state Artemis III launch is planned for late 2027 at earliest after the June 2026 crew announcement, directly contradicting the claim of no earlier than 2030.",
+        "cited_items": [
+          0,
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "confidence": 95.0,
+        "justification": "According to the provided evidence, the Artemis III mission is scheduled to launch in late 2027 at the earliest, rather than 2030.",
+        "cited_items": [
+          0,
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "confidence": 92.0,
+        "justification": "Multiple evidence items consistently state that Artemis III is planned to launch in late 2027, not 2030. Evidence [0] says 'late 2027 at the earliest,' [3] says 'Artemis 3: Late 2027,' and [6] says 'The mission is set for 2027.' The claim of 'no earlier than 2030' directly contradicts this.",
+        "cited_items": [
+          0,
+          3,
+          6
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "justification": "The claim refers to a future event (an announcement in June 2026) that cannot be verified with currently available information."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "NASA Artemis III crew announcement June 2026",
+        "Artemis III launch date 2030",
+        "Artemis III crew June 2026 fact check"
+      ],
+      "retrieved_at_utc": "2026-07-07T22:20:02.503207+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://theconversation.com/nasa-announces-its-artemis-iii-crew-which-will-test-important-equipment-and-systems-in-earth-orbit-and-is-testing-public-opinion-284925",
+          "title": "NASA announces its Artemis III crew, which will test important equipment and systems in Earth orbit and is testing public opinion",
+          "tier": "C",
+          "text": "NASA announces its Artemis III crew, which will test important equipment and systems in Earth orbit and is testing public opinion Skip to content The Artemis III crew takes a photo during the crew announcement on June 9, 2026. From left: Andre Douglas, Luca Parmitano, Randy Bresnik, Frank Rubio. NASA/Robert Markowitz Over the span of a few short months in 2026, NASA’s Artemis III mission lost its original purpose, but gained a crew and some controversy over its composition. In February 2026, as its predecessor Artemis II was experiencing launch delays, NASA announced the addition of a mission between Artemis II and the first Artemis lunar landing, originally set for Artemis III. This change meant Artemis III would no longer land at the lunar south pole. The reason for the shift was concerns about safety. NASA wanted an extra mission to test out the technology the crew would later use for a lunar landing. The agency released the new Artemis III mission objectives in May 2026, and in June it announced the crew: Andre Douglas , Randy Bresnik and Frank Rubio from NASA, as well as Luca Parmitano from the European Space Agency. As planetary geologists , my colleagues and I are excited by this next phase of lunar exploration as humans get closer to the prospect of in-person fieldwork on the Moon again. Douglas’ work at the Johns Hopkins University Applied Physics Laboratory overlapped with spacecraft exploration programs some of my colleagues participated in as scientists. Crewed and robotic spaceflight communities are typically small, given the training required for careers in the related science, engineering or operations projects. Personnel overlap between crewed and robotic projects, like in Douglas’ case, is another point of pride within the space exploration community. Artemis III is planned to launch in late 2027 at the earliest , with Artemis IV still slated to land on the Moon in 2028. A late 2027 launch would allow up to about 18 months of training together for this specific crew. Like any astronaut crew, the resume of each of these astronauts reads like a greatest hits list of science, technology, engineering and math, or STEM, training, including aviation in civilian and military contexts. Douglas, who has yet to fly in space, was an alternate for the Artemis II crew. Artemis III will not land on the Moon, but it will test the capabilities of landing systems in Earth’s orbit. Artemis program reshuffling If the scheduling and numbering changes to the Artemis program seem confusing, it is because they are. Artemis III, when first announced, was slated to land on the Moon in 2024 . Engineering readiness factors have caused much of this delay. Artemis I, the first test of the current Orion crew vehicle in space, resulted in heat shield damage beyond initial expectations . The purpose of any heat shield is to be sure the extreme temperatures that objects hitting Earth’s atmosphere experience don’t harm the crew or cargo inside the vehicle. It is like a Styrofoam cup, except instead of preventing coffee that’s around 212 degrees Fahrenheit (100 degrees Celsius) from burning your hand, it deals with atmospheric reentry temperatures that can can reach 5,000 degrees F (2,760 degrees C). Instead of actual Styrofoam, Artemis missions use the material Avcoat , which slowly burns away, transferring heat away from the Orion crew capsule. The importance of heat shields to human crews has a significant and sad legacy: One of the two fatal Space Shuttle accidents was due to damage taken on the shuttle’s heat tiles, a different heat shield material than Artemis uses, during launch. The Artemis I heat shield did not perform as expected during its passage through the Earth’s atmosphere on its return from space. NASA The Artemis II’s heat shield appears to have survived its passage through the Earth’s atmosphere better than Artemis I’s , though NASA has not yet released its final report. Officials cited the heat shield concerns as part of the need to add additional testing in space to the Artemis timeline. For the Artemis program, NASA has contracted both SpaceX and Blue Origin to develop lunar landers . Neither of the SpaceX or Blue Origin landers have landed on the Moon with or without a crew, and Artemis III now is now partially focused on testing the interfaces between the Orion crew capsule, which transports the astronauts while in space, and the shortlisted lander systems. The biggest proof of safety for any spaceflight system is working successfully in space. The delays and reshuffling in the Artemis program reflect the complex nature of engineering in challenging environments. A savvy observer may point out that NASA has landed humans on the Moon before , and that is fair. However, Apollo 17’s crew left the Moon in the year when Don McLean’s “American Pie” topped the U.S. Billboard music charts and the Senate passed the Equal Rights Amendment . People have not been back since, so getting back up to speed will first take some careful and measured steps . Crew selection controversy The Artemis program started in 2019 with the initial announcement that it would land the next man and first woman on the Moon. Firsts are an important part of the competitive nature of aviation and exploration. The Artemis program branding from NASA itself has included gender as a factor since its inception, with its goal of putting the first woman on the Moon. Artemis III’s all-man crew has faced some backlash on social media , requiring NASA Administrator Jared Isaacman to post a response statement on various platforms. Today, the NASA Artemis program homepage no longer includes any reference to the first woman on the Moon. If astronaut selection was purely random, the odds of a four-person, all-male crew would be about 10%, when taking into account the current reported gender breakdown of the active NASA astronaut corps : 15 women and 21 men. A critical assumption in that calculation is assuming complete randomness, ",
+          "sha256_10": "884b1531c6",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.esa.int/ESA_Multimedia/Images/2026/06/Artemis_III_crew_announcement",
+          "title": "ESA - Artemis III crew announcement",
+          "tier": "C",
+          "text": "ESA - Artemis III crew announcement Science & Exploration Artemis III crew announcement 09/06/2026 641 views 10 likes 522772 ID Like Download HI-RES JPG [4.11 MB] Thank you for liking You have already liked this page, you can only like it once! COOKIES To enable the sharing functionality, please accept all cookies. To adjust your cookie settings, click here . Details Related The crew of Artemis III (from left to right: Andre Douglas, Luca Parmitano, Randy Bresnik, Frank Rubio). On 9 June, NASA announced the crew for the Artemis III mission , which includes ESA astronaut Luca Parmitano as pilot. ESA is also providing its third European Service Module for this crewed test flight in Earth orbit, which will be key for the mission’s objective to test rendezvous and docking capabilities ahead of future lunar landing missions. Along with Luca, three NASA astronauts will fly on this mission: commander Randy Bresnik and lander specialists Frank Rubio and Andre Douglas. The crew now begins a rigorous training schedule to learn the Orion spacecraft systems, as well as the operations of the human landing systems, to prepare for an ambitious series of demonstrations ahead of a Moon landing mission. CREDIT NASA LICENCE No ESA licences available Human Spaceflight Artemis Luca Parmitano",
+          "sha256_10": "d574022fbd",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/spacehipsters/posts/26723175293967334",
+          "title": "When will we have Artemis III? - Facebook",
+          "tier": "C",
+          "text": "Space Hipsters | When will we have Artemis III",
+          "sha256_10": "74b5e36515",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.rmg.co.uk/stories/space-astronomy/nasa-moon-mission-artemis-program-launch-date",
+          "title": "NASA's Artemis Moon Missions: all you need to know",
+          "tier": "C",
+          "text": "NASA's Artemis Moon Missions: all you need to know Skip to main content NASA's Artemis missions aim to land humans on the Moon again, explore the lunar surface, build a lunar space station and lay the groundwork for sending astronauts to Mars. Find out more about this groundbreaking new era in space exploration. Jump to What is the Artemis programme? Artemis facts and figures Artemis 1 Artemis 2 Future missions: Artemis 3, 4 and 5 What is the Artemis programme? The Artemis programme is a series of ongoing lunar missions run by NASA. One Artemis mission has already been completed: in late 2022 Artemis 1 , an uncrewed test flight, orbited and flew beyond the Moon. Artemis 2 finished on 10 April 2026. This was a crewed test flight beyond the Moon, which took humans the farthest they’ve ever been in space. The next missions are currently in preparation: Artemis 3 will be a crewed demonstration mission in low Earth orbit to test one or both of the lunar landers being made by commercial partners. Artemis 4 will be the first crewed moon landing mission since Apollo 17 in 1972. Astronauts will do scientific studies on the Moon before returning to Earth. Artemis 5 will land another two astronauts on the Moon's surface and begin building a Moon base. NASA is aiming to launch future missions around once a year following Artemis 5. This content is hosted by a third party Please allow all cookies to watch the video. Manage cookie preferences NASA's long-term goals are even more ambitious: using the technology and research developed during the Artemis flights, the space agency intends to launch a future crewed mission to Mars. This 'Moon to Mars' plan also involves establishing a habitable Moon base. Never miss a shooting star Sign up to our space newsletter for exclusive astronomy highlights, night sky guides and out-of-this-world events. Sign up Why is the programme called Artemis? Artemis is the mythological Greek goddess of the Moon – and twin sister of Apollo . The name is intended to link this programme with the Apollo missions that first landed humans on the Moon over 50 years ago. The crewed spacecraft, meanwhile, is called Orion. Orion is the name of one of the most recognisable constellations in the sky. In Classical mythology, Orion is the hunting companion of Artemis. Artemis mission facts Duration: 2017–present Launch vehicles: Space Launch System (SLS); Commercial launch vehicles Crew modules: Orion, Human Landing System (HLS) Launch dates: Artemis 1: After being delayed four times, Artemis 1 launched on Wednesday 16 November 2022 at 1:47am EST (6:47am GMT) Artemis 2 : Artemis 2 successfully launched on 1 April 2026 at 6.35pm EDT (11.35pm BST), after being delayed from February and March 2026 Artemis 3: Late 2027 Artemis 4: Early 2028 Artemis 5: Late 2028 Why is NASA going back to the Moon? NASA is not simply aiming to repeat the feats of the Apollo missions with Artemis. Instead, its goal is to go to the Moon 'and stay there'. NASA initially aimed to establish bases both in lunar orbit and on the Moon's surface – though the orbital base has since been shelved. The primary goal for the short term is returning humans to the Moon. Key NASA mission objectives include: Technology : from rockets to spacesuits, the technologies currently being developed are designed to pave the way for future deep-space missions. Partnerships : the Artemis programme is one of NASA's first large-scale collaborations with commercial companies such as SpaceX and Boeing. Long-term presence : where the Apollo 17 crew spent three days on the lunar surface, Artemis aims to establish a base to extend the trips to weeks and possibly months. Knowledge : as more is known about the Moon compared with 50 years ago (and technologies have greatly advanced), NASA claims that this next series of missions will be able to retrieve samples more strategically than during the Apollo era. Resources : the discovery of water on the Moon and potential deposits of rare minerals hold promise for both scientific and economic exploration and exploitation. Competition : NASA is aiming to put humans back on the Moon ahead of China, who are planning to make a human moon landing by 2030 as part of the Chinese Lunar Exploration Programme (also known as the Chang'e Project). Equality : an original goal of the programme, which was removed under the Trump administration, was to land the first woman and first person of colour on the lunar surface. How will NASA get back to the Moon? There are four main components to the Artemis Moon missions. These include: Space Launch System (SLS) This content is hosted by a third party Please allow all cookies to watch the video. Manage cookie preferences The Space Launch System is the launcher that will carry astronauts beyond Earth's atmosphere and into space. This super heavy-lift rocket is taller than the Statue of Liberty at 322ft. The SLS is one of the most powerful rockets in the world – 15% more powerful than the original Saturn V launcher that first took astronauts to the Moon. Orion spacecraft Orion's crew, command and service modules | Source: NASA (June 2022) Equipped with life support systems and shuttle interfaces, Orion is the command module that will transport the astronauts through space. Lunar Gateway (cancelled) In March 2026, NASA shelved plans to make 'Lunar Gateway', a small space station that would have orbited the Moon. It was designed to be a flexible platform for missions to the Moon and beyond. The original plan was for the Orion module to dock with Gateway, and from there the astronauts would transfer into the lunar landing module. NASA will instead prioritise building a base on the Moon - with more details to be announced. An artist's impression of Gateway | Credits: NASA/Alberto Bertolin Human Landing System (HLS) The Human Landing System will carry cargo and humans to the Moon's surface. NASA has contracted commercial companies to develop Human Landing Systems (HLS) and a series of",
+          "sha256_10": "425621cb76",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=71CPzi_pU9o",
+          "title": "Artemis III Explained",
+          "tier": "C",
+          "text": "Artemis III Explained - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "ef94f7cbf1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.axios.com/2026/06/09/nasa-artemis-iii-astronauts-crew",
+          "title": "NASA reveals Artemis III astronaut crew - Axios",
+          "tier": "C",
+          "text": "NASA on Tuesday revealed the four-person roster for Artemis III, the next mission in the space agency's quest to return humans to the Moon's surface. **Why it matters:** Artemis III will involve key tests of one or both lunar landers from SpaceX and Blue Origin, in Earth orbit — similar to Apollo 9 before Apollo 11's historic Moon landing. * That's after NASA changed Artemis III to a test flight for the landers before a planned Moon landing with Artemis IV. **Driving the news:** The Artemis III crew includes mission specialist and first-time astronaut Andre Douglas; mission specialist and record-setting astronaut U.S. Army Col. Frank Rubio, pilot Luca Parmitano (an Italian Air Force colonel and onetime International Space Station commander); and commander Randy Bresnik, a longtime NASA astronaut and former U.S. Marine Corps. **Orion will then** detach and await SpaceX's Starship for similar docking and testing before the crew returns home to Earth.",
+          "sha256_10": "dc09da96c2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://mynews13.com/fl/orlando/space/2026/06/16/mixed-reactions-over-all-male-artemis-iii-crew",
+          "title": "Mixed reactions over all-male Artemis III crew - Spectrum News 13",
+          "tier": "C",
+          "text": "Mixed reactions over all-male Artemis III crew Open in Our App Get the best experience and stay connected to your community with our Spectrum News app. Learn More Open in Spectrum News App Continue in Browser WEATHER Heating up as storm chances gradually lower this week TROPICS UPDATE Atlantic to remain quiet into the upcoming week GAS PRICES Cheapest gas prices in Central Florida WORLD CUP Belgium beats U.S. 4-1 to reach World Cup quarterfinals, taking advantage of defensive lapses SAFETY EDUCATION Brevard County teens become firefighters after completing specialized high school program HOUSING Windermere residents told to move out 2 days after lightning strike sparks fire SPORTS Magic announce Summer League roster, new assistant coaching staff DOWNLOAD THE APP Stay informed throughout your day with the Spectrum News app, available on all your favorite devices. WEATHER ALERT View full list of active weather alerts Artemis III's mission specialist Andre Douglas, pilot Luca Parmitano, Cmdr. Randy Bresnik and mission specialist Frank Rubio will be conducting various tests when they attempt to dock their Orion capsule with either SpaceX's Starship and/or Blue Origin's Blue Moon lunar landers. (NASA) Mixed reactions over all-male Artemis III crew BY Anthony Leone Brevard County UPDATED 6:24 PM ET Jun. 16, 2026 PUBLISHED 1:15 PM ET Jun. 16, 2026 PUBLISHED 1:15 PM EDT Jun. 16, 2026 SHARE NATIONWIDE — When NASA announced the Artemis III crew last week, it was met with a lot of excitement as it will be instrumental in testing the lunar landers that will return humans to the moon’s surface. However, there were mixed reactions because all four members are men, and many took to social media to voice their opinions over the lack of women on the mission. What You Need To Know Many took to social media to express their dismay over the lack of female representation of the all-male Artemis III crew Camille Bergin, AKA The Galactic Gal, shares her thoughts with Spectrum News about the mission NASA explains the process of the astronaut selection for the Artemis III mission Get more space coverage here ▶ Andre Douglas, Luca Parmitano, Randy Bresnik and Frank Rubio are the new faces of the Artemis III mission. Originally, the mission would have seen Americans return to the lunar surface, but back in February of this year , NASA Administrator Jared Isaacman announced a major changeup: The mission will now take place at low-Earth orbit, where it will test various systems, such as docking the Orion capsule with SpaceX’s Starship and/or Blue Origin’s Blue Moon lunar landers. The mission is set for 2027, with Artemis IV seeing the moon landing in 2028. While there is excitement in seeing the four men docking with lunar landers, many noticed that no women were selected for Artemis III. It was Christina Koch who became the first woman to complete a lunar flyby during the Artemis II mission back in April, where she became the new face to inspire girls to join STEM. Many were taken aback that there was no woman picked as an Artemis III member. In fact, the backup member for that mission is Bob Hines, who was the pilot for the Crew-4 mission in 2022 . One of those people who were surprised by the lack of female representation is Camille Bergin, chief marketing officer for Star Catcher and better known across social media as The Galactic Gal , where she shares with her nearly a million followers about space, technology and the business and policies behind them. “My (reaction) lasted for a couple of days is … ‘Why is there no woman on board,’ right? And that's what I, I talked to social media like, pretty, pretty quickly after the announcement, and I just asked the question like, ‘Why is there, why is there no woman on board?’ And I think a lot of us did that,” she shared. View this post on Instagram A post shared by Anthony Leone (@anthonyleonespacereporter) Bergin continued that the lack of a female astronaut has created a conversation. “And, you know, we got various answers and some really great conversations that came out of it. And so I think that my, my general, you know, opinion now is like, yeah, it really would have been amazing to have a woman on board. But we should also be celebrating the diversity on board that we did and that we did achieve,” said the aerospace engineer. When people noticed the all-male crew and started asking why, NASA officials explained why the decision was made not to include a woman for the Artemis III mission. In a lengthy post on X, Isaacman explained that he understands why there was disappointment, but also said that the decision was based on the best experience for the mission and that astronauts are currently in lunar-specific training. “I have seen reactions ranging from disappointment to outrage. I have personally been to space twice with 50% female crews. My closest advisors and some of the smartest engineers I know are women,” said Isaacman, who talked about his time on the civilian Polaris Dawn and Inspiration4 missions before becoming NASA’s administrator. “For example, those raising this concern may not be aware of the pipeline of crews already preparing to launch to the Space Station, or those who have been undergoing lunar-specific training that would be a better fit for a future surface mission.” Starting with some energy, and my inability to write brief updates, I am just extremely proud of the NASA crew, our industry, and our international partners. We are getting into a rhythm here at NASA. Earlier this year, setbacks put the Artemis II rocket back in the VAB for… — NASA Administrator Jared Isaacman (@NASAAdmin) June 10, 2026 Bergin said that she did see Isaacman’s response, but says there is a political component that is hard to ignore. “… I saw the administrator, I saw his response and I by no means pretend to understand everything that goes into these decisions. But I do have a general understanding of it. I just don't, you know, none of us really know, like, al",
+          "sha256_10": "6583524449",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vyRtdW9Nlto",
+          "title": "NASA Artemis III Crew Announcement, June 9, 2026 - YouTube",
+          "tier": "C",
+          "text": "NASA Artemis III Crew Announcement, June 9, 2026 - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "ff0e66e296",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.facebook.com/FriendsOfNASA/posts/nasa-artemis-iii-crew-announcement-day-highlightssupport-friendsofnasaorg-high-r/1325551279685313",
+          "reason": "circular"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "The Artemis III crew announced by NASA in June 2026 is scheduled to fly no earlier than 2030.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-07T22:20:16.634607+00:00",
+    "pipeline_git_commit": "d19e086f8667d942df29f1e9b8c388b5a1037059",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "x-ai/grok-4.3",
+          "family": "xai",
+          "reasoning_effort": "minimal"
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "x-ai/grok-4.3",
+          "family": "xai",
+          "reasoning_effort": "minimal"
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 20363,
+        "output_tokens": 2245
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 110,
+          "output_tokens": 324
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 105,
+          "output_tokens": 320
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5066,
+          "output_tokens": 493
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4991,
+          "output_tokens": 261
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5150,
+          "output_tokens": 495
+        },
+        {
+          "model": "x-ai/grok-4.3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4941,
+          "output_tokens": 352
+        }
+      ]
+    }
+  }
+}

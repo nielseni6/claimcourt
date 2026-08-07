@@ -1,0 +1,368 @@
+{
+  "claim_id": "scifact_1073",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Sepsis related mortality has risen from 2009 to 2014.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 93.8,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 7,
+    "cited_items_union": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple high-quality studies analyzing both clinical and claims data from 2009 to 2014 demonstrate that sepsis-related in-hospital mortality either declined or remained stable during this period, rather than rising.",
+        "cited_items": [
+          0,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The highest-quality evidence (Tier A JAMA study by Rhee et al. 2017 using clinical data from 409 US hospitals) found that inpatient sepsis mortality declined somewhat from 2009-2014 (3.3% per year by clinical criteria), and the combined outcome of death or discharge to hospice showed no change. Claims-based analyses showed even larger mortality declines. The claim that mortality rose is directly contradicted.",
+        "cited_items": [
+          0,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Retrospective studies analyzing US hospital data from 2009 to 2014 show that sepsis-related mortality either declined or remained stable, rather than rising.",
+        "cited_items": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple evidence items consistently show that sepsis-related mortality declined from 2009 to 2014, not rose. The JAMA study by Rhee et al. (Evidence 0, 4) found in-hospital mortality declined by 3.3% per year using clinical criteria and 7% per year using claims-based codes. The review by Rhee & Klompas (Evidence 2) also confirms mortality rates were falling during this period.",
+        "cited_items": [
+          0,
+          2,
+          4,
+          6
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple large-scale epidemiological studies, including analyses of U.S. hospitalization data, show that sepsis-related mortality rates declined from 2009 to 2014, not rose, due to improved recognition and compliance with care bundles."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "sepsis mortality trends 2009 to 2014",
+        "sepsis related mortality increased 2009 2014",
+        "sepsis mortality decreased 2009 to 2014",
+        "sepsis mortality 2009 2014 fact check"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:31:33.559149+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://psnet.ahrq.gov/issue/incidence-and-trends-sepsis-us-hospitals-using-clinical-vs-claims-data-2009-2014",
+          "title": "Incidence and trends of sepsis in US hospitals using clinical vs claims data, 2009--2014.",
+          "tier": "A",
+          "text": "Early identification of sepsis is essential for initiating appropriate treatment and preventing mortality. In this retrospective study, researchers used clinical data to estimate the incidence of sepsis over time at 409 academic, community, and federal hospitals over a 6-year period. They found that the incidence of sepsis remained stable during this time. Although inpatient mortality due to sepsis declined somewhat, there was no change in the combined outcome of death or discharge to hospice. [...] to hospice. In contrast, analysis of claims-based data suggests a significant increase in the incidence of sepsis over time as well as a marked decrease in sepsis mortality and death or discharge to hospice. The authors conclude that analysis of clinical data may provide a better understanding of sepsis trends. The accompanying editorial highlights challenges associated with measuring the sepsis incidence and mortality. [...] PubMed citation\n\nFree full text\n\nRelated editorial\n\nSave\n\nSave to your library\n\nPrintDownload PDF\n\nShare\n\nFacebook\n\nTwitter\n\nLinkedin\n\nCopy URL\n\n Cite \n\nCitation\n\nCitation Text: \nRhee C, Dantes RB, Epstein L, et al. Incidence and Trends of Sepsis in US Hospitals Using Clinical vs Claims Data, 2009-2014. JAMA. 2017;318(13):1241-1249. doi:10.1001/jama.2017.13836.\n\nCopy Citation\n\nFormat: \n\nDOI\n\nDownload Citation\n\nRelated Resources From the Same Author(s)",
+          "sha256_10": "b678b5df25",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880050",
+          "title": "Reductions in Sepsis Mortality and Costs After Design and ... - PMC",
+          "tier": "A",
+          "text": "Reductions in Sepsis Mortality and Costs After Design and Implementation of a Nurse-Based Early Recognition and Response Program - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Jt Comm J Qual Patient Saf . Author manuscript; available in PMC: 2016 May 25. Published in final edited form as: Jt Comm J Qual Patient Saf. 2015 Nov;41(11):483–491. doi: 10.1016/s1553-7250(15)41063-3 Reductions in Sepsis Mortality and Costs After Design and Implementation of a Nurse-Based Early Recognition and Response Program Stephen L Jones Stephen L Jones , MD, MSHI 1 Sepsis Early Recognition and Response Initiative, and Chief Clinical Informatics Officer, Department of Surgery, Houston Methodist Hospital; Division Chief of Health Informatics, Center for Outcomes Research, and Research Scientist and Assistant Member, Houston Methodist Research Institute; and Assistant Professor of Medical Informatics in Surgery, Weill Cornell Medical College, New York City Program Director Find articles by Stephen L Jones 1 , Carol M Ashton Carol M Ashton , MD, MPH 2 Department of Surgery, Methodist Institute for Technology, Innovation, and Education, Houston; Co-Director, Center for Outcomes Research, Houston Methodist Research Institute; and Research Professor of Medicine in Surgery, Weill Cornell Medical College John F. Jr. and Carolyn Bookout Professor of Surgical Quality & Outcomes Science, and Research Scientist Find articles by Carol M Ashton 2 , Lisa Kiehne Lisa Kiehne , MHA 3 Sepsis Early Recognition and Response Initiative, Department of Surgery, Houston Methodist Hospital Research Institute Associate Program Director Find articles by Lisa Kiehne 3 , Elizabeth Gigliotti Elizabeth Gigliotti , NP 4 Nurse Practitioner Program, Houston Methodist Hospital, is Director, Nurse Practitioner Program, Houston Methodist West Hospital formerly Nurse Practitioner Find articles by Elizabeth Gigliotti 4 , Charyl Bell-Gordon Charyl Bell-Gordon , DNP, RN, FNP-C, CEN, NEA-BC 5 Nurse Practitioner Program, Houston Methodist Hospital, is Director of Emergency Services, Houston Methodist San Jacinto Hospital formerly Director Find articles by Charyl Bell-Gordon 5 , Maureen Disbot Maureen Disbot , RN, CCRN 6 Quality Operations and Patient Safety, Houston Methodist Hospital, and Vice President, Clinical Analytics, Houston Methodist Hospital System, is Vice President, Quality and Patient Safety, St. Joseph Health System, Irvine, California formerly Vice President Find articles by Maureen Disbot 6 , Faisal Masud Faisal Masud , MD, FCCP, FCCM 7 Weill Cornell Medical College, and Medical Director of Critical Care and Associate Quality Officer, Houston Methodist Hospital Professor of Clinical Anesthesiology Find articles by Faisal Masud 7 , Beverly A Shirkey Beverly A Shirkey , PhD 8 Center for Outcomes Research, Department of Surgery, Houston Methodist Research Institute Biostatistician Find articles by Beverly A Shirkey 8 , Nelda P Wray Nelda P Wray , MD, MPH 9 Center for Outcomes Research, Houston Methodist Research Institute; Research Scientist, Department of Surgery, Methodist Institute for Technology, Innovation, and Education; and Research Professor of Medicine in Surgery, Weill Cornell Medical College Co-Director Find articles by Nelda P Wray 9 Author information Copyright and License information 1 Sepsis Early Recognition and Response Initiative, and Chief Clinical Informatics Officer, Department of Surgery, Houston Methodist Hospital; Division Chief of Health Informatics, Center for Outcomes Research, and Research Scientist and Assistant Member, Houston Methodist Research Institute; and Assistant Professor of Medical Informatics in Surgery, Weill Cornell Medical College, New York City 2 Department of Surgery, Methodist Institute for Technology, Innovation, and Education, Houston; Co-Director, Center for Outcomes Research, Houston Methodist Research Institute; and Research Professor of Medicine in Surgery, Weill Cornell Medical College 3 Sepsis Early Recognition and Response Initiative, Department of Surgery, Houston Methodist Hospital Research Institute 4 Nurse Practitioner Program, Houston Methodist Hospital, is Director, Nurse Practitioner Program, Houston Methodist West Hospital 5 Nurse Practitioner Program, Houston Methodist Hospital, is Director of Emergency Services, Houston Methodist San Jacinto Hospital 6 Quality Operations and Patient Safety, Houston Methodist Hospital, and Vice President, Clinical Analytics, Houston Methodist Hospital System, is Vice President, Quality and Patient Safety, St. Joseph Health System, Irvine, California 7 Weill Cornell Medical College, and Medical Director of Critical Care and Associate Quality Officer, Houston Methodist Hospital 8 Center for Outcomes Research, Department of Surgery, Houston Methodist Research Institute 9 Center for Outcomes Research, Houston Methodist Research Institute; Research Scientist, Department of Surgery, Methodist Institute for Technology, Innovation, and Education; and Research Professor of Medicine in Surgery, Weill Cornell Medical College ✉ Please address correspondence to Stephen L. Jones, SLJones2@houstonmethodist.org Roles Stephen L Jones : MD, MSHI , Program Director Carol M Ashton : MD, MPH , John F. Jr. and Carolyn Bookout Professor of Surgical Quality & Outcomes Science, and Research Scientist Lisa Kiehne : MHA , Associate Program Director Elizabeth Gigliotti : NP , formerly Nurse Pr",
+          "sha256_10": "3a17f8cad2",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7024753",
+          "title": "Sepsis trends: increasing incidence and decreasing mortality ...",
+          "tier": "A",
+          "text": "Sepsis trends: increasing incidence and decreasing mortality, or changing denominator? - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice J Thorac Dis . 2020 Feb;12(Suppl 1):S89–S100. doi: 10.21037/jtd.2019.12.51 Sepsis trends: increasing incidence and decreasing mortality, or changing denominator? Chanu Rhee Chanu Rhee 1 Department of Population Medicine, Harvard Medical School/Harvard Pilgrim Health Care Institute, Boston, MA, USA; 2 Division of Infectious Diseases, Brigham and Women’s Hospital, Boston, MA, USA Find articles by Chanu Rhee 1, 2, ✉ , Michael Klompas Michael Klompas 1 Department of Population Medicine, Harvard Medical School/Harvard Pilgrim Health Care Institute, Boston, MA, USA; 2 Division of Infectious Diseases, Brigham and Women’s Hospital, Boston, MA, USA Find articles by Michael Klompas 1, 2 Author information Article notes Copyright and License information 1 Department of Population Medicine, Harvard Medical School/Harvard Pilgrim Health Care Institute, Boston, MA, USA; 2 Division of Infectious Diseases, Brigham and Women’s Hospital, Boston, MA, USA Contributions: (I) Conception and design: All authors; (II) Administrative support: None; (III) Provision of study materials or patients: None; (IV) Collection and assembly of data: None; (V) Data analysis and interpretation: None; (VI) Manuscript writing: All authors; (VII) Final approval of manuscript: All authors. ✉ Correspondence to: Chanu Rhee, MD, MPH. Department of Population Medicine, Harvard Medical School and Harvard Pilgrim Health Care Institute, 401 Park Drive, Suite 401, Boston, MA 02215, USA. Email: crhee@bwh.harvard.edu . ✉ Corresponding author. Received 2019 Dec 3; Accepted 2019 Dec 5; Issue date 2020 Feb. 2020 Journal of Thoracic Disease. All rights reserved. PMC Copyright notice PMCID: PMC7024753 PMID: 32148931 Abstract Numerous studies suggest that the incidence of sepsis has been steadily increasing over the past several decades while mortality rates are falling. However, reliably assessing trends in sepsis epidemiology is challenging due to changing diagnosis and coding practices over time. Ongoing efforts by clinicians, administrators, policy makers, and patient advocates to increase sepsis awareness, screening, and recognition are leading to more patients being labeled with sepsis. Subjective clinical definitions and heterogeneous presentations also allow for wide discretion in diagnosing sepsis rather than specific infections alone or non-specific syndromes. These factors create a potential ascertainment bias whereby the inclusion of less severely ill patients in sepsis case counts over time leads to a perceived increase in sepsis incidence and decrease in sepsis mortality rates. Analyses that rely on administrative data alone are further confounded by changing coding practices in response to new policies, financial incentives, and efforts to improve documentation. An alternate strategy for measuring sepsis incidence, outcomes, and trends is to use objective and consistent clinical criteria rather than administrative codes or registries to identify sepsis. This is feasible using data routinely found in electronic health record systems, such as blood culture draws and sustained courses of antibiotics to identify infection and laboratory values, vasopressors, and mechanical ventilation to measure acute organ dysfunction. Recent surveillance studies using this approach suggest that sepsis incidence and mortality rates have been essentially stable over the past decade. In this review, we summarize the major epidemiologic studies of sepsis trends, potential biases in these analyses, and the recent change in the surveillance paradigm toward using objective clinical data from electronic health records to more accurately characterize sepsis trends. Keywords: Sepsis, trends, incidence, surveillance Many epidemiologic studies have reported that the incidence of sepsis has dramatically increased over the past several decades while mortality rates have fallen ( 1 - 5 ). Despite improvements in sepsis outcomes, these reports indicate that the total burden of sepsis-associated mortality has increased owing to the marked rise in the number of sepsis cases. Commonly cited explanations for the increase in sepsis incidence include an aging population with more predisposing comorbidities, more frequent use of immunosuppression, more invasive procedures and medical devices, and the spread of multi-drug resistant pathogens ( 6 - 8 ). Declining sepsis-associated mortality rates are generally attributed to better sepsis recognition, faster treatment, increasing uptake of sepsis bundles, and general improvements in the care of critically ill patients ( 9 - 13 ). However, there is considerable controversy over the degree to which these observed trends represent true increases in disease incidence and improvements in outcomes versus artifacts of changing sepsis diagnosis and coding practices over time ( 14 , 15 ). Specifically, critics have raised the concern that these reports could be due to the “Will Rogers phenomenon”, or ascertainment bias from the introduction of new diagnostic strategies that lead to improved detection and labeling of patients with sepsis, particularly those with milder disease ( 16 ). This then produces a misleading impression of decreases in mortality that do not reflect actual improvements in patient outcomes. Sepsis is hig",
+          "sha256_10": "ee2067ccc7",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://apps.legislature.ky.gov/CommitteeDocuments/366/30823/08%2028%202024%204.%20Teichman%20-%20Fact%20Sheet%20-%20Lochlins%20Law.pdf",
+          "title": "Sepsis Fact Sheet",
+          "tier": "A",
+          "text": "%PDF-1.3 %���� 28 0 obj < > endobj xref 28 9 0000000016 00000 n 0000000662 00000 n 0000000725 00000 n 0000000861 00000 n 0000000940 00000 n 0000001066 00000 n 0000003773 00000 n 0000003808 00000 n 0000000476 00000 n trailer < < 921EF69E4C34C249A5816E10254204C9>]/Prev 2459565>> startxref 0 %%EOF 36 0 obj < >stream h�b```a``�f`b`�;� Ā\u0000B@1f�,G\u0003C��{��S�\u0019�\u0018\u0018�� | < �j\u0005�q��� \u0010�.�d\b\u001b\u001430(3\b3�,`���۰���1��\u0003HT�A�-\u001aH3\u0002� �\u0000\u0003\u0000�� � endstream endobj 29 0 obj < > endobj 30 0 obj < > endobj 31 0 obj < >>> endobj 32 0 obj < >stream x\u0001+T\bT(T�\u000fH-JN-()M�Q(�\u0004 �\u0019\u001a)\u0018\u0000������ ������k���\u000f�\u0012\b\u0000�$\u000e� endstream endobj 33 0 obj < >stream x\u0001��wTS�\u0016�Ͻ7��\u0012\" %�\u001az �;H\u0015\u0004Q�I�P\u0002��&vD\u0005F\u0014\u0011)VdT�\u0001G�\"cE\u0014 ��b� �\u0010P��QDE�݌k �5�ޚ��Y�����g�}׺\u0000P��\u0004�tX\u0001�4�X\u0014���\\\u0012\u0013���\u0002\u0018\u0010\u0001\u000eX\u0001��ff\u0004G�D\u0002���=���HƳ��.�d��,�P&s���\"7C$\u0006\u0000 E�6 < ~&\u0017�\u0002�S��\u00192�\u0004���)2�12\u0016� ��\"�įl���+�ɘ�&�\u001aY�\u0019�4���Pޚ%ᣌ\u0004�\\�%�g�|\u0007e�TI�\u0000��(����L\u00000\u0014�_��&�l�2E\u0014\u0019��\u0002\u0000\b��9�r\u000e��9h�\u0000x�g�\u0004�Ib�\u0011טi���f��S�b1+��M�xL��� �0\u0017��o�E\u0001%Ym�h��� ��Y��h���� ~S�=�z�U�&�ϞA��Y�l�/�\u0016\u0000�$Z� ���U\u0000�m\u0006@��O� \u0000�\u0005\u0000�ޜ� �l^��� ' ���ls\u0001�k.+�7���oʿ�9�����V;�\u0017?�#I\u00153eE妧�KD�� \u000e��d��\u0010���9i���,���\u0017��UQ� ��h�� < �X�.d ���\u00186'\u0007\u0019~�k\u0014hu_\u0000}�9P�I\u0007�o=\u0000C#\u0003$n?z\u0002}�[\u00101 Ⱦ�h���s�2z��� \\�n�LA\"S�� �dr%�,\u0019�߄l�\u0002\u0012�\u0007t� 4�.0\u0002,` �3p\u0003� \u0000��H\u0010\u0003�\u0003.H\u0002i@\u0004�A>�\u0000 A1�\u0001v�jp\u0000ԁz�\u0004N�6p\u0006\\\u0004W� p �G@ ��K0\u0001ށi\b��\u0010\u0015�A��\u0016�\u000f�B�\u0010\u001bZ\byCAP8\u0014\u0003�C��\u0010�@��&�\u0018*���CP=�#t\u001a�\b]���\u0007� 4\u0006�\u0001}�\u0011�\u0002�a �\u0000��ٰ; \bG���Dx\u0015�\u0007\u0017���J�\u0016>\u000e��\u0017�\u001b�\u0000,�_\b@�\b\u0003�FX\b\u001b�DB�X$\u0001\u0011!k�\"�\u0002�E��\u000e�\u001b��H�q�\u0003\u0006��a�\u0018\u0016�\u0019�Y��bVa�bJ0՘c�VL\u0017�6f\u00103����bձ�X'�?v 6\u0011��-�V`�`[���\u0003�a�; \u000e��\u0019� p~�\u0018\\2n5�\u0004�\u000f׌���� �&�x�*�\u0014�\u000f�s�b|!�   ߏ ƿ'� Z\u0004k�\u000f!� $l$T\u0010\u001a\b�\b��\u0011�4Q��Ot\"�\u0010y�\\b)���A�I &N�\u0014I�$\u0017R$)���TIj\"]&=&�!��:dGr\u0018Y@^O�$� _%\u000f�?P�(&\u0014OJ EB�N9J�@y@yC�R �n�X����ZO�D}J}/G�3���ɭ���k��{%O�חw�_.�'_!J����\u0002Q�@�S���V�F��=�IE���b�b�b�b��5�Q%�����\u0012O�@��%�!\u001aBӥyҸ�M�:�e�0 G7��ӓ��� �� e%e[�(� �\u001a��R\u0006�0`�3R\u0019��������4�����6�i^��)��*n*|�\"�f�\u0001���LUo�\u0014՝�m�O�0j&jaj�j��.��ϧ�w�ϝ_4����갺�z��j���=�\u001a�\u001a�\u001a\u0019\u001aU\u001a�4�5\u0019�n�ɚ��4ǴhZ �\u0004Z�Z�^0����Tf%��9�����-�>�ݫ=�c��Xg�N��\u0013]�.[7A�\\�SwBOK/X/_�Q�>Q�����G�[��� �`�A�������a�a��c#����*�Z�;�8c�q��>�[&���I�I��MS���T`�ϴ� k�h&4�5�Ǣ��YY�F֠9� < �|�y��+ =�X��\u0016�\u0016_,�,S-�, Y)Y\u0005Xm�����Ěk]c}ǆj�c�Φ�浭�-�v��};�]��\u0016�N���\u000e�\"�&�1\u0007=�x��\u000e��tv(��}�\u0011������\u0007'{'��I�ߝY�)� Σ \u0017�\u0017�-\u0018r�q� r�.d.�_xp��Uە�Z���M׍�v�m���=����+\u000fK\u000f�G�ǔ���\u001a� ^���W�W����b�j�>:>�>�>\u0013�v��}/�a�\u0002�v���������O\u00048\u0004� � �\u0004F\u0004V\u0007> 2 \u0012\u0005u\u0004��\u0001��� /�_$\\�\u0016\u0002B�Cv� < 5 ]\u0015�s\u0018.,4�&�y�Ux~xw\u0004-bEDCĻH����G��\u0016K\u0016wF�G�E�GME{E�EK�X,Y��F�Z� �=\u0016 \u001b\u0015{$vr����K���� ��.3\\����r���Ϯ�_�Yq* \u001b �\u0010��\u0013©�L��_�w�\u0004ד������+��]�e��\u0004�����D��]�cI�I\u0015I�\u0002OA��u�_�䩔���)3�ѩ�i�����B%a��+]3='�/�4�0C��i��U\u0013�@ёL(sYf����L�H�$�%�Y �j��gGe��Q�\u0011����n� ����~5f5wug�v����5�k\u000e��֮\\۹Nw]������m mH���Fˍe\u001b�n���Q�Q��`h����B�BQ�-�[\u000el�l\u0015l��f��jۗ\"^��b���O%ܒ��Y}W�����������w�v\bw����X�bY^�Ю�]�����W�Va[q`\u000fi�d��2���J�jGէ��\u001a����{�����׿�m�\u0001�\u0003�\u0007> \u0014 ���Pk�Am�a�����꺿g_D�H��G�G��u�;��7�7�6�Ʊ�q�o���C{\u0013��P3���\u00048!9���� � < �y�}��'�����Z�Z���։��6i{L{��ӝ � -?��|������gKϑ�\u0015��9�w~�Bƅ�\u0017�:Wt>���ҝ����ˁ��^�r�۽��U��g�9];}�}����� ���_�~i��m��p���㭎�\u0005}��]�/���}���\u001b\u0003�\u0006��.�{�^�=�}���\u0007�\u000f^?�z8�h�c��' O*��?�����f�����`ϳ�g���C/����O�\u0005ϩ�+F�F�G�Gό���z����ˌ��ㅿ)����ѫ�~w��gb���k��?Jި�9���m�d���wi獵�ޫ�?�����c�Ǒ��O�O���?w| ��x&mf������ endstream endobj 34 0 obj [/ICCBased 33 0 R] endobj 35 0 obj < >stream ����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000�\u0000�\u0000\u0000��\u0000�Exif\u0000\u0000MM\u0000*\u0000\u0000\u0000\b\u0000\u0005\u0001\u0012\u0000\u0003\u0000\u0000\u0000\u0001\u0000\u0001\u0000\u0000\u0001\u001a\u0000\u0005\u0000\u0000\u0000\u0001\u0000\u0000\u0000J\u0001\u001b\u0000\u0005\u0000\u0000\u0000\u0001\u0000\u0000\u0000R\u0001(\u0000\u0003\u0000\u0000\u0000\u0001\u0000\u0002\u0000\u0000�i\u0000\u0004\u0000\u0000\u0000\u0001\u0000\u0000\u0000Z\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0000\u0000\u0000\u0001\u0000\u0000\u0000�\u0000\u0000\u0000\u0001\u0000\u0003�\u0001\u0000\u0003\u0000\u0000\u0000\u0001\u0000\u0001\u0000\u0000�\u0002\u0000\u0004\u0000\u0000\u0000\u0001\u0000\u0000\u0006��\u0003\u0000\u0004\u0000\u0000\u0000\u0001\u0000\u0000\b�\u0000\u0000\u0000\u0000��\u00008Photoshop 3.0\u00008BIM\u0004\u0004\u0000\u0000\u0000\u0000\u0000\u00008BIM\u0004%\u0000\u0000\u0000\u0000\u0000\u0010� �ُ\u0000�\u0004� ���B~��\u0000\u0011\b\b�\u0006�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000 \u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b ��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br� \u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000 \u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b ��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B���� #3R�\u0015br� \u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000C\u0000 \u0010 \u0010\u0016\u0010\u0010\u0010\u0016 \u0016\u0016\u0016\u0016 & &.&&&&&&........777777@@@@@HHHHHHHHHH��\u0000C\u0001 \u0012\u0011\u0012 \u0011\u0011 K3*3KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK��\u0000\u0004\u0000k��\u0000 \u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000�\u001a(�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (��\u0012��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000�0ܤz�S� =>�x$g�` w ��KE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014�SY� �\u0000\u0018���)�F��G���\u001a(�� (�� (�� (�� (�� (�� )��ڝ@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014Q@\u0005\u0014RP\u0002�E\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000QE\u0014\u0000UK��C �\u0015n�ޜC��\u0000�O�)�Th~Zu1 ���\u001a(�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� �{���\u0015r���\u0000��E\u0000WO�O�'ݧS\u0011���\u001a(�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� JZ(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0000��(\u0001)h�� (�� (�� (�� (�� (�� �{���\u0015r�^c���P\u0005t���b}�}1 ���\u001a(�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� (�� Bp3KE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000\u0014QE\u0000%%\u0019\u0002��W�[I���' ��\u0003��I�niN��;D�.��,Wú3�w?A޹˟\u0014��-\",Gw��\u0003۞��;�����=ؓ�",
+          "sha256_10": "2eae6ebbfa",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://mdedge.com/content/increase-sepsis-incidence-stable-2009-2014",
+          "title": "Increase in sepsis incidence stable from 2009 to 2014 | MDedge",
+          "tier": "C",
+          "text": "Increase in sepsis incidence stable from 2009 to 2014 | MDedge ADVERTISEMENT Increase in sepsis incidence stable from 2009 to 2014 September 15, 2017 | CHEST Physician Richard Franki FROM JAMA The trend for sepsis incidence from 2009 to 2014, “calculated relative to the observed 2014 rates,” was a stable increase of 0.6% per year using the more accurate of two forms of analysis, investigators reported. The incidence of sepsis was an adjusted 5.9% among hospitalized adults in 2014, with in-hospital mortality of 15%, according to a retrospective cohort study published online Sept. 13 in JAMA. “Most studies [of sepsis incidence] have used claims data, but increasing clinical awareness, changes in diagnosis and coding practices, and variable definitions have led to uncertainty about the accuracy of reported trends,” wrote Chanu Rhee, MD , of Harvard Medical School, Boston, and his associates (JAMA. 2017 Sep 13. doi: 10.1001/jama.2017.13836 ). They used two methods – one involving claims-based estimates using ICD-9-CM codes and the other based on clinical data from electronic health records (EHRs) – to analyze data for more than 2.9 million adults admitted to 409 U.S. academic, community, and federal acute-care hospitals in 2014. The claims-based “explicit-codes” approach used discharge diagnoses of severe sepsis (995.92) or septic shock (785.52), while the EHR-based, clinical-criteria method included blood cultures, antibiotics, and concurrent organ dysfunction with or without the criterion of a lactate level of 2.0 mmol/L or greater, the investigators said. The explicit-codes approach produced an increase of 10.3% per year in sepsis incidence from 2009 to 2014, compared with 0.6% per year for the clinical-criteria approach, while in-hospital mortality declined by 7% a year using explicit codes and 3.3% using clinical criteria, Dr. Rhee and his associates reported. “EHR-based criteria were more sensitive than explicit sepsis codes on medical record review, with comparable [positive predictive value]; EHR-based criteria had similar sensitivity to implicit or explicit codes combined but higher [positive predictive value],” they said. The estimates provided by Dr. Rhee and his associates provide “a clearer understanding of trends in the incidence and mortality of sepsis in the United States but also a better understanding of the challenges in improving ICD coding to accurately document the global burden of sepsis,” Kristina E. Rudd, MD, of the University of Washington, Seattle, and her associates said in an editorial (JAMA 2017 Sep 13. doi: 10.1001/jama.2017.13697 ). The study was funded by the Centers for Disease Control and Prevention, Agency for Healthcare Research and Quality, National Institutes of Health, Department of Veterans Affairs, National Institutes of Health Clinical Center, and National Institute of Allergy and Infectious Diseases. Three of Dr. Rhee’s associates reported receiving personal fees from private companies or serving on advisory boards or as consultants. No other authors reported disclosures. Dr. Rudd and her associates had no conflicts of interest to report. rfranki@frontlinemedcom.com × ADVERTISEMENT ADVERTISEMENT ADVERTISEMENT",
+          "sha256_10": "317113bab7",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://link.springer.com/article/10.1186/s13054-020-02950-2",
+          "title": "Mortality in sepsis and septic shock in Europe, North America and Australia between 2009 and 2019— results from a systematic review and meta-analysis | Critical Care | Springer Nature Link",
+          "tier": "C",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/figure/Sepsis-Trends-From-2009-2014-Incidence-In-hospital-Sepsis-Mortality-and-In-hospital_fig2_319698093",
+          "title": "Sepsis Trends From 2009-2014: Incidence, In-hospital ...",
+          "tier": "C",
+          "text": "Estimates from claims-based analyses suggest that the incidence of sepsis is increasing and mortality rates from sepsis are decreasing. Sepsis, a worldwide",
+          "sha256_10": "8b41e597f5",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.mdedge.com/internalmedicine/article/147265/infectious-diseases/increase-sepsis-incidence-stable-2009-2014?channel=234",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.mdedge.com/familymedicine/article/147265/infectious-diseases/increase-sepsis-incidence-stable-2009-2014",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.rgare.com/knowledge-center/article/sepsis-recent-developments-and-update",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves specific medical statistics and mortality trends over a defined historical period (2009 to 2014), which requires verification against epidemiological data and scientific studies."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Sepsis related mortality has risen from 2009 to 2014.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:31:48.644965+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 36438,
+        "output_tokens": 3000
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 102,
+          "output_tokens": 265
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 148,
+          "output_tokens": 168
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 342,
+          "output_tokens": 72
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8834,
+          "output_tokens": 639
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8548,
+          "output_tokens": 355
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 9411,
+          "output_tokens": 813
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 9053,
+          "output_tokens": 688
+        }
+      ]
+    }
+  }
+}

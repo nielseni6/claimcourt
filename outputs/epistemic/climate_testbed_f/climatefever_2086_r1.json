@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2086",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 6,
+    "claim": "Extreme weather isn't caused by global warming",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A small number of contrarian scientists and fossil-fuel industry-funded groups; not by any major scientific body or the mainstream climate science community.",
+      "IPCC, WMO, NOAA, NASA, National Academy of Sciences, Royal Society, American Meteorological Society, and the overwhelming majority of peer-reviewed climate science",
+      "The entire mainstream climate science community, including the IPCC, WMO, NOAA, and major national and international scientific assessment bodies",
+      "The overwhelming consensus of the global scientific community, including the IPCC, NOAA, NASA, the Royal Society, and major national academies of science.",
+      "the entire mainstream climate science community and every major national/international scientific assessment body (IPCC, WMO, NOAA, NAS, Royal Society, AMS)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The entire mainstream climate science community, including the IPCC, WMO, NOAA, and major national and international scientific assessment bodies",
+        "would_settle": "Already settled by decades of observational data, climate modeling, and extreme event attribution studies synthesized in major assessments like the IPCC AR6",
+        "justification": "The claim is definitively false, as there is an overwhelming scientific consensus that anthropogenic global warming increases the frequency, intensity, and duration of many types of extreme weather events."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "the entire mainstream climate science community and every major national/international scientific assessment body (IPCC, WMO, NOAA, NAS, Royal Society, AMS)",
+        "would_settle": "already settled by extensive event attribution studies and consensus assessment reports (e.g., IPCC AR6)",
+        "justification": "The claim contradicts the overwhelming scientific consensus that human-caused global warming has increased the frequency, intensity, and/or duration of many types of extreme weather events, as documented by IPCC AR6 and other major assessments."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The overwhelming consensus of the global scientific community, including the IPCC, NOAA, NASA, the Royal Society, and major national academies of science.",
+        "would_settle": "A reversal of the scientific consensus based on new, peer-reviewed empirical evidence showing no statistical link between global temperature increases and the frequency or severity of extreme weather events.",
+        "justification": "The overwhelming consensus of climate science, supported by extensive attribution studies, demonstrates that global warming directly increases the frequency, intensity, and duration of many types of extreme weather events, making the claim factually false."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "A small number of contrarian scientists and fossil-fuel industry-funded groups; not by any major scientific body or the mainstream climate science community.",
+        "would_settle": "Already settled by IPCC AR6, WMO, NOAA, NAS, Royal Society, and AMS assessments, plus a large body of peer-reviewed extreme event attribution studies quantifying the influence of warming on specific events.",
+        "justification": "The overwhelming scientific consensus, supported by every major national and international scientific assessment body and a mature field of event attribution science, is that human-caused global warming is altering the frequency, intensity, and/or duration of multiple categories of extreme weather. The claim's framing as settled fact is unwarranted; the settled fact is the opposite."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "IPCC, WMO, NOAA, NASA, National Academy of Sciences, Royal Society, American Meteorological Society, and the overwhelming majority of peer-reviewed climate science",
+        "would_settle": "A global scientific reassessment overturning the established attribution science, showing that rising greenhouse gases have no detectable influence on the frequency or intensity of heatwaves, heavy precipitation, droughts, or tropical cyclones.",
+        "justification": "The claim contradicts the settled scientific consensus that anthropogenic global warming is increasing the frequency and intensity of many extreme weather events, as documented by every major scientific body and thousands of attribution studies."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "There is no credible scientific support for the claim that extreme weather isn't caused by global warming. The overwhelming consensus across major scientific bodies (IPCC AR6, WMO, NOAA, NAS, Royal Society, AMS) is that human-caused climate change has increased the frequency, intensity, and/or duration of many types of extreme weather events, including heatwaves, heavy precipitation, droughts, and tropical cyclone intensity. Event attribution studies now routinely quantify how much more likely or severe specific extremes were made by warming.",
+      "dispute_summary": "The claim itself represents the disputed position. Credible dispute comes from the entire mainstream climate science community and every major national/international scientific assessment body, which conclude that global warming is altering extreme weather. A small number of contrarian scientists and industry-funded groups dispute the strength or certainty of attribution for certain event types (e.g., tornadoes, some regional droughts), but do not credibly dispute the overall linkage.",
+      "belief_origin": "The belief that extreme weather isn't caused by global warming stems from several sources: (1) genuine scientific caution in early decades when attribution methods were immature; (2) confusion between 'weather' (short-term) and 'climate' (long-term statistics); (3) natural variability arguments that ignore how warming shifts baseline probabilities; (4) motivated messaging from fossil-fuel interests and ideological groups emphasizing uncertainty and 'weather has always happened'; (5) media false-balance coverage that amplified fringe views.",
+      "dispute_credibility": 5.0,
+      "note": "The dispute credibility score of 5 reflects that while scientific debate continues on precise attribution magnitudes for some event types and regions, the core claim that global warming has no causal role in extreme weather is contradicted by multiple independent lines of evidence and is considered settled science by the vast majority of relevant experts."
+    }
+  },
+  "manifest": {
+    "task": "Extreme weather isn't caused by global warming",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:37:39.026794+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3760,
+        "output_tokens": 3680
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 301,
+          "output_tokens": 712
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 648,
+          "output_tokens": 155
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 662,
+          "output_tokens": 452
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 797,
+          "output_tokens": 475
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 678,
+          "output_tokens": 396
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 674,
+          "output_tokens": 1490
+        }
+      ]
+    }
+  }
+}

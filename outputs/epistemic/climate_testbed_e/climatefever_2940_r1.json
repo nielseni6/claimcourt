@@ -1,0 +1,255 @@
+{
+  "claim_id": "climatefever_2940",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 4,
+    "claim": "Rather than 100 years of unprecedented global warming as predicted by  IPCC, the global temperatures have leveled off and we seem to be heading  for cooler weather.\"",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "The entire body of climate science, including NASA, NOAA, the IPCC, and peer-reviewed research on the instrumental temperature record and ocean heat content.",
+      "The global scientific consensus, including major scientific bodies like the IPCC, NASA, NOAA, and the World Meteorological Organization.",
+      "The overwhelming consensus of the global scientific community, including NASA, NOAA, the IPCC, and all major academies of science.",
+      "the entire body of climate science, IPCC assessments, and all major scientific organizations"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The global scientific consensus, including major scientific bodies like the IPCC, NASA, NOAA, and the World Meteorological Organization.",
+        "would_settle": "Long-term global surface and ocean temperature datasets (e.g., NASA GISS, HadCRUT, NOAA GlobalTemp), which have already definitively shown continued warming rather than a leveling off or cooling trend.",
+        "justification": "The claim is factually incorrect and contradicted by overwhelming empirical evidence; global temperatures have not leveled off, and the past decade has been the warmest on record, refuting any trend toward cooler weather."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "the entire body of climate science, IPCC assessments, and all major scientific organizations",
+        "would_settle": "already settled by instrumental temperature records, ocean heat content data, and multiple independent lines of evidence showing unequivocal long-term warming",
+        "justification": "The claim contradicts the overwhelming scientific consensus and instrumental records showing continued global warming; the alleged 'leveling off' was a short-term artifact from cherry-picked data (1998-2012) resolved by corrected datasets and ocean heat uptake accounting."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The overwhelming consensus of the global scientific community, including NASA, NOAA, the IPCC, and all major academies of science.",
+        "would_settle": "A sustained, multi-decadal decline or stabilization in global average surface temperatures and ocean heat content, which contradicts all current empirical observations.",
+        "justification": "The claim that global temperatures have leveled off or are cooling is factually incorrect and has been thoroughly debunked by global temperature records, which show continuous long-term warming."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "The claim is already settled by the instrumental temperature record (HadCRUT5, NOAA, NASA GISS, Berkeley Earth), satellite tropospheric data, ocean heat content measurements, and paleoclimate reconstructions, all of which show continued long-term warming. The last decade was the warmest on record, and 2023-2024 set new temperature records.",
+        "justification": "The claim is a well-known climate misinformation talking point that conflates the debunked 'global warming hiatus' (1998-2012, which was an artifact of data biases and cherry-picking) with a genuine cooling trend. No credible scientific source supports the claim; it is contradicted by every major temperature dataset, ocean heat content records, and the consensus of climate science."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "The entire body of climate science, including NASA, NOAA, the IPCC, and peer-reviewed research on the instrumental temperature record and ocean heat content.",
+        "would_settle": "A sustained, statistically significant multi-decadal decline in global mean surface temperature, ocean heat content, and satellite-derived tropospheric temperatures, published in the peer-reviewed literature.",
+        "justification": "The claim is a falsified contrarian talking point. The 'hiatus' was a short-term artifact of natural variability and data biases that has been resolved; the long-term instrumental record, ocean heat content, and satellite data all show unequivocal, ongoing warming."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "No credible support exists for the claim that global temperatures have 'leveled off' and are heading for cooler weather. The instrumental record shows a clear long-term warming trend, with the last decade being the warmest on record. The IPCC's projections of continued warming under rising greenhouse gas concentrations are supported by multiple independent lines of evidence, including satellite data, ocean heat content, and paleoclimate reconstructions.",
+      "dispute_summary": "The claim is credibly disputed by the entire body of climate science. The notion of a 'leveling off' often refers to a cherry-picked period (e.g., 1998-2012) where the rate of surface warming appeared slower, a phenomenon termed the 'global warming hiatus.' However, subsequent research and updated datasets showed this was an artifact of data biases and natural variability, and that warming continued, particularly in the oceans. The long-term trend remains unequivocally upward, and there is no evidence of an impending cooling period.",
+      "belief_origin": "This belief originates from a combination of factors: (1) Misinterpretation of the short-term 'hiatus' in surface temperature rise (1998-2012), which was heavily publicized before being resolved by corrected data and accounting for ocean heat uptake. (2) Conflation of weather with climate, where a single cold winter or regional cooling event is falsely presented as a global trend. (3) Active dissemination by climate change contrarian groups and media outlets, often citing outdated or flawed analyses, to cast doubt on the scientific consensus.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is a debunked contrarian talking point. The scientific consensus, supported by all major meteorological agencies and scientific bodies, is that long-term global warming is unequivocal and ongoing. The dispute against the claim is itself the settled scientific position."
+    }
+  },
+  "manifest": {
+    "task": "Rather than 100 years of unprecedented global warming as predicted by  IPCC, the global temperatures have leveled off and we seem to be heading  for cooler weather.\"",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:24:12.077024+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3974,
+        "output_tokens": 3561
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 305,
+          "output_tokens": 391
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 684,
+          "output_tokens": 163
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 705,
+          "output_tokens": 346
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 835,
+          "output_tokens": 489
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 725,
+          "output_tokens": 352
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 720,
+          "output_tokens": 1820
+        }
+      ]
+    }
+  }
+}

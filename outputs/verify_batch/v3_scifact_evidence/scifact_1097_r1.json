@@ -1,0 +1,400 @@
+{
+  "claim_id": "scifact_1097",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Splenomegaly is observed in knockin mouse lacking the SHP-2 MAPK pathway.",
+    "verdict": "uncertain",
+    "agreement": 0.5,
+    "mean_confidence": 40.0,
+    "votes": {
+      "false": 1,
+      "uncertain": 2,
+      "contested": 1
+    },
+    "checkability_votes": {
+      "well-established": 1,
+      "unverifiable": 1,
+      "outside-my-knowledge": 1,
+      "contested": 1
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 12,
+    "cited_items_union": [
+      1,
+      2,
+      4,
+      9
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "The provided evidence demonstrates that SHP2 inhibition or silencing prevents or reduces splenomegaly, whereas gain-of-function knockin mutations (such as Ptpn11 D61G/+) that hyperactivate the SHP-2/MAPK pathway cause marked splenomegaly. This directly contradicts the claim that lacking the pathway results in splenomegaly.",
+        "cited_items": [
+          1,
+          2,
+          9
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 30.0,
+        "justification": "The evidence does not directly address a knockin mouse lacking the SHP-2 MAPK pathway. Evidence 9 shows splenomegaly in a gain-of-function Ptpn11 D61G/+ knockin mouse (enhanced MAPK signaling), while evidence 4 mentions splenomegaly variability in an induced SHP-2 deficiency model (likely knockout, not knockin). Neither confirms the specific model described in the claim.",
+        "cited_items": [
+          4,
+          9
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 50.0,
+        "justification": "The provided dossier does not contain information about a knockin mouse lacking the SHP-2 MAPK pathway and whether it exhibits splenomegaly, and this specific claim cannot be definitively verified with my existing knowledge.",
+        "cited_items": []
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 55.0,
+        "justification": "The claim is ambiguous and internally inconsistent with the most relevant evidence. The well-characterized SHP-2 knockin mouse model (Noonan syndrome, Ptpn11 D61G/+; evidence [9]) shows splenomegaly, but these mice harbor gain-of-function mutations that ENHANCE (not lack) MAPK/ERK signaling. Conditional SHP-2-deficient mice (evidence [4]) show variable splenomegaly but are knockouts, not knockins. No evidence in the dossier clearly supports a 'knockin mouse lacking the SHP-2 MAPK pathway' that develops splenomegaly.",
+        "cited_items": [
+          9,
+          4
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Splenomegaly is a well-documented phenotype in knockin mice expressing gain-of-function (activating) mutations in SHP-2 (encoded by Ptpn11), which lead to hyperactivation of the RAS/MAPK pathway, not a lack of it. A mouse lacking the SHP-2 MAPK pathway would be expected to have impaired hematopoiesis, not splenomegaly."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "SHP-2 knockin mouse splenomegaly",
+        "SHP-2 MAPK pathway mouse spleen size",
+        "SHP-2 knockin mouse splenomegaly false",
+        "PTPN11 knockin mouse splenomegaly phenotype"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:50:11.959809+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12305002",
+          "title": "T lymphocyte–specific deletion of SHP1 and SHP2 promotes ...",
+          "tier": "A",
+          "text": "T lymphocyte–specific deletion of SHP1 and SHP2 promotes activation-induced cell death of CD4+ T cells and impairs antitumor response - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Proc Natl Acad Sci U S A . 2025 Jul 14;122(29):e2427254122. doi: 10.1073/pnas.2427254122 T lymphocyte–specific deletion of SHP1 and SHP2 promotes activation-induced cell death of CD4 + T cells and impairs antitumor response Connor J R Foster Connor J R Foster a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 b Department of Pathology, New York University Grossman School of Medicine, New York, NY 10016 Find articles by Connor J R Foster a, b , Jasper Du Jasper Du a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 b Department of Pathology, New York University Grossman School of Medicine, New York, NY 10016 Find articles by Jasper Du a, b , Oscar Pundel Oscar Pundel a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 Find articles by Oscar Pundel a , Mitchell J Geer Mitchell J Geer a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 Find articles by Mitchell J Geer a , Ryan C Ripert Ryan C Ripert a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 Find articles by Ryan C Ripert a , Jia Liu Jia Liu a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 b Department of Pathology, New York University Grossman School of Medicine, New York, NY 10016 Find articles by Jia Liu a, b , Taylor A Heim Taylor A Heim a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 Find articles by Taylor A Heim a , Kiyomi Y Araki Kiyomi Y Araki a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 Find articles by Kiyomi Y Araki a , Amanda W Lund Amanda W Lund a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 b Department of Pathology, New York University Grossman School of Medicine, New York, NY 10016 c Department of Dermatology, New York University Grossman School of Medicine, New York, NY 10016 Find articles by Amanda W Lund a, b, c , Jun Wang Jun Wang a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 b Department of Pathology, New York University Grossman School of Medicine, New York, NY 10016 Find articles by Jun Wang a, b, 1 , Benjamin G Neel Benjamin G Neel a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 Find articles by Benjamin G Neel a, 1 Author information Article notes Copyright and License information a The Laura and Isaac Perlmutter Cancer Center, New York University Langone Health, New York, NY 10016 b Department of Pathology, New York University Grossman School of Medicine, New York, NY 10016 c Department of Dermatology, New York University Grossman School of Medicine, New York, NY 10016 1 To whom correspondence may be addressed. Email: jun.wang@nyulangone.org or Benjamin.neel@nyulangone.org . Contributed by Benjamin G. Neel; received December 31, 2024; accepted May 28, 2025; reviewed by Tony Tiganis and Michel L. Tremblay Received 2024 Dec 31; Accepted 2025 May 28; Issue date 2025 Jul 22. Copyright © 2025 the Author(s). Published by PNAS. This article is distributed under Creative Commons Attribution-NonCommercial-NoDerivatives License 4.0 (CC BY-NC-ND) . PMC Copyright notice PMCID: PMC12305002 PMID: 40658856 Previous version available: This article is based on a previously available preprint posted on bioRxiv on January 4, 2025: \" T Lymphocyte-Specific Deletion of SHP1 and SHP2 Promotes Activation-Induced Cell Death of CD4+ T Cells and Impairs Antitumor Response \". Significance SHP1 and SHP2 are related protein-tyrosine phosphatases (PTPs) that associate with several of the same immunoreceptor tyrosine-based inhibitory/switch motif (ITIM/ITSM)-containing receptors or T cell receptor (TCR) signaling molecules. The individual roles of SHP1 and SHP2 in T cells have been reported previously, but potentially redundant functions are less well understood. Here, we uncover an essential function in CD4 + T cells that is manifest only in the absence of both enzymes and is critical for the control of tumors. Keywords: PTPN6, PTPN11, ITIM, tumor immunity, PD-1 Abstract SHP1 (PTPN6) and SHP2 (PTPN11) are closely related protein-tyrosine phosphatases (PTPs), which are autoinhibited until their SH2 domains bind paired tyrosine-phosphorylated immunoreceptor tyrosine-based inhibitory/switch motifs (ITIMs/ITSMs). These PTPs bind overlapping sets of ITIM/ITSM-bearing proteins, suggesting that they might have some redundant functions. By studying T cell–specific single and double knockout mice, we found that SHP1 and SHP2 redundantly restrain naïve T cell differentiation to effector and central memory phenotypes, with SHP1 playing the dominant role. Surprisingly, loss of SHP2 alone in T cells enhanced the antitumor effects of anti-PD-1 antibodies, whereas there was no effect of SHP1 deletion. Also unexpectedly, the absence of both PTPs resulted in poorer tumor control and failure to respond to Programmed Cel",
+          "sha256_10": "a011b44227",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4887187",
+          "title": "Inhibition of SHP2 ameliorates the pathogenesis of systemic ...",
+          "tier": "A",
+          "text": "Inhibition of SHP2 ameliorates the pathogenesis of systemic lupus erythematosus - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice J Clin Invest . 2016 May 16;126(6):2077–2092. doi: 10.1172/JCI87037 Inhibition of SHP2 ameliorates the pathogenesis of systemic lupus erythematosus Jianxun Wang Jianxun Wang 1 Department of Medicine, Division of Cardiology, and Find articles by Jianxun Wang 1 , Masayuki Mizui Masayuki Mizui 2 Department of Medicine, Division of Rheumatology, Beth Israel Deaconess Medical Center (BIDMC), Boston, Massachusetts, USA. Find articles by Masayuki Mizui 2 , Li-Fan Zeng Li-Fan Zeng 3 Department of Biochemistry and Molecular Biology, Indiana University School of Medicine, Indianapolis, Indiana, USA. Find articles by Li-Fan Zeng 3 , Roderick Bronson Roderick Bronson 4 Department of Pathology, Harvard Medical School, Boston, Massachusetts, USA. Find articles by Roderick Bronson 4 , Michele Finnell Michele Finnell 2 Department of Medicine, Division of Rheumatology, Beth Israel Deaconess Medical Center (BIDMC), Boston, Massachusetts, USA. Find articles by Michele Finnell 2 , Cox Terhorst Cox Terhorst 5 Department of Medicine, Division of Immunology, BIDMC, Boston, Massachusetts, USA. Find articles by Cox Terhorst 5 , Vasileios C Kyttaris Vasileios C Kyttaris 2 Department of Medicine, Division of Rheumatology, Beth Israel Deaconess Medical Center (BIDMC), Boston, Massachusetts, USA. Find articles by Vasileios C Kyttaris 2 , George C Tsokos George C Tsokos 2 Department of Medicine, Division of Rheumatology, Beth Israel Deaconess Medical Center (BIDMC), Boston, Massachusetts, USA. Find articles by George C Tsokos 2 , Zhong-Yin Zhang Zhong-Yin Zhang 3 Department of Biochemistry and Molecular Biology, Indiana University School of Medicine, Indianapolis, Indiana, USA. Find articles by Zhong-Yin Zhang 3 , Maria I Kontaridis Maria I Kontaridis 1 Department of Medicine, Division of Cardiology, and 6 Department of Biological Chemistry and Molecular Pharmacology, Harvard Medical School, Boston, Massachusetts, USA. Find articles by Maria I Kontaridis 1, 6 Author information Article notes Copyright and License information 1 Department of Medicine, Division of Cardiology, and 2 Department of Medicine, Division of Rheumatology, Beth Israel Deaconess Medical Center (BIDMC), Boston, Massachusetts, USA. 3 Department of Biochemistry and Molecular Biology, Indiana University School of Medicine, Indianapolis, Indiana, USA. 4 Department of Pathology, Harvard Medical School, Boston, Massachusetts, USA. 5 Department of Medicine, Division of Immunology, BIDMC, Boston, Massachusetts, USA. 6 Department of Biological Chemistry and Molecular Pharmacology, Harvard Medical School, Boston, Massachusetts, USA. ✉ Address correspondence to: Maria Irene Kontaridis, Beth Israel Deaconess Medical Center, Department of Medicine, Division of Cardiology, Center for Life Sciences, Room 908, 3 Blackfan Circle, Boston, Massachusetts 02115, USA. Phone: 617.735.4248; E-mail: mkontari@bidmc.harvard.edu . # Authorship note: M. Mizui and L.F. Zeng contributed equally to this work. Received 2016 Feb 11; Accepted 2016 Apr 20; Issue date 2016 Jun 1. Copyright © 2016, American Society for Clinical Investigation PMC Copyright notice PMCID: PMC4887187 PMID: 27183387 Abstract Systemic lupus erythematosus (SLE) is a devastating multisystemic autoimmune disorder. However, the molecular mechanisms underlying its pathogenesis remain elusive. Some patients with Noonan syndrome, a congenital disorder predominantly caused by gain-of-function mutations in the protein tyrosine phosphatase SH2 domain–containing PTP (SHP2), have been shown to develop SLE, suggesting a functional correlation between phosphatase activity and systemic autoimmunity. To test this directly, we measured SHP2 activity in spleen lysates isolated from lupus-prone MRL/ lpr mice and found it was markedly increased compared with that in control mice. Similar increases in SHP2 activity were seen in peripheral blood mononuclear cells isolated from lupus patients relative to healthy patients. To determine whether SHP2 alters autoimmunity and related immunopathology, we treated MRL/ lpr mice with an SHP2 inhibitor and found increased life span, suppressed crescentic glomerulonephritis, reduced spleen size, and diminished skin lesions. SHP2 inhibition also reduced numbers of double-negative T cells, normalized ERK/MAPK signaling, and decreased production of IFN-γ and IL-17A/F, 2 cytokines involved in SLE-associated organ damage. Moreover, in cultured human lupus T cells, SHP2 inhibition reduced proliferation and decreased production of IFN-γ and IL-17A/F, further implicating SHP2 in lupus-associated immunopathology. Taken together, these data identify SHP2 as a critical regulator of SLE pathogenesis and suggest targeting of its activity as a potent treatment for lupus patients. Introduction Systemic lupus erythematosus (SLE) is a devastating, multifactorial autoimmune disease caused by a panoply of immunoregulatory, genetic, environmental, hormonal, and epigenetic components. The pathogenesis of SLE includes both the innate and adaptive branches of the immune response ( 1 , 2 ), involving both B and T lymphocytes and affecting the function of monocytes, macrophages, dendritic cells, and other cellular and humoral components ( 3 ). T cells, which infiltrate vital organs and tissues, e.g., blood, splee",
+          "sha256_10": "49e8213034",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/figure/SHP2-silencing-prevents-splenomegaly-in-a-mouse-model-of-SM-A-Representative-images-of_fig6_263935044",
+          "title": "SHP2 silencing prevents splenomegaly in a mouse model ...",
+          "tier": "C",
+          "text": "SHP2 silencing prevents splenomegaly in a mouse model of SM. SHP2 promotes mouse mastocytoma cell growth, Stable knock-down (KD) of SHP2 led to impaired growth",
+          "sha256_10": "dc578c0cc7",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://search.proquest.com/openview/414381031d4d4a483c4e8badef7d77ba/1?pq-origsite=gscholar&cbl=7426807",
+          "title": "T cell-specific constitutive active SHP2 enhances ...",
+          "tier": "C",
+          "text": "T cell-specific constitutive active SHP2 enhances T cell memory formation and reduces T cell activation - ProQuest You shouldn't see this Skip to main content Select language × العربية Azərbaycan Bahasa Indonesia Čeština Deutsch Español Français 한국어 Italiano Magyar 日本語 Norsk Polski Português (Brasil) Português (Portugal) Русский ไทย Türkçe 中文(简体)‎ 中文(繁體)‎ Download PDF Copyright information © 2022. This work is licensed under http://creativecommons.org/licenses/by/4.0/ (the “License”). Notwithstanding the ProQuest Terms and Conditions, you may use this content in accordance with the terms of the License. View related documents Your library or institution may also provide you access to related full text documents in ProQuest. Explore ProQuest Full Text Scholarly Journal T cell-specific constitutive active SHP2 enhances T cell memory formation and reduces T cell activation T cell-specific constitutive active SHP2 enhances T cell memory formation and reduces T cell activation Cammann, Clemens ; Israel, Nicole ; Frentzel, Sarah ; Jeron, Andreas ; Topfstedt, Eylin ; et al. Cammann, Clemens ; Israel, Nicole ; Frentzel, Sarah ; Jeron, Andreas ; Topfstedt, Eylin ; Schüler, Thomas ; Simeoni, Luca ; Zenker, Martin ; Fehling, Hans Joerg ; Burkhart Schraven ; View all authors . Frontiers in Immunology ; Lausanne Vol. 13, (Aug 2022): 958616. DOI:10.3389/fimmu.2022.958616 Back to top ProQuest, part of Clarivate About ProQuest Contact Us Terms and Conditions Privacy Policy Cookie Policy Credits Copyright © 2026 ProQuest LLC. IReIYQum9pTjLV4g3oa1wg==:owQZl2GgIzu1shy3ao9izBRHPZe+V16AFOXzcXooCd+iVCyr5NduV9kwYJpXi0zE691fikgqD/SYjjPNNFGTXjZm2imICzsCLTNWsf0cNsvAdB8fja0eujSyrg4/TFj4gDPjAu0sSE7AnXwbDawFBk7HstVjz7g/FKPz7pgjfAvD0UaF9SkMBwHpTDmV9iv3SZnMnolQtik4pSynJjULjrOm351lMZIyLFpWmyHm/OKS3GOQpp2KHmEJ+esAVB3F3saYp6eM2OwN/auDYkMTcTQ59TZHb0FNQere7Dm1Oiqed8GRgPHaM7L/FDarl+e6BQnVWBG3qtxXZsGaeOXKW+J75PH7XQw7DOlkO10vKs4XM7nVu9uzuIYpDw0XXCl6Rchtv9oYyYEsq290j1ZvIQ==",
+          "sha256_10": "1689133372",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://journals.biologists.com/dmm/article/4/2/228/53530/Development-of-severe-skeletal-defects-in-induced",
+          "title": "Development of severe skeletal defects in induced SHP-2- ...",
+          "tier": "C",
+          "text": "Spleens showed considerable variability in size and cellularity (Fig. 3B). In mice in which splenomegaly was apparent, this could be accounted",
+          "sha256_10": "cbd06f320a",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.uniprot.org/uniprotkb/Q18PI6-1",
+          "title": "SLAM family member 5 - Mus musculus (Mouse) | UniProtKB",
+          "tier": "C",
+          "text": "UniProt UniProt website fallback message If you are not seeing anything on this page, it might be for multiple reasons: You might have an outdated browser : make sure that your browser is up to date as older versions might not work with the website. There might have been a network issue : ensure that your connectivity is stable and try to reload the page to see if it solves the issue. Reload this page",
+          "sha256_10": "2cd23ba053",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://crossmark.crossref.org/dialog?doi=10.1038%2Fnrrheum.2016.94",
+          "title": "Document is current - Crossmark - Crossref",
+          "tier": "C",
+          "text": "Crossmark SHP2 inhibition ameliorates disease in lupus-prone mice Crossref DOI link: https://doi.org/10.1038/nrrheum.2016.94 Published Online: 2016-06-03 Published Print: 2016-07 Update policy: https://doi.org/10.1007/springer_crossmark_policy Authors Shipman, Lydia License Information Text and Data Mining valid from 2016-06-03 Version of Record valid from 2016-06-03 More Information Article History First Online: 3 June 2016 About CrossMark",
+          "sha256_10": "c58f4e0adb",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/figure/Splenomegaly-and-splenocyte-alterations-in-Ae2-a-b-mice-A-Typical-spleens-from-an_fig1_237101266",
+          "title": "Splenomegaly and splenocyte alterations in Ae2 a,b / mice. ...",
+          "tier": "C",
+          "text": "Splenomegaly and splenocyte alterations in Ae2 a,b ・ than in control littermates. the liver damage is not progressive, mice may indeed develop some",
+          "sha256_10": "4531eb26ea",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/figure/Splenomegaly-and-lymphadenopathy-in-Smcr8-mutant-mice-A-F-Spleens-and-lymph-nodes-were_fig2_328969950",
+          "title": "Splenomegaly and lymphadenopathy in Smcr8 mutant ...",
+          "tier": "C",
+          "text": "SPR mice spontaneously exhibited signs of immune dysregulation. Splenomegaly and lymphadenopathy were observed ・ compared with wild-type mice ・ activated",
+          "sha256_10": "5630941264",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/publication/8435489_Mouse_model_of_Noonan_syndrome_reveals_cell_type-_and_gene_dosage-dependent_effects_of_Ptpn11_mutation",
+          "title": "(PDF) Mouse model of Noonan syndrome reveals cell type",
+          "tier": "C",
+          "text": "Inset shows typical WT spleen and markedly enlarged spleen from a 5-month Ptpn11 D61G/+ mouse. (c) H&E-stained sections of bone marrow (BM; 1,WT and 2, Ptpn11",
+          "sha256_10": "c1827342b3",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/publication/375330870_Mutations_in_PTPN11_could_lead_to_a_congenital_myasthenic_syndrome_phenotype_a_Noonan_syndrome_case_series",
+          "title": "(PDF) Mutations in PTPN11 could lead to a congenital ...",
+          "tier": "C",
+          "text": "Mutations in the PTPN11 gene can lead to various phenotypes, including Noonan syndrome and LEOPARD syndrome.",
+          "sha256_10": "7c3066f2ba",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://gredos.usal.es/bitstream/handle/10366/167280/Rodr%C3%ADguez%20Mart%C3%ADn%2C%20Mario.pdf?sequence=1&isAllowed=y",
+          "title": "Analysis of PTPN11 variants identified in pediatric patients ...",
+          "tier": "C",
+          "text": "Our analysis suggests genotype-phenotype correlations among PTPN11 variants, with distinct mutation-specific clinical patterns.",
+          "sha256_10": "4f4109ca05",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves highly specific biomedical research findings regarding a particular knockin mouse model and its phenotype, which is an obscure, long-tail scientific fact requiring verification from academic literature."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Splenomegaly is observed in knockin mouse lacking the SHP-2 MAPK pathway.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:51:20.928101+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 22520,
+        "output_tokens": 13154
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 107,
+          "output_tokens": 449
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 147,
+          "output_tokens": 236
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 348,
+          "output_tokens": 111
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5491,
+          "output_tokens": 3832
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5202,
+          "output_tokens": 3047
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5605,
+          "output_tokens": 2507
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5620,
+          "output_tokens": 2972
+        }
+      ]
+    }
+  }
+}

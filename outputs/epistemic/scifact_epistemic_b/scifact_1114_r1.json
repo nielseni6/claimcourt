@@ -1,0 +1,250 @@
+{
+  "claim_id": "scifact_1114",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Surfactin producing cells and exopolymer producing cells cooperate to generate \"Van Gogh\" bundles that have sliding abilities on specialized media.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Microscopic observation and genetic complementation assays of Bacillus subtilis surfactin and exopolymer mutants co-cultured on semi-solid media.",
+        "justification": "The cooperative division of labor between surfactin and exopolymer producers to enable sliding motility and form characteristic multicellular bundles in Bacillus subtilis is a well-documented, empirically verified phenomenon in microbial biophysics."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by genetic knockout experiments, co-culture complementation assays, and direct microscopic observation of Bacillus subtilis colony expansion on semi-solid media.",
+        "justification": "The cooperative mechanism between surfactin-producing and exopolymer-producing cells to form 'Van Gogh' bundles with sliding motility is well-established through multiple independent lines of experimental evidence in Bacillus subtilis, with no credible scientific dispute about the phenomenon itself."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by genetic knockouts, co-culture complementation assays, and direct microscopic observation of Bacillus subtilis sliding motility.",
+        "justification": "The cooperative generation of 'Van Gogh' bundles by surfactin- and exopolymer-producing Bacillus subtilis cells during sliding motility is a well-documented and empirically validated phenomenon in microbial physiology with no active scientific dispute."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Genetic knockout experiments showing that single mutants lacking either surfactin or exopolymer production cannot form Van Gogh bundles or slide, while co-cultures of the two mutant strains restore both phenotypes, would confirm the claim. This has already been demonstrated in published work.",
+        "justification": "The cooperative mechanism between surfactin-producing and exopolymer-producing Bacillus subtilis cells in generating Van Gogh bundles with sliding motility is well-established through genetic, microscopic, and biophysical studies. No credible dispute exists regarding the phenomenon itself; remaining discussions concern evolutionary dynamics and biophysical modeling details, not the core claim."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "Contradictory experimental evidence showing that surfactin-only or exopolymer-only mutants can slide independently, or that co-cultures fail to form Van Gogh bundles under controlled conditions.",
+        "justification": "Multiple peer-reviewed studies using genetic knockouts and co-culture complementation in Bacillus subtilis have directly demonstrated that both surfactin and exopolymer producers are necessary for sliding motility and the formation of Van Gogh bundles; no credible scientific dispute challenges this cooperative mechanism."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "This claim is well-supported by peer-reviewed research in microbial physiology and biophysics, particularly studies on *Bacillus subtilis*. Research demonstrates that sliding motility (a passive, surface-tension-driven translocation) requires both surfactin (a lipopeptide surfactant that reduces friction) and extracellular matrix/exopolymers (which provide the osmotic draw and structural scaffolding). Genetic division-of-labor experiments show that while single mutants lacking either surfactin or exopolymers cannot slide, co-cultures of these mutants successfully cooperate to restore sliding motility, forming characteristic wavy, multicellular structures known as 'Van Gogh' bundles.",
+      "dispute_summary": "There is no credible scientific dispute denying the existence of 'Van Gogh' bundles or the cooperative mechanism between surfactin and exopolymer producers. Minor academic discussions are limited to the evolutionary dynamics of this cooperation (e.g., how the population prevents 'cheaters' who produce neither public good from exploiting the group) and the exact biophysical modeling of the expansion forces, rather than challenging the phenomenon itself.",
+      "belief_origin": "The belief and empirical evidence are fully aligned. The phenomenon was discovered through direct microscopic observation of *Bacillus subtilis* colony expansion on semi-solid media, combined with genetic knockouts and co-culture complementation assays that proved the necessity of both cell types.",
+      "dispute_credibility": 5.0,
+      "note": "The dispute credibility is rated very low (5) because the claim represents a settled consensus in the specialized field of bacterial multicellularity and biophysics, with no active counter-claims."
+    }
+  },
+  "manifest": {
+    "task": "Surfactin producing cells and exopolymer producing cells cooperate to generate \"Van Gogh\" bundles that have sliding abilities on specialized media.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:45:41.101308+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3648,
+        "output_tokens": 4935
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 307,
+          "output_tokens": 2054
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 633,
+          "output_tokens": 276
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 641,
+          "output_tokens": 599
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 733,
+          "output_tokens": 332
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 655,
+          "output_tokens": 397
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 679,
+          "output_tokens": 1277
+        }
+      ]
+    }
+  }
+}

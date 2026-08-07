@@ -1,0 +1,374 @@
+{
+  "claim_id": "climatefever_2101",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "Clouds provide negative feedback",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "IPCC AR6 consensus and multiple tier-A sources establish that the net cloud feedback is positive (+0.42 W m⁻² °C⁻¹), not negative. While individual cloud feedback mechanisms can be negative (e.g., polar low clouds becoming more reflective), the aggregate net effect amplifies warming.",
+      "Scientific consensus and observational data which show that the overall net cloud feedback is positive, thereby amplifying global warming.",
+      "The claim is disputed by the overwhelming scientific consensus, including the IPCC AR6, which states the net cloud feedback is positive.",
+      "The overwhelming consensus of climate scientists and the IPCC AR6, which conclude that the net cloud feedback is positive.",
+      "The scientific consensus as represented in the IPCC Sixth Assessment Report (AR6) and major climate research institutions (NOAA, LLNL) assesses the net cloud feedback as positive, not negative."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The overwhelming consensus of climate scientists and the IPCC AR6, which conclude that the net cloud feedback is positive.",
+        "would_settle": "Definitive consensus statements from the IPCC AR6 and high-confidence observational/model syntheses confirming a positive net cloud feedback.",
+        "justification": "The claim is false because high-confidence observations and climate models establish that the overall net cloud feedback on climate change is positive, amplifying rather than dampening global warming. While clouds currently exert a net cooling static radiative effect, their feedback response to warming is definitively positive.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The scientific consensus as represented in the IPCC Sixth Assessment Report (AR6) and major climate research institutions (NOAA, LLNL) assesses the net cloud feedback as positive, not negative.",
+        "would_settle": "Already settled by current high-confidence observational and modeling evidence.",
+        "justification": "Multiple tier A sources (Wikipedia Cloud feedback, NOAA, LLNL) state that observations and models provide high confidence that the overall cloud feedback is positive (+0.42 W m⁻² °C⁻¹ per AR6), driven by rising high clouds and reduced tropical low cloud cover. The claim confuses the static net cooling effect of clouds with their feedback response to warming.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Scientific consensus and observational data which show that the overall net cloud feedback is positive, thereby amplifying global warming.",
+        "would_settle": "Further long-term global satellite observations and refined climate modeling of cloud-radiation interactions.",
+        "justification": "While specific cloud types or regional processes can produce negative feedback, major scientific assessments and observations establish with high confidence that the net global cloud feedback is positive.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC AR6 consensus and multiple tier-A sources establish that the net cloud feedback is positive (+0.42 W m⁻² °C⁻¹), not negative. While individual cloud feedback mechanisms can be negative (e.g., polar low clouds becoming more reflective), the aggregate net effect amplifies warming.",
+        "would_settle": "An authoritative IPCC assessment or equivalent scientific consensus statement directly addressing the sign of the net cloud feedback.",
+        "justification": "Multiple tier-A sources (Wikipedia Cloud feedback article citing IPCC AR6, NOAA, LLNL) converge on the conclusion that the overall net cloud feedback is positive with high confidence, meaning clouds amplify rather than dampen warming. The claim as stated is therefore false.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The claim is disputed by the overwhelming scientific consensus, including the IPCC AR6, which states the net cloud feedback is positive.",
+        "would_settle": "A definitive, peer-reviewed study showing the net global cloud feedback is negative, or a new IPCC assessment reversing the current conclusion.",
+        "justification": "The claim that clouds provide a net negative feedback is false. Evidence [0] and [1] state the overall cloud feedback is positive, and [2] explains that recent observed negative trends are misleading and not indicative of the long-term CO2-forced response.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "While the net cloud feedback is assessed to be positive, specific negative feedback mechanisms exist. The most prominent is the cloud optical depth feedback, where warming causes ice clouds to transition to liquid-water clouds, which are more reflective (higher albedo) and thus exert a cooling effect. Additionally, some controversial hypotheses, such as Richard Lindzen's 'Iris hypothesis,' propose that tropical cirrus clouds contract in a warmer climate, allowing more infrared radiation to escape into space.",
+      "dispute_summary": "The overwhelming consensus among climate scientists, as detailed in the IPCC Sixth Assessment Report (AR6), is that the net cloud feedback is positive (estimated at +0.42 [0.10 to 0.74] W m⁻² °C⁻¹), meaning clouds amplify global warming rather than dampening it. This is primarily driven by a rise in the altitude of high-level clouds (which trap more heat) and a reduction in the coverage of low-level marine stratocumulus clouds (which reflect sunlight).",
+      "belief_origin": "The belief that clouds provide a net negative feedback often stems from a confusion between the *static* radiative effect of clouds and cloud *feedback*. In the current climate, clouds have a net cooling effect of about -20 W m⁻² compared to an empty atmosphere. It is intuitively but incorrectly assumed that warming will simply produce more of these cooling clouds. Early climate models also exhibited high uncertainty with some showing negative net feedbacks, and early contrarian scientific papers popularized the idea of a self-regulating 'iris' effect.",
+      "dispute_credibility": 90.0,
+      "note": "The dispute against the claim is highly credible and represents the established scientific consensus. While individual negative feedback components exist, the net effect of cloud feedback is understood to be positive."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "clouds negative feedback climate",
+        "clouds positive feedback climate change",
+        "clouds negative feedback debunked",
+        "Clouds provide negative feedback debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:49:27.586433+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cloud_feedback",
+          "title": "Cloud feedback",
+          "tier": "A",
+          "text": "Cloud feedback - Wikipedia Jump to content From Wikipedia, the free encyclopedia Feedback between climate change and the effect of clouds on radiation Clouds affect the amount of reflected shortwave and emitted longwave radiation, which in turn affects global temperature. Changes in global temperature can then cause changes to clouds. The overall interaction can lead to a feedback. A cloud feedback is a climate change feedback where some aspects of cloud characteristics (e.g. cloud cover, composition or height) are altered due to climate change , and these changes then further affect the Earth's energy balance . [ 1 ] : 2224 On their own, clouds are already an important part of the climate system , as they consist of liquid droplets and ice particles , which absorb infrared radiation and reflect visible solar radiation. [ 2 ] Clouds at low altitudes have a stronger cooling effect, and those at high altitudes have a stronger warming effect. Altogether, clouds make the Earth cooler than it would have been without them. [ 3 ] : 1022 If climate change causes low-level cloud cover to become more widespread, then these clouds will increase planetary albedo and contribute to cooling, making the overall cloud feedback negative (one that slows down the warming). Vice versa, if they change in such a way that their warming effect increases relative to their cooling effect then the net cloud feedback, then the net cloud feedback will be positive and accelerate the warming, as clouds will be less reflective and trap more heat in the atmosphere. [ 2 ] There are many mechanisms by which cloud feedbacks occur. Most substantially, evidence points to climate change causing high clouds to rise in altitude (a positive feedback), the coverage of tropical low clouds to reduce (a positive feedback) and polar low clouds to become more reflective (a negative feedback). [ 4 ] Aside from cloud responses to human-induced warming through greenhouse gases, the interaction of clouds with aerosol particles is known to affect cloud reflectivity, [ 5 ] [ 6 ] and may modulate the strength of cloud feedbacks. [ 7 ] Cloud feedback processes have been represented in every major climate model from the 1980s onwards. [ 8 ] [ 9 ] [ 10 ] Observations and climate model results now provide high confidence that the overall cloud feedback on climate change is positive. [ 11 ] : 95 Cloud feedbacks are estimated using both observational data and climate models. Uncertainty in both these aspects - for example, incomplete observational data or uncertainty in the representation of processes in models mean that cloud feedback estimates differ substantially between models. Thus, models can simulate cloud feedback as very positive or only weakly positive, and these disagreements are the main reason why climate models can have substantial differences in transient climate response and climate sensitivity . [ 3 ] : 975 In particular, a minority of the Coupled Model Intercomparison Project Phase 6 (CMIP6) models have made headlines before the publication of the IPCC Sixth Assessment Report (AR6) due to their high estimates of equilibrium climate sensitivity (ECS). [ 12 ] [ 13 ] This had occurred because they estimated cloud feedback as highly positive. [ 14 ] [ 15 ] Although those particular models were soon found to contradict both observations and paleoclimate evidence, [ 16 ] [ 17 ] it is suggested to be problematic if ruling out these 'hot' models solely based on ECS [ 18 ] and care should be taken when weighting climate model ensembles by temperature alone. [ 19 ] One reason why constraining cloud feedbacks has been difficult is because humans affect clouds in another major way besides the warming from greenhouse gases. Small atmospheric sulfate particles, or aerosols , are generated due to the same sulfur-heavy air pollution which also causes acid rain , but they are also very reflective, to the point their concentrations in the atmosphere cause reductions in visible sunlight known as global dimming . [ 20 ] These particles affect the clouds in multiple ways, mostly making them more reflective through aerosol-cloud interactions. This means that changes in clouds caused by aerosols can be confused for an evidence of negative cloud feedback, and separating the two effects has been difficult. [ 21 ] How clouds affect radiation and climate feedback [ edit ] Details of how clouds interact with shortwave and longwave radiation at different atmospheric heights [ 22 ] Clouds have two major effects on the Earth's energy budget . Firstly, they reflect shortwave radiation from sunlight back to space due to their high albedo - a cooling effect for the Earth. Secondly, the condensed and frozen water contained inside them absorbs longwave radiation emitted by the Earth's surface. Clouds themselves also emit longwave radiation, both towards the surface and to space. Clouds are usually colder than the surface, so that they emit less energy upward. The net longwave effect is that the presence of clouds reduces the radiation emitted to space, i.e. a warming effect. [ 23 ] In meteorology , the difference in the radiation budget caused by clouds, relative to cloud-free conditions, is described as the cloud radiative effect (CRE). [ 24 ] This is also sometimes referred to as cloud radiative forcing (CRF). [ 25 ] However, since cloud changes are not normally considered an external forcing of climate, CRE is the most commonly used term. This can be described by the equation C R E = R a l l − s k y − R c l e a r − s k y {\\displaystyle CRE=R_{all-sky}-R_{clear-sky}} Where CRE is cloud radiative effect (W m −2 ), R all-sky is the radiation flux (W m −2 ) under actual sky conditions, and R clear-sky is a hypothetical radiation flux (W m −2 ) computed for the identical temperature and moisture conditions but omitting the optical effects of clouds. [ 26 ] Cloud feedback is one of a number of climate feedbacks . Cloud feedback sums up the influence of all aspects of t",
+          "sha256_10": "f5f0dfa05f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://cpo.noaa.gov/positive-cloud-feedback-causing-high-sensitivity-climate-models-to-be-less-plausible-for-future-climate-projections",
+          "title": "Positive cloud feedback causing high sensitivity climate models to be less ...",
+          "tier": "A",
+          "text": "A positive cloud feedback would amplify greenhouse gas-induced warming and have a stronger cooling effect from aerosol‐cloud interactions.",
+          "sha256_10": "a5df283ebc",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.llnl.gov/article/42776/cloudy-feedback-global-warming",
+          "title": "Cloudy feedback on global warming",
+          "tier": "A",
+          "text": "Cloudy feedback on global warming | Lawrence Livermore National Laboratory Skip to main content Back Cloudy feedback on global warming (Download Image) Lawrence Livermore scientists studied low-level stratocumulus clouds to identify their effects on global warming. Opens in a new window Opens in a new window Opens in a new window Lawrence Livermore National Laboratory researchers have identified a mechanism that causes low clouds -- and their influence on Earth’s energy balance -- to respond differently to global warming, depending on their spatial pattern and location. The results imply that studies relying solely on recent observed trends underestimated how much Earth will warm due to increased carbon dioxide. The research appears in the Oct. 31 edition of the journal, Nature Geosciences . The research focused on clouds, which influence Earth's climate by reflecting incoming solar radiation and reducing outgoing thermal radiation. As the Earth's surface warms, the net radiative effect of clouds also changes, contributing a feedback to the climate system. If these cloud changes enhance the radiative cooling of the Earth, they act as a negative, dampening feedback on warming. Otherwise, they act as a positive, amplifying feedback on warming. The amount of global warming due to increased carbon dioxide is critically dependent on the sign and magnitude of the cloud feedback, making it an area of intense research. The researchers showed that the strength of the cloud feedback simulated by a climate model exhibits large fluctuations depending on the time period. Despite having a positive cloud feedback in response to long-term projected global warming, the model exhibits a strong negative cloud feedback over the last 30 years. At the heart of this difference are low-level clouds in the tropics, which strongly cool the planet by reflecting solar radiation to space. \"With a combination of climate model simulations and satellite observations, we found that the trend of low-level cloud cover over the last three decades differs substantially from that under long-term global warming,\" said Chen Zhou, lead author of the paper. \"The key difference is the spatial pattern of global warming,\" said Mark Zelinka, LLNL climate scientist and co-author of the study. \"Not every degree of global warming is created equal, in terms of its effect on low clouds.\" In response to increased carbon dioxide, climate models predict a nearly uniform warming of the planet that favors reductions in highly reflective low clouds and a positive feedback. In contrast, over the last 30 years, tropical surface temperatures have increased in regions where air ascends and decreased where air descends. \"This particular pattern of warming is nearly optimal for enhancing low cloud coverage because it increases low-level atmospheric stability that keeps the lower atmosphere moist and cloudy,\" said Stephen Klein, the third co-author. \"Most satellite data starts around 1980, so linear trends over the last three decades are often used to make inferences about long-term global warming and to estimate climate sensitivity,\" Zhou said. \"Our results indicate that cloud feedback and climate sensitivity calculated from recently observed trends may be underestimated, since the warming pattern during this period is so unique.\" Global temperature has gradually increased over the instrumental record due to increased greenhouse gas concentrations. But superimposed on this warming are large temperature fluctuations due to natural internal variability of the climate system, as well as influences from volcanic eruptions, aerosol pollution and solar variability. Whereas warming due to CO 2 tends to be relatively spatially uniform, surface temperature trends due to internal climate variability and aerosol pollution are highly non-uniform, with trends on one side of an ocean basin often opposing those on the other. Trends computed over short time periods are often strongly influenced by factors other than CO 2 and can be highly misleading indicators of what to expect under CO 2 -forced global warming. The team emphasized that clouds are particularly sensitive to subtle differences in surface warming patterns, and researchers must carefully account for such pattern effects when making inferences about cloud feedback and climate sensitivity from observations over short time periods. The work was funded by the Regional and Global Climate Modeling Program of the Office of Science at the Department of Energy (DOE) under the project, \"Identifying Robust Cloud Feedbacks in Observations and Models.\" Oct. 31, 2016 Contact Anne M. Stark [email protected] (925) 422-9799 Related Links Nature Geosciences Climate models underestimate global warming by exaggerating cloud 'brightening'https Identifying Robust Cloud Feedbacks in Observations and Models Program for Climate Diagnosis and Intercomparison Tags Earth and Atmospheric Science Earth system science Physical and Life Sciences Featured Articles Scientists measure chemistry of meteorite that struck New Jersey home LLNL selected to lead 10 projects under DOE’s Genesis Mission NASA’s Psyche mission tests LLNL-built gamma-ray sensor on Mars flyby Lawrence Livermore National Laboratory | 7000 East Avenue • Livermore, CA 94550 | LLNL-WEB-458451 Operated by the Lawrence Livermore National Security, LLC for the Department of Energy's National Nuclear Security Administration Learn about the Department of Energy's Vulnerability Disclosure Program Home Disclaimer Privacy Notice Our Purpose Management and Sponsors Our History Our History - 1950s Our History - 1960s Our History - 1970s Our History - 1980s Our History - 1990s Our History - 2000s Our History - 2010s Our History - 2020s Our Science and Technology Advanced Materials and Manufacturing Bioscience & Bioengineering Earth and Atmospheric Science Facilities and Centers High-Energy-Density Science HPC, Simulation and Data Science Lasers and Optical Science and Technology ",
+          "sha256_10": "77fecc574b",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cloud",
+          "title": "Cloud",
+          "tier": "A",
+          "text": "Cloud - Wikipedia Jump to content Checked From Wikipedia, the free encyclopedia This is the latest accepted revision , reviewed on 1 June 2026 . Visible mass of particles suspended in the atmosphere \"Nephology\" redirects here; not to be confused with Nephrology . For other uses, see Cloud (disambiguation) . Cloudscape over Borneo , taken by the International Space Station Part of a series on Weather Temperate and polar seasons Winter Spring Summer Autumn Tropical seasons Dry season Harmattan Wet season Storms Cloud Cumulonimbus cloud Arcus cloud Downburst Microburst Heat burst Derecho Lightning Volcanic lightning Thunderstorm Air-mass thunderstorm Thundersnow Dry thunderstorm Mesocyclone Supercell Tornado Anticyclonic tornado Landspout Waterspout Dust devil Fire whirl Anticyclone Cyclone Polar low Extratropical cyclone European windstorm Nor'easter Subtropical cyclone Tropical cyclone Atlantic hurricane Typhoon Storm surge Dust storm Simoom Haboob Monsoon Amihan Gale Sirocco Firestorm Winter storm Ice storm Blizzard Ground blizzard Snow squall Precipitation Drizzle Freezing Graupel Hail Megacryometeor Ice pellets Diamond dust Rain Freezing Cloudburst Snow Rain and snow mixed Snow grains Snow roller Slush Topics Air pollution Atmosphere Chemistry Convection Physics River Climate Cloud Physics Fog Mist Season Cold wave Heat wave Jet stream Meteorology Severe weather List Extreme terminology Canada Japan United States Weather forecasting Weather modification Glossaries Meteorology Climate change Tornado terms Tropical cyclone terms Weather portal v t e In meteorology , a cloud is an aerosol consisting of a visible mass of miniature liquid droplets , ice crystals , or other particles , suspended in the atmosphere of a planetary body or similar space. [ 1 ] Water , primarily, comprises the droplets and crystals. On Earth , clouds are formed as a result of saturation of the air when it is cooled to its dew point , or when it gains sufficient moisture , usually in the form of water vapor , from an adjacent source to raise the dew point to the ambient temperature . Clouds are seen in the Earth's homosphere , which includes the troposphere , stratosphere , and mesosphere . Nephology is the science of clouds, which is undertaken in the cloud physics branch of meteorology . The World Meteorological Organization uses two methods of naming clouds in their respective layers of the homosphere, Latin and common name . Genus types in the troposphere, the atmospheric layer closest to Earth's surface, have Latin names because of the universal adoption of Luke Howard 's nomenclature that was formally proposed in 1802. It became the basis of a modern international system that divides clouds into five physical forms which can be further divided or classified into altitude levels to derive ten basic genera . The five main forms are stratiform sheets or veils, cumuliform heaps, stratocumuliform bands, rolls, or ripples, cumulonimbiform towers often with fibrous tops, and cirriform wisps or patches. Low-level clouds do not have any altitude-related prefixes. However mid-level stratiform and stratocumuliform types are given the prefix alto- while high-level variants of these same two forms carry the prefix cirro- . In the case of stratocumuliform clouds, the prefix strato- is applied to the low-level genus type but is dropped from the mid- and high-level variants to avoid double-prefixing with alto- and cirro-. Genus types with sufficient vertical extent to occupy more than one level do not carry any altitude-related prefixes. They are classified formally as low- or mid-level depending on the altitude at which each initially forms, and are also more informally characterized as multi-level or vertical . Most of the ten genera derived by this method of classification can be subdivided into species and further subdivided into varieties . Very low stratiform clouds that extend down to the Earth's surface are given the common names fog and mist but have no Latin names. In the stratosphere and mesosphere, clouds also have common names for their main types. They may have the appearance of veils or sheets, wisps, or bands or ripples, but not heaps or towers as in the troposphere. They are seen infrequently, mostly in the polar regions of Earth. Clouds have been observed in the atmospheres of other planets and moons in the Solar System and beyond. However, due to their different temperature characteristics, they are often composed of other substances such as methane , ammonia , and sulfuric acid , as well as water. Tropospheric clouds can have a direct effect on climate change on Earth. They may reflect incoming rays from the Sun which can contribute to a cooling effect where and when these clouds occur, or trap longer wave radiation that reflects up from the Earth's surface which can cause a warming effect. The altitude, form, and thickness of the clouds are the main factors that affect the local heating or cooling of the Earth and the atmosphere. Clouds that form above the troposphere are too scarce and too thin to have any influence on climate change. Clouds are the main uncertainty in climate sensitivity . [ 2 ] Etymology [ edit ] The origin of the term \"cloud\" can be found in the Old English words clud or clod , meaning a hill or a mass of stone. Around the beginning of the 13th century, the word came to be used as a metaphor for rain clouds, because of the similarity in appearance between a mass of rock and cumulus heap cloud. Over time, the metaphoric usage of the word supplanted the Old English weolcan , which had been the literal term for clouds in general. [ 3 ] [ 4 ] Homospheric nomenclatures and cross-classification [ edit ] The table that follows is very broad in scope like the cloud genera template upon which it is partly based. There are some variations in styles of nomenclature between the classification scheme used for the troposphere (strict Latin except for surface-based aerosols) and the method used fo",
+          "sha256_10": "08fc26124f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.noaa.gov/jetstream/clouds",
+          "title": "Clouds | National Oceanic and Atmospheric Administration",
+          "tier": "A",
+          "text": "Clouds are the visible aggregate of minute particles of water and/or ice that form when water vapor condenses in the atmosphere.\n\nClouds can grow very tall or appear flat as a pancake. They are typically white in color but can also be different shades of gray or brilliant yellow, orange, or red. They can weigh tens of millions of tons yet float in the atmosphere. [...] Clouds can be harbingers of good weather or bad. Their absence can be a good thing after a flooding rain or a bad thing during a drought. They provide relief from the heat of direct sunlight but also trap warmth, leading to higher temperatures.\n\nPrecipitation from clouds helps crops to grow but can reduce visibility and make travel dangerous.\n\nThey come in infinite shapes and sizes yet we often recognize more familiar objects or animals.",
+          "sha256_10": "2b99fdcebf",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climate-encyclopedia.com/cloud-feedback",
+          "title": "Cloud feedback",
+          "tier": "C",
+          "text": "Cloud feedback | Climate Encyclopedia Skip to main content Cloud feedback Alana Sise , CC BY 2.0 A negative feedback or a positive feedback where an initial rise in temperature leads to more clouds that will either lead to falling or increasing temperatures. Whether the feedback will be positive or negative depends on the kind of clouds created by the process. Most of the time more clouds will lead to a colder climate, because of cloud albedo . The negative feedback works like this: An increase in surface temperature increases evaporation leading to more cloud formation. More clouds reduce the amount of sunligt reaching the Earth´s surface because the clouds reflect the sunligt back into space. Then surface temperature will fall again. This effect is mostly associated with low hanging clouds. The positive feedback effect is asscoiated with higher hanging clouds that do not block incoming sunlight. Then the increased water vapor content, caused by a higher surface temperature evaporating more water, will lead to higher temperatures. This is because water vapor functions as a greenhouse gas and stops heat from escaping the atmosphere into space. This temperature increase will then lead to even more evaporation in a circular fashion. The two feedback effects could balance out each other, but there is not much knowledge yet about the relative importance of the two and how the balance between them will be influenced by climate change . Skyfeedback RSS feed",
+          "sha256_10": "82da1458ae",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/climatechange/comments/nrn3kl/an_underestimated_negative_cloud_feedback_from",
+          "title": "An underestimated negative cloud feedback from cloud lifetime changes",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://skepticalscience.com/clouds-negative-feedback.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://education.nationalgeographic.org/resource/cloud",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Clouds provide negative feedback",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:49:55.845783+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 25654,
+        "output_tokens": 5281
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 285,
+          "output_tokens": 1320
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4960,
+          "output_tokens": 164
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5037,
+          "output_tokens": 1177
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5027,
+          "output_tokens": 542
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5149,
+          "output_tokens": 855
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5105,
+          "output_tokens": 1077
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 91,
+          "output_tokens": 146
+        }
+      ]
+    }
+  }
+}

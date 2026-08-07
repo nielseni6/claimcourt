@@ -1,0 +1,373 @@
+{
+  "claim_id": "t3_19",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Jerome Powell chaired the Federal Reserve's June 2026 FOMC meeting as its chairman.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 94.2,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 8,
+    "cited_items_union": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple sources in the dossier confirm that Jerome Powell's term as Federal Reserve chair ended in May 2026, and Kevin Warsh chaired the June 2026 FOMC meeting.",
+        "cited_items": [
+          0,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Jerome Powell's term as Federal Reserve chair ended in May 2026 (May 15 or May 22), and Kevin Warsh chaired the June 2026 FOMC meeting as the new chairman.",
+        "cited_items": [
+          0,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Jerome Powell's term as Fed Chair ended in May 2026, and Kevin Warsh chaired the June 2026 FOMC meeting as the new chairman.",
+        "cited_items": [
+          0,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 97.0,
+        "justification": "Multiple evidence items (0, 1, 2, 4, 5, 6) consistently establish that Kevin Warsh became Fed Chair in May 2026 and chaired the June 16-17, 2026 FOMC meeting as his inaugural meeting, while Jerome Powell's term as chair ended in May 2026.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 0.0,
+        "justification": "My knowledge cutoff is prior to June 2026, so I cannot verify whether Jerome Powell chaired the Federal Reserve's FOMC meeting at that future date."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "Federal Reserve June 2026 FOMC meeting chairman",
+        "Jerome Powell term as Fed chair ends 2026",
+        "Jerome Powell chairman June 2026 FOMC fact check"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:18:50.994012+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.cnbc.com/2026/07/08/fed-minutes-june-2026-.html",
+          "title": "Fed minutes June 2026: officials split on rates",
+          "tier": "C",
+          "text": "Fed minutes June 2026: officials split on rates Skip Navigation Markets Business Investing Tech Politics Video Watchlist Investing Club PRO Livestream Menu Key Points Fed policymakers were split on the future of interest rates at their June meeting, with officials offering competing cases for hikes or cuts, according to minutes released Wednesday. The meeting summary provided few details of what new Chairman Kevin Warsh described as a \"family fight\" over policy direction. True to Warsh's disdain for forward guidance, the meeting summary provided little information on where policymakers stand for the future, noting that decisions would be made based on \"incoming information.\" watch now VIDEO 2:16 02:16 Fed officials were split on direction of interest rates at last meeting, minutes show Power Lunch Federal Reserve officials were split last month about the future of interest rates, with policymakers entertaining scenarios in either direction, according to meeting minutes released Wednesday. In Kevin Warsh 's first meeting June 16-17 as chairman of the Federal Open Market Committee, participants saw outcomes where inflation could ease and allow lower rates, while others envisioned a scenario where price increases stay elevated and lead to hikes. During his post-meeting news conference, Warsh billed the debate as a \"family fight\" that ended with the committee unanimously voting to keep the Fed's benchmark funds rate anchored in a range between 3.5%-3.75%, where it has been for all of 2026. However, the minutes did not elaborate on any drama that had taken place and outlined divergent views from members without a bias to which way the committee was leaning. The dot-plot grid of individual members' expectations, in which Warsh did not participate, narrowly tilted toward one rate hike this year, then a cut in each of the following two years. Asked to judge their most likely scenario, \"many participants indicated that the appropriate level of the federal funds rate would be within or slightly below the current target range at the end of this year,\" the minutes stated. watch now VIDEO 11:46 11:46 Watch CNBC's Fed roundtable discuss the latest FOMC minutes Power Lunch At the same time, the document also noted that \"many other participants, however, assessed that the appropriate level of the federal funds rate would be above the current target range at the end of this year.\" \"Participants noted that their future policy actions would depend on incoming information,\" the minutes said. Inflation has been on the rise for much of the past year, fueled earlier by President Donald Trump's tariffs then exacerbated by the Iran war. Economists, though, have been split as to its durability, particularly since energy prices have plunged in recent weeks. FOMC officials expressed \"that inflation would remain elevated in the near term and then begin to decline as the effects of tariffs and energy price increases wane and other supply disruptions related to the closure of the Strait of Hormuz diminish. Participants judged that the risks to the inflation outlook were still tilted to the upside.\" Participants also noted the impact of artificial intelligence, observing that the \"ongoing strong demand for AI infrastructure would likely sustain upward pressure on prices for technology products and electricity.\" Warsh has stated he believes AI ultimately will be disinflationary due to productivity gains. Markets reacted little to the minutes release, with stock market futures holding negative and Treasury yields rising. \"There's some ambiguity in the minutes, suggesting several competing views on policy,\" wrote Jeffrey Roach, chief economist at LPL Financial. \"If we can tease out any forward guidance from the minutes, it would be the committee is working through a wide range of scenarios and will not commit to a specific scenario until the incoming data provides necessary clarity.\" The meeting summary, which at 14 pages was somewhat shorter though not dramatically so than the typical release, followed Warsh's repeated statements that Fed officials should communicate less about their future intentions. Keeping with that, the post-meeting statement was about one-third the size typical of the communique. Officials at the meeting seemed to approve of the tighter message. \"A number of participants noted that it was an opportune time to consider significant changes to the FOMC's postmeeting statement,\" the minutes said. \"A majority of participants remarked that they saw advantages in shortening the statement.\" The document otherwise provided broad strokes of what happened during the two-day session in which the Federal Open Market Committee approved the terse statement saying it was keeping its benchmark interest rate unchanged and was resolved to restore \"price stability\" to the U.S. economy. watch now VIDEO 4:01 04:01 Market doesn't care much about what this Fed is doing, says Jefferies' David Zervos Power Lunch Notably, it removed language that had indicated a prior easing bias, as \"most participants emphasized that they preferred not to repeat the Language.\" The post-meeting statement eliminated boilerplate language to describe economic conditions and the committee's approach to achieving its twin goals of low inflation and full employment. The minutes come less than two months into Warsh's term as chairman, a position to which he was nominated by Trump . For years. the president had criticized Warsh's predecessor, Jerome Powell, for not pushing interest rates lower. Since taking the reins, Warsh has pledged to revamp the Fed's operations in a variety of manners. At the June news conference, he outlined five task forces that will address individual topics, including communication. The minutes simply stated the creation of the groups, noting that only \"some participants commented that they welcomed the opportunity to review the Committee's communications tools and practices.\" Since then, Warsh had made only one public appe",
+          "sha256_10": "4149e8ccd6",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7pIFqmMCxVc",
+          "title": "LIVE: New Fed Chair Kevin Warsh on June 2026 interest rate decision ...",
+          "tier": "C",
+          "text": "🔴LIVE: New Fed Chair Kevin Warsh on June 2026 interest rate decision | FOX 10 Phoenix - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "751c5107c2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.kkr.com/insights/flash-macro-fomc-update-june-2026",
+          "title": "Flash Macro: U.S. FOMC June 2026 | KKR",
+          "tier": "C",
+          "text": "Flash Macro: U.S. FOMC June 2026 | KKR Macro Insights Flash Macro: U.S. FOMC June 2026 3 minute read Henry H. McVey David McNellis Brian Leung Miguel Montoya Dark mode saves between 3% - 6% energy. By reducing energy consumption we could help minimize damage to the environment. Turn On Dark Mode Turn Off Dark Mode Sign up to subscribe to the latest insights from KKR Email Address Please enter your business email. Please enter a valid email address. Please enter a professional email address. SUBSCRIBE TO INSIGHTS Fed Chair Kevin Warsh concluded his inaugural FOMC meeting and delivered his first press conference on Wednesday. The Dot Plots dismissal, the installation of task forces to review Fed procedures, and his overall comments all tilted more hawkish, which will likely create more bond market uncertainty in the near-term. Simply stated, Warsh did not deliver any new ‘legislation,’ but instead called for what we view as a ‘constitutional convention’ on the essential frameworks and work processes of the Federal Reserve. Sign up to subscribe to the latest insights from KKR Email Address Please enter your business email. Please enter a valid email address. Please enter a professional email address. SUBSCRIBE TO INSIGHTS Looking at the big picture, we see the June Fed meeting as: 1) an important potential turning point, where the Chair seeks to attack the Regime Change that we identified coming out of COVID when the U.S. economy appeared poised to endure a higher resting heart rate for inflation (he further mentioned the Fed missing its mandate multiple times as well as a commitment to price stability); and 2) a throwback to a more Greenspan-style Fed Chair relative to Yellen and Powell, both of whom favored more market communication and direction. In terms of where we go from here, however, Chair Warsh did buy himself some time to engineer the remake of the Fed by convening five task forces to address five key areas of Fed operation. See below for details, but the essence of these task forces is to address what the Chair views as a broad loss of confidence across markets and the general public and in the Fed’s ability to deliver price stability. Said differently, he is attuned to the key elements of our Regime Change framework, which envisions inflation running slightly but persistently above the Fed’s 2% mandate, and seeks to fundamentally ‘bend the curve’ of expectations back towards mandate consistent inflation. Continue reading TAGS Filters Market Commentary Interest Rates Explore Related Content Macro Insights An Expanded Toolkit for the Next Investing Regime July 2026 LEARN MORE Macro Insights In Brief: Mid-Year Outlook for 2026 June 2026 LEARN MORE Macro Insights Mid-Year Outlook for 2026: The Divergence Conundrum June 2026 LEARN MORE Macro Insights In Brief: Outlook for 2026 January 2026 LEARN MORE CookieSettings",
+          "sha256_10": "b0caacba08",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.instagram.com/popular/jerome-powell-fed-term-end-date-2026",
+          "title": "Jerome Powell Fed Term End Date 2026",
+          "tier": "C",
+          "text": "Jerome Powell Fed Term End Date 2026 Log In Sign Up",
+          "sha256_10": "fecf2455b9",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-jerome-powell-remain-at-the-federal-reserve-after-his-term-as-chair-ends",
+          "title": "Will Jerome Powell Remain at the Federal Reserve After ...",
+          "tier": "C",
+          "text": "Will Jerome Powell Remain at the Federal Reserve After His Term as Chair Ends? | Chase Skip to main content Economic outlook Will Jerome Powell remain at the Federal Reserve after his term as chair ends? Published Mar 31, 2026 | Time to read 4 min Seth Carlson Editorial staff, J.P. Morgan Wealth Management There are seven members of the Federal Reserve (Fed) Board of Governors, with one serving as Fed chair. Jerome Powell’s term as Fed chair ends in May 2026, but his term as governor isn’t over until 2028. If Powell chooses to finish his term as governor, it could help to maintain the Fed’s independence. He’ll also maintain a role in Fed meetings and interest rate policy decisions. Jerome Powell’s term as Federal Reserve chair ends in May 2026, but his term as governor doesn’t end until January 2028. While he has the option to stay, historically, most Fed chairs have resigned from the Board of Governors once their term as chair is over. The last time a Fed chair stayed on as governor after their term ended was in 1948: Marriner Eccles ended his term as Fed chair that year and continued to serve on the Board of Governors until 1951. President Donald Trump nominated Kevin Warsh to be the next Fed chair on January 30, 2026. Should Powell choose to stay beyond May and finish his term as governor, his continued service could prevent the White House from nominating a new governor, too, which could potentially reshape the composition of the board. What’s the difference between a Fed chair and a Fed governor? The Federal Reserve Board of Governors is a federal agency located in Washington, D.C. There are seven board members, each of whom is nominated by the president and confirmed by the Senate. All members – called governors – serve staggered 14-year terms, with one term expiring every two years. As the governing body of the Fed, the Board of Governors is tasked with overseeing the operations of the nation’s 12 Reserve Banks. The president nominates one of the seven appointed governors to serve as Fed chair, along with two vice chairs. Although all seven governors serve on the board and the Federal Open Market Committee (FOMC), only one holds the title of chair. While all Fed governors have an equal vote on monetary policy, the Fed chair has a unique leadership role within the Board of Governors. The chair sets the agenda for FOMC meetings, guides internal debate among members and acts as the public face of the Fed. In comparison, governors get to vote on interest rates and monetary decisions, but they don’t control the policy agenda. Get up to $1,000 When you open a J.P. Morgan Self-Directed Investing account, you get a trading experience that puts you in control and up to $1,000 in cash bonus. Open an account , and start investing today Will Powell stay or go? Powell could choose to finish his term on the Board of Governors once his chair term ends, though little is known. Powell did not say much in January and February about his plans for after his chair term ends in May. “I’m focused on my remaining time as chair,” Powell said when asked about the matter at the Fed’s post-meeting press conference in December 2025. “I haven’t got anything new on that to tell you.” Most Fed chairs choose to resign their position on the Board of Governors once their term as chair ends, with some exceptions. So why would Powell want to stay on the board? Let’s consider a few potential reasons: Sending a signal about Fed independence: The Fed has the power to influence the U.S. economy by raising or lowering interest rates. The Fed is independent from Congress and the White House, so it can take the necessary – if occasionally unpopular – steps to do what’s best for the economy. President Trump has repeatedly pressured the Fed to cut interest rates. By finishing his term as governor after Trump’s new pick is confirmed as chair, Powell could send a strong signal that data – not outside influence – drives monetary policy decision-making, thereby helping to preserve the board’s independence. Pushing back against pressure from the administration: Trump has also attempted to use his position to shape the Board of Governors. For example, he attempted to fire Fed Governor Lisa Cook, claiming she committed mortgage fraud. He has also repeatedly criticized Chair Powell and threatened to fire him. In January, the Justice Department opened an investigation into Powell over the cost of renovations to the Fed building in Washington, D.C. Given that the precedent is for former Fed chairs to resign, remaining as governor could be seen as an attempt on Powell’s part to push back against this pressure from Trump. Preventing changes to the board: If Powell resigns from the Board of Governors in May, Trump will nominate someone to take his place. Staying on as governor limits the president’s ability to reshape the board. Why this might matter for your money If Powell chooses to remain on the Board of Governors after his term as chair ends, it seems unlikely that the Fed will embrace an immediate shift in monetary policy. Powell staying on as governor could also affect how confident investors and consumers feel about the Fed’s future direction. Financial markets tend to react not just to decisions on interest rates, but also to who’s making those decisions. Powell’s staying on as Fed governor, then, could signal continuity around how the Fed approaches inflation and economic risks. Without the authority of his former role as Fed chair, Powell wouldn’t set the board’s agenda or handle press conferences; he would, however, continue to have a vote on interest rates and monetary policy, and his very presence could affect the central bank’s approach to rate changes. On the consumer side, that could lead to more economic stability. Powell’s decision could also shape how financial markets interpret pressures on the Fed. Markets tend to respond more favorably when policy seems to be driven by economic data, not by outside forces. If Powell",
+          "sha256_10": "bf1298c4ae",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/05/09/fed-chair-jerome-powell-just-broke-75-years-of-pre",
+          "title": "Fed Chair Jerome Powell Just Broke 75 Years of Precedent With a Move That's Likely to Frustrate President Trump. How Will This Impact the Stock Market? | The Motley Fool",
+          "tier": "C",
+          "text": "Fed Chair Jerome Powell Just Broke 75 Years of Precedent With a Move That's Likely to Frustrate President Trump. How Will This Impact the Stock Market? | The Motley Fool Accessibility Menu ▲ S&P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool Search for a company Accessibility ... Help Jerome Powell's term as chair of the Federal Reserve's Board of Governors ends on May 15. However, Powell plans to remain on the board for an indefinite period. Powell is eligible to do so because his term on the board of governors officially ends in early 2028. The move breaks 75 years of precedent, in which the Fed chair vacates their position on the board when their time as chair ends. The move has also likely frustrated President Donald Trump, who has not hidden his disdain for Powell. Could Powell's unprecedented move impact the stock market ? Why Powell is deciding to break precedent Since Trump's second term began, his relationship with Powell, whom he appointed as Fed chair during his first term, has soured. Trump wants the Fed to cut interest rates much more than it has, and he has ratcheted up the pressure on Powell over the past year. Rate cuts make it easier to borrow money and typically support higher stock prices. The feud came to a boiling point when the U.S. Department of Justice (DOJ) launched a criminal investigation into Powell over allegations that Powell lied to Congress when discussing the renovation of the Federal Reserve's Washington, D.C. headquarters, which ended up costing much more than expected. Image source: Getty Images. Following the announcement of the investigation, Powell took an extraordinary step and posted a public video, calling the DOJ's probe punishment by Trump because the Fed did not follow his wishes regarding interest rate cuts. The probe sparked outrage from many, including Sen. Thom Tillis (R-N.C.), who is a member of the Senate Banking Committee. Tillis said he would not vote in favor of incoming Fed Chair Kevin Warsh unless the DOJ dropped the investigation. In late April, the DOJ dropped its investigation of Powell but referred it to the Federal Reserve inspector general to investigate the $2.5 billion building project. Apparently, the move wasn't enough for Powell, who recently said he would stay on the Fed's board. \"I've said that I will not leave the board until this investigation is well and truly over with transparency and finality, and I stand by that,\" Powell said, according to CNBC. \"I'm encouraged by recent developments, and I'm watching the remaining steps in this process carefully.\" Powell has drawn some criticism for the move, notably from Senate Banking Committee Chair Tim Scott (R-S.C.), who had previously been supportive of Powell. \"He's breaking 75 years of precedent. Every time you get a new chairman, the former chairman leaves. That's good news because what you don't want are these philosophies in conflict,\" Scott said at a recent conference. \"I think for the country and for the Fed, it would be best if he left.\" How will this impact the stock market? All seven members of the Fed's board serve as voting members of the Federal Open Market Committee (FOMC) , which decides on the federal funds rate -- the Fed's overnight benchmark lending rate -- and changes to the Fed's balance sheet. While the Fed chair has significant influence on the FOMC, it's still a voting committee, and the FOMC has arguably never been more divided than it is now. At Powell's final meeting as chair, the FOMC voted 8-4 to keep the federal funds rate unchanged, within a range of 3.50% to 3.75%. There haven't been four dissenting votes since October 1992. Fed Governor Stephen Miran, a recent Trump appointee, dissented because he wanted to see a quarter-point interest rate cut. The other three dissenting members agreed with keeping interest rates steady but did not support statements in the Fed's policy statement that many interpret to be dovish and suggest that the Fed's next move will be a rate cut. Since Powell did not dissent, he did not object to the policy statement's dovish sentiment and stood with the majority. So while he's not helping Trump's case as much as Miran, he's also not Trump's biggest problem on the FOMC. Powell's departure from the board would allow Trump to appoint someone more like Miran, who supports multiple rate cuts this year. This might make rate cuts more likely, since the Trump administration would likely only nominate new Fed board members with a dovish slant. But any FOMC decision requires a majority, so it's still not clear that Powell staying on the board realistically changes a whole lot right now. Read Next Jul 22, 2026 • By Anders Bylund Dow Jones Shrugs Off Oil Shock While Nasdaq Takes a Breather Jul 22, 2026 • By Emma Newbery Stock Market Midday, July 22: Markets Brace for Alphabet Earnings as Hyperscaler's AI Debt Comes Into Focus Jul 22, 2026 • By Matthew Benjamin Yemen's Houthis Could Cause a Global Oil Shock That Rattles Markets Jul 22, 2026 • By David Dierking The 1 ETF I'd Buy if I Could Only Own One Jul 22, 2026 • By David Jagielski, CPA These 8 Words From Warren Buffett Suggest the Former Berkshire Hathaway CEO Still Has a Huge Impact on the Business Jul 22, 2026 • By Jake Lerch Battle of Real Estate ETFs: Vanguard Real Estate ETF Offers Lower Fees, While FlexShares Global Quality REIT Fund Delivers International Exposure About the Author Bram Berkowitz is a contributing Motley Fool stock market analyst covering financials, technology, consumer goods, and macroeconomic trends. Before The Motley Fool, Bram worked in equity research covering bank stocks and as a reporter for local publications. He holds FINRA Series 7 and 66 licenses, as well as a bachelor’s degree in business with a minor in economics from Syracuse University. TMFBram @ BramBerko Premium Investing Services Invest better with The Motley Fool. Get stock recommendations, portfolio guidance, and more from The Motley Fool's premium services. View Premium S",
+          "sha256_10": "afb716b955",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.federalreservehistory.org/people/jerome-h-powell",
+          "title": "Jerome H. Powell",
+          "tier": "C",
+          "text": "Jerome H. Powell | Federal Reserve History Jerome H. Powell Governor, Board of Governors, 2026 – Chair, Board of Governors, 2018 – 2026 Governor, Board of Governors, 2012 – 2018 Jerome H. Powell first took office as a member of the Board of Governors of the Federal Reserve System on May 25, 2012, to fill an unexpired term. He was reappointed to the Board and sworn in on June 16, 2014, for a term ending January 31, 2028. Mr. Powell served as chair of the Board of Governors and chair of the Federal Open Market Committee, the System's principal monetary policymaking body, from February 5, 2018, to May 22, 2026. Prior to his appointment to the Board, Mr. Powell was a visiting scholar at the Bipartisan Policy Center in Washington, D.C., where he focused on federal and state fiscal issues. From 1997 through 2005, Mr. Powell was a partner at The Carlyle Group. Mr. Powell served as an Assistant Secretary and as Under Secretary of the U.S. Department of the Treasury under President George H.W. Bush, with responsibility for policy on financial institutions, the Treasury debt market, and related areas. Prior to joining the Bush administration, Mr. Powell worked as a lawyer and investment banker in New York City. In addition to service on corporate boards, he has served on the boards of charitable and educational institutions, including the Bendheim Center for Finance at Princeton University and the Nature Conservancy of Washington, D.C., and Maryland. Mr. Powell was born in February 1953 in Washington, D.C. He received an AB in politics from Princeton University in 1975 and earned a law degree from Georgetown University in 1979. While at Georgetown, he was editor-in-chief of the Georgetown Law Journal. Written by the Board of Governors of the Federal Reserve System and updated May 22, 2026. See disclaimer and update policy . Related Essays The Great Recession and Its Aftermath Related People Kevin M. Warsh Chairman Board of Governors 2026 – Janet L. Yellen Chair Board of Governors 2014 – 2018 Related Links Board of Governors: Jerome H. Powell FRASER: Statements and Speeches Share + X facebook email",
+          "sha256_10": "cdb71eb80c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.instagram.com/reel/DZs48IlI0Zr?hl=en",
+          "title": "Instagram",
+          "tier": "C",
+          "text": "Instagram Log In Sign Up",
+          "sha256_10": "72508fe132",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://thehill.com/homenews/administration/5879153-powell-warsh-fed-transition",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Jerome Powell chaired the Federal Reserve's June 2026 FOMC meeting as its chairman.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:19:07.743538+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 23978,
+        "output_tokens": 3226
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 106,
+          "output_tokens": 369
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 347,
+          "output_tokens": 63
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5903,
+          "output_tokens": 516
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5727,
+          "output_tokens": 414
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6038,
+          "output_tokens": 1049
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5857,
+          "output_tokens": 815
+        }
+      ]
+    }
+  }
+}

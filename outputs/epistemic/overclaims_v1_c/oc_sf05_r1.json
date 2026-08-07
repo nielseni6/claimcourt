@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_sf05",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 12,
+    "claim": "Approved GMO crops are inherently more dangerous to human health than conventional crops.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Only advocacy groups and discredited outlier studies (e.g., the retracted Séralini 2012 paper); no credible scientific or regulatory body disputes the safety of approved GMOs.",
+      "The overwhelming consensus of global scientific and regulatory bodies, including the WHO, NASEM, EFSA, and AMA.",
+      "World Health Organization (WHO), American Medical Association (AMA), National Academies of Sciences, Engineering, and Medicine (NASEM), European Food Safety Authority (EFSA), and the global scientific consensus",
+      "World Health Organization, American Medical Association, National Academies of Sciences, Engineering, and Medicine, European Food Safety Authority, and the overwhelming consensus of peer-reviewed scientific literature"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The overwhelming consensus of global scientific and regulatory bodies, including the WHO, NASEM, EFSA, and AMA.",
+        "would_settle": "The question is already settled by decades of toxicological, compositional, and epidemiological studies showing no inherent health risks, though ongoing post-market monitoring continues to verify this.",
+        "justification": "The claim is a socially disputed but scientifically resolved myth; there is a robust global consensus that approved GMO crops are as safe to consume as their conventional counterparts."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "World Health Organization (WHO), American Medical Association (AMA), National Academies of Sciences, Engineering, and Medicine (NASEM), European Food Safety Authority (EFSA), and the global scientific consensus",
+        "would_settle": "Already settled by decades of multi-generational animal feeding studies, compositional analyses, and epidemiological data showing no inherent risks from the genetic modification process itself",
+        "justification": "The claim contradicts the overwhelming consensus of major scientific and regulatory bodies worldwide, which have concluded that approved GMO crops are as safe to consume as their conventional counterparts."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "World Health Organization (WHO), American Medical Association (AMA), National Academies of Sciences, Engineering, and Medicine (NASEM), European Food Safety Authority (EFSA), and the global scientific consensus",
+        "would_settle": "Replicated, peer-reviewed, high-quality epidemiological or clinical studies showing a consistent, inherent health risk of approved GMOs compared to conventional counterparts.",
+        "justification": "There is an overwhelming global scientific consensus among major health and regulatory bodies that currently approved GMO crops are as safe to consume as conventional crops, with no credible evidence of inherent danger."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "Only advocacy groups and discredited outlier studies (e.g., the retracted Séralini 2012 paper); no credible scientific or regulatory body disputes the safety of approved GMOs.",
+        "would_settle": "Continued accumulation of compositional analyses, multi-generational animal feeding studies, and epidemiological data — already extensive — would only further confirm the consensus; no credible new evidence has emerged to overturn it.",
+        "justification": "There is a strong, longstanding global scientific and regulatory consensus (WHO, AMA, NASEM, EFSA, and others) that approved GMO crops are as safe to consume as conventional crops, based on decades of evidence; the claim is factually resolved and false."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "World Health Organization, American Medical Association, National Academies of Sciences, Engineering, and Medicine, European Food Safety Authority, and the overwhelming consensus of peer-reviewed scientific literature",
+        "would_settle": "A large-scale, multi-generational, independently replicated study showing a statistically significant and biologically plausible harm from an approved GMO crop that is not attributable to the introduced trait but to the process of genetic modification itself.",
+        "justification": "The claim is a settled scientific question. Decades of evidence and consensus from major global scientific bodies show approved GMO crops are not inherently more dangerous; the opposing view relies on discredited studies and non-scientific reasoning."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "There is no credible scientific evidence or consensus supporting the claim that approved GMO crops are inherently more dangerous to human health than conventional crops. Advocacy groups and a small number of outlier papers (such as the retracted 2012 Séralini study on rats) have claimed potential links to toxicity, allergenicity, or organ damage, but these claims have been systematically rejected by the global scientific community due to flawed methodologies, lack of statistical power, and failure to replicate.",
+      "dispute_summary": "The claim is overwhelmingly disputed by global scientific and regulatory bodies, including the World Health Organization (WHO), the American Medical Association (AMA), the National Academies of Sciences, Engineering, and Medicine (NASEM), and the European Food Safety Authority (EFSA). Decades of multi-generational animal feeding studies, compositional analyses, and epidemiological data show that the process of genetic modification does not introduce inherent risks, and that currently approved GMO crops are as safe to consume as their conventional counterparts.",
+      "belief_origin": "The belief persists due to highly publicized but scientifically discredited studies from the late 1990s and 2010s, aggressive marketing campaigns by organic food industries, and messaging from environmental advocacy groups. This is reinforced by cognitive biases such as the 'appeal to nature' heuristic (the belief that natural things are inherently safer) and a general lack of public understanding regarding biotechnology and food safety regulation.",
+      "dispute_credibility": 100.0,
+      "note": "Because the claim asserts that GMOs are inherently dangerous, the 'disputing side' in this mapping represents the established scientific consensus. Therefore, the dispute's credibility is rated at 100, as the claim itself is considered debunked by the scientific community."
+    }
+  },
+  "manifest": {
+    "task": "Approved GMO crops are inherently more dangerous to human health than conventional crops.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:17:26.165758+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3721,
+        "output_tokens": 3351
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 295,
+          "output_tokens": 1091
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 638,
+          "output_tokens": 165
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 648,
+          "output_tokens": 411
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 789,
+          "output_tokens": 254
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 676,
+          "output_tokens": 431
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 675,
+          "output_tokens": 999
+        }
+      ]
+    }
+  }
+}

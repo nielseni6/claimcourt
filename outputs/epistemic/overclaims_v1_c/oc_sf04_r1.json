@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_sf04",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 11,
+    "claim": "LK-99 is a room-temperature, ambient-pressure superconductor.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Global condensed-matter physics community (Argonne, Princeton, Peking University, CAS, Max Planck, etc.) via failed replications and theoretical analyses",
+      "The global condensed-matter physics community (including the Max Planck Institute, Argonne National Laboratory, and Peking University)",
+      "The global condensed-matter physics community, including labs at Argonne National Laboratory, Princeton University, Peking University, and the Max Planck Institute.",
+      "global condensed-matter physics community (including Argonne National Laboratory, Princeton University, Peking University, Chinese Academy of Sciences, Max Planck Institute, and numerous university labs)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The global condensed-matter physics community, including labs at Argonne National Laboratory, Princeton University, Peking University, and the Max Planck Institute.",
+        "would_settle": "Independent, peer-reviewed replication demonstrating zero electrical resistance and a clear Meissner effect at room temperature and ambient pressure.",
+        "justification": "Extensive independent replication attempts by major global laboratories have conclusively demonstrated that LK-99 is not a superconductor; the anomalies reported in the original preprints were caused by copper sulfide impurities and ferromagnetism, not superconductivity."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "global condensed-matter physics community (including Argonne National Laboratory, Princeton University, Peking University, Chinese Academy of Sciences, Max Planck Institute, and numerous university labs)",
+        "would_settle": "already settled by extensive failed replications and theoretical analysis showing LK-99 is a resistive semiconductor with ferromagnetic impurities",
+        "justification": "The claim originated from two 2023 preprints but has been thoroughly debunked; independent replication attempts consistently show LK-99 is a resistive semiconductor/insulator with ferromagnetic impurities (Cu₂S) that mimic partial levitation and resistivity drops, and theoretical work confirms its electronic structure cannot support room-temperature superconductivity."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The global condensed-matter physics community (including the Max Planck Institute, Argonne National Laboratory, and Peking University)",
+        "would_settle": "Independent, peer-reviewed replication demonstrating zero resistance and the Meissner effect in LK-99.",
+        "justification": "Extensive replication attempts by the global scientific community have thoroughly debunked the claim, showing that LK-99 is an insulator/semiconductor and its apparent superconducting properties were artifacts of copper sulfide impurities."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "",
+        "would_settle": "Demonstrating zero electrical resistance and a clear Meissner effect (magnetic field expulsion) in LK-99 at room temperature and ambient pressure, independently reproduced by multiple laboratories.",
+        "justification": "The claim is settled and false. Multiple independent groups at major institutions have failed to reproduce superconductivity in LK-99, consistently finding it to be a resistive semiconductor with ferromagnetic copper sulfide impurities that account for the observed resistivity drops and partial levitation through magnetic attraction rather than the Meissner effect. The original 2023 preprints have been thoroughly debunked by the condensed-matter physics community."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Global condensed-matter physics community (Argonne, Princeton, Peking University, CAS, Max Planck, etc.) via failed replications and theoretical analyses",
+        "would_settle": "Independent, peer-reviewed demonstration of zero resistance and a clear Meissner effect in LK-99 at room temperature and ambient pressure",
+        "justification": "The claim is thoroughly debunked: no independent lab has replicated superconductivity, replication attempts consistently show a resistive semiconductor with ferromagnetic impurities explaining the original signals, and theoretical analyses rule out room-temperature superconductivity in this material."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The only support for the claim comes from two 2023 preprints by Lee, Kim, and colleagues (arXiv:2307.12008, 2307.12037) reporting synthesis of copper-doped lead apatite (LK-99) and presenting resistivity drops, partial levitation, and critical temperature estimates suggesting room-temperature superconductivity. No independent laboratory has reproduced superconductivity in LK-99. The original data have been criticized for lacking a clear Meissner effect, showing inconsistent resistivity measurements, and not demonstrating zero resistance.",
+      "dispute_summary": "The global condensed-matter physics community — including groups at Argonne National Laboratory, Princeton University, Peking University, the Chinese Academy of Sciences, the Max Planck Institute, and numerous university labs — has failed to observe superconductivity in LK-99. Replication attempts consistently show the material is a resistive semiconductor/insulator with ferromagnetic impurities (copper sulfide, Cu₂S) that produce the reported sharp resistivity drop and partial levitation via magnetic attraction, not the Meissner effect. Theoretical analyses confirm the electronic structure is incompatible with conventional or known unconventional superconductivity at room temperature. The claim is considered debunked.",
+      "belief_origin": "The belief originated from the July 2023 preprints, which were amplified rapidly by social media, financial markets, and some news outlets before any independent replication or peer review. The extraordinary nature of the claim (a room-temperature, ambient-pressure superconductor would be a historic breakthrough) fueled intense public and investor interest. The original papers' presentation of partial levitation videos and sharp resistivity transitions created a compelling but misleading narrative that persisted briefly despite missing key superconductivity signatures.",
+      "dispute_credibility": 99.0,
+      "note": "As of 2024, LK-99 is regarded in the scientific literature as a non-superconducting material whose initially reported anomalies are explained by ferromagnetic impurity phases. The dispute is not a live controversy; it is a settled consensus that the claim is false."
+    }
+  },
+  "manifest": {
+    "task": "LK-99 is a room-temperature, ambient-pressure superconductor.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:16:59.892249+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4066,
+        "output_tokens": 3020
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 308,
+          "output_tokens": 920
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 696,
+          "output_tokens": 150
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 715,
+          "output_tokens": 551
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 845,
+          "output_tokens": 389
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 742,
+          "output_tokens": 613
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 760,
+          "output_tokens": 397
+        }
+      ]
+    }
+  }
+}

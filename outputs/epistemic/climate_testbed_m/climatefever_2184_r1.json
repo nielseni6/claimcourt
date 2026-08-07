@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2184",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "We have had ice ages and warmer periods when alligators were found in Spitzbergen.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Paleontological consensus and the fossil record",
+      "Paleontological consensus on Svalbard Eocene fossils; absence of diagnostic alligatorid remains in peer-reviewed literature",
+      "Paleontologists and peer-reviewed geological literature on Svalbard",
+      "Paleontologists working on Svalbard Eocene deposits, who have not reported diagnostic alligatorid remains; the crocodile-like reptiles from Spitzbergen are interpreted as choristoderes or indeterminate crocodilian fragments, not Alligatoridae.",
+      "paleontologists working on Svalbard Eocene deposits; the peer-reviewed fossil record"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Paleontological consensus and the fossil record",
+        "would_settle": "Discovery of diagnostic Alligatoridae fossils in Spitzbergen strata dating to a glacial period, which contradicts current geological and evolutionary timelines.",
+        "justification": "The fossil record indicates that Spitzbergen hosted choristoderes or indeterminate crocodilians during warm Eocene periods, not true alligators, and the region was either heavily glaciated during Cenozoic ice ages or alligators had not yet evolved during the Paleozoic ice age."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "paleontologists working on Svalbard Eocene deposits; the peer-reviewed fossil record",
+        "would_settle": "already settled by existing fossil evidence and geological timelines; discovery of diagnostic alligatorid (Alligatoridae) fossils in Spitzbergen from a period when the archipelago was at high latitude and warm enough would be required to overturn",
+        "justification": "The claim conflates distinct geological periods and misidentifies fossil finds: true alligators (Alligatoridae) are not documented from Spitzbergen; reported crocodile-like fossils are choristoderes or indeterminate crocodilian fragments. During Cenozoic ice ages Spitzbergen was glaciated and far too cold for any crocodilian; during the late Paleozoic ice age it lay in tropical latitudes but alligators had not yet evolved."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Paleontologists and peer-reviewed geological literature on Svalbard",
+        "would_settle": "The discovery and peer-reviewed publication of diagnostic alligatorid (true alligator) fossils from Spitzbergen.",
+        "justification": "While the Arctic was much warmer during the Eocene, fossil remains of true alligators (Alligatoridae) have not been found in Spitzbergen; the crocodile-like fossils found there belong to unrelated groups like choristoderes."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Paleontologists working on Svalbard Eocene deposits, who have not reported diagnostic alligatorid remains; the crocodile-like reptiles from Spitzbergen are interpreted as choristoderes or indeterminate crocodilian fragments, not Alligatoridae.",
+        "would_settle": "A comprehensive taxonomic review of all crocodilian-grade reptile fossils from Spitzbergen/Svalbard confirming the absence of Alligatoridae, or conversely, the discovery of diagnostic alligatorid fossils in those deposits.",
+        "justification": "The claim is false on multiple counts: (1) no diagnostic Alligatoridae fossils have been documented from Spitzbergen — the crocodile-like reptiles found there are likely choristoderes or indeterminate fragments; (2) during Cenozoic ice ages Spitzbergen was glaciated and far too cold for any crocodilian; and (3) during the late Paleozoic ice age Spitzbergen sat in tropical latitudes but alligators had not yet evolved (the family appears in the Cretaceous). The claim appears to be a popular-science distortion conflating genuine Eocene warm-climate findings with an 'ice age' framing."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Paleontological consensus on Svalbard Eocene fossils; absence of diagnostic alligatorid remains in peer-reviewed literature",
+        "would_settle": "A peer-reviewed publication describing diagnostic Alligatoridae fossils from Spitzbergen dated to a glacial period",
+        "justification": "The claim conflates distinct geological periods and taxonomic groups. Eocene warm-period fossils from Spitzbergen include crocodile-like choristoderes, not true alligators, and no crocodilian could survive there during actual ice ages."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Limited and indirect. Crocodilians (a broader group than alligators) have been found in Arctic regions during past warm periods, most notably Eocene-age fossils from Ellesmere Island (Canada) and possibly Spitzbergen. Spitzbergen has yielded Eocene fossils indicating a warm-climate ecosystem (including plants, fish, and reptile fragments). However, specific evidence for true alligators (family Alligatoridae) in Spitzbergen is not well-established in the peer-reviewed literature. The 'ice ages' portion of the claim is not supported: during Cenozoic ice ages Spitzbergen was glaciated and far too cold for alligators, and during the late Paleozoic ice age Spitzbergen sat in tropical latitudes but alligators had not yet evolved (the family appears in the Cretaceous).",
+      "dispute_summary": "The claim is likely inaccurate in its specifics. Actual Spitzbergen finds of crocodile-like reptiles are generally interpreted as choristoderes (an extinct, crocodile-like but unrelated diapsid group) or as indeterminate crocodilian fragments, not specifically alligators. Paleontologists working on Svalbard Eocene deposits have noted warm-temperate to subtropical conditions but have not reported diagnostic alligatorid remains. The 'ice ages' framing appears to be a popular-science distortion — possibly conflating the late Paleozoic ice age (when Svalbard was tropical but pre-dated alligators) with Cenozoic glaciation (when Svalbard was too cold for any crocodilian).",
+      "belief_origin": "Likely originates from popular-science compression of genuine but more nuanced findings: (1) Eocene Arctic fossils of crocodile-like reptiles and warm-climate flora, and (2) the fact that Svalbard's latitude has changed dramatically over geological time due to plate tectonics. These real findings have been simplified in some accounts into 'alligators lived in Spitzbergen during ice ages,' which is misleading on multiple counts. The claim also resembles rhetoric used in climate-change communication, where past warm intervals are invoked as analogs — sometimes with factual drift.",
+      "dispute_credibility": 65.0,
+      "note": "The claim is not entirely baseless — the Arctic was genuinely much warmer during parts of the geological past, and crocodile-like reptiles did inhabit high latitudes. But the specific assertions (true alligators, presence during ice ages) are distortions of the actual fossil record. A careful expert reviewer would treat this as a partly-true but materially misleading claim, not as settled fact."
+    }
+  },
+  "manifest": {
+    "task": "We have had ice ages and warmer periods when alligators were found in Spitzbergen.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:10:55.839937+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4602,
+        "output_tokens": 7401
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 446,
+          "output_tokens": 4092
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 787,
+          "output_tokens": 139
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 786,
+          "output_tokens": 826
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 942,
+          "output_tokens": 656
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 819,
+          "output_tokens": 876
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 822,
+          "output_tokens": 812
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "claim_id": "climatefever_2178",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Loehle and Scafetta find a 60 year cycle causing global warming",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 3,
+      "contested": 2
+    },
+    "truth_votes": {
+      "false": 3,
+      "uncertain": 2
+    },
+    "status_agreement": 0.4,
+    "disputed_by": [
+      "Loehle, Scafetta, and climate contrarians",
+      "Mainstream climate science (NASA, IPCC) and independent statisticians dispute the physical validity of the 60-year cycle attribution, calling it a curve-fitting artifact that fails against paleoclimate reconstructions; Loehle & Scafetta's own 2011 paper and Gervais 2016 support the cycle's existence and its role in recent warming.",
+      "Mainstream climate science (NASA, IPCC) attributes observed warming primarily to human greenhouse gas emissions; independent statisticians and climate scientists characterize the Loehle-Scafetta 60-year cycle as a curve-fitting artifact with no physical basis that fails when tested against longer paleoclimate reconstructions.",
+      "Mainstream climate science, including NASA and independent analyses, which show the 60-year cycle is a curve-fitting artifact with no physical basis and fails against longer-term data.",
+      "Mainstream climate scientists and scientific organizations"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Loehle, Scafetta, and climate contrarians",
+        "would_settle": "Consensus climate science, physical climate models, and statistical analyses demonstrating the cycle is a curve-fitting artifact",
+        "justification": "Mainstream climate science and statistical critiques have thoroughly debunked the proposed 60-year cycle as a curve-fitting artifact lacking a physical basis, firmly establishing that anthropogenic emissions are the principal driver of recent global warming.",
+        "cited_items": [
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Mainstream climate science (NASA, IPCC) and independent statisticians dispute the physical validity of the 60-year cycle attribution, calling it a curve-fitting artifact that fails against paleoclimate reconstructions; Loehle & Scafetta's own 2011 paper and Gervais 2016 support the cycle's existence and its role in recent warming.",
+        "would_settle": "Validation of the proposed astronomical mechanism against longer paleoclimate records and physical climate models; demonstration that the 60-year cycle persists in pre-instrumental data and is not an artifact of the short instrumental record.",
+        "justification": "Loehle and Scafetta's 2011 paper (Evidence 4) claims a ~60-year cycle explains ~60% of post-1970 warming, but NASA (Evidence 1) and detailed critique (Evidence 2) reject this as an unphysical curve-fitting exercise that diverges from millennial reconstructions. Credible sources genuinely disagree on the cycle's reality and causal role.",
+        "cited_items": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mainstream climate scientists and scientific organizations",
+        "would_settle": "",
+        "justification": "The claim that a 60-year natural cycle is causing global warming is a debunked myth; scientific consensus and independent analyses show that Loehle and Scafetta's model was a simplistic curve-fitting exercise with no physical basis.",
+        "cited_items": [
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 72.0,
+        "disputed_by": "Mainstream climate science (NASA, IPCC) attributes observed warming primarily to human greenhouse gas emissions; independent statisticians and climate scientists characterize the Loehle-Scafetta 60-year cycle as a curve-fitting artifact with no physical basis that fails when tested against longer paleoclimate reconstructions.",
+        "would_settle": "A peer-reviewed reconciliation showing the 60-year cycle persists in physically constrained models and millennial-length proxy records (not just the short instrumental record) would be needed to settle this; conversely, broader replication of the Skeptical Science-style hindcast failure against Moberg et al. (2005) and Loehle (2008) reconstructions would confirm the artifact interpretation.",
+        "justification": "Loehle and Scafetta did publish a paper proposing a ~60-year natural cycle accounting for much of post-1970 warming (evidence [4]), so the narrow factual claim that they 'found' this is accurate. However, the claim is framed as settled fact that such a cycle causes global warming, which is rejected by the mainstream scientific consensus (evidence [1]) and widely criticized as an unphysical curve-fitting exercise that diverges from observations when extrapolated backward (evidence [2]).",
+        "cited_items": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mainstream climate science, including NASA and independent analyses, which show the 60-year cycle is a curve-fitting artifact with no physical basis and fails against longer-term data.",
+        "would_settle": "A peer-reviewed study demonstrating a physically plausible mechanism for a 60-year cycle that consistently explains both paleoclimate reconstructions and the modern instrumental record better than the standard anthropogenic forcing model.",
+        "justification": "The claim is a debunked myth. Evidence [2] demonstrates that the Loehle and Scafetta model is a simple curve-fitting exercise with no physical basis, and when tested against millennial temperature reconstructions, it diverges completely. Evidence [1] confirms the scientific consensus that human activity is the principal cause of modern warming, leaving no credible dispute.",
+        "cited_items": [
+          2,
+          1
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "In their 2011 paper 'Climate change attribution using empirical decomposition of climatic data' (and related works by Scafetta), Craig Loehle and Nicola Scafetta fit a phenomenological model to historical temperature records. They identified a ~60-year cycle (alongside a 20-year cycle) which they argued accounts for approximately 60% of the warming observed since 1970, attributing it to natural astronomical or solar periodicities rather than anthropogenic greenhouse gases.",
+      "dispute_summary": "The mainstream scientific community, including major climate research bodies and independent statisticians, heavily disputes this claim. Critics point out that the 60-year cycle is a mathematical artifact of curve-fitting (overfitting) on a relatively short instrumental record, and it disappears when analyzed against longer-term paleoclimate reconstructions. Furthermore, astrophysicists have rejected Scafetta's proposed planetary-gravitational mechanism as physically implausible, and standard physical models (incorporating greenhouse gases and aerosols) explain the 20th-century temperature trajectory without needing to invoke unphysical cycles.",
+      "belief_origin": "The belief persists because the 60-year cycle superficially aligns with the multi-decadal ups and downs of 20th-century temperatures (such as the warming up to 1940, cooling to 1970, and warming to 2000). It is frequently cited by climate change contrarians because it provides an alternative, natural explanation for modern global warming that minimizes the role of human greenhouse gas emissions.",
+      "dispute_credibility": 95.0,
+      "note": "While the authors did indeed 'find' this cycle in their mathematical model, the consensus of climate science is that the finding is a statistical illusion lacking physical reality."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "Loehle Scafetta 60 year cycle global warming",
+        "Loehle Scafetta 60 year cycle debunked",
+        "Loehle Scafetta climate model false",
+        "Loehle and Scafetta find a 60 year cycle causing global warming debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:07:46.139310+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.akleg.gov/basis/get_documents.asp?session=34&docid=4043",
+          "title": "A Critical Reassessment of the Anthropogenic CO₂- ...",
+          "tier": "A",
+          "text": "%PDF-1.7 4 0 obj (Identity) endobj 5 0 obj (Adobe) endobj 8 0 obj < < /Filter /FlateDecode /Length 119187 /Length1 412324 /Type /Stream >> stream x��] `\u0014����\\{��;����6�M\bdsr\u0004\u0004\u00015� 7 \u0002\u0002�\u0003\u0005�x\u0004\u0015�֣�B\u000f�\u00045����֫���ZAų����Z!���� Įb\u0010\u001aI�7���� 3o޼����}3\u0003\u0004\u0000�(\u0004��n��q�F޻ ��\u0003�� WWߐ���\u0003�m/\u0000 \u00197u�t>��-�w�����Sj\u0002��O\u0003q�\u0012ࢳ&N�Ѱ,k����ŭ�L�1}�%O7�\u0000��\u00020_8ez^�}y�9\u0000�\u0003�[��N������������S�&7�\u0014\\�\u0003��o\u0002�n���uE��Ο\u0003����m��Y����^\u0003��a\u0000� W,Z���= ���\u0003��\u0017��Z\u0001N���\u0019�g\\���� �'}\u0000�)\u0011 ����;�}�\u0005\u0000KW\u0000�y��\u0005��?����\u0000�V���\u0018a��\u000e�_�����V�\u001b�HK�}����;s��gu�� \u0003���\u0018����^�xt'�_��?]�z� ���\u0010���\u0003߲\u0005�[�-b+�\u0007�O�Y��\u0016ܸ�n�/�\u0004ȭX�|��X*������8{�����\u0003�$\u0003��C��F�}6o� � C�?�Nlf���� �\u0005\u0016rf\"r�ċ����^ȍ�s��j��1�և���\u000e�Wu7�\"������bX�\u0006q\u0012=R�J�H2���8 �\u000e6P_�\u0013$� �Q���� 3�岴K �������_Ǎ\u0002 �ODw\u0000]6���|��kB7 �Zt'c�(�kz�C]o��O�Q < \u0015\u0002�&b8(� Y�*�cx < ]��\u0015� ��p\u0000�2\u0015 ��D�=���\u0002,ߩXn\u0015������AgV\\ ��[0ޅ۹��\u001a��\u001a�� ��0\u0001�_�߀u�C\u0012時�1�tX�JnTl �M\u0018 �mc°\u0016]=������:��|LO�u������wӼ����{�0\u0003��(@�H��uy����^� \u000f;�|\u0011��&���� �Q������&�)p{)�( �����~l�Z�z����S��\u0019Pn\u00158��\u000f���� ���~i_K\u0014O�HO l}qw�G=��o��o n�����\u0000�qh\u0018�:Ȑq�@ A�P�A� \u0019�\u000e��؎���7��>q�*C� \u0019C \u0002� ���0�̛2dȐ!C� \u00192dȐ!C� \u00192dȐ!C� \u00192� �Gaa�x:\u000f�]\u0017\u00192N\u0014� \u000fu dȐ!C�w\u0015��P��\u0011�� �\u001a�b(�_�T� ��3S�\u0007P˿\u0006g�g��Q��{\u0014��g��.8�>[�eٳU� 8�٪J�\u0015Ȕ�@w'd !(mE?\u0000j�i� �`��Kp�7@ ?\u0007�;ٺ��B:� ��Րο\u0000� ��K�\b�a\u0002'��1�.����\u0014&c��KA)�A-M\u0007\u0017�% f���hڀ։�\u0005��+�`]��>���a�~�}��@����� ��x{����N\u0005;��Йѕ�Ӣ\u001b�Ώ.�\u0013�����O�S*`�P � \u00192dȐ!��\u0003���g���G��2d��� < \u0005!\u0004\u0016C��,�$P�g+Ǥ�a�bP��\\?^ q� 7v��y �Hs$ � �edȐ!C��� �a���p9�\u0013 $\u0015�>$��%[RF;C�W�bL\u0012�$\u0005$��҃��X��\u001b��\u0010zRi��+wV0�� ���n,!�� d���w��!����\u0006x�\u0019K� �L\b�̂4�aHG� \u0019�B\u000ed�̅,�yL�C8�)2x6�B�AY�d1���\u0001%�����2(@Y\u000e����((BY\u0001%(G3Y �(Ǡ�\u001b��2�UP�2\u0002\u0015(�Q �\u001a\u0018��\u0016*Q��\u0018��(?�\u0006�B9\u000e\"(�39\u0001�c��P��\u0011jQN�:���>� N�\u0006�S` ʩL� �c�i0\u0011�t&g@#�S`R��p*LFy\u001a�M0\u0005e3LE9\u0013N�} �cr\u0016LC9\u001b�� < f�>�9p �\u00168\u0015e+��r.�\u000fa 4��\u000f3Q.��\\��\u0003X\u0004�P.��(�0y\u0006̉�\u000fgB ʥЊr\u0019�g���{� �\\\u0001�Q��\u0005(φ��}� \u0016�\\��\u001aX�� X���pf�]8���`)��a\u0019� ��;��� a\u0005ʋ`%�u(߆�p6ʋa\u0015� �j�����^�\u0014�A�\u0001���28\u0017��(��\u0015p �+�\u0002�mLn�����*�\u0010��p\u0011�k��\u0004�c�k�b���\u000fP^��\u000f�\u0012�7���7�G�\u0001�p\u0019ʛ�r,u3\\���0�c�\u0012�O`#�[�*��S&o��Qn�kPnA�G�\u0019\\���p �_��(��\u000fp;�\u0010�V�\u0001� p#�;Q�\u0001w�M(Q�\u0003�`��L�\u0007?��_��(�g2 ?E�\u000e��^�\u000e،�\u0013���\u0006?C�\u0000� < �\u001a < \b�@�\u0010�]�K��ak�U���N�\u0003��p'����b����|\u0004�A� �E�(�\u0017{\u0019 c�7�+���(��Q�\u0004��v�O@'�'a\u001bʧ�|\u001a ��\b���(\u000f\u000f�|\u0016�P>\u0007�c/�n؁�y&_��(_��c��K�k�/3��@�*����Q��3�\u0006�\u0006� ෱���L� ���\u0013�\u000e�[�D�Y�\u0003O�� O�|\u001b�F�\u000e < \u0013�=���>�=���9��3�\u0001�=\u0003 ��(?�\u0017P~������\u0017x\u0019�~x\u0005�_��\u0004^Ey\u0000^C�7x ��� ���?Ğ�O�(���g�&��[�'�߰\u0007��L�\u0007���\u0002ގ=\u0001\u0007� < \u0004��}(c�^�w2��pN�3��?3N��q�ǌ�?f��1��\u0018��8�#�� 1N��q�G��?b��\u0011��\u000f\u0019��8�C�� 2N��q�\u0007��?`��\u0001���\u0019���8�}���3N�q�{���c�� ���\u0018��c���q�>���\u0018���8�]���2N�q�;���a��\u000e��w\u0018���8�m��o3N�q�^��{\u0019��e���q� ��{\u0018��a���q� ��o1N�q�[C��7�p�\u001bG��3N�q���_g��:���\u0019���8�5��1N�q�k��_c��*��W\u0019���8�U��0N�q�ˌ�_f��2���\u0018���8�%��/1N�q����_d��\"��\u0017\u0018���8�\u0005��/2N�q� ��_`��\u0002���\u0019�?�8�y���3N��8}7��݌�w3N�q�s�ӟc�� ���\u0018�?�8�Y���2N�=��g\u0018�?�8�\u0019���0N�q�3�ӟa��{���0N�q�3�ӟa��4���\u0019�?�8�i��O1N�q�S�ӟb���\b�����2��\u0018N��[q�kǉ��9��逌 �\u001a� x D�T*\u0010\u0004�x��>`�$\u0001(\u0015 �BR(\u0005A�P+��\"��`�\u0000X\u0006D A��\u0012��b� ��\u0002\u0003�;W�\u0017��\u0013�z�D�\u0001� \b\u0002�W���=!��S�~��V\u000fDM_����$�\u0004��o\u0005��YN\u0018|�IR'&�#g�ňl��\u0004�� 9� \u00192dȐ�?G�n�-���\u0019 b�#�x\u0002�\"��?I�D�H�B��T4D�y���\u0012f@G��\u0001\u001b�zu\u000e�*A}jSB �� Su�O\u0000Is�r2F\u0012�J�p�Y\u0019G �����f�'�ٞ�cd*�R�@�\u0014D�B�R)TJI�Rj@��=QJ��=)�D\u0005dQdT8��I:�\u0000㶧D:���o�S����w��f'!��)Q� �ռ����\u001a\u00061(\u001b��s��i C]\u0005\u00192dȐ!#\u0001dۓ�� �\u0013�ЧV)�j�\u001a\u0003 QT�ʥ�� \u00053N)�����]T\u0001_���{�1Ug�\u0004Ph�\\N�H�p��1��s���I\u0002I��= �ٞ\u0004f{R3ۓ�0�\u0013�(u=�'\u0005 e*$\u0001Y�ڞ\u0014\b���D\u0005éL�G�}$�\u0018��I��m�ٞ�\u001b�D}_��= ��0#Ҷ2���l��\u0004N�\u001a�*Ȑ!C� \u0019 \u0010��\u000f\u0017�h���Nx�؝$�jE�j�R�Qh�$��T2�\u0013}�D!�S+\u0014\u0003u E��Hy\"ڞ��#��1� ۞d0\u0018R���#�B��s���(\b�>�\u0002{\u001b�F�֨�j�(iT:�F�Q+U\u001a� 4*\u0011�\"'RP >��5,LmO\u0018��6P��#��lO�\u0004(03T\"��?Ni�z�U�i���$\u0019�R�S < �L���=}�Y����� � \u0005\u0006q{ ��s��\u0019R�� 2dȐ!CF\u0002��� .:�l{����E J�اV�tZ��������$J�������i�ʁ���W�PQ%��#F 1��{LՙD�'����d�$��I\u0019#\u0018F_��I\u0019�=�\u0004I\u0010�}�\u0005P���I�Q�4\u001aQҪ�Z�J��k�~�\u0013}\u0005\u0014��$(y ��pۓj�\u000e\u0007؞��@��)�D��\u0012q��)���o{bۓ�}��)���$ \u000f��p� 3\"m+��iH�\u0019}C]\u0005\u00192dȐ!#\u0001�w{��$�B)Q�iS\u0012���j�N�S*U�o2Q�BEmO�i�/۞T��'U\\\u000fJ� �1��{L�\u00191\u0001T�#��1� ۞d0�\u0002���I�����Ԃ�T�\u0007Q\u00005ޓ5\u001a�V��jE�Vm�j�Z�J��\u0018A���'$�8�*EQ)�?��BT*4ȳ�e��#Veo��0��7�=�L��{���oۓH�Y���\b\u0018��\u0001 ��yD��q\u0002g u\u0015dȐ!C��\u0004�۞��N$۞�#�[��\u001bsU�J�\u0016����Uz �� ��ڞ4j5͠T�t*�@�Gիs�i\u0017U���'�ݳ=�M�r\u000f2N|�g� \u0017��q԰�\u0019أv�2\u001a��IC���o{\u0012DР\u0006���t\u001a�^')t\u001a�N�! ƘA���^P\u0003R�ZIg� *A�R�Ւ\u00127�,J�m S�z�N՛�:�\u0000%f�Jĭ�qj���\\�g{RZ�R�o~��$��0�0����\u0000\u000e�� < \"��8��� u\u0015dȐ!C��\u0004���4\\t��2�\u0007};.�7�Z��S�4F�ڈJ�F�԰7�h5\u001a�A�6��\u0003u u���\u001a�E5�u��\u000e��~�\u0014����\u0000\u001aˑ��\u0018I�\u000e�2F0�YƸ�Ic6��״�\u0002��\u000f�\bZ���z�A�5\u0018$�Ak6\u0018�\u0006�\u0006�,`��o/h@�4�R�Ւ���j ��R�,�,�\u0003��Ϩ��M����)��� ���z������nCe�K�?^,�_�'۞�\u0016�#g\u0019~\u0018ĠL~M�\u0003o�\u001a�*Ȑ!C� \u0019 \u0010 a\u000e\u0017�H�=}G��̫�\u001bs5 ��-\u001aIg6iM\u0018Ҫz�&�i�\u0018�Tk5&�f�Ƥ�5\u0010ii\u0017����':h��1Ug\u0012ٞ��#��1�\u0010�i�𬌣�#�� �\u0003m��>\u000f����B�\u0007I\u0001z=��h4\u0019t&�Re2XM&�ɨ�\u001b�v0镠D*�hqQj�H5���S�p#&�S��\u0006�G�}$�=���`f�D:�֡�1W���NǢ�R�S < %�Aq�\u000f� \u0015��sX#�5���=���9N� �C]\u0005\u00192dȐ!#\u0001��� �o� ��[' < �*�'>U�tJ-��I��$]�V��k�zT�t\u001a�^��iUZ�֢�\u000e�t�:��vQ=|�ƃ�菩:�H\u0000����d�$�g� \u0017��q�p�Z�t'5�lV:'ɠP)��>HJ0�\u0006n1�-&�ŢT[�\u000e��`1\u001b�\u0016�\u0013,F��;= e�J�^��)�h9�ZIYTG�K\u00035xm�Ѿ�D��\u0019�㶧D:�ޭ�1W��+� h�}��)� �Ay�\u000f� \u0015��\\�\u0011�(� n�#�}�\u0013xw�PWA� \u00192d�H��;C��� � ��b�� C� \u00192d$@����\u0013�ϴ|G�W��Mz�A�|tJ��at\u0018�F�NK�&1�-&��`��\u0006��0жd�5\u0010��\u0012d���Q ���T�Id{2y�\\N�HB|��1}ј�\u0013\u0011���>j�\u0003��I��3+�H�}P��l\u0006�Y��$�ݮ��,�v��n5[lv\u000f�-��wF�\u001bqQ\u001b *�Qe7`9�Fe�,J�m��>�>%Xc < ���r�5{�\u0004\u0015�3� =�*j{2��\u001b|}�v&U4��\b/-?* ��F�؃�k(���b�A�E�� 2dȐ!CF\u0002��i\u001a.:�l{����1� z��`4i�T7B����f��`��u�i\u0012�!�b6��Z���4\u0019\u0007jL�^\u0003��*AT\u000fJ� �1h��1UgT `� �=�8�\u0011�i2�ޛ,��q�mO����BmO�>�T`�{��fs$� \u000e�Ξ�q8�\u000e��j�{��DmO&00�\u00135U�TNj��hU&��h��9�)�lO}\u0006|� mO&��\u0010����JMc`���� />~������ăl{�z���9N\u0010�5C]\u0005\u00192dȐ!#\u0001��4 \u0017ۓ�>��\b�ZT� �&� }t&UR2�=\u0019�\u0016��bQi�F�ł�Z���2�\u0006ڞ̽\u0006\" 5�Z����\u000f�� SuF�\u0000\u0016����\u0018I�mO2\u0018B\u0013=�5O`�&�w1YU\u001a���\u0007�\u001a���;�N���rk .������Iv�;\u0000n\u001b���\u0005�f\\�f�JeVy�ˡ�z���6�(� �=b�e;J��x��� \u0013y��&�q���g\u001a*�=%�\u0004S�/5�x��ڳ4 ;��|��pz\u0007Ј| � �\u001a\u001a��s� �&\u000eu\u0015dȐ!C��\u0004�19\\t\"��� �YgB�*EI:��bFgQټ�$�Ŝd5\u0019mV��jvX��$��l�x�,\u0003���^��J� ����':����S��\u0002�\u0004���\\N�HB� ����.\u0019G��\u0019~j�1�5�s� \u001a�Fk�V \u000e��S��).{�GoLq�RR�)n�˓�\u000e)N��\u0005+X��V��j�j�Z�-�j5\u0018��$��Ι�y �\u0017�^���zF����9�\u0005Q_*\u0011G�5�l�OC��W;M0��=�I-͠;�\u0007� ��9�\u0011�\u001a�A�54\"��8A̚1�U�!C� \u00192\u0012���W����pyo� �$C�9�bMJ����$�X��Ԡ=hK�9,f'{���pXl6c���Ym\u00036`����:���\u0013 �FL�\u0019m\u00028��\\N�HB������.\u0019G��Y�t��\u0019�i���q.�A���A�\u0003� ����'��~�ٟ�����^��� �/�\u0000\u0006��՞d�\u0018l6�֦ �lv�Ѭ��|v\u001b�6� &�N\u0018��8,�o|ױ�9�D �q�\\kR|�\u0014��R�\u0018Xs�R�S < �4�>������lG�r� e�+0\u0014\u0018�_C�k\u0012� ��YC]\u0005\u00192dȐ!#\u0001��4 \u0017�h� < ;x��f�%ْ�\u00159�v�݆ήMNOs�9lN���vk .����: &�˞�\u000f�-",
+          "sha256_10": "e9290dfd72",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://science.nasa.gov/climate-change/evidence",
+          "title": "Evidence - NASA Science",
+          "tier": "A",
+          "text": "Evidence - NASA Science Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 5 min read NASA Astronaut Chris Williams Closes Out Space Station Mission article 2 days ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Technology Technology Living in Space Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, or Speakers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago 5 min read NASA’s Juno Takes Temperature of Jupiter’s Fiery Moon Io article 3 days ago Highlights 5 min read Establishing Crew Exposure Limits of Martian Dust article 4 days ago 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 1 week ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 3 weeks ago Highlights 3 min read A Million-Panel Project article 2 days ago 7 min read Lucia S. Tsaoussi, Ph.D. article 2 days ago 4 min read Olympic Mountain Glory article 3 days ago Highlights 2 min read MCMC Science article 1 day ago 1 min read MCMC Webserver article 1 day ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 1 min read Exoplanet Travel Bureau: Proxima Centauri b article 3 days ago 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 1 week ago Highlights 2 min read MCMC Science article 1 day ago 1 min read Amendment 66: B.2 Heliophysics Foundational Research Step-2 Due Date Announced and Correction article 1 day ago 1 min read Request for Information – Potential [Placeholder for Prize] article 1 day ago Highlights 2 min read Michael T. Lippert article 1 day ago 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 5 days ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 1 week ago Highlights 1 min read Request for Information – Potential [Placeholder for Prize] article 1 day ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 2 min read Robotic Servicing Mission Launches with NASA Support article 3 days ago Highlights 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Highlights 5 min read NASA to Support Blue Origin New Glenn Rocket Testing, Advance Artemis article 1 day ago 2 min read Look for NASA+ Now Streaming on Amazon Fire TV article 2 days ago 2 min read NASA to Showcase Agency’s Newest Wind Tunnel in Virginia article 3 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago Explore This Section Evidence There is unequivocal evidence that Earth is warming at an unprecedented rate. Human activity is the principal cause. En español Takeaways While Earth’s climate has changed throughout its history , the current warming is happening at a rate not seen in the past 10,000 years. According to the Intergovernmental Panel on Climate Change ( IPCC ), \"Since systematic scientific assessments began in the 1970s, the influence of human activity on the warming of the climate system has evolved from theory to established fact.\" 1 Scientific information taken from natural sources (such as ice cores, rocks, and tree rings) and from modern equipment (like satellites and instruments) all show the signs of a changing climate. From global temp",
+          "sha256_10": "cc56f1e7ca",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/loehle-scafetta-60-year-cycle.htm",
+          "title": "How curve-fitting can ignore physics",
+          "tier": "C",
+          "text": "How curve-fitting can ignore physics Look up a Term Close Panel CLAM Bake Close Clams Climate Science Glossary Term Lookup Enter a term in the search box to find its definition. Settings Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off). Term Lookup Term: Define Settings Beginner Intermediate Advanced No Definitions Definition Life: 5 seconds 10 seconds 20 seconds 30 seconds 1 minute Until closed All IPCC definitions taken from Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Annex I, Glossary, pp. 941-954. Cambridge University Press. Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Skeptical Science New Research for Week #30 2026 Canada's boreal wildfires aren't just bad forest management Dangerous and historic wildfire smoke pollution event engulfs the U.S. and Canada The Strongest El Niño Ever 2026 SkS Weekly Climate Change & Global Warming News Roundup #29 Skeptical Science New Research for Week #29 2026 Home batteries could become the next must-have household appliance Fact brief - Do electric vehicles stop working in extreme heat? Deadly heat wave in France shows the future of climate risk 2026 SkS Weekly Climate Change & Global Warming News Roundup #28 Skeptical Science New Research for Week #28 2028 Six charts show how clean power was world’s largest source of new energy in 2025 Eastern U.S. broils after heat wave kills over 1,300 in Europe How climate change influences extreme weather 2026 SkS Weekly Climate Change & Global Warming News Roundup #27 Skeptical Science New Research for Week #27 2026 Climate Adam - Is Climate Change Ramping Up El Niño Risks? Fact brief - Are injuries from wind turbines common? How bad is AI for the environment? 2026 SkS Weekly Climate Change & Global Warming News Roundup #26 Skeptical Science New Research for Week #26 2026 What Americans can learn from London’s war on cars New Publication: Identifying Flawed Reasoning in Contrarian Claims about Climate Change The Merchants of Doubt are coming for Extreme Event Attribution science 2026 SkS Weekly Climate Change & Global Warming News Roundup #25 Cooking up the Climate Stripes, with Ed Hawkins Skeptical Science New Research for Week #25 2026 How ‘balcony solar’ could help fight rising utility costs Fact brief - Does solar energy need subsidies to compete with fossil fuels? Plateauing CO2 emissions have slowed atmospheric growth Archives How curve-fitting can ignore physics Link to this page What the science says... Loehle and Scafetta's paper is nothing more than a curve fitting exercise with no physical basis using an overly simplistic model. Climate Myth... Loehle and Scafetta find a 60 year cycle causing global warming About 60% of the warming observed from 1970 to 2000 was very likely caused by this natural 60-year climatic cycle during its warming phase...climate may remain approximately steady until 2030-2040, and may at most warm 0.5-1.0°C by 2100 at the estimated 0.66°C/century anthropogenic warming rate, which is about 3.5 times smaller than the average 2.3°C/century anthropogenic warming rate projected by the IPCC during the first decades of the 21 st century ( Craig Loehle ) In a paper published in The Bentham Open Atmospheric Science Journal , which has received a significant amount of blogosphere attention (for example, with posts published on the \"skeptic\" blogs of Judith Curry and Anthony Watts ), two \"skeptics\", Loehle and Scafetta (L&S), performed the same sort of curve fitting exercise using a simple model of the climate. Usually in climate modeling, scientists will set the allowable range for each input parameter based on observational data. For example, the ocean mixed layer , in which the density is approximately the same as the ocean surface, is at most between 25 and 200 meters (generally more like 50-100 meters). Once they have established these ranges, climate scientists can run the climate models and compare their results to recent observational data (a.k.a. \"hindcasting\"), and tweak the models (within the physically allowable ranges) to match the observational data. This is not how the \"skeptics\" do modeling. For example, Spencer has previously used a mixed ocean layer depth of 700 meters , because although this is physically unjustifiable, it allowed his model to fit the data with a low climate sensitivity. In this case, L&S use a model with a very simple formula: You may be able to guess how their model will perform just by examining this formula. The first two terms are oscillations of 60 and 20 year periods, respectively. The third term will produce a linear warming trend, and the fourth is simply a constant. So this model will produce a linear warming trend with two natural oscillations superimposed on top of it. L&S tweaked the parameters to fit the temperature curve without doing any further testing, but we can test it for them by running their model backwards in time and comparing to reconstructed temperatures. Because of the linear term, you might expect the model to match the observations back to the Little Ice Age (LIA) and then rapidly diverge from observations. If so, you would essentially be right (Figure 1). Figure 1: The L&S Case 2 model projected backwards in time (red), compared to the Moberg et al. (2005) millennial northern hemisphere temperature reconstruction (blue) and the Loehle (2008) millennial global temperature reconstruction (green). Talk about a divergence problem! Loehle is generally most wel",
+          "sha256_10": "8405acb9b4",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0012825216300277",
+          "title": "Anthropogenic CO2 warming challenged by 60-year cycle",
+          "tier": "C",
+          "text": "by F Gervais · 2016 · Cited by 69 — Time series of sea-level rise are fitted by a sinusoid of period ~ 60 years, confirming the cycle reported for the global mean temperature of the earth.Read more",
+          "sha256_10": "69fb26adde",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://arxiv.org/abs/1206.5845",
+          "title": "[1206.5845] Climate Change Attribution Using Empirical Decomposition of Climatic Data",
+          "tier": "C",
+          "text": "[1206.5845] Climate Change Attribution Using Empirical Decomposition of Climatic Data Skip to main content arXiv is now an independent nonprofit! Learn more × Search arXiv Press Enter to search · Advanced search Physics > Geophysics arXiv:1206.5845 (physics) [Submitted on 25 Jun 2012] Title: Climate Change Attribution Using Empirical Decomposition of Climatic Data Authors: Craig Loehle , Nicola Scafetta View a PDF of the paper titled Climate Change Attribution Using Empirical Decomposition of Climatic Data, by Craig Loehle and Nicola Scafetta View PDF Abstract: The climate change attribution problem is addressed using empirical decomposition. Cycles in solar motion and activity of 60 and 20 years were used to develop an empirical model of Earth temperature variations. The model was fit to the Hadley global temperature data up to 1950 (time period before anthropogenic emissions became the dominant forcing mechanism), and then extrapolated from 1951 to 2009. After subtraction of the model, the residuals showed an approximate linear upward trend after 1942. Herein we assume that the residual upward warming observed during the second half of the 20th century has been mostly induced by a worldwide rapid increase of anthropogenic emissions, urbanization and land use change. The warming observed before 1942 is relatively small and it is assumed to have been mostly naturally induced by a climatic recovery since the Little Ice Age of the 17th century and the Dalton Minimum at the beginning of the 19th century. The resulting full natural plus anthropogenic model fits the entire 160 year record very well. Residual analysis does not provide any evidence for a substantial cooling effect due to sulfate aerosols from 1940 to 1970. The cooling observed during that period may be due to a natural 60-year cycle, which is visible in the global temperature since 1850 and has been observed also in numerous multisecular climatic records. New solar activity proxy models are developed that suggest a mechanism for both the 60-year climate cycle and a portion of the long-term warming trend. Our results suggest that because current models underestimate the strength of natural multidecadal cycles in the temperature records, the anthropogenic contribution to climate change since 1970 should be around half of that previously claimed by the IPCC [2007]. A 21st Century forecast suggests that climate may warm less than 1^{\\circ}C by 2100. Subjects: Geophysics (physics.geo-ph) Cite as: arXiv:1206.5845 [physics.geo-ph] (or arXiv:1206.5845v1 [physics.geo-ph] for this version) https://doi.org/10.48550/arXiv.1206.5845 Focus to learn more arXiv-issued DOI via DataCite Journal reference: The Open Atmospheric Science Journal 5, 74-86 (2011) Related DOI : https://doi.org/10.2174/1874282301105010074 Focus to learn more DOI(s) linking to related resources Submission history From: Nicola Scafetta [ view email ] [v1] Mon, 25 Jun 2012 21:20:24 UTC (842 KB) Full-text links: Access Paper: View a PDF of the paper titled Climate Change Attribution Using Empirical Decomposition of Climatic Data, by Craig Loehle and Nicola Scafetta View PDF view license Current browse context: physics.geo-ph < prev | next > new | recent | 2012-06 Change to browse by: physics References & Citations NASA ADS Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs . Which authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )",
+          "sha256_10": "b5184cc9c7",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.landscheidt.info?q=node%2F233",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://tallbloke.wordpress.com/2020/09/24/nicola-scafetta-jupiters-orbital-eccentricity-may-drive-60yr-and-millennial-climate-cycles/comment-page-1",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.sciencealert.com/errors-common-in-the-3-of-climate-studies-that-reject-the-global-warming-consensus-study-finds",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.realclimate.org/index.php/archives/2023/09/the-scafetta-saga",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://esd.copernicus.org/preprints/4/C393/2013/esdd-4-C393-2013-supplement.pdf",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Loehle and Scafetta find a 60 year cycle causing global warming",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:08:25.874860+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 48521,
+        "output_tokens": 8895
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 298,
+          "output_tokens": 1761
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9325,
+          "output_tokens": 204
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9491,
+          "output_tokens": 1722
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9406,
+          "output_tokens": 1637
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 10210,
+          "output_tokens": 1787
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9689,
+          "output_tokens": 1592
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 102,
+          "output_tokens": 192
+        }
+      ]
+    }
+  }
+}

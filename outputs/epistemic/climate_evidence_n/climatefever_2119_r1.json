@@ -1,0 +1,375 @@
+{
+  "claim_id": "climatefever_2119",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 6,
+    "claim": "Lindzen and Choi find low climate sensitivity",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "false": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Mainstream climate science community (Trenberth et al. 2010, Dessler 2010/2011, Murphy & Forster 2010, Chung et al. 2010) and IPCC assessments (AR5, AR6) which conclude ECS is very likely 2–5°C, ruling out the Lindzen & Choi range.",
+      "Richard Lindzen, Yong-Sang Choi, and climate-skeptic media or think-tanks",
+      "Subsequent peer-reviewed rebuttals (Trenberth et al. 2010, Dessler 2010, 2011) and climate science analyses, as cited in evidence items [2] and [3], which show that Lindzen and Choi's low sensitivity result is an artifact of flawed methodology.",
+      "Trenberth et al. (2010), Dessler (2010, 2011), Chung et al. (2010), Murphy & Forster (2010); IPCC AR5 and AR6 assessments; skeptical-science.com rebuttal",
+      "Trenberth et al. (2010), Dessler (2010, 2011), and the mainstream climate science community"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Richard Lindzen, Yong-Sang Choi, and climate-skeptic media or think-tanks",
+        "would_settle": "Broad scientific consensus, IPCC assessments, and multiple peer-reviewed rebuttals demonstrating fatal methodological flaws in their work and confirming higher climate sensitivity",
+        "justification": "While Lindzen and Choi did publish papers reporting low climate sensitivity, the assertion that this represents a valid scientific fact is settled as false; their methodology was thoroughly debunked by peer-reviewed rebuttals and the broader scientific consensus, which confirms a significantly higher climate sensitivity.",
+        "cited_items": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Mainstream climate science community (Trenberth et al. 2010, Dessler 2010/2011, Murphy & Forster 2010, Chung et al. 2010) and IPCC assessments (AR5, AR6) which conclude ECS is very likely 2–5°C, ruling out the Lindzen & Choi range.",
+        "would_settle": "Independent replication of their method with robust, objective endpoint selection and global (not just tropical) energy budget analysis, or a consensus assessment endorsing their approach.",
+        "justification": "Lindzen and Choi's papers (2009, 2011) do report a low climate sensitivity (~0.5°C), but multiple published rebuttals identify fatal methodological flaws (arbitrary endpoint selection, tropical-only analysis ignoring poleward heat transport, spurious regression artifacts). The broader scientific consensus as reflected in IPCC reports rejects their estimate.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Trenberth et al. (2010), Dessler (2010, 2011), and the mainstream climate science community",
+        "would_settle": "n/a",
+        "justification": "While Lindzen and Choi's papers claimed to find low climate sensitivity, their methodology was proven to be deeply flawed and highly dependent on arbitrary data selection, and their conclusions have been thoroughly debunked by multiple independent studies.",
+        "cited_items": [
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Trenberth et al. (2010), Dessler (2010, 2011), Chung et al. (2010), Murphy & Forster (2010); IPCC AR5 and AR6 assessments; skeptical-science.com rebuttal",
+        "would_settle": "An authoritative systematic review of all observational feedback studies (e.g., a future IPCC chapter or National Academies report) explicitly adjudicating the Lindzen-Choi methodology and its resulting feedback estimates, or an independent replication of their analysis that either confirms or invalidates the ~0.5°C result using near-global rather than tropical-only data.",
+        "justification": "While items [1], [4], and [5] confirm that Lindzen and Choi did report a low climate sensitivity (~0.5°C) in their 2009 GRL and 2011 papers, items [2] and [3] document extensive mainstream scientific criticism showing their methodology was flawed (endpoint selection bias, tropical-only analysis ignoring heat transport, misinterpretation of ENSO dynamics, and spurious regression artifacts). No independent replication has confirmed their result, and IPCC AR5/AR6 assessed ECS at 2–5°C, effectively excluding their range. The claim is therefore technically accurate as a description of what those authors reported, but presenting it as a settled scientific finding is unwarranted given the well-documented dispute.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Subsequent peer-reviewed rebuttals (Trenberth et al. 2010, Dessler 2010, 2011) and climate science analyses, as cited in evidence items [2] and [3], which show that Lindzen and Choi's low sensitivity result is an artifact of flawed methodology.",
+        "would_settle": "A replication of the Lindzen & Choi analysis using corrected methods and global data that yields a consistent sensitivity estimate, or a consensus review by the IPCC that thoroughly dismisses their approach.",
+        "justification": "The claim is presented as settled fact, but credible sources (items [2] and [3]) identify serious methodological flaws in the Lindzen & Choi papers that undermine their low sensitivity finding; the scientific community does not accept it as valid.",
+        "cited_items": [
+          2,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The only support for the claim that Lindzen and Choi's work validly demonstrates low climate sensitivity comes from their own two papers: Lindzen & Choi (2009, GRL) and Lindzen & Choi (2011, Asia-Pacific Journal of Atmospheric Sciences). These papers analyzed ERBE and CERES satellite radiation data over the tropics using a simple lagged-regression method and reported an equilibrium climate sensitivity (ECS) of ~0.5–0.7°C for 2×CO₂. No independent study has replicated this result using their method, and no major scientific assessment (IPCC, US National Climate Assessment, National Academies, WMO) cites their estimate as credible. A handful of contrarian blogs and congressional testimonies cite the papers, but no expert body endorses the finding.",
+      "dispute_summary": "The dispute is the mainstream climate science community. Multiple published rebuttals identified fatal methodological flaws: (1) Dessler (2010, 2011) showed their regression technique produces spurious negative feedbacks when applied to noisy data and that using the same data with proper methods yields positive feedbacks consistent with ~3°C ECS; (2) Trenberth et al. (2010) and Murphy & Forster (2010) demonstrated that restricting analysis to the tropics ignores poleward energy transport and ocean heat uptake, biasing feedback estimates; (3) Chung et al. (2010) found their result depends on arbitrary choices of time lag and spatial domain. IPCC AR5 (2013) and AR6 (2021) assessed multiple independent lines of evidence (paleoclimate, instrumental record, process understanding, emergent constraints) and concluded ECS is very likely 2–5°C, effectively ruling out the Lindzen & Choi range.",
+      "belief_origin": "The belief that Lindzen & Choi 'proved' low sensitivity originates from the 2009 GRL publication in a reputable journal, which gave the claim initial scientific veneer before the methodological critiques appeared. The result filled a rhetorical niche for arguments against strong mitigation. The 2011 follow-up in a lower-profile journal (after the 2009 paper was widely criticized) is often cited without mention of the intervening rebuttals. The claim persists in climate-skeptic media, think-tank reports, and political testimony because it is one of the very few peer-reviewed papers asserting observationally based low sensitivity.",
+      "dispute_credibility": 95.0,
+      "note": "The claim as written ('Lindzen and Choi find low climate sensitivity') is factually true in the narrow sense that they *published papers claiming* low sensitivity. However, in the context of fact-checking scientific claims, the proposition being evaluated is whether their finding is scientifically valid. The dispute_credibility score of 95 reflects that the methodological critique is the settled expert consensus and the low-sensitivity claim is considered debunked."
+    },
+    "dossier": {
+      "claim_id": 6,
+      "queries": [
+        "Lindzen Choi climate sensitivity findings",
+        "Lindzen Choi low climate sensitivity paper",
+        "Lindzen Choi climate sensitivity debunked",
+        "Lindzen Choi climate sensitivity criticism false",
+        "Lindzen and Choi find low climate sensitivity debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:31:29.335914+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s13143-011-0023-x",
+          "title": "On the observational determination of climate sensitivity and its implications",
+          "tier": "C",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.masterresource.org/climate-science/climate-sensitivity-estimates-heading-down-way-down-richard-lindzen",
+          "title": "Heading Down, Way Down? (Richard Lindzen's New Paper)",
+          "tier": "C",
+          "text": "Climate Sensitivity Estimates: Heading Down, Way Down? (Richard Lindzen's New Paper) - Master Resource Climate Sensitivity Estimates: Heading Down, Way Down? (Richard Lindzen’s New Paper) By Chip Knappenberger -- August 26, 2009 MIT climate scientists Richard Lindzen and collaborator Yong-Sang Choi soon-to-be published paper ( Geophysical Research Letters , American Geophysical Union) pegs the earth’s “climate sensitivity”—the degree the earth’s temperature responds to various forces of change—at a value that is about six times less than the “best estimate” put forth by the Intergovernmental Panel on Climate Change (IPCC). The smaller the climate sensitivity, the less the impact that rising carbon dioxide levels will have on the earth’s climate. The less the impact that CO2 emissions will have on the earth’s climate, the less the “problem” and ability to reverse the “problem.” Lindzen and Choi’s findings should come as a solace to those folks who are alarmed about future climate and as a bulwark to those folks fighting to limit Congresses negative impact on U.S. energy supplies and our economy. Indeed, climate sensitivity to GHGs is the multi- billion dollar question in climate science. If climate sensitivity is low, then the earth’s temperature doesn’t react very much to variations in processes which impact it—such things as solar variations, volcanic eruptions, cloudcover fluctuations or changes in the concentration of greenhouse gases. If, on the other hand, the climate sensitivity is high, then changes in the climate drivers can lead to large changes of the earth’s average temperatures. Another way to think of it is that the lower the climate sensitivity, the more stable the earth’s climate. Climate sensitivity is hotly debated because we have don’t have a good enough handle on the magnitude of the earth’s past temperature changes and an even worse understanding on the magnitude of the variation of climate drivers. So while theoretically evaluating the climate sensitivity is as easy as dividing the temperature change by the forcing change, in practice, a poor understanding of both the numerator and the denominator have made it virtually impossible to pin down. IPCC Estimatation and the ‘Wild Card’ of Clouds In its 2007 Fourth Assessment Report (AR4), the IPCC claims that the climate sensitivity to a doubling of atmospheric greenhouse gas concentrations likely falls in the range of 2.0°C to 4.5°C. This is based on a combination of studies, some making determinations based on historical data, others basing their results on climate model output. But again, the problem with the former is an observational record that is not accurate enough to make a reliable calculation; the problem with the latter is that the physical processes simulated by climate models are limited both by our less-than-perfect understanding of these processes as well as by modern-day computation power (which limits the temporal and spatial resolution of the climate simulation). One area where climate models are particularly weak is in their ability to accurately simulate clouds and cloud variations. And, as you probably could have guessed, clouds and cloud variations play a pivotal role in establishing the earth’s average temperature. There is a fast-growing evidence base that clouds respond to changes in greenhouse gas concentrations quite differently than the climate models predict that they should. Instead of acting to enhance the warming produced by increases in the earth’s greenhouse gas concentrations, it seems as if clouds may, in fact, act to suppress the rate of greenhouse gas-induced temperature rise. New Findings The latest findings to this effect by Lindzen and Choi add to the work that Roy Spencer and several other researchers have been doing for years in this arena. Instead of a climate sensitivity lying within the IPCC’s range of 2.0° to 4.5°C, Lindzen and Choi report it to be about 0.5°C— six times less than the IPCC’s “best estimate” of 3.0°C . Lindzen and Choi make their determination by examining radiation data measured by instruments carried by satellites orbiting above the earth’s atmosphere and comparing the variation of incoming and outgoing radiation with the variations in the earth’s tropical ocean temperatures. Climate models seem to predict that when the ocean temperature increases, less radiation leaves the earth to space, which leads to additional warming—a positive feedback. However, actual observations seem to show that warmer oceans results in more radiation lost to space, which acts to reverse the warming—in other words, a negative feedback. Changes in cloudcover are one possible mechanism involved. The data presented by Lindzen and Choi are shown in Figure 1 . The red box surrounds the data from the observations and shows a positive relationship between sea surface temperature changes and the amount of radiation lost to space, while the climate models (the other 11 boxes in Figure 1) show the opposite—radiation lost to space declines as ocean temperatures rise. Figure 1. The observed relationship between ocean temperature changes (x-axis) an d radiation flux to space (y-axis) is contained in the graph with the red box around it. The other graphs depict the relationship as predicted by 11 different climate models (adapted from Lindzen and Choi, 2009). This is a major paper. And as with most findings with serious repercussions to our scientific understanding, it will doubtlessly be gone over with a fine-toothed comb and subject to various challenges. It is too early to tell whether Lindzen and Choi’s findings will prove to be the end-all be-all in this debate. There are a few issues concerning the quality of the satellite data, how well the results from tropics represent the entire world, the impact that the eruption of Mt Pinatubo may have imparted on the results, and perhaps a couple of other details. But, even if the resolution of these issues bumps up Lindzen and Choi’s original det",
+          "sha256_10": "3f330db028",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.realclimate.org/index.php/archives/2010/01/lindzen-and-choi-unraveled",
+          "title": "Lindzen and Choi Unraveled",
+          "tier": "C",
+          "text": "RealClimate: Lindzen and Choi Unraveled Skip to primary navigation Skip to main content Skip to primary sidebar Skip to footer You are here: Home / Climate Science / Climate modelling / Lindzen and Choi Unraveled Guest Commentary by John Fasullo, Kevin Trenberth and Chris O’Dell A recent paper by Lindzen and Choi in GRL (2009) (LC09) purported to demonstrate that climate had a strong negative feedback and that climate models are quite wrong in their relationships between changes in surface temperature and corresponding changes in outgoing radiation escaping to space. This publication has been subject to a considerable amount of hype, for instance apparently “[LC09] has absolutely, convincingly, and irrefutably proven the theory of Anthropogenic Global Warming to be completely false.” and “we now know that the effect of CO2 on temperature is small, we know why it is small, and we know that it is having very little effect on the climate”. Not surprisingly, LC09 has also been highly publicized in various contrarian circles . Our initial reading of their article had us independently asking, how we could have missed such explicit evidence of the cloud feedback as shown in LC09? Why would such a significant finding have gone undiscovered when these feedbacks are widely studied and recognised as central to the projections of climate change? We discovered these common concerns at a meeting last year and then teamed up to address these questions. With the hype surrounding the manuscript, one would think that the article provides a sound, rock solid basis for a reduced climate sensitivity. However, our examination of the study’s methods demonstrates that this is not the case. In an article in press ( Trenberth et al. 2010 (sub. requ.), hereafter TFOW), we show that LC09 is gravely flawed and its results are wrong on multiple fronts. These are the major issues we found: The LC09 results are not robust. A goal of LC09 was to quantify the cloud feedback by examining variability in top-of-atmosphere (TOA) radiative fluxes in the tropics as it relates to variability in mean sea surface temperature (SST). To do this they examine only tropical data. In general, they find that during periods of higher-than-normal SST, the radiation emitted and reflected to space by the earth goes up as well, cooling the Earth and amounting to an overall negative climate feedback. To show this, they select intervals of warming and cooling (in a time series of monthly averaged values) and compare fluxes at their endpoints (see Figure). They didn’t provide an objective criterion for selecting these endpoints and in some instances (see their Fig. 1), the selection of these intervals actually appears to be quite odd. Fig. 1: Warming (red) and cooling (blue) intervals of tropical SST (20°N – 20°S) used by LC09 (solid circles) and an alternative selection proposed derived from an objective approach (open circles) (TFOW, 2010). The result one obtains in estimating the feedback by this method turns out to be heavily dependent on the endpoints chosen. [edit] In TFOW we show that the apparent relationship is reduced to zero if one chooses to displace the endpoints selected in LC09 by a month or less. So with this method the perceived feedback can be whatever one wishes it to be, and the result obtained by LC09 is actually very unlikely. This is not then really indicative of a robust cloud feedback. LC09 misinterpret air-sea interactions in the tropics The main changes in tropical SST and radiative fluxes at TOA are associated with El Niño-Southern Oscillation (ENSO) and are not necessarily indicative of forced variability in a closed system. ENSO events cause strong and robust exchanges of energy between the ocean and atmosphere, and tropics and subtropics. Yet LC09 treat the tropical atmosphere as a closed and deterministic system in which variations in clouds are driven solely by SST. In fact, the system is known to be considerably more complex and changes in the flow of energy arise from ocean heat exchange through evaporation, latent heat release in precipitation, and redistribution of that heat through atmospheric winds. These changes can be an order of magnitude larger than variability in TOA fluxes, and their effects are teleconnected globally. It is therefore not possible to quantify the cloud feedback with a purely local analysis. More robust methods show no discrepancies between models and observations. In TFOW, we compute correlations and regressions between tropical SSTs and top-of-atmosphere (TOA) longwave, shortwave and net radiation using a variety of methods. LC09 found the observed behavior to be opposite from that of 11 atmospheric models forced by the same SSTs and conclude that the models display much higher climate sensitivity than is inferred from ERBE. However, in our analysis comparing these relationships with models, we are unable to find any systematic model bias. More importantly, the nature of these relationships in models bears no relationship to simulated sensitivity. That is, the metric developed by LC09 is entirely ineffective as a proxy for simulated sensitivity. LC09 have compared observations to models prescribed with incomplete forcings. The AMIP configuration in the model simulations used by LC09 have incomplete forcings. The AMIP protocol started off a test only of how an atmospheric model reacts to changes in ocean temperatures, and so models often only use the ocean temperature change when doing these kinds of experiments. However, over the period of this comparison, many elements – greenhouse gases, aerosols, the sun and specifically, volcanoes changed the radiative fluxes, and this needs to be taken into account. Some models did this in these experiments, but not all of them.For instance, the dominant source of variability in the reflected solar flux arises from aerosols associated with the eruption of Mount Pinatubo in June of 1991 yet all but 2 model simulations examined by LC09 omit such ",
+          "sha256_10": "4164a66952",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/Lindzen-Choi-2009-low-climate-sensitivity.htm",
+          "title": "Working out climate sensitivity from satellite measurements",
+          "tier": "C",
+          "text": "Working out climate sensitivity from satellite measurements Look up a Term Close Panel CLAM Bake Close Clams Climate Science Glossary Term Lookup Enter a term in the search box to find its definition. Settings Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off). Term Lookup Term: Define Settings Beginner Intermediate Advanced No Definitions Definition Life: 5 seconds 10 seconds 20 seconds 30 seconds 1 minute Until closed All IPCC definitions taken from Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Annex I, Glossary, pp. 941-954. Cambridge University Press. Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Skeptical Science New Research for Week #30 2026 Canada's boreal wildfires aren't just bad forest management Dangerous and historic wildfire smoke pollution event engulfs the U.S. and Canada The Strongest El Niño Ever 2026 SkS Weekly Climate Change & Global Warming News Roundup #29 Skeptical Science New Research for Week #29 2026 Home batteries could become the next must-have household appliance Fact brief - Do electric vehicles stop working in extreme heat? Deadly heat wave in France shows the future of climate risk 2026 SkS Weekly Climate Change & Global Warming News Roundup #28 Skeptical Science New Research for Week #28 2028 Six charts show how clean power was world’s largest source of new energy in 2025 Eastern U.S. broils after heat wave kills over 1,300 in Europe How climate change influences extreme weather 2026 SkS Weekly Climate Change & Global Warming News Roundup #27 Skeptical Science New Research for Week #27 2026 Climate Adam - Is Climate Change Ramping Up El Niño Risks? Fact brief - Are injuries from wind turbines common? How bad is AI for the environment? 2026 SkS Weekly Climate Change & Global Warming News Roundup #26 Skeptical Science New Research for Week #26 2026 What Americans can learn from London’s war on cars New Publication: Identifying Flawed Reasoning in Contrarian Claims about Climate Change The Merchants of Doubt are coming for Extreme Event Attribution science 2026 SkS Weekly Climate Change & Global Warming News Roundup #25 Cooking up the Climate Stripes, with Ed Hawkins Skeptical Science New Research for Week #25 2026 How ‘balcony solar’ could help fight rising utility costs Fact brief - Does solar energy need subsidies to compete with fossil fuels? Plateauing CO2 emissions have slowed atmospheric growth Archives Working out climate sensitivity from satellite measurements Link to this page What the science says... Lindzen's analysis has several flaws, such as only looking at data in the tropics. A number of independent studies using near-global satellite data find positive feedback and high climate sensitivity. Climate Myth... Lindzen and Choi find low climate sensitivity Climate feedbacks are estimated from fluctuations in the outgoing radiation budget from the latest version of Earth Radiation Budget Experiment (ERBE) nonscanner data. It appears, for the entire tropics, the observed outgoing radiation fluxes increase with the increase in sea surface temperatures (SSTs). The observed behavior of radiation fluxes implies negative feedback processes associated with relatively low climate sensitivity. This is the opposite of the behavior of 11 atmospheric models forced by the same SSTs. ( Lindzen & Choi 2009 ) Climate sensitivity is a measure of how much our climate responds to an energy imbalance. The most common definition is the change in global temperature if the amount of atmospheric CO2 was doubled. If there were no feedbacks, climate sensitivity would be around 1°C. But we know there are a number of feedbacks, both positive and negative. So how do we determine the net feedback? An empirical solution is to observe how our climate responds to temperature change. We have satellite measurements of the radiation budget and surface measurements of temperature. Putting the two together should give us an indication of net feedback. One paper that attempts to do this is On the determination of climate feedbacks from ERBE data (Lindzen & Choi 2009) . It looks at sea surface temperature in the tropics (20° South to 20° North) from 1986 to 2000. Specifically, it looked at periods where the change in temperature was greater than 0.2°C, marked by red and blue colors (Figure 1). Figure 1: Monthly sea surface temperature for 20° South to 20° North. Periods of temperature change greater than 0.2°C marked by red and blue ( Lindzen & Choi 2009 ). Lindzen et al also analysed satellite measurements of outgoing radiation over these periods. As short-term tropical sea surface temperatures are largely driven by the El Nino Southern Oscillation, the change in outward radiation offers an insight into how climate responds to changing temperature. Their analysis found that when it gets warmer, there was more outgoing radiation escaping to space. They concluded that net feedback is negative and our planet has a low climate sensitivity of about 0.5°C. Debunked by Trenberth However, a response to this paper, Relationships between tropical sea surface temperature and top-of-atmosphere radiation (Trenberth et al 2010) revealed a number of flaws in Lindzen's analysis. It turns out the low climate sensitivity result is heavily dependent on the choice of start and end points in the periods they analyse. Small changes in their choice of dates entirely change the result. Essentially, one could tweak the start and end points to obtain a",
+          "sha256_10": "b5a43380fa",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2009GL039628",
+          "title": "On the determination of climate feedbacks from ERBE data",
+          "tier": "C",
+          "text": "by RS Lindzen · 2009 · Cited by 163 — The observed behavior of radiation fluxes implies negative feedback processes associated with relatively low climate sensitivity. This is",
+          "sha256_10": "37244851ac",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/publication/227314777_On_the_observational_determination_of_climate_sensitivity_and_its_implications",
+          "title": "On the observational determination of climate sensitivity and its implications",
+          "tier": "C",
+          "text": "Lindzen and Choi (2011) find hitherto unaccounted negative feedback in relation to SST behavior, which reduces climate sensitivity",
+          "sha256_10": "cda07f04c6",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.imperial.ac.uk/media/imperial-college/grantham-institute/public/publications/evidence--submission-papers/Critique-of-Lindzen's-lecture.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/richard_lindzen_arg.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/argument.php?a=212&p=9",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Lindzen and Choi find low climate sensitivity",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:32:30.274767+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 25581,
+        "output_tokens": 10203
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 301,
+          "output_tokens": 1743
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4905,
+          "output_tokens": 1549
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5076,
+          "output_tokens": 1729
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4948,
+          "output_tokens": 1059
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5154,
+          "output_tokens": 1577
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5102,
+          "output_tokens": 2464
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 95,
+          "output_tokens": 82
+        }
+      ]
+    }
+  }
+}

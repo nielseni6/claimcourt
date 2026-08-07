@@ -1,0 +1,254 @@
+{
+  "claim_id": "climatefever_2117",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "Global sea level data shows that sea level rise has been increasing since 1880 while future sea level rise predictions are based on  physics, not statistics.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A negligible minority of contrarian commentators who reject standard tide gauge corrections, though their views lack scientific credibility.",
+      "A small number of contrarian commentators (e.g., Mörner, Parker) have questioned tide gauge corrections or claimed no acceleration, but their arguments have not withstood peer review and are contradicted by satellite, GRACE, and Argo data.",
+      "A small number of contrarian commentators (e.g., Mörner, Parker) questioning tide gauge corrections, and a minority of researchers advocating semi-empirical models who argue physics-based ice-sheet models may underestimate dynamic contributions — neither constitutes a credible challenge to the core claims."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Review of IPCC AR6 projection methodology and historical tide gauge and satellite altimetry reconstructions.",
+        "justification": "Multiple independent observational records confirm the acceleration of global mean sea level rise since the late 19th century, and modern consensus projections (such as those in IPCC AR6) primarily rely on process-based physical models rather than purely statistical extrapolations of past trends."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "A small number of contrarian commentators (e.g., Mörner, Parker) questioning tide gauge corrections, and a minority of researchers advocating semi-empirical models who argue physics-based ice-sheet models may underestimate dynamic contributions — neither constitutes a credible challenge to the core claims.",
+        "would_settle": "Already settled by consilient observational records (tide gauges, satellite altimetry, GRACE, Argo) and the documented methodology of IPCC assessments; further refinement would come from improved ice-sheet process modeling and longer satellite records.",
+        "justification": "Multiple independent datasets confirm accelerating global mean sea level rise since 1880, and IPCC projections are explicitly derived from process-based physics models, not statistical extrapolation of trends."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "A negligible minority of contrarian commentators who reject standard tide gauge corrections, though their views lack scientific credibility.",
+        "would_settle": "Continued satellite and tide-gauge monitoring confirming acceleration, and documentation of IPCC process-based modeling methodologies.",
+        "justification": "Observational data from multiple independent sources confirm that global sea level rise has accelerated since the late 19th century, and major scientific projections (like those of the IPCC) rely on process-based physical models rather than statistical extrapolations."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "A small number of contrarian commentators (e.g., Mörner, Parker) have questioned tide gauge corrections or claimed no acceleration, but their arguments have not withstood peer review and are contradicted by satellite, GRACE, and Argo data.",
+        "would_settle": "Tide gauge reconstructions (e.g., Dangendorf et al. 2019, Frederikse et al. 2020), satellite altimetry since 1993, and IPCC AR6 (2021) assessments already settle this; the observed acceleration is documented with high confidence, and IPCC projections are demonstrably process-based (CMIP6, ISMIP6, glacier models) rather than statistical extrapolations.",
+        "justification": "Both parts of the claim are well-supported by the scientific literature. Global mean sea level rise has accelerated from ~1.4 mm/yr (1901–1990) to ~3.7 mm/yr (2006–2018), with the acceleration signal robust since the late 1960s and consistent across tide gauges, satellite altimetry, and GRACE gravimetry. IPCC AR6 projections are primarily derived from physics-based process models, with statistical methods used only for emulation and uncertainty quantification, not as the core predictive framework."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "A consensus statement from a major scientific body (e.g., IPCC, WMO) retracting the observed acceleration or stating that future projections are primarily statistical extrapolations would overturn this.",
+        "justification": "The claim aligns with the high-confidence consensus of IPCC AR6 and multiple peer-reviewed studies: tide gauge and satellite data confirm acceleration since 1880, and future projections are fundamentally based on process-based physical models, not statistical extrapolation."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The claim is well-supported by multiple independent lines of evidence. For the first part: tide gauge reconstructions (e.g., Dangendorf et al. 2019, Frederikse et al. 2020) and satellite altimetry (since 1993) show global mean sea level (GMSL) rose ~1.4 mm/yr over 1901–1990, ~2.1 mm/yr over 1970–2015, and ~3.7 mm/yr over 2006–2018 (IPCC AR6, 2021). The acceleration since the late 1960s is assessed with high confidence. For the second part: IPCC AR6 sea level projections are primarily derived from process-based (physics-based) models — CMIP6 thermal expansion, ISMIP6/LARMIP-2 ice sheet models, glacier models — with structured expert judgment used only for low-likelihood, high-impact ice-sheet processes. Statistical emulators are employed for computational efficiency and uncertainty quantification, but the core projections are physics-driven, not statistical extrapolations of past trends.",
+      "dispute_summary": "No credible scientific body disputes the observed acceleration since 1880. A small number of contrarian commentators (e.g., Mörner, Parker) have questioned tide gauge corrections or claimed no acceleration, but their arguments have not withstood peer review and are contradicted by consilient satellite, gravimetric (GRACE), and Argo data. Regarding projections, a minority of researchers (e.g., some semi-empirical model proponents) argue that physics-based ice-sheet models may underestimate dynamic contributions, but this is a debate about model completeness within the physics-based framework, not a rejection of physics-based prediction. The IPCC process explicitly evaluates and incorporates such structural uncertainties.",
+      "belief_origin": "The belief that sea level rise has accelerated since 1880 originates from robust, multi-source observational records and is consistent across reconstructions. The belief that predictions are physics-based reflects the actual methodology of IPCC assessment reports (AR5, AR6), which center on process models. There is no significant divergence between belief and evidence; both claims align with the current scientific consensus.",
+      "dispute_credibility": 5.0,
+      "note": "While future projections are fundamentally physics-based, statistical methods (emulators, Bayesian calibration, expert elicitation) play supporting roles in uncertainty quantification and computational tractability. The claim's contrast of 'physics, not statistics' is accurate in the sense that projections are not simple statistical extrapolations of historical rates, but it slightly oversimplifies the methodological hybridity of modern assessment practice."
+    }
+  },
+  "manifest": {
+    "task": "Global sea level data shows that sea level rise has been increasing since 1880 while future sea level rise predictions are based on  physics, not statistics.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:21:15.554676+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4722,
+        "output_tokens": 5321
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 326,
+          "output_tokens": 1658
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 818,
+          "output_tokens": 132
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 861,
+          "output_tokens": 908
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 965,
+          "output_tokens": 642
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 878,
+          "output_tokens": 710
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 874,
+          "output_tokens": 1271
+        }
+      ]
+    }
+  }
+}

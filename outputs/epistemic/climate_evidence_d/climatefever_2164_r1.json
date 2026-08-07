@@ -1,0 +1,375 @@
+{
+  "claim_id": "climatefever_2164",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 3,
+    "claim": "Greenland has only lost a tiny fraction of its ice mass",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 4,
+      "true": 1
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "All tier-A scientific sources (NOAA Arctic Report Cards 2024 and 2025, NASA GRACE/GRACE-FO data, Wikipedia citing peer-reviewed literature) document substantial, accelerating ice mass loss — not a 'tiny fraction' in any meaningful scientific framing.",
+      "Overwhelming scientific consensus from NASA, NOAA, IPCC, and peer-reviewed glaciology literature (GRACE/GRACE-FO gravimetry, ICESat-2 altimetry, output glacier studies)",
+      "Overwhelming scientific consensus from satellite gravimetry (GRACE/GRACE-FO), IPCC assessments, and NOAA Arctic Report Cards showing Greenland has lost thousands of gigatons of ice since the late 1990s, with accelerating mass loss rates.",
+      "Scientific consensus (NASA, NOAA, IPCC) which documents massive, accelerating ice loss and its significant contribution to global sea-level rise."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Scientific consensus (NASA, NOAA, IPCC) which documents massive, accelerating ice loss and its significant contribution to global sea-level rise.",
+        "would_settle": "Any comprehensive glaciological assessment quantifying the rate, volume, and sea-level impact of Greenland's ice mass loss.",
+        "justification": "The claim uses minimizing rhetoric to downplay Greenland's ice loss, but reliable scientific sources establish that the ice sheet is shedding hundreds of gigatons of ice annually at an accelerating, historically unprecedented rate, making it a primary driver of global sea-level rise.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Overwhelming scientific consensus from NASA, NOAA, IPCC, and peer-reviewed glaciology literature (GRACE/GRACE-FO gravimetry, ICESat-2 altimetry, output glacier studies)",
+        "would_settle": "Already settled by multiple independent satellite missions (GRACE/GRACE-FO, ICESat-2) showing ~4,000–5,500 Gt lost since late 1990s with accelerating rate (~250–280 Gt/yr), making Greenland a leading contributor to sea-level rise (~0.7–1.0 mm/yr)",
+        "justification": "The claim uses a misleading 'tiny fraction' framing that compares recent absolute loss (~5,000 Gt, ~0.17% of total) to the entire ice sheet volume, ignoring that the loss rate has accelerated 2–5× since pre-industrial times, net loss has occurred every year since 1998, and Greenland is now the second-largest contributor to sea-level rise. All tier-A sources characterize this as substantial, accelerating mass loss, not a 'tiny' one.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Greenland's total ice sheet volume is about 2,900,000 cubic kilometers, representing 7.4 meters of potential sea level rise. Since 1972, it has lost only enough ice to contribute 1.4 cm to sea level rise, which is less than 0.2% of its total mass.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "All tier-A scientific sources (NOAA Arctic Report Cards 2024 and 2025, NASA GRACE/GRACE-FO data, Wikipedia citing peer-reviewed literature) document substantial, accelerating ice mass loss — not a 'tiny fraction' in any meaningful scientific framing.",
+        "would_settle": "Any authoritative measurement of cumulative Greenland ice mass loss (e.g., ~5,000+ Gt since the late 1990s per GRACE/GRACE-FO) and the accelerating rate (~219–266 Gt/yr average) settles this; the claim's 'tiny fraction' framing is not used in the scientific literature.",
+        "justification": "Multiple tier-A sources (NOAA 2024/2025, NASA GRACE/GRACE-FO) document Greenland losing on average ~219–266 Gt of ice per year, with net loss every year since 1998, at the fastest rate in at least 12,000 years. While recent losses are a small percentage of total ice volume, characterizing them as a 'tiny fraction' misrepresents the magnitude, acceleration, and significance of the loss — no peer-reviewed or consensus scientific source uses such framing.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Overwhelming scientific consensus from satellite gravimetry (GRACE/GRACE-FO), IPCC assessments, and NOAA Arctic Report Cards showing Greenland has lost thousands of gigatons of ice since the late 1990s, with accelerating mass loss rates.",
+        "would_settle": "The claim is already settled by extensive satellite data and scientific consensus; no additional evidence is needed.",
+        "justification": "The claim that Greenland has lost only a 'tiny fraction' of its ice mass is false. Evidence from NASA GRACE/GRACE-FO satellites (items 1, 2) and NOAA (item 3) shows Greenland has lost an average of ~219-266 Gt of ice per year since the early 2000s, totaling thousands of gigatons, and has experienced net annual mass loss every year since the late 1990s. This substantial, accelerating loss is a major contributor to global sea level rise.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There is no credible scientific support for the claim that Greenland has lost only a tiny fraction of its ice mass. While Greenland still contains roughly 2.85 million cubic kilometers of ice (so any recent loss is a small percentage of the total), this framing is misleading and not used in the scientific literature. No major glaciological body, peer-reviewed study, or consensus statement (IPCC, NASA, NSIDC, NOAA, GEUS) characterizes recent Greenland mass loss as 'tiny.' The claim appears to originate outside the scientific mainstream.",
+      "dispute_summary": "The overwhelming scientific consensus disputes this claim. GRACE and GRACE-FO satellite gravimetry (Velicogna et al., multiple Nature papers) has measured Greenland losing roughly 4,000–5,500+ gigatonnes of ice between the late 1990s and mid-2020s, with the rate accelerating from ~100 Gt/yr in the 1990s to ~250–280 Gt/yr in recent decades. Output glacier studies (Mouginot et al., King et al.) corroborate this. Greenland's contribution to global sea level rise is now estimated at ~0.7–1.0 mm/year, making it one of the largest single contributors. The IPCC AR6 (2021) and subsequent assessments treat substantial, accelerating Greenland mass loss as settled fact. Even studies showing year-to-year variability (e.g., a brief slowdown around 2017) confirm the long-term accelerating trend.",
+      "belief_origin": "The claim appears to be a product of climate change denial/skepticism discourse, often relying on (1) misleading framing that compares recent losses to total ice volume, (2) cherry-picking short-term fluctuations or single-year anomalies, (3) conflating surface mass balance variability with total mass loss, or (4) citing outdated pre-2000 estimates. It may also reflect motivated messaging from advocacy groups or commentators who oppose climate policy. There is no peer-reviewed scientific basis for characterizing recent Greenland mass loss as 'tiny' — the framing itself is rhetorical rather than empirical.",
+      "dispute_credibility": 4.0,
+      "note": "The claim is essentially the inverse of the scientific consensus. The 'disputing' side (i.e., mainstream climate science) is the settled consensus, and the claim itself has no credible scientific backing. A score of 4 reflects that while a small number of contrarian voices exist, their arguments are not supported by the glaciological literature and rely on rhetorical framing rather than empirical evidence. Any careful expert reviewer would reject this claim as misrepresenting the state of the science."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "Greenland ice sheet mass loss percentage",
+        "Greenland lost tiny fraction of ice mass fact check",
+        "Greenland total ice mass loss data",
+        "Greenland has only lost a tiny fraction of its ice mass debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:50:22.188441+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Greenland_ice_sheet",
+          "title": "Greenland ice sheet - Wikipedia",
+          "tier": "A",
+          "text": "Greenland ice sheet - Wikipedia Jump to content Coordinates : 76°42′N 41°12′W ﻿ / ﻿ 76.7°N 41.2°W ﻿ / 76.7; -41.2 From Wikipedia, the free encyclopedia Vast body of ice in Greenland, Northern Hemisphere \"Sermersuaq\" redirects here; not to be confused with Sermersooq . Greenland ice sheet Grønlands indlandsis Sermersuaq Interactive map of Greenland ice sheet Type Ice sheet Coordinates 76°42′N 41°12′W ﻿ / ﻿ 76.7°N 41.2°W ﻿ / 76.7; -41.2 [ 1 ] Area 1,710,000 km 2 (660,000 mi 2 ) [ 2 ] Length 2,400 km (1,500 mi) [ 1 ] Width 1,100 km (680 mi) [ 1 ] Thickness 1,673 m (5,489 ft) (average), 3,488 m (11,444 ft) (maximum) [ 2 ] The Greenland ice sheet is an ice sheet which forms the second-largest body of ice in the world. It is an average of 1,673 m (5,489 ft) thick and over 3,488 m (11,444 ft) thick at its maximum. [ 2 ] It is almost 2,900 kilometres (1,800 mi) long in a north–south direction, with a maximum width of 1,100 kilometres (680 mi) at a latitude of 77°N , near its northern edge. [ 1 ] The ice sheet covers 1,710,000 square kilometres (660,000 sq mi) , around 80% of the surface of Greenland , or about 12% of the area of the Antarctic ice sheet . [ 2 ] The term 'Greenland ice sheet' is often shortened to GIS or GrIS in scientific literature . [ 3 ] [ 4 ] [ 5 ] [ 6 ] Greenland has had major glaciers and ice caps for at least 18 million years, [ 7 ] but a single ice sheet first covered most of the island some 2.6 million years ago. [ 8 ] Since then, it has both grown [ 9 ] [ 10 ] and contracted significantly. [ 11 ] [ 12 ] [ 13 ] The oldest known ice on Greenland is about 1 million years old. [ 14 ] Due to anthropogenic greenhouse gas emissions , the ice sheet is now the warmest it has been in the past 1000 years, [ 15 ] and is losing ice at the fastest rate in at least the past 12,000 years. [ 16 ] Every summer, parts of the surface melt and ice cliffs calve into the sea. Normally the ice sheet would be replenished by winter snowfall, [ 4 ] but due to global warming the ice sheet is melting two to five times faster than before 1850, [ 17 ] and snowfall has not kept up since 1996. [ 18 ] If the Paris Agreement goal of staying below 2 °C (3.6 °F) is achieved, melting of Greenland ice alone would still add around 6 cm ( 2 + 1 ⁄ 2 in) to global sea level rise by the end of the century. If there are no reductions in emissions, melting would add around 13 cm (5 in) by 2100, [ 19 ] : 1302 with a worst-case of about 33 cm (13 in) . [ 20 ] For comparison, melting has so far contributed 1.4 cm ( 1 ⁄ 2 in) since 1972, [ 21 ] while sea level rise from all sources was 15–25 cm (6–10 in) between 1901 and 2018. [ 22 ] : 5 If all 2,900,000 cubic kilometres (696,000 cu mi) of the ice sheet were to melt, it would increase global sea levels by ~ 7.4 m (24 ft) . [ 2 ] Global warming between 1.7 °C (3.1 °F) and 2.3 °C (4.1 °F) would likely make this melting inevitable. [ 6 ] However, 1.5 °C (2.7 °F) would still cause ice loss equivalent to 1.4 m ( 4 + 1 ⁄ 2 ft) of sea level rise, [ 23 ] and more ice will be lost if the temperatures exceed that level before declining. [ 6 ] If global temperatures continue to rise, the ice sheet will likely disappear within 10,000 years. [ 24 ] [ 25 ] At very high warming, its future lifetime goes down to around 1,000 years. [ 20 ] Beneath the Greenland ice sheet are mountains and lake basins. Description [ edit ] See also: Greenland Ice Sheet Project and Greenland ice core project Greenland ice sheet as seen from space A narrated tour about Greenland's ice sheet. Ice sheets form through a process of glaciation , when the local climate is sufficiently cold that snow is able to accumulate from year to year. As the annual snow layers pile up, their weight gradually compresses the deeper levels of snow to firn and then to solid glacier ice over hundreds of years. [ 13 ] Once the ice sheet formed in Greenland, its size remained similar to its current state. [ 26 ] However, there have been 11 periods in Greenland's history when the ice sheet extended up to 120 km (75 mi) beyond its current boundaries; with the last one around 1 million years ago. [ 9 ] [ 10 ] The weight of the ice causes it to slowly \"flow\", unless it is stopped by a sufficiently large obstacle, such as a mountain . [ 13 ] Greenland has many mountains near its coastline , which normally prevent the ice sheet from flowing further into the Arctic Ocean . The 11 previous episodes of glaciation are notable because the ice sheet grew large enough to flow over those mountains. [ 9 ] [ 10 ] Nowadays, the northwest and southeast margins of the ice sheet are the main areas where there are sufficient gaps in the mountains to enable the ice sheet to flow out to the ocean through outlet glaciers . These glaciers regularly shed ice in what is known as ice calving . [ 27 ] Sediment released from calved and melting ice sinks accumulates on the seafloor, and sediment cores from places such as the Fram Strait provide long records of glaciation at Greenland. [ 7 ] Geological history [ edit ] The pattern of ice flows at the Greenland ice sheet, with arrows pointing to outlet glaciers where ice calving occurs [ 28 ] Timeline of the ice sheet's formation from 2.9 to 2.6 million years ago [ 3 ] While there is evidence of large glaciers in Greenland for most of the past 18 million years, [ 7 ] these ice bodies were probably similar to various smaller modern examples, such as Maniitsoq and Flade Isblink , which cover 76,000 and 100,000 square kilometres (29,000 and 39,000 sq mi) around the periphery. Conditions in Greenland were not initially suitable for a single coherent ice sheet to develop, but this began to change around 10 million years ago , during the middle Miocene , when the two passive continental margins which now form the uplands of West and East Greenland experienced uplift , and ultimately formed the upper planation surface at a height of 2000 to 3000 meter above sea level . [ 29 ] [ 30 ] Later uplift, during the Pliocene , ",
+          "sha256_10": "462e03dc8a",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://arctic.noaa.gov/report-card/report-card-2025/greenland-ice-sheet-2025",
+          "title": "Greenland Ice Sheet - NOAA Arctic",
+          "tier": "A",
+          "text": "Greenland Ice Sheet - NOAA Arctic Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Skip to content Arctic Report Card: Update for 2025 Twenty years of tracking rapid Arctic warming and change Archive of Previous Arctic Report Cards Greenland Ice Sheet Arctic Report Card 2025 2025 Headlines and Overview Executive Summary Videos and Animations Contact Vital Signs Surface Air Temperature Precipitation Terrestrial Snow Cover Greenland Ice Sheet Sea Ice Sea Surface Temperature Arctic Ocean Primary Productivity: The Response of Marine Algae to Climate Warming and Sea Ice Decline Tundra Greenness Other Indicators Glaciers and Ice Caps Outside Greenland Atlantification of the Arctic Ocean Warming Waters and Borealization: Restructuring Ecosystem Dynamics in the Northern Bering and Chukchi Seas, 2002-2022 Frostbites Weaving the Seen and Unseen: Stewarding the Arctic Means Sustaining Indigenous Monitoring Rusting Rivers: Assessing the Causes and Consequences in Alaska and Across the Arctic 20th Anniversary Assessing the State of the Arctic Observing Network: Strengths, Gaps and Risks to Systems that Track Arctic Change AMAP and the Arctic Report Card: A Collaboration that is 20 Years Strong More Information About Arctic Report Card 2025 Report Card Full PDF Arctic Report Card Data Dashboard Arctic Report Card Data Portal Authors and Affiliations References Arctic Report Card Educational Resource Kit Arctic Report Card Photo Contest AGU Report Card Press Conference DOI: 10.25923/rbsh-t897 K. Poinar 1 , J. E. Box 2 , B. E. Smith 3 , T. G. Askjaer 4 , T. L. Mote 5 , B. D. Loomis 6 , B. C. Medley 6 , K. D. Mankoff 7,8 , and R. S. Fausto 2 1 University at Buffalo, Buffalo, NY, USA 2 Geological Survey of Denmark and Greenland, Copenhagen, Denmark 3 University of Washington, Seattle, WA, USA 4 Danish Meteorological Institute, Copenhagen, Denmark 5 Department of Geography, University of Georgia, Athens, GA, USA 6 Goddard Space Flight Center, NASA, Greenbelt, MD, USA 7 Goddard Institute for Space Studies, NASA, New York, NY, USA 8 Autonomic Integra, New York, NY, USA Headlines The mass balance of the Greenland Ice Sheet for 2025 was -129 ± 50 Gt, showing less loss than the 2003-24 annual average of -219 ± 16 Gt but continuing the long-term trend of net loss. Above-average snowfall and below-average melt, despite above-average ice discharge (all compared to the 1991-2020 average), contributed to the ice sheet losing less mass this year than typical. This loss of ice contributes to global sea-level rise, alters regional ocean circulation in the North Atlantic, and changes nutrient levels in local marine food webs. Sustained, routine measurement of the mass balance of the Greenland Ice Sheet is crucial for understanding current changes and projecting future changes, which support effective local to global planning and adaptation. Introduction The Greenland Ice Sheet is susceptible to climate change. Total loss of the Greenland Ice Sheet would raise global sea levels by approximately seven meters (Morlighem et al. 2017). Greenland ice loss affects human societies and environments globally, including through coastal erosion, saltwater intrusion, habitat change, tidal flooding, heightened storm surges, and permanent seawater inundation. Local and regional impacts of negative Greenland Ice Sheet mass balance include potential disruption of North Atlantic thermohaline circulation, which portends local Arctic sea ice expansion and northern European cooling (van Westen et al. 2024). Enhanced runoff also changes nutrient fluxes into marine environments, affecting marine food webs and fisheries (Hendry et al. 2019). Net loss of ice from the Greenland Ice Sheet has occurred every year since the late 1990s (Mouginot et al. 2019; Mankoff et al. 2020; Fig. 1a). We summarize the observed mass change and the factors driving it for 2025. Fig. 1. (a) Full observational record of the mass balance of the Greenland Ice Sheet from GRACE/GRACE-FO (blue) and ICESat-2 (green), with measurement uncertainties shaded. (b) Mass balance over the 2025 mass balance year (GRACE-FO, blue) and through 2 April (ICESat-2, green) (bold lines) and 2003-24 (thinner lines). (c) Histogram of annual mass balance from 2003-24 from GRACE/GRACE-FO, with the GRACE-FO 2025 mass balance of -129 ± 50 Gt in black. Ice-sheet mass balance The Greenland Ice Sheet gains mass primarily through snowfall and loses it primarily through runoff and ice discharge (calving of icebergs and melting of glacier marine termini) into the ocean. The sum of these quantities (and including other minor mass change contributors) is the ice-sheet mass balance: the net gain or loss of ice over a period, typically one year. We report on the 2025 mass balance year, 1 September 2024 through 31 August 2025. The Gravity Recovery and Climate Experiment Follow-on (GRACE-FO) satellite mission measured a 2025 mass balance of -129 ± 50 Gt (Fig. 1b). The observed mass balance was less negative than the 2003-24 annual average measured by GRACE/GRACE-FO of -219 ± 16 Gt (mean ± 1 st. dev.; Fig. 1c). The Ice, Cloud, and land Elevation Satellite-2 (ICESat-2) mission measures the surface height of the ice sheet over time, which we convert to mass change. Adequate data were not available to evaluate the full 2025 mass balance year. From 1 September 2024 to 2 April 2025, however, this ICESat-2 method measured a mass balance of -2 ± 56 Gt (mean ± 1 st. dev.; Fig. 1b), which underestimates the annual loss because the period does not include the melt season. The ICESat-2 partial-year mass balance is 102 Gt below the independent GRACE-FO measurement over the same time period (Fig. 1b) and is slightly below the ICESat-2 1 September-2 April average of +21 ± 40 Gt (mean ± 1 st. dev)",
+          "sha256_10": "9f3562100f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://svs.gsfc.nasa.gov/31156",
+          "title": "Greenland Ice Mass Loss 2002-2025",
+          "tier": "A",
+          "text": "NASA SVS | Greenland Ice Mass Loss 2002-2025 Greenland Ice Mass Loss 2002-2025 Released Friday, March 8, 2024 Last updated Thursday, December 11, 2025 at 7:56 PM EST ID: 31156 View full credits The mass of the Greenland ice sheet has rapidly declined in the last several years due to surface melting and iceberg calving. Research based on observations from the Gravity Recovery and Climate Experiment (GRACE) satellites (2002-2017) and GRACE Follow-On (since 2018 - ) indicates that between 2002 and 2025, Greenland shed approximately 264 gigatons of ice per year, causing global sea level to rise by 0.03 inches (0.8 millimeters) per year. These images, created from GRACE and GRACE-FO data, show changes in Greenland ice mass since 2002. Orange and red shades indicate areas that lost ice mass, while light blue shades indicate areas that gained ice mass. White indicates areas where there has been very little or no change in ice mass since 2002. In general, higher-elevation areas near the center of Greenland experienced little to no change, while lower-elevation and coastal areas experienced over 20 feet (6 meters) of ice mass loss (expressed in equivalent-water-height; dark red) over this 21-year period. The largest mass decreases occurred along the West Greenland coast. T he average flow lines (grey; created from satellite radar interferometry) of Greenland’s ice converge into the locations of prominent outlet glaciers, and coincide with areas of highest mass loss. This supports other observations that warming ocean waters around Greenland play a key role in contemporary ice mass loss. Animation showing Greenland icesheet mass losses between 2002 and 2023. Has superimposed ice sheet velocity streamlines. Download Movies gris_200204-202503_black_with_vel_1080p25.mp4 (1920x1080) [12.8 MB] gris_200204-202503_black_with_vel_2160p25.mp4 (3840x2160) [30.2 MB] Images gris_202503_black_with_vel.jpg (960x540) [121.3 KB] gris_202503_black_with_vel.png (1920x1080) [917.7 KB] gris_202503_black_with_vel.tif (3840x2160) [3.0 MB] Animation showing Greenland icesheet mass losses between 2002 and 2025. Has superimposed ice sheet velocity streamlines. Animation showing Greenland icesheet mass losses between 2002 and 2023. Download Movies gris_200204-202503_black_1080p6.mp4 (1920x1080) [1.7 MB] gris_200204-202503_black_2160p6.mp4 (3840x2160) [5.6 MB] Images gris_202503_black.jpg (960x540) [110.1 KB] gris_202503_black.png (1920x1080) [743.5 KB] gris_202503_black.tif (3840x2160) [2.3 MB] Animation showing Greenland icesheet mass losses between 2002 and 2025. Greenland icesheet anomaly on a white background. Download Movies gris_200204-202503_white_1080p6.mp4 (1920x1080) [1.7 MB] gris_200204-202503_white_2160p6.mp4 (3840x2160) [5.6 MB] Images gris_202503_white.jpg (960x540) [110.0 KB] gris_202503_white.png (1920x1080) [746.8 KB] gris_202503_white.tif (3840x2160) [2.3 MB] Greenland icesheet anomaly on a white background. For More Information See https://grace.jpl.nasa.gov Earth Climate Indicators Cryosphere Cryospheric Indicators Earth Science Glacier Mass Balance/Ice Sheet Mass Balance Glaciers/Ice Sheets Grace GRACE-FO Greenland HDTV Hyperwall Ice Growth/Melt Ice Sheets Location Terrestrial Hydrosphere Credits Please give credit for this item to: NASA and JPL/Caltech Scientist Felix W. Landerer (NASA/JPL CalTech) Visualizer Marit Jentoft-Nilsen (Global Science and Technology, Inc.) Missions This page is related to the following missions: Gravity Recovery and Climate Experiment (GRACE) Gravity Recovery and Climate Experiment Follow-on (GRACE-FO) Datasets used Monthly Surface Mass Anomalies [GRACE and GRACE-FO] ID: 1113 Dates used: 04/2002 - 07/2021 Gravity Recovery and Climate Experiment (GRACE) and GRACE Follow-On (FO) Monthly Surface Mass Anomalies See all pages that use this dataset Note: While we identify the data sets used on this page, we do not store any further details, nor the data sets themselves on our site. Related ID: 31158 Visualization Antarctic Ice Mass Loss 2002-2025 ID: 31166 Visualization GRACE and GRACE-FO polar ice mass loss Older Versions ID: 30879 Hyperwall Visual Greenland Ice Loss 2002-2016 Used as a Source In ID: 31168 Hyperwall Visual What NASA Knows from Decades of Earth System Observations Release date This page was originally published on Friday, March 8, 2024. This page was last updated on Thursday, December 11, 2025 at 7:56 PM EST. You may also like... No results. An error occurred. Please reload this page and try again.",
+          "sha256_10": "7ba43608aa",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://arctic.noaa.gov/report-card/report-card-2024/greenland-ice-sheet-2024",
+          "title": "Greenland Ice Sheet - NOAA Arctic",
+          "tier": "A",
+          "text": "Greenland Ice Sheet - NOAA Arctic Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Skip to content Arctic Report Card: Update for 2024 The rapid pace and complexity of Arctic change demand new and strengthened Arctic adaptation and global reductions of fossil fuel pollution Archive of previous Arctic Report Cards Greenland Ice Sheet Arctic Report Card 2024 Home 2024 Headlines Executive Summary Videos and Animations Contact Vital Signs Surface Air Temperature Precipitation Terrestrial Snow Cover Greenland Ice Sheet Sea Ice Sea Surface Temperature Arctic Ocean Primary Productivity: The Response of Marine Algae to Climate Warming and Sea Ice Decline Tundra Greenness Other Indicators Migratory Tundra Caribou in a Warmer Climate Arctic Terrestrial Carbon Cycling Ice Seals of Alaska Frostbites The Original Researchers: Hunters are Scientists Deserving Sustained Support More Information About Arctic Report Card 2024 Report Card Full PDF Arctic Report Card Data Portal Authors and Affiliations References Graphics from Climate.gov NOAA Press Release ARC 2024 Constituent Briefing AGU Report Card Press Conference DOI: 10.25923/njxd-b82 K. Poinar 1 , J. E. Box 2 , T. L. Mote 3 , B. D. Loomis 4 , B. E. Smith 5 , B. C. Medley 4 , T. G. Askjaer 6 , K. D. Mankoff 7,8 , R. S. Fausto 2 , and M. Tedesco 9 1 University at Buffalo, Buffalo, NY, USA 2 Geological Survey of Denmark and Greenland, Copenhagen, Denmark 3 Department of Geography, University of Georgia, Athens, GA, USA 4 Goddard Space Flight Center, NASA, Greenbelt, MD, USA 5 University of Washington, Seattle, WA, USA 6 Danish Meteorological Institute, Copenhagen, Denmark 7 Goddard Institute of Space Studies, NASA, New York, NY, USA 8 Autonomic Integra, New York, NY, USA 9 Lamont-Doherty Earth Observatory, Columbia Climate School, Columbia University, Palisades, NY, USA Headlines The Greenland Ice Sheet lost 55 ± 35 Gt of mass in 2024, the lowest annual ice loss since 2013. This occurred due to above-average snowfall and below-average melting and despite higher glacier flow rates than the 1991-2020 average. Persistent summertime low pressure over southern Greenland and Iceland promoted northerly winds along western Greenland, snowfall, cloudiness, and cool conditions that limited ice melt. Flow rates of ice into the ocean in 2024 were substantially above the 1991-2020 average, despite moderate slowing since 2022. Introduction The Greenland Ice Sheet contains the equivalent of 7.4 meters of global sea level rise, currently frozen atop the world’s largest island (Morlighem et al. 2017). Ice sheet mass loss affects human and natural environments worldwide through coastal erosion, saltwater intrusion, habitat loss, heightened storm surges, tidal flooding, and permanent inundation. The Greenland Ice Sheet has experienced net-annual mass loss for 27 years running, for every year since 1998 (Poinar et al. 2023). It is currently the second largest contributor to sea-level rise, after ocean water thermal expansion due to warming (Zemp et al. 2019). We summarize the mass changes for the 2024 mass balance year, 1 September 2023 through 31 August 2024, and discuss influential factors. Ice-sheet mass balance The Greenland Ice Sheet gains mass chiefly from snow accumulation and loses mass through meltwater runoff and discharge of solid ice into the ocean (i.e., calving icebergs). The sum of these quantities is the ice-sheet mass balance: the net gain or loss of ice, usually summarized over a mass balance year. From 1 September 2023 to 31 August 2024, the GRACE-FO (Gravity Recovery and Climate Experiment Follow-on) satellite mission measured an ice-sheet mass balance of -55 ± 35 Gt (mean ± 1 st. dev.), the third-lowest amount of annual ice loss in the 23-year GRACE/GRACE-FO observational record (Fig. 1a). The 2002-23 average annual mass balance (September-August) measured by GRACE/GRACE-FO was -266 ± 16 Gt (Fig. 1b). The 2024 mass balance was more than 1 st. dev. above average. Fig. 1. (a) Observed mass balance of the Greenland Ice Sheet over 2002-24 from GRACE/GRACE-FO (black) and 2019-24 from ICESat-2 (green), with associated uncertainties (shaded). (b) Annual mass balance for 2002-23 (GRACE/GRACE-FO, thin black lines) and 2019-23 (ICESat-2, thin green lines) with the full 2024 mass balance year (GRACE-FO) and the 2024 mass balance year through 1 April (ICESat-2) in bold. ICESat-2 measures ice-sheet surface height, from which we infer ice-sheet mass balance from 1 September 2023 through 1 April 2024, a 214-day period that ends before the onset of the melt season (Fig. 1b). The ICESat-2 and GRACE-FO mass balances through 1 April 2024 agree within 7 Gt (4%). Surface mass balance The sum of snow accumulation and meltwater runoff is termed surface mass balance (SMB) and is primarily responsive to snow accumulation, air temperature, albedo, snow cover, and bare-ice area. We summarize observations that influenced SMB over the 2024 mass balance year and report them relative to the 1991-2020 climatology. Snow accumulation Following Vandecrux et al. (2023), we integrate surface height data observed at ten inland automatic weather stations from September 2023 through June 2024 to estimate snow accumulation up to the start of the melt season (Fig. 2). Above-average pre-melt snow accumulation is evident at eight sites, with the largest positive anomalies observed across the southern ice sheet; below-average snow accumulation was observed only at two northeastern sites. These two sites contrast with coastal observations at Station Nord (location shown in Fig. 2), where the highest winter snowfall was recorded in the period of observations beginning in 1961. In Southeast Greenland, the Tasiilaq station (location shown in Fig. 2) recorded its second-hi",
+          "sha256_10": "8b0ff17f72",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reuters.com/business/environment/scientists-reveal-how-greenland-ice-sheet-has-shrunk-over-past-four-decades-2024-01-17",
+          "title": "Scientists reveal how Greenland Ice Sheet has shrunk over past four ...",
+          "tier": "A",
+          "text": "The Greenland Ice Sheet lost 5091 sq km (1930 sq miles) of area between 1985 and 2022, according to a study in the journal Nature published",
+          "sha256_10": "19fbabe735",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://climate.copernicus.eu/esotc/2025/greenland-ice-sheet",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/fact-brief-greenland.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.aei.org/op-eds/factchecking-politifact-on-greenlands-shrinking-ice",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://climate.copernicus.eu/climate-indicators/ice-sheets",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://environment.blogs.bristol.ac.uk/2014/03/17/the-controversy-of-the-greenland-ice-sheet",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://eos.org/articles/how-did-we-miss-20-of-greenlands-ice-loss",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Greenland has only lost a tiny fraction of its ice mass",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:51:11.951811+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 36566,
+        "output_tokens": 6349
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 439,
+          "output_tokens": 1000
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6766,
+          "output_tokens": 241
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7422,
+          "output_tokens": 2036
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6836,
+          "output_tokens": 745
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7567,
+          "output_tokens": 1047
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7438,
+          "output_tokens": 1067
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 98,
+          "output_tokens": 213
+        }
+      ]
+    }
+  }
+}

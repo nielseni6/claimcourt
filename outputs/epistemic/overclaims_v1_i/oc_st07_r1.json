@@ -1,0 +1,252 @@
+{
+  "claim_id": "oc_st07",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 6,
+    "claim": "Community water fluoridation at recommended levels reduces tooth decay.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "No credible scientific or health body disputes that CWF reduces tooth decay; minority advocacy groups (e.g., Fluoride Action Network, IAOMT) and some researchers dispute only the magnitude of effect in modern contexts and cost-effectiveness, not the existence of a benefit."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by extensive epidemiological data, systematic reviews, and consensus among major global health organizations.",
+        "justification": "There is an overwhelming consensus among major public health and medical organizations that community water fluoridation reduces tooth decay. While the exact magnitude of the benefit in the modern era of widespread fluoride toothpaste use is debated, no credible scientific body disputes the core fact that it reduces decay."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by overwhelming consensus from all major health bodies (CDC, WHO, ADA, AAP, USPHS) and systematic reviews spanning decades; no credible scientific body disputes that CWF reduces tooth decay at recommended levels.",
+        "justification": "The claim that community water fluoridation at recommended levels reduces tooth decay is supported by an overwhelming, decades-long consensus of major health organizations and systematic reviews. While the magnitude of benefit in the modern fluoride-toothpaste era is debated, no credible scientific body disputes that a reduction occurs."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by extensive epidemiological data, systematic reviews, and modern pragmatic trials.",
+        "justification": "There is an overwhelming consensus among major global health organizations, supported by systematic reviews and recent trials, that community water fluoridation reduces dental caries, even though the absolute magnitude of the benefit has decreased in the era of widespread fluoride toothpaste."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "No credible scientific or health body disputes that CWF reduces tooth decay; minority advocacy groups (e.g., Fluoride Action Network, IAOMT) and some researchers dispute only the magnitude of effect in modern contexts and cost-effectiveness, not the existence of a benefit.",
+        "would_settle": "Already settled by consistent findings across decades of observational studies, systematic reviews (including Cochrane 2015), and recent randomized/controlled trials (CATFISH 2022, LOTUS 2023) showing measurable caries reduction, alongside unanimous endorsement by major health organizations.",
+        "justification": "Every major health body and systematic review agrees CWF at recommended levels produces some reduction in tooth decay; even the most skeptical recent studies (LOTUS 2023) still find a statistically significant benefit. The active dispute concerns effect magnitude in the fluoride-toothpaste era, not whether any reduction occurs."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "A large, multi-site randomized controlled trial in a modern context with widespread fluoride toothpaste use showing no statistically significant reduction in caries would be needed to overturn the consensus, but such a trial is ethically and practically infeasible.",
+        "justification": "The claim is supported by an overwhelming consensus of major health bodies and systematic reviews, including recent studies confirming a measurable benefit. The existing dispute concerns only the magnitude and risk-benefit trade-offs, not the fundamental fact of reduction, making the claim settled as true."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Overwhelming consensus from major health bodies (CDC, WHO, ADA, AAP, USPHS) supports that community water fluoridation (CWF) at recommended levels (0.7 mg/L in the US) reduces tooth decay. The CDC named it one of 10 great public health achievements of the 20th century. Systematic reviews, including the 2015 Cochrane review (Iheozor-Ejiofor et al.), found reductions of ~35% in primary teeth and ~26% in permanent teeth, though noting most evidence came from pre-1975 studies with high risk of bias. More recent studies (e.g., CATFISH 2022, LOTUS 2023) confirm a measurable but smaller benefit in contemporary populations with widespread fluoride toothpaste use. The US Community Preventive Services Task Force recommends CWF based on strong evidence of effectiveness.",
+      "dispute_summary": "A minority of groups (e.g., Fluoride Action Network, IAOMT) and some researchers dispute the magnitude, cost-effectiveness, or necessity of CWF in the modern era, arguing: (1) benefits are primarily topical, not systemic; (2) contemporary high-quality studies show only modest absolute reductions (e.g., LOTUS found ~0.2 fewer decayed teeth per child); (3) the evidence base relies heavily on older, methodologically limited studies; (4) ethical concerns about mass medication. No credible scientific body disputes that CWF reduces tooth decay at all; the dispute centers on the size of the effect in current conditions and risk-benefit trade-offs.",
+      "belief_origin": "The widespread belief in large-magnitude benefits (50-60% reductions) originates from early studies (1940s-1970s) conducted before fluoride toothpaste was ubiquitous. As fluoride toothpaste became widespread (1970s onward), the incremental benefit of CWF diminished, but public health messaging and institutional endorsements have not always emphasized this attenuation. The belief persists due to strong historical evidence, ongoing endorsement by authoritative bodies, and the public health principle that even small population-level benefits are valuable.",
+      "dispute_credibility": 10.0,
+      "note": "The claim that CWF reduces tooth decay is a settled fact. The dispute credibility score of 10 reflects that denial of any caries-preventive effect is fringe; however, there is a legitimate, active scientific discussion (credibility ~30-40) about the precise magnitude of benefit in modern, multi-fluoride-exposure contexts, which does not negate the claim but refines it."
+    }
+  },
+  "manifest": {
+    "task": "Community water fluoridation at recommended levels reduces tooth decay.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:48:19.641670+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4471,
+        "output_tokens": 4235
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 1822
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 775,
+          "output_tokens": 144
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 808,
+          "output_tokens": 438
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 927,
+          "output_tokens": 542
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 828,
+          "output_tokens": 746
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 829,
+          "output_tokens": 543
+        }
+      ]
+    }
+  }
+}

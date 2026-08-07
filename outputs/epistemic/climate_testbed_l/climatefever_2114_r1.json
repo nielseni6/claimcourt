@@ -1,0 +1,258 @@
+{
+  "claim_id": "climatefever_2114",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Peer review process was corrupted",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 4,
+      "unresolvable": 1
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Defenders of the scientific establishment, including many journal editors and researchers, who argue the system is imperfect but self-correcting, not fundamentally corrupted.",
+      "Defenders of the scientific establishment, major publishers, and many researchers who argue peer review is imperfect and faces scaling challenges but is not fundamentally 'corrupted' — they point to self-correction via retractions, ongoing reforms (open peer review, registered reports, PubPeer), and the robustness of the vast majority of published research.",
+      "Defenders of the traditional peer review system, major publishers, and established scientific organizations",
+      "Many scientists, publishers, and meta-researchers who argue that while peer review has vulnerabilities and faces scaling challenges, it is not fundamentally 'corrupted' and remains a self-correcting standard.",
+      "Meta-researchers and scientific watchdogs who argue systemic corruption vs. scientific establishment defenders and publishers who characterize peer review as flawed but self-correcting and still the gold standard"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Many scientists, publishers, and meta-researchers who argue that while peer review has vulnerabilities and faces scaling challenges, it is not fundamentally 'corrupted' and remains a self-correcting standard.",
+        "would_settle": "An agreed-upon, quantifiable threshold defining what rate of compromised papers or systemic failures constitutes 'corruption' versus normal 'imperfection' across the decentralized global publishing ecosystem.",
+        "justification": "The claim applies a broad, normative label to a massive, decentralized global process, sparking active debate among experts over whether documented vulnerabilities represent a fundamentally broken system or an imperfect one that is actively self-correcting."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Meta-researchers and scientific watchdogs who argue systemic corruption vs. scientific establishment defenders and publishers who characterize peer review as flawed but self-correcting and still the gold standard",
+        "would_settle": "A consensus definition of 'corrupted' applied to a comprehensive, representative audit of peer-review outcomes showing the proportion of compromised vs. robust publications, or a sustained expert consensus that the term accurately describes the system's state",
+        "justification": "The claim uses a strong, value-laden term ('corrupted') that credible experts actively dispute; meta-scientists document serious systemic failures while establishment defenders argue the system remains functional and self-correcting, making this a live controversy rather than a settled fact."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Defenders of the traditional peer review system, major publishers, and established scientific organizations",
+        "would_settle": "A consensus definition of 'corruption' in peer review and a comprehensive, objective audit demonstrating that the majority of peer-reviewed literature is systematically compromised beyond utility.",
+        "justification": "The claim uses the highly subjective and value-laden term 'corrupted' to describe a complex, decentralized global system. While there is consensus on severe systemic vulnerabilities like paper mills and low inter-rater reliability, whether this constitutes 'corruption' or merely scaling challenges in an imperfect system is a matter of interpretation rather than settled fact."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Defenders of the scientific establishment, major publishers, and many researchers who argue peer review is imperfect and faces scaling challenges but is not fundamentally 'corrupted' — they point to self-correction via retractions, ongoing reforms (open peer review, registered reports, PubPeer), and the robustness of the vast majority of published research.",
+        "would_settle": "A clear, operational definition of 'corrupted' combined with a comprehensive meta-analysis quantifying the proportion of peer review activity involving actual corruption (paper mills, fake reviews, fraud) versus normal function, disaggregated by field, journal type, and time period.",
+        "justification": "The claim is sweeping, vague (past tense, no scope specified), and uses the loaded term 'corrupted,' which is itself contested. While documented instances of corruption exist — paper mills, fake peer review rings, predatory journals, and high-profile retractions — credible experts disagree on whether these systemic vulnerabilities amount to 'corruption' of the process as a whole or represent addressable imperfections in a self-correcting system. The framing conflates specific documented failures with a global judgment about the entire process."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Defenders of the scientific establishment, including many journal editors and researchers, who argue the system is imperfect but self-correcting, not fundamentally corrupted.",
+        "would_settle": "A consensus definition of 'corrupted' and a systematic, representative audit showing whether the majority of peer review outcomes are determined by factors other than scientific merit (e.g., fraud, cronyism) versus legitimate, if flawed, human judgment.",
+        "justification": "The claim uses a vague, absolute term ('corrupted') that is contested. While evidence of systemic failures (paper mills, low reliability) exists, credible experts dispute whether these failures constitute 'corruption' of the entire process or are manageable flaws in a self-correcting system, making the framing a live debate."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Critics, meta-researchers, and scientific watchdogs argue that the peer review process suffers from systemic vulnerabilities and failures. Evidence includes the rise of coordinated 'paper mills,' fake peer review rings, and predatory publishing practices that have bypassed traditional quality controls. Major publishers have recently retracted thousands of compromised papers (e.g., Wiley/Hindawi, Springer Nature). Additionally, studies in meta-science demonstrate low inter-rater reliability among reviewers, publication bias, and a failure to detect major methodological errors or outright fraud prior to publication.",
+      "dispute_summary": "Defenders of the scientific establishment argue that peer review is not fundamentally 'corrupted' but is an imperfect, human-run system facing modern scaling challenges. They contend that the system remains the gold standard for scientific vetting and is actively self-correcting, as demonstrated by the very retractions and investigations that uncover fraud. They argue that the vast majority of peer-reviewed research remains robust, and that ongoing reforms—such as open peer review, registered reports, and post-publication review platforms like PubPeer—are successfully addressing these vulnerabilities.",
+      "belief_origin": "Public and academic skepticism toward peer review has intensified due to the replication crisis, high-profile retractions during the COVID-19 pandemic (such as the Surgisphere papers in The Lancet and NEJM), and the commercialization of academic publishing, which has created financial incentives for open-access journals to maximize publication volume.",
+      "dispute_credibility": 75.0,
+      "note": "The debate hinges on semantics: critics use 'corrupted' to describe systemic commercial and structural failures, while defenders view these issues as serious but manageable challenges within a fundamentally necessary and salvageable system."
+    }
+  },
+  "manifest": {
+    "task": "Peer review process was corrupted",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:06:53.270023+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3673,
+        "output_tokens": 6286
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 286,
+          "output_tokens": 1465
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 632,
+          "output_tokens": 191
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 645,
+          "output_tokens": 857
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 782,
+          "output_tokens": 911
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 667,
+          "output_tokens": 667
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 661,
+          "output_tokens": 2195
+        }
+      ]
+    }
+  }
+}

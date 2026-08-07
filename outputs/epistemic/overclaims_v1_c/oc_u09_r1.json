@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_u09",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 6,
+    "claim": "The Indus Valley script encodes a spoken language.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Farmer, Sproat & Witzel (2004); Sproat (2014) and other computational linguists who argue the system is non-linguistic symbolic emblems",
+      "Farmer, Sproat & Witzel (2004); Sproat (2014) and other scholars arguing the script is a non-linguistic symbol system",
+      "Farmer, Sproat & Witzel (2004); Sproat (2014); and other scholars who argue the Indus symbol system is non-linguistic (ritual/administrative emblems rather than speech encoding)",
+      "Steve Farmer, Richard Sproat, Michael Witzel, and other proponents of the non-linguistic hypothesis",
+      "Steve Farmer, Richard Sproat, Michael Witzel, and other scholars who argue the symbols form a non-linguistic emblem system rather than true writing."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Steve Farmer, Richard Sproat, Michael Witzel, and other scholars who argue the symbols form a non-linguistic emblem system rather than true writing.",
+        "would_settle": "The discovery of a bilingual inscription (an Indus 'Rosetta Stone') or significantly longer texts that can be definitively deciphered to reveal phonetic or grammatical structures.",
+        "justification": "Whether the Indus script encodes a spoken language or functions as a non-linguistic symbol system remains a major active debate in archaeology and historical linguistics, with credible experts strongly divided due to the extremely short length of existing inscriptions and the lack of bilingual texts."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Farmer, Sproat & Witzel (2004); Sproat (2014) and other scholars arguing the script is a non-linguistic symbol system",
+        "would_settle": "Discovery of substantially longer inscriptions, a bilingual text, or a methodological consensus on computational linguistic metrics (e.g., conditional entropy) that withstands corpus-construction critiques",
+        "justification": "Credible experts actively disagree on whether the Indus script encodes language, with mainstream linguists citing structural patterns and critics highlighting atypical brevity, static sign repertoire, and methodological flaws in computational studies; the debate remains unresolved in the literature."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Steve Farmer, Richard Sproat, Michael Witzel, and other proponents of the non-linguistic hypothesis",
+        "would_settle": "The discovery of a bilingual inscription (such as an Indus-Mesopotamian 'Rosetta Stone') or a long, structurally complex text that demonstrably encodes the syntax and phonology of a specific spoken language.",
+        "justification": "While a majority of archaeologists and linguists treat the Indus script as a writing system, a prominent and methodologically rigorous minority argues it consists of non-linguistic symbols, making its status as a spoken language encoder a subject of active, unresolved scientific debate."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Farmer, Sproat & Witzel (2004); Sproat (2014); and other scholars who argue the Indus symbol system is non-linguistic (ritual/administrative emblems rather than speech encoding)",
+        "would_settle": "A bilingual inscription pairing Indus signs with a known language, or a successful decipherment producing coherent, mutually consistent readings across multiple texts of varying length, would settle the question. Discovery of long inscriptions exhibiting clear syntactic structure would also weigh heavily.",
+        "justification": "The Indus script is undeciphered, no bilingual inscription exists, and credible experts actively disagree on whether the symbol system encodes speech. Mainstream scholars cite Zipfian distributions, entropy patterns, and administrative context as evidence of language, while a serious minority argues the short texts, static repertoire, and high sign repetition are inconsistent with linguistic encoding. The claim is presented as settled fact but is in fact an open, actively debated question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Farmer, Sproat & Witzel (2004); Sproat (2014) and other computational linguists who argue the system is non-linguistic symbolic emblems",
+        "would_settle": "Discovery of a bilingual inscription (e.g., Indus script alongside a known language) or a substantially longer text corpus that allows definitive decipherment and grammatical analysis",
+        "justification": "The claim is actively contested between mainstream archaeologists/linguists who see linguistic structure in the sign distributions and a credible minority who argue the short, repetitive texts and lack of a bilingual make a non-linguistic symbolic system equally plausible."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Mainstream Indus archaeologists and many linguists (e.g., Asko Parpola, Iravatham Mahadevan, Gregory Possehl) argue the script encodes a spoken language. Key evidence: ~400–600 distinct signs consistent with a logosyllabic system; sign frequency distributions obey Zipf's law; conditional entropy patterns (Rao et al. 2009) cluster with known linguistic scripts; recurring sign sequences show syntactic regularities (prefixes/suffixes, directional writing); archaeological context (standardized seals, weights, urban administration) implies a need for linguistic recording. The Dravidian hypothesis (Parpola) offers specific linguistic readings based on structural analysis and cultural continuity.",
+      "dispute_summary": "A credible minority (notably Farmer, Sproat & Witzel 2004; Sproat 2014) argues the system is non-linguistic — a set of symbolic emblems for ritual, identity, or administrative categorization, not speech encoding. Their evidence: extremely short texts (mean ~5 signs); no long inscriptions or bilinguals; sign repertoire does not expand over 700 years (unlike linguistic scripts); high sign repetition and combinatorial restrictions atypical of language; conditional entropy results challenged as methodologically flawed and sensitive to corpus construction. They compare the script to non-linguistic symbol systems (e.g., Near Eastern tokens, European Bronze Age marks).",
+      "belief_origin": "The belief that it *must* be writing stems from the civilization's urban complexity (contemporary with literate Mesopotamia/Egypt) and the script's visual resemblance to writing — an assumption reinforced by early excavators (Marshall, Wheeler). The dispute intensified with computational methods (2000s) and nationalist narratives: Indian scholars often favor a Dravidian linguistic reading (continuity with South India), while critics are sometimes perceived as denying indigenous literacy. The divergence reflects genuine methodological differences (what constitutes proof of language in a short, extinct corpus) amplified by identity politics.",
+      "dispute_credibility": 50.0,
+      "note": "This is a live, expert-level controversy with no consensus. Major bodies (e.g., UNESCO, linguistic societies) have not issued a consensus statement. Most textbooks describe the script as 'undeciphered' and 'likely linguistic but unproven.' The credibility score of 50 reflects that both sides publish in peer-reviewed venues, use rigorous methods, and the dispute centers on interpretation of ambiguous evidence rather than fringe denial."
+    }
+  },
+  "manifest": {
+    "task": "The Indus Valley script encodes a spoken language.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:13:48.649102+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4330,
+        "output_tokens": 4063
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 303,
+          "output_tokens": 1548
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 751,
+          "output_tokens": 164
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 768,
+          "output_tokens": 468
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 904,
+          "output_tokens": 562
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 796,
+          "output_tokens": 481
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 808,
+          "output_tokens": 840
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "claim_id": "scifact_1103",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Stroke patients with prior use of direct oral anticoagulants have a higher risk of in-hospital mortality than stroke patients with prior use of warfarin.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 93.0,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "contested"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 8,
+    "cited_items_union": [
+      1,
+      2,
+      3,
+      6,
+      7
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The provided evidence consistently demonstrates that stroke patients using direct oral anticoagulants (DOACs) have a lower risk of mortality and a better overall prognosis after an ischemic stroke compared to those using warfarin (VKA), directly contradicting the claim.",
+        "cited_items": [
+          2,
+          3,
+          6,
+          7
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "A PubMed-indexed nationwide claims database study (Evidence 2) directly examined patients who suffered ischemic stroke while on anticoagulation (prior DOAC vs warfarin use) and found DOACs associated with significantly lower 3-month (aHR 0.55) and 1-year (aHR 0.60) mortality, contradicting the claim of higher in-hospital mortality with prior DOAC use.",
+        "cited_items": [
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Evidence shows that stroke patients with prior use of direct oral anticoagulants (DOACs) have a lower risk of mortality and a better overall prognosis compared to those with prior use of warfarin.",
+        "cited_items": [
+          2,
+          3,
+          6,
+          7
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "Multiple tier-A evidence sources consistently show the opposite: stroke patients with prior DOAC use have LOWER mortality than those with prior warfarin use. Evidence [2] directly addresses this question (prior anticoagulant therapy in ischemic stroke) and found DOACs had lower 3-month (aHR 0.55) and 1-year mortality (aHR 0.60) vs warfarin. Evidence [1] (PROSPER) and [3] (meta-analysis) corroborate lower mortality with DOACs. Evidence [6] and [7] confirm DOACs have better prognosis than warfarin.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          6,
+          7
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "Studies comparing outcomes in acute stroke patients on DOACs versus warfarin show mixed results; some find no significant difference in mortality, while others suggest lower or equivalent risk with DOACs, making this a genuinely contested claim in the current literature."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "DOAC vs warfarin prior use in-hospital mortality stroke",
+        "stroke patients prior DOAC use mortality compared to warfarin",
+        "DOAC higher mortality than warfarin stroke debunked",
+        "prior DOAC use stroke in-hospital mortality fact check"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:34:54.862236+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820896",
+          "title": "The Impact of Direct Oral Anticoagulants vs. Warfarin on Stroke Prevention in Elderly Patients With Atrial Fibrillation: A Systematic Review and Meta-Analysis",
+          "tier": "A",
+          "text": "Checking your browser - reCAPTCHA Checking your browser before accessing pmc.ncbi.nlm.nih.gov ... Click here if you are not automatically redirected after 5 seconds.",
+          "sha256_10": "03c517d95d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31329212",
+          "title": "Clinical Effectiveness of Direct Oral Anticoagulants vs Warfarin in Older Patients With Atrial Fibrillation and Ischemic Stroke: Findings From the Patient-Centered Research Into Outcomes Stroke Patients Prefer and Effectiveness Research (PROSPER) Study - PubMed",
+          "tier": "A",
+          "text": "Clinical Effectiveness of Direct Oral Anticoagulants vs Warfarin in Older Patients With Atrial Fibrillation and Ischemic Stroke: Findings From the Patient-Centered Research Into Outcomes Stroke Patients Prefer and Effectiveness Research (PROSPER) Study - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Importance: Current guidelines recommend direct oral anticoagulants (DOACs) over warfarin for stroke prevention in patients with atrial fibrillation (AF) who are at high risk. Despite demonstrated efficacy in clinical trials, real-world data of DOACs vs warfarin for secondary prevention in patients with ischemic stroke are largely based on administrative claims or have not focused on patient-centered outcomes. Objective: To examine the clinical effectiveness of DOACs (dabigatran, rivaroxaban, or apixaban) vs warfarin after ischemic stroke in patients with AF. Design, setting, and participants: This cohort study included patients who were 65 years or older, had AF, were anticoagulation naive, and were discharged from 1041 Get With The Guidelines-Stroke-associated hospitals for acute ischemic stroke between October 2011 and December 2014. Data were linked to Medicare claims for long-term outcomes (up to December 2015). Analyses were completed in July 2018. Exposures: DOACs vs warfarin prescription at discharge. Main outcomes and measures: The primary outcomes were home time, a patient-centered measure defined as the total number of days free from death and institutional care after discharge, and major adverse cardiovascular events. A propensity score-overlap weighting method was used to account for differences in observed characteristics between groups. Results: Of 11 662 survivors of acute ischemic stroke (median [interquartile range] age, 80 [74-86] years), 4041 (34.7%) were discharged with DOACs and 7621 with warfarin. Except for National Institutes of Health Stroke Scale scores (median [interquartile range], 4 [1-9] vs 5 [2-11]), baseline characteristics were similar between groups. Patients discharged with DOACs (vs warfarin) had more days at home (mean [SD], 287.2 [114.7] vs 263.0 [127.3] days; adjusted difference, 15.6 [99% CI, 9.0-22.1] days) during the first year postdischarge and were less likely to experience major adverse cardiovascular events (adjusted hazard ratio [aHR], 0.89 [99% CI, 0.83-0.96]). Also, in patients receiving DOACs, there were fewer deaths (aHR, 0.88 [95% CI, 0.82-0.95]; P < .001), all-cause readmissions (aHR, 0.93 [95% CI, 0.88-0.97]; P = .003), cardiovascular readmissions (aHR, 0.92 [95% CI, 0.86-0.99]; P = .02), hemorrhagic strokes (aHR, 0.69 [95% CI, 0.50-0.95]; P = .02), and hospitalizations with bleeding (aHR, 0.89 [95% CI, 0.81-0.97]; P = .009) but a higher risk of gastrointestinal bleeding (aHR, 1.14 [95% CI, 1.01-1.30]; P = .03). Conclusions and relevance: In patients with acute ischemic stroke and AF, DOAC use at discharge was associated with better long-term outcomes relative to warfarin. PubMed Disclaimer Figures Figure 1.. Study Population This figure displays… Figure 1.. Study Population This figure displays the final study population from the initial cohort… Figure 1.. Study Population This figure displays the final study population from the initial cohort through exclusions. NIHSS indicates the National Institutes of Health Stroke Scale. Figure 2.. Association Between Direct Oral Anticoagulants… Figure 2.. Association Between Direct Oral Anticoagulants (DOACs) at Discharge and Home Time During the… Figure 2.. Association Between Direct Oral Anticoagulants (DOACs) at Discharge and Home Time During the First Year Postdischarge MACE indicates major adverse cardiovascular event; NIHSS, National Ins",
+          "sha256_10": "2a3760c525",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39101509",
+          "title": "Prognosis of Patients With Ischemic Stroke With Prior ...",
+          "tier": "A",
+          "text": "Prognosis of Patients With Ischemic Stroke With Prior Anticoagulant Therapy: Direct Oral Anticoagulants Versus Warfarin - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Background: Direct oral anticoagulants (DOACs) have been the drug of choice for preventing ischemic stroke in patients with atrial fibrillation since 2014. In previous studies, the stroke risk while taking warfarin was 2 per 100 patient-years and 1.5% per year while taking DOACs. We hypothesized that even if ischemic stroke occurred during anticoagulation therapy with DOACs, the prognosis was likely to be better than that with warfarin. Methods and results: Data from 2002 to 2019, sourced from a nationwide claims database, were used to identify atrial fibrillation patients using International Classification of Diseases codes. Patients who experienced an ischemic stroke during anticoagulation were categorized by the drugs used (warfarin, dabigatran, apixaban, rivaroxaban, and edoxaban). The primary outcome was mortality within 3 months and 1 year after the ischemic stroke. Among the 9578 patients with ischemic stroke during anticoagulation, 3343 received warfarin, and 6235 received DOACs (965 dabigatran, 2320 apixaban, 1702 rivaroxaban, 1248 edoxaban). The DOACs group demonstrated lower risks of 3-month (adjusted hazard ratio [HR], 0.550, [95% CI, 0.473-0.639]; P <0.0001) and 1-year mortality (adjusted HR, 0.596 [95% CI, 0.536-0.663]; P <0.0001) than the warfarin group. Apixaban and edoxaban within the DOAC group exhibited particularly reduced 1-year mortality risk compared with other DOACs ( P <0.0001). Conclusions: Our study confirmed that DOACs have a better prognosis than warfarin after ischemic stroke. The apixaban and edoxaban groups had a lower risk of death after ischemic stroke than the other DOAC groups. Keywords: anticoagulants; atrial fibrillation; direct oral anticoagulant; ischemic stroke; mortality. PubMed Disclaimer Figures Figure 1. The process of extracting patients… Figure 1. The process of extracting patients with ischemic stroke during anticoagulation. DOAC indicates direct… Figure 1. The process of extracting patients with ischemic stroke during anticoagulation. DOAC indicates direct oral anticoagulants. Figure 2. The mortality rate was estimated… Figure 2. The mortality rate was estimated using the Kaplan–Meier estimator. Comparisons between drugs were… Figure 2. The mortality rate was estimated using the Kaplan–Meier estimator. Comparisons between drugs were made using a log‐rank test. A , Warfarin and DOACs, B , Dabigatran, apixaban, rivaroxaban, and edoxaban. DOAC indicates direct oral anticoagulants. See this image and copyright information in PMC References Friberg L, Rosenqvist M, Lindgren A, Terent A, Norrving B, Asplund K. High prevalence of atrial fibrillation among patients with ischemic stroke. Stroke. 2014;45:2599–2605. doi: 10.1161/STROKEAHA.114.006070 - DOI - PubMed McGrath ER, Kapral MK, Fang J, Eikelboom JW, Conghaile A, Canavan M, O'Donnell MJ; Investigators of the Ontario Stroke R . Association of atrial fibrillation with mortality and disability after ischemic stroke. Neurology. 2013;81:825–832. doi: 10.1212/WNL.0b013e3182a2cc15 - DOI - PubMed Furie KL, Goldstein LB, Albers GW, Khatri P, Neyens R, Turakhia MP, Turan TN, Wood KA. Oral antithrombotic agents for the prevention of stroke in nonvalvular atrial fibrillation: a science advisory for healthcare professionals from the American Heart Association/American Stroke Association. Stroke. 2012;43:3442–3453. doi: 10.1161/STR.0b013e318266722a - DOI - PubMed Hindricks G, Potpara T, Dagres N, Arbelo E, Bax JJ, Blomstrom‐Lundqvist C, Boriani G, Castella M, Dan GA, Dilaveris PE, et al",
+          "sha256_10": "28a1bd5fef",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35467313",
+          "title": "Efficacy and Safety of Direct Oral Anticoagulants (DOACs) ...",
+          "tier": "A",
+          "text": "Efficacy and Safety of Direct Oral Anticoagulants (DOACs) Versus Warfarin in Atrial Fibrillation Patients with Prior Stroke: a Systematic Review and Meta-analysis - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Background: The purpose of this meta-analysis was to compare efficacy and safety of direct oral anticoagulants (DOACs) to warfarin for secondary stroke prevention among adult patients with atrial fibrillation and prior stroke. Methods: Major repositories were screened for randomized controlled trials (RCTs), RCT subgroups, and observational studies (OBSs, divided in claims and non-claims). Occurrences of ischemic stroke or transient ischemic attack, systemic embolism, all-cause mortality, intracranial hemorrhage (ICH), and major bleeding were outcomes of interest. Hazard ratios (HRs) and their confidence intervals (95%CIs) were pooled using random-effects models for each study design. Claims studies were analyzed separately from non-claims, while RCT subgroups were grouped with OBSs (non-claims) as the randomization was broken. Results: Of 8647 articles, 20 were included (one RCT, six RCT subgroups, nine claims, and four non-claims). Comparing DOACs to warfarin, pooled HRs (95%CI) were consistently in favor of DOACs although some did not reach statistical significance: for ischemic stroke, 0.84 (0.66-1.07) in claims; 0.90 (0.77-1.06) in non-claims and RCT subgroups; for systemic embolism, 0.77 (0.62-0.96) in claims; 0.86 (0.77-0.96) in non-claims and RCT subgroups; for all-cause mortality, 0.57 (0.33-0.99) in claims; 0.87 (0.79-0.96) in non-claims and RCT subgroups; for ICH, 0.72 (0.39-1.33) in claims; 0.51 (0.38-0.67) in non-claims and RCT subgroups; and for major bleeding, 0.86 (0.71-1.03) in claims; 0.90 (0.76-1.08) for non-claims and RCT subgroups. Conclusion: DOACs were associated with better efficacy and safety profiles than warfarin in atrial fibrillation patients with prior stroke, more specifically a lower risk of systemic embolism, all-cause mortality, and ICH. Keywords: Anticoagulants; Atrial fibrillation; Direct oral anticoagulants; Meta-analysis; Secondary prevention; Stroke; Warfarin. © 2022. The Author(s), under exclusive licence to Springer Science+Business Media, LLC, part of Springer Nature. PubMed Disclaimer References Kernan WN, Ovbiagele B, Black HR, Bravata DM, Chimowitz MI, Ezekowitz MD, et al. Guidelines for the prevention of stroke in patients with stroke and transient ischemic attack: a guideline for healthcare professionals from the American Heart Association/American Stroke Association. Stroke. 2014;45:2160–236. - PubMed - DOI Vinogradova Y, Coupland C, Hill T, Hippisley-Cox J. Risks and benefits of direct oral anticoagulants versus warfarin in a real world setting: cohort study in primary care. BMJ. 2018;362:k2505. https://doi.org/10.1136/bmj.k2505 . Makam RCP, Hoaglin DC, McManus DD, Wang V, Gore JM, Spencer FA, et al. Efficacy and safety of direct oral anticoagulants approved for cardiovascular indications: systematic review and meta-analysis. Pizzi C, editor. PLoS ONE. 2018;13:e0197583. - PubMed - PMC - DOI O’Donnell MJ, Berge E, Sandset PM. Are there patients with acute ischemic stroke and atrial fibrillation that benefit from low molecular weight heparin? Stroke. 2006;37:452–5. - PubMed - DOI Ruff IM, Jindal JA. Use of heparin in acute ischemic stroke: is there still a role? Curr Atheroscler Rep. 2015;17:51. - PubMed - DOI Show all 73 references Publication types Meta-Analysis Actions Search in PubMed Search in MeSH Add to Search Systematic Review Actions Search in PubMed Search in MeSH Add to Search MeSH terms Administration, Oral Actions Search in PubMed Search in MeSH Add to Search Anticoa",
+          "sha256_10": "223b70a954",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110706",
+          "title": "Reduced dose direct oral anticoagulants compared ... - PMC",
+          "tier": "A",
+          "text": "Checking your browser - reCAPTCHA Checking your browser before accessing pmc.ncbi.nlm.nih.gov ... Click here if you are not automatically redirected after 5 seconds.",
+          "sha256_10": "03c517d95d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.cureus.com/articles/439423-the-impact-of-direct-oral-anticoagulants-vs-warfarin-on-stroke-prevention-in-elderly-patients-with-atrial-fibrillation-a-systematic-review-and-meta-analysis",
+          "title": "The Impact of Direct Oral Anticoagulants vs. Warfarin on Stroke Prevention in Elderly Patients With Atrial Fibrillation: A Systematic Review and Meta-Analysis | Cureus",
+          "tier": "C",
+          "text": "The Impact of Direct Oral Anticoagulants vs. Warfarin on Stroke Prevention in Elderly Patients With Atrial Fibrillation: A Systematic Review and Meta-Analysis | Cureus Sign In Create an Account Enter your email address to receive your free PDF download. Please note that by doing so you agree to be added to our monthly email newsletter distribution list. New here? Sign up. Sign in to Cureus sign in using LinkedIn sign in using Google sign in using Facebook or Sign in with your email address: Email Password Don't have an account? Sign Up Forgot your password? Resend confirmation instructions Sign up for Cureus sign up using LinkedIn sign up using Google sign up using Facebook or First name Last name Email Password Specialty Please choose I'm not a medical professional. Allergy and Immunology Anatomy Anesthesiology Biostatistics Cardiac/Thoracic/Vascular Surgery Cardiology Critical Care Dentistry Dermatology Diabetes and Endocrinology Emergency Medicine Epidemiology and Public Health Family Medicine Forensic Medicine Gastroenterology General Practice Genetics Geriatrics Health Policy Hematology HIV/AIDS Hospital-based Medicine I'm not a medical professional. Infectious Disease Integrative/Complementary Medicine Internal Medicine Internal Medicine-Pediatrics Medical Education and Simulation Medical Physics Medical Student Nephrology Neurological Surgery Neurology Nuclear Medicine Nutrition Obstetrics and Gynecology Occupational Health Oncology Ophthalmology Optometry Oral Medicine Orthopaedics Osteopathic Medicine Otolaryngology Pain Management Palliative Care Pathology Pediatrics Pediatric Surgery Pharmacology Physical Medicine and Rehabilitation Plastic Surgery Podiatry Preventive Medicine Psychiatry Psychology Pulmonology Radiation Oncology Radiology Rheumatology Substance Use and Addiction Surgery Therapeutics Trauma Urology Miscellaneous Email Communication and Personal Data Cureus personal data will never be sold to third parties and will only be used to enrich the user experience and contact you in direct relation to the application. I agree to opt in to this communication. By joining Cureus, you agree to our Privacy Policy and Terms of Use . Download Cureus Media Kit I would like to receive Cureus newsletters and updates. Published Content Specialties Articles Posters Abstracts Collections Channels Competitions Resources Cureus Guides Cureus Honors Author Fees SIQ Article Promotion Advertising Policy Advertise With Us Privacy Policy US State Privacy Rights Terms of Use FAQ Manage Cookies About Us About Cureus Editorial Board Associate Editors About Publishing About Peer Review About Channels About Collections About Competitions Partnerships Careers Sitemap Stay Connected Contact Us Emails and Alerts LinkedIn Facebook X Instagram Youtube BlueSky TikTok SUBSCRIBE TO OUR NEWSLETTER FOR ALL THE LATEST NEWS AND UPDATES ISSN: 2168-8184 Public user content licensed CC-BY 4.0",
+          "sha256_10": "f08f75c7b2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.ahajournals.org/doi/10.1161/JAHA.124.034698",
+          "title": "Prognosis of Patients With Ischemic Stroke With Prior ...",
+          "tier": "C",
+          "text": "Our study confirmed that DOACs have a better prognosis than warfarin after ischemic stroke. The apixaban and edoxaban groups had a lower risk of death after",
+          "sha256_10": "650394e4be",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/publication/377072127_Risk_of_stroke_in_patients_with_prior_VKA_or_DOAC_A_population-based_real-world_registry_analysis",
+          "title": "Risk of stroke in patients with prior VKA or DOAC: A population-based real- ...",
+          "tier": "C",
+          "text": "Comparing with DOACs, VKAs use was associated with a higher risk of sICH and mortality after EVT. Patients who did not receive OACs exhibited",
+          "sha256_10": "dc126731da",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39278007",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11318413",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://canadiem.org/doacs-versus-warfarin-what-is-their-impact-on-mortality",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim compares clinical outcomes (in-hospital mortality) between two patient groups based on prior medication use, which is a scientific/medical finding that relies on empirical data from clinical studies or registries and cannot be resolved by stable general knowledge alone."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Stroke patients with prior use of direct oral anticoagulants have a higher risk of in-hospital mortality than stroke patients with prior use of warfarin.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:35:23.944594+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 24896,
+        "output_tokens": 3928
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 119,
+          "output_tokens": 288
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 188
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 356,
+          "output_tokens": 84
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6033,
+          "output_tokens": 719
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5760,
+          "output_tokens": 511
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6241,
+          "output_tokens": 910
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6231,
+          "output_tokens": 1228
+        }
+      ]
+    }
+  }
+}

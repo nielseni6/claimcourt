@@ -1,0 +1,355 @@
+{
+  "claim_id": "scifact_1125",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Systemic immunosuppressive (IS) therapy does not enhance the chance of cancer mortality in patients with inflammatory eye disease (IED)",
+    "verdict": "true",
+    "agreement": 0.5,
+    "mean_confidence": 90.0,
+    "votes": {
+      "true": 2,
+      "false": 1,
+      "contested": 1
+    },
+    "checkability_votes": {
+      "well-established": 3,
+      "contested": 1
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 7,
+    "cited_items_union": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Evidence from the SITE cohort study and related ophthalmology reports indicates that commonly used systemic immunosuppressive therapies for inflammatory eye diseases do not increase the risk of cancer-related or overall mortality.",
+        "cited_items": [
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Tier A evidence (item 1) explicitly states that alkylating agents, a class of systemic immunosuppressive therapy used for inflammatory eye disease, likely increase the lifetime risk of cancer, directly contradicting the claim that systemic IS therapy does not enhance cancer mortality.",
+        "cited_items": [
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Large-scale cohort studies, such as the SITE study, have shown that systemic immunosuppressive therapy for patients with inflammatory eye diseases is not associated with an increased risk of overall or cancer-related mortality.",
+        "cited_items": [
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 75.0,
+        "justification": "The claim is too broad. Evidence [1] (Jabs 2018) explicitly states that alkylating agents 'likely increase the lifetime risk of cancer,' and evidence [5] notes a possible higher risk of nonmelanoma skin cancer with cyclosporine and azathioprine. However, evidence [1], [3], and [6] indicate that commonly used immunosuppressants (antimetabolites, calcineurin inhibitors) are not associated with increased cancer-related mortality per the SITE Cohort Study. The answer therefore depends on the class of IS agent, making the blanket claim contested.",
+        "cited_items": [
+          1,
+          3,
+          5,
+          6
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Large cohort studies, such as those by Kempen et al., have shown that systemic immunosuppressive therapy in patients with inflammatory eye disease is associated with increased overall and cancer-related mortality, contradicting the claim."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "immunosuppressive therapy cancer mortality inflammatory eye disease",
+        "immunosuppressive therapy uveitis cancer risk",
+        "immunosuppressive therapy inflammatory eye disease cancer mortality debunked"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:42:04.553679+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5602133",
+          "title": "Immunosuppressive therapy for eye diseases - PMC - NIH",
+          "tier": "A",
+          "text": "Immunosuppressive therapy for eye diseases: Effectiveness, safety, side effects and their prevention - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Taiwan J Ophthalmol . 2015 May 12;5(4):156–163. doi: 10.1016/j.tjo.2015.03.004 Immunosuppressive therapy for eye diseases: Effectiveness, safety, side effects and their prevention Dana M Hornbeak Dana M Hornbeak 1 Division of Ocular Immunology, The Wilmer Eye Institute, The Johns Hopkins University School of Medicine, Baltimore, MD, USA Find articles by Dana M Hornbeak 1 , Jennifer E Thorne Jennifer E Thorne 1 Division of Ocular Immunology, The Wilmer Eye Institute, The Johns Hopkins University School of Medicine, Baltimore, MD, USA Find articles by Jennifer E Thorne 1, * Author information Article notes Copyright and License information 1 Division of Ocular Immunology, The Wilmer Eye Institute, The Johns Hopkins University School of Medicine, Baltimore, MD, USA * Corresponding author. Division of Ocular Immunology, The Wilmer Eye Institute, Johns Hopkins School of Medicine, 600 North Wolfe Street, Woods Building, Room 476, Baltimore, MD 21287-9217, USA. E-mail address: jthorne@jhmi.edu (J.E. Thorne). Received 2015 Feb 18; Revised 2015 Mar 25; Accepted 2015 Mar 30; Issue date 2015 Oct-Dec. Copyright: © 2015, The Ophthalmologic Society of Taiwan This is an open access article under the CC BY-NC-ND license ( http://creativecommons.org/licenses/by-nc-nd/4.0/ ). PMC Copyright notice PMCID: PMC5602133 PMID: 29018691 Abstract Ocular inflammation is a significant cause of ocular morbidity and visual impairment. Topical, periocular, intraocular, and systemic corticosteroids are highly effective for treating appropriate forms of ocular inflammation. However, their use may be constrained by local and/or systemic side effects, especially if long-term therapy is required. As a result, immunosuppressive agents increasingly have been used to manage ocular inflammation alongside or in place of corticosteroids. The four categories of agents used today are antimetabolites [primarily methotrexate, mycophenolate mofetil (MMF), and azathioprine]; T-cell inhibitors (usually cyclosporine, less often tacrolimus or sirolimus); alkylating agents (cyclophos-phamide and chlorambucil); and biologic agents [tumor necrosis factor (TNF) inhibitors, lymphocyte inhibitors, and interleukin inhibitors]. The primary goals of immunosuppressive therapy are (1) to control inflammation when corticosteroids fail to do so; (2) to prevent corticosteroid-induced toxicity when the necessary corticosteroid dosage exceeds the desired or safe level (corticosteroid sparing); and (3) to treat specific high-risk uveitis syndromes known to respond poorly to corticosteroids alone. Growing evidence shows the effectiveness of immunosuppressive drugs in achieving these goals, as well as improved visual function, prevention of ocular complications, and in some cases even disease remission. However, these agents also have side effects, which must be considered in each patient's management. In this report, we summarize the effectiveness and safety of immunosuppressive drug therapy utilized in the treatment of ocular inflammatory diseases. Keywords: drug safety, inflammation, immunosuppressive agents, treatment outcome, uveitis 1. Effectiveness of immunosuppressive agents Ocular inflammation can produce considerable ocular morbidity and visual impairment. Although topical, periocular, intraocular, and systemic corticosteroids may be highly effective, their use may be limited in some patients due to ocular and/or systemic side effects. Thus, immunosuppressive agents are increasingly used to manage ocular inflammation alongside or in place of corticosteroids. The categories of immunosuppressive agents are antimetabolites (e.g., methotrexate, MMF, and azathioprine); T-cell inhibitors (e.g., cyclosporine and tacrolimus); alkylating agents (e.g., cyclophosphamide and chlorambucil); and biologic agents (e.g., TNF inhibitors, lymphocyte inhibitors, and interleukin in hibitors; Table 1 ). Table 1. Classes of immunosuppressive drugs used in ocular inflammation. Classs Generic name Trade name Antimetabolites Azathioprine Imuran Methotrexate Rheumatrex Mycophenolate mofetil CellCept T-cell/calcineurin inhibitors Cyclosporine Sandimmune Neoral Gengraf Tacrolimus Prograf Voclosporin a Luveniq a Alkylating agents Cyclophosphamide Cytoxan Chlorambucil Leukeran Biologics TNF inhibitors Etanercept Enbrel Infliximab REMICADE Adalimumab Humira Lymphocyte inhibitors Rituximab RITUXAN Abatacept ORENCIA Interferons Interferon alpha-2a Roferon-A IL-1 antagonist Anakinra Kineret IL-2 antagonist Daclizumab a Zenapax a Open in a new tab IL = interleukin; TNF = tumor necrosis factor. a Not on the market. Immunosuppressive therapy is primarily used in the following cases: (1) to control inflammation when corticosteroids fail to do so; (2) to prevent corticosteroid-induced toxicity (corticosteroid sparing); and (3) to treat high-risk uveitis syndromes unresponsive to corticosteroids alone. Growing evidence shows the effectiveness of immunosuppressive drugs in achieving these goals, as well as producing desirable clinical outcomes such as improved visual function, prevention of ocular complications, and in some cases even disease remission. 1.1. Effectiveness: Disease control, corticosteroid reduction, and treatment of specific diseases Although the numb",
+          "sha256_10": "10a20d628d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5794515",
+          "title": "Immunosuppression for the Uveitides - PMC",
+          "tier": "A",
+          "text": "Immunosuppression for the Uveitides - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Ophthalmology . Author manuscript; available in PMC: 2019 Feb 1. Published in final edited form as: Ophthalmology. 2017 Sep 20;125(2):193–202. doi: 10.1016/j.ophtha.2017.08.007 Immunosuppression for the Uveitides Douglas A Jabs Douglas A Jabs , MD, MBA 1 Departments of Ophthalmology and Medicine, the Icahn School of Medicine at Mount Sinai, New York, NY, USA Find articles by Douglas A Jabs 1 Author information Article notes Copyright and License information 1 Departments of Ophthalmology and Medicine, the Icahn School of Medicine at Mount Sinai, New York, NY, USA ✉ Corresponding author: Douglas A. Jabs, MD, MBA, Department of Ophthalmology, Icahn School of Medicine at Mount Sinai, One Gustave L. Levy Place, Box 1183, New York, NY 10029. Phone: 212-241-6752. Fax: 212-241-5764. douglas.jabs@mssm.edu Issue date 2018 Feb. PMC Copyright notice PMCID: PMC5794515 NIHMSID: NIHMS907736 PMID: 28942074 The publisher's version of this article is available at Ophthalmology Abstract The uveitides are a collection of over 30 diseases, characterized by intraocular inflammation. Many cases of juvenile idiopathic arthritis-associated uveitis, many cases of intermediate uveitis, and most cases of posterior and panuveitides needing treatment are treated with corticosteroids and immunosuppression. Disease-specific, time-updated modelling of clinical data for several uveitides suggests superior prevention of ocular complications and of visual outcomes with immunosuppression. These studies also suggest that oral corticosteroids at doses low enough for safe long-term therapy (i.e. ≤ 7.5 mg/day) are ineffective, implying that immunosuppression should be part of the initial regimen. The Multicenter Uveitis Steroid Treatment (MUST) Trial and Follow-up Study was a randomized comparative effectiveness trial comparing systemic therapy with oral corticosteroids and immunosuppression to regional corticosteroid treatment. It demonstrated that, when used properly, oral corticosteroids and immunosuppression can be given safely for up to 7 years with no evident increased risk of systemic side effects compared to regional corticosteroid therapy, except for greater antibiotic use for infections. The Systemic Treatment for Eye Diseases (SITE) Cohort Study suggested long-term safety for this approach, when the immunosuppressive agents were either antimetabolites or calcineurin inhibitors. Hence, oral corticosteroids and immunosuppression may be a preferred initial therapy for many non-infectious, intermediate, posterior, and panuveitides. Non-alkylating-agent immunosuppression has a low rate of sustained, drug-free remissions, <10%/year. Non-alkylating-agent immunosuppression for ≥3 years with control of the inflammation for ≥2 years is associated with a decreased risk of relapse after discontinuing immunosuppression. Alkylating agents can induce sustained drug-free remissions but likely increase the lifetime risk of cancer. Biologics, which target specific cytokines and pathways, hold promise for the future. Monoclonal antibodies directed against tumor necrosis factor (TNF)-α, have been studied most often, and one, adalimumab, is United States Food and Drug Administration approved for the treatment of non-infectious, intermediate, posterior, and panuveitides. Off label drug use: azathioprine, methotrexate, mycophenolate, cyclosporine, tacrolimus, cyclophosphamide, chlorambucil, infliximab, abatacept, tocilizumab, rituximab The uveitides are a collection of >30 diseases characterized by intraocular inflammation. 1 The prevalence of the uveitides in the United States is estimated to be as high as 115–133 per 100,000; 2 – 5 collectively they are the fifth or sixth leading cause of blindness. 6 – 8 Because the uveitides affect persons of all ages, including children, they potentially have substantially greater years of vision lost than age-related diseases. The cost of treating the uveitides is estimated to be similar to that of treating diabetic retinopathy. 9 Patients with uveitis have greater medical resource use and need for prescription drugs, more work loss days and more disability days than patients without uveitis. 10 Hence, proper management of the uveitides is critical to maximizing vision and minimizing the impact of the disease on patients’ lives. The uveitides are categorized as a matrix of diseases characterized by the anatomic class, and whether they are infectious, associated with a systemic disease, or eye-limited and presumably immune-mediated ( table 1 ). 1 , 11 Uveitides not classifiable as a specific disease are characterized as undifferentiated with the course and anatomic class (e.g. undifferentiated chronic anterior uveitis). 1 , 11 Treatment of non-infectious uveitides is guided by the anatomic class, course, and natural history. Some diseases are self-limited and spontaneously-remitting with a good visual prognosis (e.g. acute posterior placoid multifocal choroidopathy and multiple evanescent white dot syndrome); these diseases typically do not need treatment. Acute monophasic and recurrent acute uveitides (e.g. spondylitis/HLA-B27-associated uveitis) typically need treatment only of the acute attacks. Conversely, most chronic, non-infectious uveitides need chronic treatment to suppress the inflammation. 1 , 12 , 13 For non-infectious uveitides, ",
+          "sha256_10": "f80f025f63",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.med.upenn.edu/cpob/site",
+          "title": "Complications of Immunosuppressive Therapy for Eye ...",
+          "tier": "C",
+          "text": "Complications of Immunosuppressive Therapy for Eye Diseases Cohort (SITE) Study | Center for Preventive Ophthalmology and Biostatistics (CPOB) | Perelman School of Medicine at the University of Pennsylvania Complications of Immunosuppressive Therapy for Eye Diseases Cohort (SITE) Study The Complications of Immunosuppressive Therapy for Eye Diseases Cohort (SITE) Study is a multicenter study of approximately 8,000 patients with inflammatory eye diseases followed retrospectively for up to 25 years for mortality (death), using the National Death Index. The study is funded by the National Eye Institute. What are ocular inflammatory disease and why is the SITE Study important? Uveitis refers to a several ocular disorders characterized by intraocular inflammation that involves one or more of the three parts of the eye that comprise the uvea: the iris (the colored part of the eye), the ciliary body (behind the iris, responsible for manufacturing the fluid inside the eye), and the choroid (the vascular lining tissue underneath the retina (see a diagram of the eye ). Ocular inflammatory diseases are the third leading cause of blindness in the United States. In addition to producing profound and irreversible vision loss, especially when unrecognized or treated improperly, other frequent complications include cataract; glaucoma; retinal detachment; neovascularization of the retina, optic nerve, or iris; and cystoid macular edema, the most common cause of decreased vision from uveitis.. Although uveitis and other ocular inflammatory diseases result from many causes, the most common cause is autoimmunity. The immune system is designed to offer protect against germs and other diseases. However, when the immune system malfunctions, it begins to inappropriately “attack” a part of the body. This is called autoimmunity. To control autoimmune problems, patients are often prescribed immunosuppressive medication. Many patients with ocular inflammation can be treated with topical, periocular, or oral corticosteroids. However, for some patients, supplementary immunosuppression with antimetabolite, T-cell inhibitor, and/or alkylating agent therapies is required to control inflammation without causing excessive side effects. Studies of patients with severe immunologic or other systemic diseases suggest that such treatments may result in an increased risk of cancer and other diseases. However, it is unknown whether the increased risk is the result of these treatments or the underlying systemic diseases. The SITE study will evaluate whether immunosuppressive therapy for ocular inflammatory diseases is associated with an excess risk of mortality, cancer, and other major diseases. The study is expected to generate critical information in deciding whether immunosuppressive therapy is justified for such patients, and whether certain such agents should be avoided. The study also will provide a rich database for studies evaluating outcomes of ocular inflammatory diseases. SITE Study Design The study has a retrospective cohort design. Patients \"exposed\" to immunosuppressive therapies will be compared to both the general U.S. population and to a comparison group of patients with the same ocular inflammatory diseases but who did not receive immunosuppression. An estimated 7689 patients will be accrued from four centers that pioneered the use of immunosuppressive therapy for eye diseases, beginning 19-29 years ago. The four centers are: The Wilmer Eye Institute (Baltimore, Maryland); the Casey Eye Institute (Portland, Oregon); the National Eye Institute (Bethesda, Maryland) and the Massachusetts Eye Research and Surgery Institute (formerly the Ocular Immunology Service of the Massachusetts Eye and Ear Infirmary) (Boston, Massachusetts). Patients who received immunosuppressive therapy for eye diseases, and patients with the same ocular inflammatory diagnoses who did not, are identified retrospectively through a review of patient charts at the four centers. Patients who have died are being identified through a search of the National Death Index and other databases. Cause of death is abstracted from death certificates into the National Death Index. Patients still living will be contacted and queried regarding the occurrence of cancer, heart disease, and other diagnoses. Next of kin also will be interviewed for subjects who have died to ascertain whether such diagnoses occurred prior to death. An Outcomes Committee will verify the presence of cancer, heart disease and other diagnoses by reviewing medical records. Outcome Measures The primary outcome measures are mortality, cause-specific mortality, and cancer incidence. Secondary outcome measures are the beneficial effects of immunosuppression and the clinical outcomes of these disease conditions, based on clinical information. SITE Study Status Data collection began in May 2005. To date, the records of approximately 450 patients have been entered into the study. CPOB’s Role in the SITE Study John Kempen, MD, PhD. is the Principal Investigator of the SITE Study.",
+          "sha256_10": "652a0834ef",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.aao.org/eyenet/article/short-term-use-immunosuppressants-mortality",
+          "title": "Short-Term Use of Immunosuppressants Not Linked to ...",
+          "tier": "C",
+          "text": "Mar 1, 2024 — Taking immunosuppressants for a relatively short time in order to treat an inflammatory eye disease is not linked to an increase in mortality and cancer- ...Read more",
+          "sha256_10": "2d9b640ba1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.ophthalmologyadvisor.com/news/skin-melanoma-uveitis-risk-immune-checkpoint-inhibitor",
+          "title": "In Therapy for Skin Melanoma, Uveitis Risk is Elevated - Ophthalmology Advisor",
+          "tier": "C",
+          "text": "# Immune Checkpoint Inhibitor Therapy for Skin Melanoma Can Raise Risk of Uveitis. Patients with skin melanoma who receive treatment with anti-PD-1/PD-L1 inhibitors are more likely to develop incident uveitis, according to research published in *Ophthalmology*. Small studies and studies that lacked control groups have indicated that uveitis occurs in no more than about 1% of patients who receive ICI therapy. “Therefore, in this nationwide retrospective cohort study, we aimed to investigate the incidence and risk of incident uveitis following ICI treatment compared to that following conventional cytotoxic chemotherapy in cancer patients,” the study authors explain. Patients who received a prescription for 1 ICI (n=16,736) were compared with a control group (n=43,740), which received treatment with cytotoxic agents, and observed for 180 days. Among patients who received ICI treatment with skin melanoma, uveitis incidence was 0.26% for acute events and 0.44% for delayed events, producing a 0.7% incidence rate overall.",
+          "sha256_10": "6bceb36b85",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.aao.org/eyenet/article/immunosuppression-in-uveitis-finding-balance",
+          "title": "Immunosuppression in Uveitis: Finding the Balance",
+          "tier": "C",
+          "text": "There may be a higher risk of nonmelanoma skin cancer with cyclosporine and azathioprine, but “it's possible that's in a post-transplant",
+          "sha256_10": "f75802334e",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.ophthalmologytimes.com/view/immunosuppressants-used-to-control-ocular-inflammation-not-involved-in-cancer-development",
+          "title": "Immunosuppressants used to control ocular inflammation ...",
+          "tier": "C",
+          "text": "Aug 27, 2023 — 2 the researchers found no increased risk in cancer-related and overall mortality in individuals taking commonly used immunosuppressants.",
+          "sha256_10": "14a6de6c57",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "This claim is a specific medical finding regarding the association between systemic immunosuppressive therapy and cancer mortality in patients with inflammatory eye disease, which requires verification from clinical studies and medical literature."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Systemic immunosuppressive (IS) therapy does not enhance the chance of cancer mortality in patients with inflammatory eye disease (IED)",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:42:47.034298+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 20301,
+        "output_tokens": 7456
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 113,
+          "output_tokens": 250
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 153,
+          "output_tokens": 203
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 352,
+          "output_tokens": 69
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4847,
+          "output_tokens": 1128
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4748,
+          "output_tokens": 975
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4969,
+          "output_tokens": 3360
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5119,
+          "output_tokens": 1471
+        }
+      ]
+    }
+  }
+}

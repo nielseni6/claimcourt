@@ -1,0 +1,258 @@
+{
+  "claim_id": "climatefever_2096",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 3,
+    "claim": "We're coming out of the Little Ice Age",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 3,
+      "uncertain": 1,
+      "true": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Climate skeptics and contrarians who use the phrase to argue modern warming is merely natural recovery",
+      "IPCC AR6 attribution chapter (Hegerl et al.) and mainstream climate attribution science, which conclude that natural forcing including LIA recovery cannot explain post-industrial warming; anthropogenic greenhouse gases are the dominant driver since the mid-20th century. The PAGES 2k consortium also emphasizes the LIA was not globally synchronous.",
+      "Mainstream attribution science (IPCC AR6, Hegerl et al., PAGES 2k consortium)",
+      "Mainstream climate science, including the IPCC and paleoclimate research consortia like PAGES 2k"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptics and contrarians who use the phrase to argue modern warming is merely natural recovery",
+        "would_settle": "Paleoclimate reconstructions establishing the end date of the LIA and attribution studies distinguishing natural variability from anthropogenic forcing",
+        "justification": "The Little Ice Age ended in the mid-to-late 19th century, and modern warming is driven by anthropogenic greenhouse gases rather than a natural recovery from that period. The claim is a debunked rhetorical framing used to misattribute current climate change."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Mainstream attribution science (IPCC AR6, Hegerl et al., PAGES 2k consortium)",
+        "would_settle": "Already settled: attribution studies using fingerprinting, energy balance, and paleoclimate constraints show natural forcing (including any LIA recovery) cannot explain post-1950s warming; anthropogenic GHGs are the dominant driver.",
+        "justification": "The Little Ice Age ended in the mid-to-late 19th century, before most industrial-era warming. The phrase 'coming out of the Little Ice Age' as a conclusive framing for current warming implies a natural recovery that attribution science has robustly falsified; observed warming since the mid-20th century is overwhelmingly anthropogenic."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mainstream climate science, including the IPCC and paleoclimate research consortia like PAGES 2k",
+        "would_settle": "Clear attribution studies and paleoclimate reconstructions showing that the Little Ice Age ended in the 19th century and that modern warming is driven by anthropogenic factors rather than natural recovery.",
+        "justification": "The Little Ice Age ended in the mid-to-late 19th century, and modern global warming is driven by anthropogenic greenhouse gas emissions rather than a natural recovery or transition out of that period."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 72.0,
+        "disputed_by": "IPCC AR6 attribution chapter (Hegerl et al.) and mainstream climate attribution science, which conclude that natural forcing including LIA recovery cannot explain post-industrial warming; anthropogenic greenhouse gases are the dominant driver since the mid-20th century. The PAGES 2k consortium also emphasizes the LIA was not globally synchronous.",
+        "would_settle": "A clear attribution analysis separating the contribution of LIA recovery (natural forcing) from anthropogenic forcing in observed 20th–21st century warming, combined with a precise definition of when the LIA ended, would resolve whether 'coming out of' is a meaningful current framing or a misleading anachronism.",
+        "justification": "The factual core — that global temperatures have risen since the Little Ice Age ended — is settled and true. However, the present-tense framing 'coming out of' implies an ongoing natural recovery process, which attribution science actively disputes: the LIA ended around the mid-19th century, and subsequent warming is predominantly anthropogenic. The claim's ambiguity between a trivial true reading and a misleading causal implication makes it genuinely contested in its standard usage."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "",
+        "would_settle": "A global paleoclimate reconstruction showing no net warming since the mid-19th century would refute it, but all major reconstructions show warming.",
+        "justification": "The claim is factually settled: global temperatures have risen since the Little Ice Age ended in the mid-to-late 19th century. The dispute map's nuances concern attribution and regional asynchrony, not the basic fact of post-LIA warming, which is uncontested in paleoclimate science."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "The Little Ice Age (LIA), roughly 1300-1850 CE, is well-documented in paleoclimate proxies including glacial moraines, tree rings, ice cores, lake sediments, and historical records, particularly in the North Atlantic region. Global average surface temperatures have risen approximately 0.8-1.0°C since the late 19th century, with most warming concentrated since the mid-20th century. Major scientific bodies including the IPCC (AR5, AR6) acknowledge the LIA as a real climatic feature and document subsequent warming. The PAGES 2k paleoclimate reconstruction and similar efforts confirm cooler conditions during the LIA period relative to the 20th century.",
+      "dispute_summary": "Several credible nuances complicate the claim: (1) The PAGES 2k consortium and IPCC AR6 emphasize the LIA was not a globally synchronous phenomenon but was most pronounced in the North Atlantic/European sector, with some regions showing different timing or even opposite trends. (2) Attribution research (e.g., Hegerl et al., IPCC AR6) concludes that natural forcing alone—including recovery from the LIA—cannot explain observed post-industrial warming; anthropogenic greenhouse gases are the dominant driver since the mid-20th century. (3) Many paleoclimate reconstructions place the end of the LIA in the mid-to-late 19th century, well before most industrial-era warming, making 'coming out of' a somewhat dated framing. (4) Some researchers argue current warming represents conditions outside the range of any post-LIA natural variability.",
+      "belief_origin": "The 'coming out of the Little Ice Age' framing has been selectively deployed in climate skeptic discourse to imply that current warming is merely natural recovery rather than anthropogenic. The LIA concept itself was popularized by scientists like Hubert Lamb in the 1960s-70s based on historical and proxy evidence. The conflation of 'warming since the LIA' with 'warming is natural' represents a motivated messaging pattern rather than a reflection of mainstream attribution science, which clearly distinguishes between the existence of the LIA, its end, and the cause of subsequent warming.",
+      "dispute_credibility": 35.0,
+      "note": "The claim contains a kernel of truth (warming has occurred since the LIA) but the framing is misleading as commonly deployed. Mainstream climate science accepts the LIA as real but rejects the implication that current warming is primarily explained by LIA recovery. The dispute is genuine on causation and on the global coherence of the LIA, but the claim as stated is often used to deflect from anthropogenic attribution rather than as a neutral historical observation."
+    }
+  },
+  "manifest": {
+    "task": "We're coming out of the Little Ice Age",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:13:46.652686+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4670,
+        "output_tokens": 5755
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 435,
+          "output_tokens": 1099
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 793,
+          "output_tokens": 138
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 816,
+          "output_tokens": 625
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 945,
+          "output_tokens": 962
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 843,
+          "output_tokens": 2039
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 838,
+          "output_tokens": 892
+        }
+      ]
+    }
+  }
+}

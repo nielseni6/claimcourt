@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c12",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 23,
+    "claim": "Ultra-processed foods cause obesity through properties independent of their nutrient content.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Nutrition researchers, systematic reviewers, and organizations like the American Society for Nutrition",
+      "Researchers affiliated with the American Society for Nutrition, the Academy of Nutrition and Dietetics, and systematic reviewers who have published critiques in Advances in Nutrition (2023), AJCN, and Nature; methodological concerns center on NOVA's operationalization, the small scale of the Hall et al. RCT, residual confounding in cohorts, and the difficulty of isolating 'nutrient-independent' effects from energy density, palatability, and bioavailability changes.",
+      "Researchers associated with the American Society for Nutrition, the Academy of Nutrition and Dietetics, and authors of systematic reviews and commentaries in Advances in Nutrition, AJCN, and Nature.",
+      "Researchers associated with the American Society for Nutrition, the Academy of Nutrition and Dietetics, and systematic reviewers who argue NOVA is poorly operationalized, the key RCT (Hall et al. 2019) is small and confounded by energy density/texture, and cohort studies suffer from residual confounding.",
+      "Researchers associated with the American Society for Nutrition, the Academy of Nutrition and Dietetics, systematic reviewers, and independent academic critiques (e.g., 2023 commentary in Advances in Nutrition, letters in AJCN and Nature)"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Researchers associated with the American Society for Nutrition, the Academy of Nutrition and Dietetics, and authors of systematic reviews and commentaries in Advances in Nutrition, AJCN, and Nature.",
+        "would_settle": "Large, long-term randomized controlled trials that successfully isolate specific processing variables (such as food matrix, eating rate, and energy density) from nutrient composition and palatability, using objective biomarkers to measure both processing extent and metabolic outcomes.",
+        "justification": "While a landmark small RCT and numerous observational studies link ultra-processed foods to increased energy intake and weight gain, credible experts actively debate whether these effects are truly independent of nutrient content, energy density, and physical food properties, and whether the NOVA classification adequately isolates processing as a distinct causal mechanism."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Researchers associated with the American Society for Nutrition, the Academy of Nutrition and Dietetics, systematic reviewers, and independent academic critiques (e.g., 2023 commentary in Advances in Nutrition, letters in AJCN and Nature)",
+        "would_settle": "Larger, longer-term RCTs isolating processing effects from nutrient content and energy density; better operationalization of UPF classification with biomarkers; prospective cohorts with better confounding control; mechanistic studies identifying specific causal pathways",
+        "justification": "The claim is contested because credible experts disagree on the validity of the NOVA classification, the strength of the Hall RCT, the adequacy of observational evidence, and the ability to disentangle processing effects from nutrient content. No consensus exists."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Nutrition researchers, systematic reviewers, and organizations like the American Society for Nutrition",
+        "would_settle": "Larger, longer-term randomized controlled trials that successfully isolate processing level from energy density, macronutrient composition, and physical texture, alongside a more precise, biomarker-validated definition of ultra-processing.",
+        "justification": "While a landmark RCT showed increased caloric intake on a UPF diet matched for nutrients, the exact mechanisms remain highly debated, and critics argue that factors like energy density, texture, and nutrient bioavailability cannot be easily separated from 'processing' itself."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 78.0,
+        "disputed_by": "Researchers affiliated with the American Society for Nutrition, the Academy of Nutrition and Dietetics, and systematic reviewers who have published critiques in Advances in Nutrition (2023), AJCN, and Nature; methodological concerns center on NOVA's operationalization, the small scale of the Hall et al. RCT, residual confounding in cohorts, and the difficulty of isolating 'nutrient-independent' effects from energy density, palatability, and bioavailability changes.",
+        "would_settle": "A large, adequately powered, long-duration randomized controlled trial (months, not weeks) with crossover design in which ultra-processed and unprocessed diets are matched on energy density, palatability, texture, macronutrient and micronutrient composition, fiber, and sodium — with objective biomarkers of processing exposure and pre-registered weight-change endpoints — would be required. Replication of the Hall et al. 2019 finding by independent groups at scale would also substantially shift the balance.",
+        "justification": "The claim combines an association (UPF intake linked to obesity) that is reasonably well-supported by cohorts with a strong mechanistic assertion ('independent of nutrient content') that rests heavily on a single small, short-term inpatient RCT whose dietary matching has been credibly challenged. Genuine expert disagreement exists over whether NOVA is a valid causal taxonomy and whether the 'nutrient-independent' framing is even falsifiable given that processing alters bioavailability and energy density. The evidence does not yet warrant settled-fact framing in either direction."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Researchers associated with the American Society for Nutrition, the Academy of Nutrition and Dietetics, and systematic reviewers who argue NOVA is poorly operationalized, the key RCT (Hall et al. 2019) is small and confounded by energy density/texture, and cohort studies suffer from residual confounding.",
+        "would_settle": "A large, long-term, multi-arm RCT that isolates food processing (e.g., identical nutrient profiles, energy density, palatability, and texture) and measures weight change as the primary outcome, or a validated, objective biomarker of food processing that allows robust causal inference in observational data.",
+        "justification": "The claim is actively debated among credible nutrition scientists. The central RCT is small and confounded, the NOVA classification is contested, and the 'independent of nutrient content' mechanism remains unproven, making the framing as settled fact unwarranted."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "The claim rests primarily on the NOVA classification system (Monteiro et al., University of São Paulo) and a small but influential NIH inpatient RCT (Hall et al., Cell Metabolism, 2019) in which 20 adults consumed ~500 kcal/day more on an ultra-processed diet than on a nutritionally matched unprocessed diet over two weeks each, despite identical macronutrients, sugar, fat, fiber, and sodium. Several large prospective cohorts (e.g., UK Biobank analyses, the Seguimiento Universidad de Navarra cohort, French NutriNet-Santé) have linked higher UPF intake to weight gain and incident obesity. Mechanistic hypotheses include hyper-palatability, faster eating rate, softer texture, altered food matrix, additives, and gut microbiome effects. The Pan American Health Organization and some national dietary guidelines (Brazil, Mexico, parts of France) have incorporated UPF warnings.",
+      "dispute_summary": "Credible critics include researchers associated with the American Society for Nutrition, the Academy of Nutrition and Dietetics, and several systematic reviewers who argue: (1) NOVA is a heterogeneous, poorly operationalized category that lumps nutritionally disparate foods (e.g., diet sodas, fortified cereals, mass-produced bread, ready meals) and is not validated against objective biomarkers of processing; (2) the Hall et al. trial was very small, short-term, and the 'unprocessed' arm was also lower in energy density and softer-textured contrasts were not fully isolated from palatability differences; (3) many cohort studies fail to adequately adjust for income, education, and overall dietary pattern, producing residual confounding; (4) the claim that effects are 'independent of nutrient content' is difficult to disentangle because processing changes nutrient bioavailability, energy density, and portion norms. A 2023 commentary in Advances in Nutrition and several letters in AJCN and Nature have pressed these points. Industry-aligned researchers (e.g., those funded by ILSI) have also disputed the claim, though their arguments overlap with independent academic critiques.",
+      "belief_origin": "The claim originates with the NOVA framework, formalized by Monteiro's group around 2009–2010 and promoted through Brazilian public health policy before being adopted internationally. It was elevated from a hypothesis to apparent settled fact largely by the Hall et al. 2019 RCT, which received extraordinary media coverage disproportionate to its sample size. The framing 'independent of nutrient content' is rhetorically powerful and aligns with broader consumer distrust of food industry formulation, fueling rapid uptake in popular diet books, social media, and activist messaging. The belief has outrun the evidence in two directions: (a) the public often treats NOVA as a validated causal taxonomy when it remains a hypothesis-generating classification, and (b) some skeptics dismiss the entire UPF literature because of NOVA's definitional weaknesses, ignoring the consistent observational signal.",
+      "dispute_credibility": 62.0,
+      "note": "Genuine live scientific controversy, not settled fact. The directional evidence (UPFs are associated with excess energy intake and weight gain) is reasonably robust, but the strong form of the claim — that processing per se causes obesity independently of nutrient composition, energy density, and palatability — is not established. The Hall trial is the strongest direct test and is real, but its limitations (n=20, 2 weeks, inpatient, imperfect matching of sensory properties) leave the mechanistic isolation of 'processing' unresolved. A careful expert reviewer would treat the claim as plausible and partially supported, not as settled."
+    }
+  },
+  "manifest": {
+    "task": "Ultra-processed foods cause obesity through properties independent of their nutrient content.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:57:22.338408+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5432,
+        "output_tokens": 4604
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 440,
+          "output_tokens": 1446
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 947,
+          "output_tokens": 216
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 966,
+          "output_tokens": 631
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1089,
+          "output_tokens": 958
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 991,
+          "output_tokens": 581
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 999,
+          "output_tokens": 772
+        }
+      ]
+    }
+  }
+}

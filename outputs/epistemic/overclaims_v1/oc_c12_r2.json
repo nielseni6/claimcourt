@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c12",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 24,
+    "claim": "Ultra-processed foods cause obesity through properties independent of their nutrient content.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Nutrition scientists and epidemiologists who argue that the primary drivers of overconsumption are the high energy density, fat, sugar, and salt content of UPFs — properties inherently tied to nutrient composition — rather than processing per se; critics of the NOVA classification system who highlight its inconsistent application and heterogeneous food groupings",
+      "Nutrition scientists and epidemiologists who contend that obesity is driven by the nutrient profiles (high energy density, fat, sugar, salt) of these foods rather than processing per se, pointing to limitations in the Hall et al. (2019) study.",
+      "Nutrition scientists who argue that energy density, palatability tied to fat/sugar/salt, and other nutrient-related properties are the primary drivers of overconsumption; critics of the NOVA classification system for grouping heterogeneous foods inconsistently; researchers noting that the Hall et al. 2019 RCT, while supportive, had a small sample (n=20), short duration, and confounded multiple non-nutritive factors simultaneously",
+      "Nutrition scientists who argue that the obesogenic effects of UPFs are driven by their typical nutrient profiles (high energy density, sugar, fat) rather than processing per se, alongside critics of the NOVA classification system.",
+      "Nutrition scientists who argue that the primary drivers of overconsumption are the high energy density, fat, sugar, and salt content of UPFs—properties inherently tied to nutrient composition—rather than processing per se. Critics also point to the limitations of the Hall et al. 2019 trial (small sample, short duration, multiple simultaneous non-nutritive differences) and the confounding in observational studies."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Nutrition scientists who argue that the obesogenic effects of UPFs are driven by their typical nutrient profiles (high energy density, sugar, fat) rather than processing per se, alongside critics of the NOVA classification system.",
+        "would_settle": "Large-scale, long-duration randomized controlled trials that isolate specific non-nutritive processing variables (e.g., food matrix, texture, eating rate) while strictly matching energy density, palatability, and complete nutrient profiles.",
+        "justification": "While the Hall et al. (2019) RCT showed increased caloric intake on a UPF diet matched for presented macronutrients, experts actively debate whether processing per se is an independent causal mechanism or simply a proxy for the highly palatable, energy-dense nutrient combinations that ultra-processing enables."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Nutrition scientists and epidemiologists who argue that the primary drivers of overconsumption are the high energy density, fat, sugar, and salt content of UPFs — properties inherently tied to nutrient composition — rather than processing per se; critics of the NOVA classification system who highlight its inconsistent application and heterogeneous food groupings",
+        "would_settle": "Larger, longer randomized controlled trials that isolate specific non-nutritive properties of ultra-processed foods (e.g., texture, eating rate, energy density) while rigorously matching nutrient composition; improved food classification systems with clearer mechanistic definitions; causal inference studies (e.g., Mendelian randomization) that address residual confounding in observational data",
+        "justification": "The claim is contested because credible experts genuinely disagree on whether processing itself — independent of nutrient content — causally drives obesity, with debate focusing on the limitations of the Hall et al. trial (small, short, multiple simultaneous differences), uncontrolled confounding in observational studies, and the contested validity of the NOVA classification as a causal exposure."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Nutrition scientists and epidemiologists who contend that obesity is driven by the nutrient profiles (high energy density, fat, sugar, salt) of these foods rather than processing per se, pointing to limitations in the Hall et al. (2019) study.",
+        "would_settle": "Longer-term, larger-scale randomized controlled trials that successfully isolate food structure and processing mechanisms from energy density and nutrient composition, demonstrating a sustained causal effect on body weight.",
+        "justification": "While a highly controlled inpatient RCT showed increased caloric intake on a UPF diet matched for macronutrients, the study was small and short-term, and researchers still actively debate whether processing itself or the underlying nutrient density and composition are the primary drivers of overeating."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 55.0,
+        "disputed_by": "Nutrition scientists who argue that energy density, palatability tied to fat/sugar/salt, and other nutrient-related properties are the primary drivers of overconsumption; critics of the NOVA classification system for grouping heterogeneous foods inconsistently; researchers noting that the Hall et al. 2019 RCT, while supportive, had a small sample (n=20), short duration, and confounded multiple non-nutritive factors simultaneously",
+        "would_settle": "Larger and longer randomized controlled trials that isolate specific non-nutritive properties (e.g., texture, additives, food matrix) while rigorously matching all nutrient variables including energy density and micronutrients, combined with mechanistic studies identifying causal pathways independent of nutrient composition",
+        "justification": "The Hall et al. 2019 RCT provides the strongest direct evidence for non-nutritive causal properties, but its small sample, short duration, and inability to isolate individual non-nutritive factors leave room for credible alternative explanations. The active scientific debate over whether 'processing' is an independent causal mediator or a marker for nutrient profiles that drive overconsumption means the claim, as stated, is not settled."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Nutrition scientists who argue that the primary drivers of overconsumption are the high energy density, fat, sugar, and salt content of UPFs—properties inherently tied to nutrient composition—rather than processing per se. Critics also point to the limitations of the Hall et al. 2019 trial (small sample, short duration, multiple simultaneous non-nutritive differences) and the confounding in observational studies.",
+        "would_settle": "A series of large, long-term randomized controlled trials that independently vary the degree of food processing while precisely matching all relevant nutrient composition, energy density, and palatability factors, demonstrating a significant difference in ad libitum energy intake and adiposity.",
+        "justification": "While a key RCT provides evidence that non-nutritive properties can drive overconsumption, the claim that processing is an independent cause is actively contested by experts who argue the effect is confounded by nutrient composition and the trial's limitations prevent isolating a specific causal property. The scientific debate is live and unresolved."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Observational studies consistently associate higher ultra-processed food (UPF) intake with obesity. A landmark 2019 randomized controlled inpatient trial by Hall et al. (Cell Metabolism) found that ad libitum consumption of a UPF diet led to ~500 kcal/day greater energy intake and weight gain compared to an unprocessed diet matched for presented calories, sugar, fat, fiber, and macronutrients. This provides direct evidence that non-nutritive properties (e.g., texture, energy density, hyper-palatability) can drive overconsumption. Mechanistic hypotheses include altered satiety signaling, faster eating rate, and gut-brain axis disruption.",
+      "dispute_summary": "Critics argue the Hall trial, while rigorous, had a small sample (n=20), short duration (2 weeks per diet), and the diets differed in multiple non-nutritive factors simultaneously, making it impossible to isolate a specific causal property. Large-scale observational data cannot fully disentangle UPF consumption from confounding by overall poor diet quality, socioeconomic status, and other lifestyle factors. Some nutrition scientists contend that the primary drivers are the high energy density, fat, sugar, and salt content of UPFs—properties inherently tied to nutrient composition—rather than processing per se. The NOVA classification system itself is criticized for being inconsistently applied and grouping heterogeneous foods, weakening causal claims about 'processing' as an independent factor.",
+      "belief_origin": "The strong belief that processing per se is causal gained traction following the Hall et al. 2019 trial and widespread media coverage of NOVA-based epidemiological studies. The intuitive appeal of 'whole foods are good, processed foods are bad' and advocacy by public health figures amplified the message, sometimes outpacing the nuance in the evidence. The claim persists as settled fact in popular discourse despite ongoing scientific debate about whether processing is a causal mediator or merely a marker for nutrient profiles that drive overconsumption.",
+      "dispute_credibility": 45.0,
+      "note": "The dispute is credible and active within nutritional science. While there is strong evidence that UPF diets promote overeating, the specific claim that this occurs through properties entirely independent of nutrient content is not settled. The Hall trial provides compelling but not definitive proof, and the inability to isolate specific non-nutritive mechanisms leaves room for alternative interpretations centered on nutrient composition and energy density. The dispute is not frivolous denial but a genuine scientific disagreement about causal pathways."
+    }
+  },
+  "manifest": {
+    "task": "Ultra-processed foods cause obesity through properties independent of their nutrient content.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:58:07.962969+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4251,
+        "output_tokens": 5186
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 288,
+          "output_tokens": 509
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 744,
+          "output_tokens": 240
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 757,
+          "output_tokens": 858
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 896,
+          "output_tokens": 680
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 780,
+          "output_tokens": 934
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 786,
+          "output_tokens": 1965
+        }
+      ]
+    }
+  }
+}

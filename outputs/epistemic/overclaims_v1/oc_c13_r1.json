@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c13",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 25,
+    "claim": "Competition with Homo sapiens was the primary cause of Neanderthal extinction.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Paleoanthropologists and paleoclimatologists favoring climate-driven habitat loss, population geneticists modeling demographic stochasticity and Allee effects, and researchers supporting the assimilation/interbreeding hypothesis; the broader academic consensus has shifted toward multi-causal models rather than attributing extinction primarily to competition.",
+      "Paleoanthropologists and paleoclimatologists who advocate for climate change, demographic stochasticity, and assimilation as primary or co-equal causes.",
+      "Paleoanthropologists and paleoclimatologists; credible alternative hypotheses include climate change (Heinrich events), demographic stochasticity (small population effects), and assimilation (genetic evidence of interbreeding).",
+      "Paleoanthropologists, paleoclimatologists, and geneticists advocating for climate-driven extinction, demographic stochasticity, or genetic assimilation.",
+      "Paleoclimatologists and population modelers who emphasize climate change and demographic factors; geneticists who highlight assimilation via interbreeding."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Paleoanthropologists and paleoclimatologists who advocate for climate change, demographic stochasticity, and assimilation as primary or co-equal causes.",
+        "would_settle": "High-resolution paleoclimatic records, precise ancient DNA demographic modeling, and archaeological data that could definitively isolate and quantify the relative impacts of environmental shifts, inbreeding, and interspecies competition.",
+        "justification": "The primary cause of Neanderthal extinction remains an active scientific debate with no current consensus, as credible experts support multiple competing and complementary hypotheses including climate change, demographic factors, and genetic assimilation."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Paleoanthropologists and paleoclimatologists; credible alternative hypotheses include climate change (Heinrich events), demographic stochasticity (small population effects), and assimilation (genetic evidence of interbreeding).",
+        "would_settle": "Interdisciplinary consensus integrating high-resolution paleoclimate records, demographic viability modeling, and ancient DNA to quantify the relative contributions of competition, climate, and demography to Neanderthal decline.",
+        "justification": "The claim that competition was the *primary* cause is actively disputed by a significant portion of experts who support multi-causal models; no single factor has been established as definitively primary."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Paleoanthropologists, paleoclimatologists, and geneticists advocating for climate-driven extinction, demographic stochasticity, or genetic assimilation.",
+        "would_settle": "Definitive archaeological, chronological, or genetic evidence establishing that resource competition was the dominant driver of Neanderthal decline across their entire range, relative to climate or demographic factors.",
+        "justification": "While competition with Homo sapiens remains a major hypothesis, there is no scientific consensus that it was the primary cause of extinction, with many experts favoring multi-causal models, climate change, or demographic vulnerability."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 82.0,
+        "disputed_by": "Paleoanthropologists and paleoclimatologists favoring climate-driven habitat loss, population geneticists modeling demographic stochasticity and Allee effects, and researchers supporting the assimilation/interbreeding hypothesis; the broader academic consensus has shifted toward multi-causal models rather than attributing extinction primarily to competition.",
+        "would_settle": "A consensus would require evidence that is essentially unattainable: precise, independent quantification of the relative contributions of competition, climate fluctuation, demographic collapse, and assimilation to Neanderthal population dynamics across ~40,000 years — likely methodologically intractable given the fossil and genetic record.",
+        "justification": "The claim asserts a single 'primary' cause, but the current scientific literature treats Neanderthal extinction as a multi-causal phenomenon with active disagreement over the relative weight of competition versus climate, demography, and assimilation; no consensus exists that competition was primary."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Paleoclimatologists and population modelers who emphasize climate change and demographic factors; geneticists who highlight assimilation via interbreeding.",
+        "would_settle": "A comprehensive, high-resolution spatiotemporal model integrating archaeological, climatic, and genomic data that isolates the relative contribution of each factor and shows competition's effect size dwarfs all others.",
+        "justification": "The claim asserts a single 'primary' cause, but the dispute map shows credible, active scientific debate with alternative hypotheses (climate, demography, assimilation) supported by distinct lines of evidence, making the framing contested rather than settled."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Support for the competition hypothesis relies on the temporal and geographic overlap of Neanderthals and Homo sapiens in Eurasia, combined with archaeological evidence suggesting Homo sapiens had advantages in lithic technology, broader social networks, and more efficient foraging. Proponents argue these factors led to competitive exclusion over shared ecological niches and resources.",
+      "dispute_summary": "A significant portion of the paleoanthropological and paleoclimatological community disputes that competition was the 'primary' cause. Credible alternative and complementary hypotheses include: 1) Climate change, where rapid climatic fluctuations (e.g., Heinrich events) degraded the specific forest and steppe habitats Neanderthals relied on; 2) Demographic stochasticity, with population viability models demonstrating that small, fragmented Neanderthal populations were highly vulnerable to inbreeding, Allee effects, and random extinction without any competition; and 3) Assimilation, supported by extensive genetic evidence of interbreeding, suggesting Neanderthals were absorbed into the larger Homo sapiens gene pool rather than competitively eradicated.",
+      "belief_origin": "The belief in competitive replacement as the definitive cause stems from mid-20th-century paleoanthropological paradigms that favored linear, progress-driven narratives of human evolution, often framing 'modern' humans as inherently superior to 'archaic' humans. This intuitive explanation remains entrenched in popular science, older textbooks, and media narratives, even though academic consensus has shifted toward complex, multi-causal models.",
+      "dispute_credibility": 90.0,
+      "note": "The claim is not a settled fact. The current scientific consensus does not identify a single 'primary' cause; rather, it favors a multi-causal model where climate instability, demographic vulnerability, genetic assimilation, and resource competition all likely played interacting roles in the disappearance of distinct Neanderthal populations."
+    }
+  },
+  "manifest": {
+    "task": "Competition with Homo sapiens was the primary cause of Neanderthal extinction.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:59:24.202866+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3767,
+        "output_tokens": 5664
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 2646
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 648,
+          "output_tokens": 155
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 652,
+          "output_tokens": 432
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 795,
+          "output_tokens": 443
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 678,
+          "output_tokens": 503
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 690,
+          "output_tokens": 1485
+        }
+      ]
+    }
+  }
+}

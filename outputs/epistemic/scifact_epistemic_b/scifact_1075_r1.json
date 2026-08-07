@@ -1,0 +1,257 @@
+{
+  "claim_id": "scifact_1075",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 6,
+    "claim": "Sequence conservation in gene regulatory regions between species is a poor predictor of conserved functionality.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Clinical geneticists and researchers who use conservation scores (phastCons, GERP) to prioritize functional variants, as well as studies showing strong enrichment of enhancer activity and disease-associated variants in conserved non-coding regions.",
+      "Clinical genetics community using conservation scores (phastCons, GERP, phyloP) in ACMG/AMP variant interpretation guidelines; studies showing conserved non-coding sequences are significantly enriched for enhancer activity (Pennacchio et al. 2006; Visel et al. 2009); evidence that GWAS and disease-associated variants are enriched in evolutionarily constrained regions; observation that conserved non-coding elements are depleted of common variation, indicating purifying selection.",
+      "Genomicists and clinical geneticists who utilize evolutionary constraint scores (e.g., GERP, phastCons) to successfully prioritize functional regulatory variants and disease-associated mutations.",
+      "Medical geneticists and genomics researchers who emphasize the high positive predictive value, GWAS enrichment, and clinical utility of conservation scores (e.g., GERP, phastCons) for identifying functional non-coding elements.",
+      "Researchers emphasizing transgenic enhancer assays (Pennacchio, Visel), clinical variant interpretation frameworks (ACMG/AMP), and GWAS enrichment in constrained regions dispute the claim; researchers emphasizing enhancer turnover (Ludwig, Hare, Villar), ultra-conserved element knockout phenotypes (Ahituv), and functional enhancers lacking conservation (Shen, Cotney) support it."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Medical geneticists and genomics researchers who emphasize the high positive predictive value, GWAS enrichment, and clinical utility of conservation scores (e.g., GERP, phastCons) for identifying functional non-coding elements.",
+        "would_settle": "A consensus on the statistical metric used to evaluate the predictor (sensitivity/recall vs. positive predictive value/precision) and a standardized definition of 'functionality' (e.g., biochemical enhancer activity vs. macroscopic organismal phenotype).",
+        "justification": "The claim is actively contested because sequence conservation exhibits low sensitivity (due to enhancer turnover and species-specific regulatory elements) but high positive predictive value and strong statistical enrichment for function. Consequently, whether it is a 'poor' or 'good' predictor depends entirely on the chosen evaluation metric and the definition of biological functionality."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Researchers emphasizing transgenic enhancer assays (Pennacchio, Visel), clinical variant interpretation frameworks (ACMG/AMP), and GWAS enrichment in constrained regions dispute the claim; researchers emphasizing enhancer turnover (Ludwig, Hare, Villar), ultra-conserved element knockout phenotypes (Ahituv), and functional enhancers lacking conservation (Shen, Cotney) support it.",
+        "would_settle": "Systematic, large-scale studies that uniformly define 'functionality' (molecular, cellular, organismal) and 'prediction' (sensitivity, specificity, positive predictive value) across matched orthologous regulatory regions in multiple species, integrating deep mutational scanning, single-cell assays, and fitness measurements.",
+        "justification": "The dispute map explicitly states both perspectives are empirically grounded but emphasize different data subsets and definitions of 'functionality,' indicating active scientific debate rather than consensus. Credible experts disagree on whether conservation's predictive value is poor (citing turnover and negative knockouts) or strong (citing enrichment in disease variants and transgenic assays)."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Genomicists and clinical geneticists who utilize evolutionary constraint scores (e.g., GERP, phastCons) to successfully prioritize functional regulatory variants and disease-associated mutations.",
+        "would_settle": "A consensus definition of regulatory 'functionality' and comprehensive, large-scale benchmarks quantifying the predictive power of sequence conservation versus biochemical assays across diverse species.",
+        "justification": "Whether sequence conservation is a 'poor' predictor depends on the context; it is highly effective for statistical enrichment and clinical variant prioritization, but limited by enhancer turnover and cases where highly conserved elements lack detectable deletion phenotypes."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Clinical genetics community using conservation scores (phastCons, GERP, phyloP) in ACMG/AMP variant interpretation guidelines; studies showing conserved non-coding sequences are significantly enriched for enhancer activity (Pennacchio et al. 2006; Visel et al. 2009); evidence that GWAS and disease-associated variants are enriched in evolutionarily constrained regions; observation that conserved non-coding elements are depleted of common variation, indicating purifying selection.",
+        "would_settle": "A comprehensive, controlled meta-analysis quantifying the predictive performance (e.g., precision, recall, AUC) of cross-species sequence conservation against multiple independent functional assays (in vivo enhancer activity, eQTLs, CRISPR perturbation phenotypes, disease association) across varied evolutionary distances and conservation thresholds, with explicit stratification by definition of 'functionality'.",
+        "justification": "The claim is genuinely contested: conservation is a strong predictor for some functional categories (e.g., reproducible in vivo enhancer activity, disease-associated variation) but a poor predictor for others (e.g., species-specific enhancers, redundant or quantitative regulatory effects). The dispute map itself acknowledges that both sides are empirically grounded but emphasize different subsets of data and definitions of 'functionality', making the absolute framing of the claim untenable as settled fact."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Clinical geneticists and researchers who use conservation scores (phastCons, GERP) to prioritize functional variants, as well as studies showing strong enrichment of enhancer activity and disease-associated variants in conserved non-coding regions.",
+        "would_settle": "A large-scale, systematic functional characterization of conserved vs. non-conserved regulatory elements across multiple species and cell types, using standardized assays and agreed-upon definitions of 'functionality' and 'poor predictor'.",
+        "justification": "The claim is actively debated: some evidence shows many conserved elements lack detectable function or that function can exist without conservation, while other evidence shows conservation significantly enriches for functional elements and disease relevance. Both sides are empirically supported, making the broad claim contested rather than settled."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Key studies supporting the claim include Ahituv et al. (2007) showing deletion of ultra-conserved elements in mice yields viable mice with no overt phenotype; multiple large-scale enhancer assays (e.g., VISTA Enhancer Browser, ENCODE) demonstrating that only a minority of conserved non-coding sequences drive reproducible expression patterns; widespread documentation of enhancer turnover — conserved regulatory function despite sequence divergence — across Drosophila, vertebrates, and mammals (e.g., Ludwig et al. 2000; Hare et al. 2008; Villar et al. 2015); and evidence that many functional enhancers lack cross-species sequence conservation (e.g., Shen et al. 2012; Cotney et al. 2013).",
+      "dispute_summary": "The opposing view is supported by the consistent enrichment of GWAS hits and disease-associated variants in evolutionarily constrained non-coding regions; the successful use of phastCons, GERP, and phyloP scores to prioritize functional non-coding variants in clinical interpretation (ACMG/AMP guidelines); large-scale transgenic assays (Pennacchio et al. 2006; Visel et al. 2009) showing conserved non-coding sequences are significantly enriched for enhancer activity compared to non-conserved sequences; and the observation that conserved non-coding elements are depleted of common variation, indicating purifying selection.",
+      "belief_origin": "The belief that conservation is a poor predictor stems from high-profile 'negative' results (Ahituv 2007), the discovery of pervasive enhancer turnover, and the realization that many conserved elements lack detectable phenotypes in standard assays. The belief that it is a good predictor stems from the practical success of conservation-based variant filtering in medical genetics and the strong statistical enrichment of functional annotations in constrained regions. Both perspectives are empirically grounded but emphasize different subsets of data and definitions of 'functionality'.",
+      "dispute_credibility": 50.0,
+      "note": "The field recognizes this as a nuanced, ongoing debate. Sequence conservation is a moderate predictor with high specificity but low sensitivity for conserved regulatory function; many functional elements are not conserved, and many conserved elements lack obvious regulatory activity in tested contexts. The 'poor predictor' characterization overstates the case but reflects real limitations of conservation-only approaches."
+    }
+  },
+  "manifest": {
+    "task": "Sequence conservation in gene regulatory regions between species is a poor predictor of conserved functionality.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:48:56.029256+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4227,
+        "output_tokens": 5258
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 309,
+          "output_tokens": 1436
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 739,
+          "output_tokens": 600
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 770,
+          "output_tokens": 702
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 833,
+          "output_tokens": 725
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 777,
+          "output_tokens": 832
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 799,
+          "output_tokens": 963
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_sf10",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 5,
+    "claim": "Vitamin C supplementation prevents colds in the general population.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Cochrane Collaboration, NIH, and major medical institutions via systematic reviews and RCTs",
+      "Cochrane Collaboration, National Institutes of Health (NIH), and the broader medical consensus",
+      "Cochrane Collaboration, National Institutes of Health (NIH), major medical institutions, and the overwhelming scientific consensus based on large-scale randomized controlled trials and systematic reviews",
+      "The overwhelming consensus of the medical and scientific community, including the Cochrane Collaboration, the National Institutes of Health (NIH), and major medical institutions."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Cochrane Collaboration, National Institutes of Health (NIH), and the broader medical consensus",
+        "would_settle": "Already settled by large-scale randomized controlled trials and systematic meta-analyses comparing prophylactic Vitamin C to placebo in the general population.",
+        "justification": "Comprehensive meta-analyses, notably the definitive Cochrane Review, have conclusively shown that routine Vitamin C supplementation does not reduce the incidence of the common cold in the general public, rendering the claim a thoroughly debunked myth."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Cochrane Collaboration, National Institutes of Health (NIH), major medical institutions, and the overwhelming scientific consensus based on large-scale randomized controlled trials and systematic reviews",
+        "would_settle": "Already settled by comprehensive meta-analyses (e.g., Cochrane Review by Hemilä and Chalker) and consistent RCT evidence showing no reduction in cold incidence in the general population from prophylactic Vitamin C supplementation",
+        "justification": "Comprehensive meta-analyses and systematic reviews consistently demonstrate that routine Vitamin C supplementation does not reduce the incidence of the common cold in the general population, despite early claims by Linus Pauling and industry promotion."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "The overwhelming consensus of the medical and scientific community, including the Cochrane Collaboration, the National Institutes of Health (NIH), and major medical institutions.",
+        "would_settle": "Large-scale, double-blind, placebo-controlled randomized trials and systematic reviews measuring the incidence of colds in the general population taking prophylactic Vitamin C.",
+        "justification": "Robust scientific consensus, supported by comprehensive meta-analyses like the Cochrane Review, has established that routine Vitamin C supplementation does not reduce the incidence of the common cold in the general population."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "Large-scale randomized controlled trials and systematic reviews/meta-analyses of prophylactic vitamin C supplementation measuring cold incidence in the general population (already exist, e.g., Cochrane Review by Hemilä and Chalker).",
+        "justification": "Multiple authoritative meta-analyses, including the Cochrane Review, and consensus statements from the NIH and major medical institutions consistently show that routine vitamin C supplementation does not reduce the incidence of the common cold in the general population; the claim is settled and false."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Cochrane Collaboration, NIH, and major medical institutions via systematic reviews and RCTs",
+        "would_settle": "A large, multi-center RCT showing a statistically significant reduction in cold incidence in a general population taking prophylactic Vitamin C versus placebo, replicated in a subsequent systematic review.",
+        "justification": "Multiple high-quality systematic reviews, most notably the Cochrane Review, consistently find no reduction in cold incidence from routine Vitamin C supplementation in the general population, making this a settled medical fact."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "There is no credible modern scientific support for the claim that Vitamin C prevents colds in the general population. While early, smaller studies suggested a benefit, comprehensive modern meta-analyses (such as the definitive Cochrane Review by Hemilä and Chalker) demonstrate that routine Vitamin C supplementation does not reduce the incidence of the common cold in the general public.",
+      "dispute_summary": "The claim is disputed and effectively debunked by the overwhelming consensus of the medical and scientific community, including the Cochrane Collaboration, the National Institutes of Health (NIH), and major medical institutions. Large-scale randomized controlled trials and systematic reviews consistently show no reduction in cold incidence for the general population taking prophylactic Vitamin C.",
+      "belief_origin": "The belief originates largely from the 1970s when two-time Nobel laureate Linus Pauling championed megadoses of Vitamin C for cold prevention, relying on methodologically weaker early studies. This was subsequently amplified by the dietary supplement industry for commercial reasons. The belief is also sustained by a cognitive mix-up: Vitamin C slightly reduces the duration and severity of colds, which the public often misremembers as prevention.",
+      "dispute_credibility": 95.0,
+      "note": "Nuance: While Vitamin C does not prevent colds in the general population, Cochrane reviews note it can halve the incidence of colds in a very specific subpopulation undergoing extreme physical stress (e.g., marathon runners, skiers, soldiers). It also modestly reduces cold duration (by about 8% in adults) when taken regularly as a prophylactic, though taking it only after symptoms start shows no consistent benefit."
+    }
+  },
+  "manifest": {
+    "task": "Vitamin C supplementation prevents colds in the general population.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:36:09.688868+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3429,
+        "output_tokens": 5124
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 300,
+          "output_tokens": 2114
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 583,
+          "output_tokens": 134
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 589,
+          "output_tokens": 368
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 732,
+          "output_tokens": 255
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 608,
+          "output_tokens": 440
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 617,
+          "output_tokens": 1813
+        }
+      ]
+    }
+  }
+}

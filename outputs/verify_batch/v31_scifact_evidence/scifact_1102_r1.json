@@ -1,0 +1,376 @@
+{
+  "claim_id": "scifact_1102",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verdict": "true",
+    "agreement": 1.0,
+    "mean_confidence": 93.0,
+    "votes": {
+      "true": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 9,
+    "cited_items_union": [
+      3,
+      8
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The provided evidence explicitly states that on a stiff hydrogel matrix, human embryonic stem cells exhibit elevated integrin-dependent GSK3 and Src activity, which promotes β-catenin degradation and inhibits mesoderm differentiation.",
+        "cited_items": [
+          3,
+          8
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Evidence item 3 directly states that on stiff hydrogel matrices, human embryonic stem cells exhibit elevated integrin-dependent GSK3 and Src activity that promotes β-catenin degradation and inhibits mesoderm differentiation, which matches the claim.",
+        "cited_items": [
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "On stiff hydrogel substrates, human embryonic stem cells exhibit elevated integrin-dependent GSK3 and Src activity, which promotes beta-catenin degradation and subsequently inhibits mesodermal differentiation.",
+        "cited_items": [
+          3,
+          8
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "The Przybyla et al. 2016 Cell Stem Cell paper (cited in evidence items 3 and 8) directly demonstrates that on stiff hydrogel matrices, hESCs show elevated integrin-dependent GSK3 and Src activity that promotes β-catenin degradation and inhibits mesoderm differentiation, while compliant matrices enhance Wnt-dependent mesoderm differentiation via β-catenin accumulation. This matches the claim precisely.",
+        "cited_items": [
+          3,
+          8
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Stiff substrates generally promote, not inhibit, mesodermal differentiation, and they typically stabilize rather than degrade beta-catenin through integrin-mediated mechanotransduction pathways."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "stiff substrates mesodermal differentiation beta-catenin integrin",
+        "substrate stiffness beta-catenin degradation integrin",
+        "stiff substrates inhibit mesoderm differentiation beta-catenin debunked",
+        "integrin dependent beta-catenin degradation mesoderm"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:46:02.051216+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12590716",
+          "title": "Targeted protein degradation of Wnt/β-catenin signaling pathway: an effective strategy for cancer therapy",
+          "tier": "A",
+          "text": "Targeted protein degradation of Wnt/β-catenin signaling pathway: an effective strategy for cancer therapy - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice J Transl Med . 2025 Nov 6;23:1233. doi: 10.1186/s12967-025-07333-1 Targeted protein degradation of Wnt/β-catenin signaling pathway: an effective strategy for cancer therapy Shuyang Mao Shuyang Mao 1 School of Health Science and Engineering, University of Shanghai for Science and Technology, Shanghai, China 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China 3 Shanghai Key Laboratory of Molecular Imaging, Shanghai University of Medicine and Health Sciences, Shanghai, China Find articles by Shuyang Mao 1, 2, 3, # , Xiaofan Zhang Xiaofan Zhang 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China Find articles by Xiaofan Zhang 2, # , Yijun Zhao Yijun Zhao 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China 3 Shanghai Key Laboratory of Molecular Imaging, Shanghai University of Medicine and Health Sciences, Shanghai, China 4 Shanghai University of Traditional Chinese Medicine, Shanghai, China Find articles by Yijun Zhao 2, 3, 4, # , Xingxing Li Xingxing Li 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China 3 Shanghai Key Laboratory of Molecular Imaging, Shanghai University of Medicine and Health Sciences, Shanghai, China 4 Shanghai University of Traditional Chinese Medicine, Shanghai, China Find articles by Xingxing Li 2, 3, 4 , Zitong Wang Zitong Wang 1 School of Health Science and Engineering, University of Shanghai for Science and Technology, Shanghai, China 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China 3 Shanghai Key Laboratory of Molecular Imaging, Shanghai University of Medicine and Health Sciences, Shanghai, China Find articles by Zitong Wang 1, 2, 3 , Pan Zhou Pan Zhou 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China Find articles by Pan Zhou 2 , Zixuan Wang Zixuan Wang 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China Find articles by Zixuan Wang 2 , Xiaofei Zhang Xiaofei Zhang 5 Department of Gynecology, Shanghai Key Laboratory of Maternal Fetal Medicine, Shanghai Institute of Maternal-Fetal Medicine and Gynecologic Oncology, Shanghai First Maternity and Infant Hospital, School of Medicine, Tongji University, Shanghai, China Find articles by Xiaofei Zhang 5, ✉ , Xiamin Hu Xiamin Hu 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China Find articles by Xiamin Hu 2, ✉ , Gang Huang Gang Huang 3 Shanghai Key Laboratory of Molecular Imaging, Shanghai University of Medicine and Health Sciences, Shanghai, China Find articles by Gang Huang 3, ✉ , Wei Xie Wei Xie 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China 3 Shanghai Key Laboratory of Molecular Imaging, Shanghai University of Medicine and Health Sciences, Shanghai, China 6 Graduate School, University of Shanghai for Science and Technology, Shanghai, China Find articles by Wei Xie 2, 3, 6, ✉ Author information Article notes Copyright and License information 1 School of Health Science and Engineering, University of Shanghai for Science and Technology, Shanghai, China 2 Digital and Intelligent Empowerment Biomedical Innovation Center, School of Pharmacy, Shanghai University of Medicine and Health Sciences, Shanghai, China 3 Shanghai Key Laboratory of Molecular Imaging, Shanghai University of Medicine and Health Sciences, Shanghai, China 4 Shanghai University of Traditional Chinese Medicine, Shanghai, China 5 Department of Gynecology, Shanghai Key Laboratory of Maternal Fetal Medicine, Shanghai Institute of Maternal-Fetal Medicine and Gynecologic Oncology, Shanghai First Maternity and Infant Hospital, School of Medicine, Tongji University, Shanghai, China 6 Graduate School, University of Shanghai for Science and Technology, Shanghai, China ✉ Corresponding author. # Contributed equally. Received 2025 Jul 29; Accepted 2025 Oct 14; Collection date 2025. © The Author(s) 2025 Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Crea",
+          "sha256_10": "f0a32a8346",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3579403",
+          "title": "The β-Catenin Destruction Complex - PMC",
+          "tier": "A",
+          "text": "The β-Catenin Destruction Complex - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Cold Spring Harb Perspect Biol . 2013 Jan;5(1):a007898. doi: 10.1101/cshperspect.a007898 The β-Catenin Destruction Complex Jennifer L Stamos Jennifer L Stamos 1 Departments of Structural Biology and Molecular and Cellular Physiology, Stanford University School of Medicine, Stanford, California 94305 Find articles by Jennifer L Stamos 1 , William I Weis William I Weis 1 Departments of Structural Biology and Molecular and Cellular Physiology, Stanford University School of Medicine, Stanford, California 94305 Find articles by William I Weis 1 Author information Copyright and License information 1 Departments of Structural Biology and Molecular and Cellular Physiology, Stanford University School of Medicine, Stanford, California 94305 ✉ Correspondence: bill.weis@stanford.edu Copyright © 2013 Cold Spring Harbor Laboratory Press; all rights reserved PMC Copyright notice PMCID: PMC3579403 PMID: 23169527 Abstract The Wnt/β-catenin pathway is highly regulated to insure the correct temporal and spatial activation of its target genes. In the absence of a Wnt stimulus, the transcriptional coactivator β-catenin is degraded by a multiprotein “destruction complex” that includes the tumor suppressors Axin and adenomatous polyposis coli (APC), the Ser/Thr kinases GSK-3 and CK1, protein phosphatase 2A (PP2A), and the E3-ubiquitin ligase β-TrCP. The complex generates a β-TrCP recognition site by phosphorylation of a conserved Ser/Thr-rich sequence near the β-catenin amino terminus, a process that requires scaffolding of the kinases and β-catenin by Axin. Ubiquitinated β-catenin is degraded by the proteasome. The molecular mechanisms that underlie several aspects of destruction complex function are poorly understood, particularly the role of APC. Here we review the molecular mechanisms of destruction complex function and discuss several potential roles of APC in β-catenin destruction. β-Catenin is degraded in the absence of a Wnt stimulus. Although the functions of the core components of the multiprotein β-catenin destruction complex are generally known, the role of APC is unclear. β-Catenin, first discovered as a part of the adherens junction complex with cadherin and α-catenin ( Ozawa et al. 1989 ), also serves as a transcriptional coactivator of Wnt target gene expression. In the absence of an extracellular Wnt stimulus, the nonjunctional pool of cytoplasmic β-catenin is targeted for proteolysis by a large multiprotein assembly termed the β-catenin destruction complex ( Fig. 1 ). Wnt binding to cell–surface receptors turns off β-catenin destruction, and the resulting stabilized β-catenin translocates to the nucleus and binds to TCF/Lef proteins to activate Wnt target gene transcription ( Behrens et al. 1996 ; Molenaar et al. 1996 ). The importance of β-catenin destruction first came to light with the discovery that mutations of the adenomatous polyposis coli protein associated with familial and sporadic colon cancers produce accumulation of β-catenin and inappropriate activation of target genes ( Munemitsu et al. 1995 ; Korinek et al. 1997 ; Morin et al. 1997 ; Rubinfeld et al. 1997a ; Clevers 2006 ). The precise temporal activation or inhibition of Wnt target genes necessary during development may explain the need for the rapid and sensitive responses of β-catenin protein levels. Figure 1. Open in a new tab Overview of the destruction complex. The phosphorylated sequence in the amino terminus of β-catenin is shown, with CK1 and GSK-3 sites circled. The acidic cluster that primes CK1 phosphorylation is highlighted in gray. SCF, the Skp1/cullin/F-box complex. The destruction complex is likely a dynamic multiprotein assembly, but its core components include, in addition to β-catenin itself, the Ser/Thr kinases glycogen synthase kinase 3 (GSK-3) and casein kinase 1 (CK1), the scaffolding protein Axin, the adenomatous polyposis coli (APC) protein, and the E3-ubiquitin ligase β-TrCP ( Fig. 1 ). Protein phosphatase 2A (PP2A) also associates with the complex ( Hsu et al. 1999 ; Seeling et al. 1999 ; Ratcliffe et al. 2000 ; Yamamoto et al. 2001 ). Mutations in destruction complex components associated with various cancers result in inappropriate stabilization of β-catenin and Wnt target gene expression in the absence of a Wnt stimulus ( Dominguez et al. 1995 ; Jiang and Struhl 1998 ; Marikawa and Elinson 1998 ; Peters et al. 1999 ; Liu et al. 2000 ; Satoh et al. 2000 ; Heisenberg et al. 2001 ). For example, in the absence of a Wnt signal, the half-life of β-catenin was found to be 50 min in AtT20 cells, but 3 h in the colon cancer cell line SW480, which bears a mutated APC protein ( Munemitsu et al. 1996 ). Although the core components of the β-catenin destruction complex and their binding interactions are understood in molecular detail, a complete molecular understanding of β-catenin destruction has been elusive. In particular, the essential role of APC in this process, as well as the relationship between the kinase/scaffold complexes and the ubiquitination machinery, remain unclear. Here we review what is known about these core destruction complex functions, focusing on potential molecular mechanisms. β-CATENIN DESTRUCTION OCCURS VIA PROTEASOMAL DEGRADATION The actual destruction of β-catenin is accomplished by the proteasome, which proteolytically degra",
+          "sha256_10": "5e9acc6530",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nature.com/articles/srep20395",
+          "title": "Extracellular matrix stiffness dictates Wnt expression through integrin pathway | Scientific Reports",
+          "tier": "B",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S193459091630193X",
+          "title": "Tissue Mechanics Orchestrate Wnt-Dependent Human Embryonic Stem Cell Differentiation",
+          "tier": "C",
+          "text": "The Induction of Mesoderm Differentiation in hESCs Is Enhanced on Compliant…. Image 9: Cell Stem Cell ## Cell Stem Cell. Tissue Mechanics Orchestrate Wnt-Dependent Human Embryonic Stem Cell Differentiation. Embryogenesis is guided by cell-cell and cell-matrix interactions, but it is unclear how these physical cues influence stem cells in culture. We found that, on a hydrogel-based compliant matrix, hESCs accumulate β-catenin at cell-cell adhesions and show enhanced Wnt-dependent mesoderm differentiation. By contrast, on a stiff hydrogel matrix, hESCs show elevated integrin-dependent GSK3 and Src activity that promotes β-catenin degradation and inhibits differentiation. In this chapter, we review the composition of the extracellular matrix and summarize data illustrating its importance in embryogenesis, tissue-specific development, and stem cell differentiation. We discuss how the biophysical and biochemical properties of the extracellular matrix ligate specific transmembrane receptors to activate intracellular signaling that alter cell shape and cytoskeletal dynamics to modulate cell growth and viability, and direct cell migration and cell fate.",
+          "sha256_10": "a221840a1f",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://link.springer.com/article/10.1186/s13287-018-0798-0",
+          "title": "Extracellular matrix stiffness controls osteogenic differentiation of mesenchymal stem cells mediated by integrin α5 | Stem Cell Research & Therapy | Springer Nature Link",
+          "tier": "C",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://escholarship.org/content/qt27t0h8d3/qt27t0h8d3_noSplash_2b1749a7c49319d5d85997f8fffdeb00.pdf",
+          "title": "Tissue Mechanics Orchestrate Wnt-Dependent Human ...",
+          "tier": "C",
+          "text": "%PDF-1.5 %���� 314 0 obj < < /Linearized 1 /L 1600012 /H [ 6006 427 ] /O 319 /E 288345 /N 30 /T 1597857 >> endobj 315 0 obj < < /Type /XRef /Length 188 /Filter /FlateDecode /DecodeParms < < /Columns 5 /Predictor 12 >> /W [ 1 3 1 ] /Index [ 314 278 ] /Info 312 0 R /Root 316 0 R /Size 592 /Prev 1597858 /ID [ ] >> stream x�cbd`�g`b``8 \"9 �Hƽ ��\u0011D2�\u0006�L\u0002�p����`�\u0019`Y- �rA lB(X < \u0011,� \"YV����d\u0001X� ��\u0004�`6#X%�!� 6�A\u000fL�\u0007�����\u0010�g�ؗ�l}0� ��Ԏ$~\u0012�݈`3@�\u0005a��Ic�H7�m�Ć�i�0\u0007�� IM=��H�D�)d`b�3[\u0018,��8J����(9�IVKt\u0011���\u0003\u0000��!� endstream endobj 316 0 obj < < /Lang (EN) /MarkInfo 577 0 R /Names 575 0 R /Outlines 329 0 R /PageMode /UseOutlines /Pages 380 0 R /StructTreeRoot 578 0 R /Type /Catalog /ViewerPreferences 574 0 R >> endobj 317 0 obj < < /Type /ObjStm /Length 3222 /Filter /FlateDecode /N 200 /First 1852 >> stream x��[K� 7\u000e���1��� �\u0003\b\u0002�v\u0016�u� l�\u001a>�: Û�ǘ\u0019/���G� < 5=ՏR�`\u0017GMR\u0014ER�(� < ���lM\u0016|��1�� �;\u0018��\u0015#\u0003Ѣ���M&z�o6�X|�I�-�ɤC[\u0019\"��\u0014�+��!\u0000�\u0004c�\u0000�\"\u0000\u0012��:_\u0000$\u0000%\u0003���Hn��� ��\u0006�\u0016\u0006k�D ��� \u0000�cf 8�\u0014\u0001�sV p.J\u000e�\u0005�Ð�\u001b�\u0000(�Y�\u0016;\u0018�,��Ϲ\u0004d�� }Y�\u0000�\u0007\u001b\u0000`t��q\u0012Ѕ��Eǟ�qɁ�\u0005� < �!8gʃ�] `�0�\u0001�\u0006\u0007� \u0011��[\u000fr�ABD\u0000ЙK��T8�8���\u0006 � 9�\u001b/PI\u0000��\"\u0000�9e�pJ\u0002�9'�Ȟ�c_�=(��TM&@)\u0003\u0001r \b�ED�!@�� @�\u0014\b@� E\u0006�$G \u0007(�@�@\u0016\u0005�\u0012�\u0011\u0019�\b\u0002� )D\u0011L\u000f�b�c�A\u0006\u0000�A�F��8#Bd�\u0000�,��K\u0000�\u0016\u0015�����\u0015\u0019��\"�s�9�8�8P:Ly� \u0005~���\u0015��TR�1�P\b���\bD\u0013#'\u0017�\u0019c�\u0002`ʉ\u0016�?\"�9$p�h\u000e���C��\u0001\\\u0003 %Y�V \u0000��$&9�\u0001\u0013L~ �L d\u0000�9�K\u0004�\u0000�\u0002�\u0001��\"ՏѦDQ�+%�\u0015 \u000e_� ���C4Y 3�9!�M����d\u0007/ t@\u0017 ��=M\u0014�i�\u0001>�)K�\u000ff��\u0004�`�\u0003\u0001p� \u0005�$���\u0007�@�ap�C��\u0017\u000eY���\u0016\u0006\u00048��\u0014\u0001�xN,|�Ё\u0004VU�$��\u0014�1҂K��\u0001g*\\�q�l�4��\b�s�\\ XX��M \u0003� �B;XZ �\u0010V�ف�\u0001�P\"TH�\u0019j2�\u0010>\u0006��\u0004z�C \bYB�\u0010����c \u0019��c \u00193(�}\u0014�_##\u0016� l P\"�>���Їu�\u0002)�D.�F�\u0018i���?���R\u001bT��Q�4\u0004���� < \u0010b ����8B�`�\u0005�i�\u0018/ �\"nљ !X�`ެC좃1�r�pR�7��q��*��V'\u0005~j]T�\u0010���}$�=�ĺ M��\u000f�\u0015\u0011���.�V �\u0011B �rD0\u0006@�. �z�9\u0012Fsz��e\u0001q.a�֓+c9b=M\u0006T�8JX\u001bb3�\u0016�G�lc �\u0010b ��\u000f),b��`A\b\u0006.�K���\u0012� �H\u0004Ӳ\b��K\u0017�\u0003�,�M@�Kh\u0004�P#�\u0010�� ,�\"���}D�Bb Q���\u0014�?~��\\ < ���~v��\u001a.�Rd�\u0012�����\\����x~���=���x���;��.����ۯ�w����������2}�+1�����\u0007��Ͽ~\u000f\u0014\u0015B[/?p��\u001bs�����?w�1{s�����׻?� � G.�s /�n�r�jn@l��8�=�n������E��e�o 5��� �\u001b۷�� 'X�ζolߊ�\u0004{W���\u001a����B�dH\u00150r � < ��VJ����OGg��ۭ ��\u00119j֦zѼ�\u0010\"r���R�[�1�5�e �\u0016AV\u0013UU�_3�NI�\u0001�?-G��X�k�3Q�IO�aSw���+�A�\u0013���VEO �.k�bh!c��\u0018q@�'\"\u00197)M cH�g�����0��o�, Fhè\u0013���~�ð�d\"{��C5P��C��q�; R���l%��U�T�y*��rt�\u00002@%��rpgY5m���\\d\\ݡ���k>� U���o�\u0019�;��6�*D�\u0006�p�d���B�h��\"����b��f �\u0010@�+�\u0000'1\u0004���\u0013�8{���ٿ_�j�i>_���?NMF�\u0007n�;&� w��k\u0014�#b�j��o�\u000eCw� < ��Y��*�A�\u0018�����\u0007z7CD�guρ}�\u0006[Bn�lؤz�e�&��3 ���oLͿ�|�juy}�~W� Ϯo��1��I\u000f��ߟ���w�������{JY����|\u0015��\u00026��S1�53����7w��>�8:'n��iڅo{\u0005ߺ y�\u0019.-�]\u00172��\u000f�鉞J�Gz5;�^��y�ײs �)��`O��G{Ӭ�C �S�JyLw�\u0011��4���~RkWЮP�]��-�r �� < \u0017=�����2����^��~0a�~�z��\u0007�u�� � Au�Q�\u0011T�\u00185 A �Q�\u0011Ty�j��+�� \u001bX��= < �^/�ۗ1�,�a7���}�p~��O*��������\u0015z�+\u0014���&�Λ�*2���яY\u0019Q�kmDA�ꈂI�# \u0016��h�e�F�(/vs\" 7ۨ��K/����| �[A\u001bVЮЕ[�+�BW~���Zr��$��)��۶%��Ci�gi;Wqӭ�$�z��DJ�� < �b��jU� �N@�4���xJ�\u001a��\\\u0018�`c�h�^�xH��tǹe+�-��\b��j\u0018���-�� ��a�\u001a㣛! �B���%*\u0019�z3�^o��qF�s�\u000f�P�\b�J+:i�z\u000f[�\u0015դ\u0015M��L���$L�|Z�={�VCд&t��-��p\"g�\u001b��?��^α���:��:++h�3Q�E���٥+���[�j%n���5xI�����͏�UC��\u001b� �^�W0=\u0015�-�܍ִGx^�룍+h� �\u0016X:��hˮQ�]��-�SZ��i:�\u000en�z ����wJ�\u000f:�{ < ���4�NS�9�3bn\u0018o���*��J.ir�v\u001aj���|��0Kz\"|H+��L�O\u0007X�\u0015�C�\"�ә\u0016�[-�[���X\u0003�؞ ++h��ȧ�3��g���ֲL��>-R=\u0006}[�`|⫳[7�ݺ��:����,���-�Ğ9i[�N�'� o�t�n��W�\u0012��!��\u0019� �v���c��kַe�1�UNm{��ü�h�=�)+h�[�\u0010�wI]��\u0011q�\u001b>� ��^qp n�N\u0018�5����9=y�����yY�x[ ?�M*�/�%nbb�bv%��|� ��_�f\u0006} )�-UUY�ʊ��a\u0016��y\u0018,//o�)@���w�z�e�\u0017�^ʆ����F�h�/>�}�������ۏ��;\u0003��}�mww�/%ic�\u0015�Ǎގ���_]�����\u0011��뫻�WW��9�����cī[H��v�����_wݿ�}奧��7�;r���둍\u0013������g ����g�p�����ҽF��K�\u001a�>4�k\u0014}s��\u0018���^cҗ�{�Y �6e� 䔒�endstream endobj 318 0 obj < < /Filter /FlateDecode /S 317 /O 491 /Length 339 >> stream x�c```b`\u0010/c`c``�� �\u0000\u0005`6 H���\u0000\u0003\u0012pd\u0010`d\u0010p`a����ê�0�@@����-�ӑ��A���\u0015C�\u0002� LW \"Vp�c\u0010H��s\"K�E\u0003���\u0019 ��� \u0003k�jhh�j�Z���Fk�@`�����$N���\u0012M.\"I�P\u0011d.��$ �]a~�LS�\"N0�C�~�H� \u0015���� �\u0004i��\u0010(�@-�\u0003�3�� ;��\u0005b{p��2\b1D;�3t��X��X�_��\u0000� Cx��\u0003�\u0012\u0006o\u0006\u0016\u00076\u0007\u0006\u0017�8\u0006f\u0006�\u0004\u0006\u0015�*\u0006�\u0003�\u0002@� \u0006&\u0007� \u001a s\u0018�\u001a�\u0014��%@\u0006�\u0001 � �``�`H\u0003EI\u0002P$\u0016\"��\u0010\u0005b,\u0000�`2|��e �Q����\u0012�\u0006d\u001830�x\u0000\u0000��t\u0007 endstream endobj 319 0 obj < < /Annots [ 581 0 R ] /BleedBox [ 0 0 612 792 ] /Contents [ 320 0 R ] /CropBox [ 0 0 612 792 ] /Group < < /CS /DeviceRGB /S /Transparency /Type /Group >> /MediaBox [ 0 0 612 792 ] /Parent 580 0 R /Resources < < /Font < < /F0 583 0 R /F1 584 0 R /F2 585 0 R /F3 586 0 R /F4 587 0 R >> /ProcSet [ /PDF /Text /ImageC ] /XObject < < /I1 321 0 R >> >> /StructParents 0 /Tabs /S /Type /Page >> endobj 320 0 obj < < /Filter /FlateDecode /Length 3262 >> stream xڭZ[w�6\u0012~��#�c�\u0004�Lzz�Q��ڎk)�ٳ�\u0007��-�\u0014)�T\u0012���7\u0000��e�Mb� 0���o�>0�,��ү �Y�f\u000f͘`\"��\u0018j\u00070GM9�f���N/g �b��؛�3��rf��7q޿\u0013�;K (4Xm�V\u000f^8� �͂���2.[���\u00066�,�y� 'd�5���H�j+٥L&LX�*�Ӥb�� �-�\u0019�U]Ƶd_�z�Vnd��y�>l�P{b��->�x�b�%$��o�z��;\b��\u0002\u0012ټ�k6�Y�ަwwJ�,!%���'L 9_ < ��}d�5�H�( ��E!�\u0003m�E\\�\u0019���]�Kv]���U��xo�1��x3�����o�@o�q��} ��b�\u0016>���/mOu�\u0007�v���� S�z;=���p5?\u0015� < �WEή8���J�jb 6 [\u0012 qN~9d��\u000ee�\u0010�e���I��rX/�\u0000Y8/� �È��]�ϐA�d�'�2���I �ߧ��*\u0003=3��+�,���2�;\u0003�\u0012O�DJ�4ߵ�zM�]ܱ���WB ��²��/y�]��,���Ѽ�IS\u0007�Y�gL��wgq��zA \u0016�i|����݄��Y�\"\u0010�IZ%\u0005Fh�Co �vv�\"W�\u000e\u0014�� .\u0019�}�]� ���\u00045�ա���>�4�\b�����\u0017�}�+B� �]�u�j\u0001 ��h��sk�� D\u001b����&��\u0013Y)\u0001'� ��:��5�s$��\u0017Ox-i����8� < �ZLXd�g\u0017��ջ�7��7��\u0005�\u0005��\u0001M� V��� �7�mA�eS�?� �ֵ6\u0005 �.Q�G3�\u0002��y�. � ��'�BIo��� )@S��6��;��u��uR�H&@�v�%�MC�}��S\u0014� i��΋K�LBX��њ���\"��\u001a�� .Q9�\"\u0014\u001b�n�\u0002����!\u0012��=��m��\u0003ᷭڪ�7�NO�?��H9��\"4�OQt\u0005\u0010=��\u0013k�6>��qK��ē����*v\u0014(��P\u0015� �\u0002�s�� �u�\\�m��\\ߵ�>�-�����\u001b6�|����F\u0011�/\u0014�M�\u001bO�� ��0Z�೰�Ӗ}T�M�E��� �\u0013�\u00076�#�_r�\u001b�m�\u0013��_� �\u0003�_�\b a��`���X\u0016Yq��0Ÿ�-So�d��5�\u0010 @) 2�����U�ɯ�#�&�9a@ 5��* '~-�{�\u000f\u0007O ��>�a�P�G�A�����\u0012��*=\u0000�\u0018��tLG�c0���\u0018|sa�/*ΐjw8u��\u0016��\u0004G��֣%\b�*�ҫ (�\"�\u0003u\u001b�;\u0014��9⧔��З$���W���y\u0001��v���w������ \u0011^z�$�6R�A�ݗh��\u0012`c���\u0007I �\u0006m�\u0004\b\u00076�\u0004����\u00016�i(\u0001CHl����B:g\u0001�A ��\u0000\u0004�O��l��(A����&]c!:E�c��ݩ�� \u000fې>�� �\u0005���v��AH7��lh�٣-_�X� �K3:9�о���r\u0011��I]�q��ڳ�\u000e�\u000eɩ�!~�O \\\u0016��T���>�- �F`Xz��1�v0��:���#=�F�\u000e|��o�o�� 5:�Vú (I�^�5�)t]����DAJ���\u0019� �c��\u001bv���f�1��t0��=zM[居?4\u0006 �\u0006�\u000e��\u0018y�P�z\u0000�- �J0�y0v��ƾ>Ӧ����\u0016=����v\u0018, �\u0002Y?�* 4�&f��í��\b*G\u0018 P���4���(��lo�����u�0�E7 �^�`�@�똦�(�P�\u001bDc'��\u00005t\u0000���\u0016� B�ܠ�V:�`��t6\u0018l�52�J�O��\u001b)�\u000e��\u0007{��ѵQGk�C�A� � �A4v��c�pLGO��Gd��\u0011aj �K�����N�\u0013C�'��p��s��� 8\u0000��Z���N5�)]��eJ \u000fqy\u0016W��j)�Q\u0015�5\u0007A�\u0016/�p!P\u0011\u0006s9\u0015dP�_�L�f��&�����l�/��\u0019��� yt�� � �\u0018���_f$C~;\u00146mV\u000fi\u0007��b[\u0006p �yh������Gm�8{��ȅ�}�x��� �v�\u0007: /�\\��t 6���A < %~��Ʊ\u0013�9��\u0019����t \u0013�mo��W;�G]��ݍ[��:a�'\u0018��",
+          "sha256_10": "156ac90148",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://aiche.onlinelibrary.wiley.com/doi/10.1002/btpr.3312",
+          "title": "Mechano‐regulation of Wnt/β‐Catenin signaling to control ...",
+          "tier": "C",
+          "text": "Oct 31, 2022 — By modulating shear stress induction during mesoderm specification, we show that shear stress can reversibly inhibit Wnt/β-catenin signaling.Read more",
+          "sha256_10": "5221cd17fd",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/figure/Fibronectin-augments-mesoderm-induction-through-integrin-dependent-activation-of_fig4_236957745",
+          "title": "Fibronectin augments mesoderm induction through integrin ...",
+          "tier": "C",
+          "text": "Fibronectin augments mesoderm induction through integrin-dependent activation of Wnt/β-catenin signaling. induce Bry-GFP + mesoderm, similar to that of anti-Fn",
+          "sha256_10": "70d9b71f6a",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.cell.com/cell-stem-cell/fulltext/S1934-5909(16)30193-X",
+          "title": "Tissue Mechanics Orchestrate Wnt-Dependent Human ...",
+          "tier": "C",
+          "text": "by L Przybyla · 2016 · Cited by 228 — We found that, on a hydrogel-based compliant matrix, hESCs accumulate β-catenin at cell-cell adhesions and show enhanced Wnt-dependent mesoderm differentiation.Read more",
+          "sha256_10": "bcbf609a34",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2021.06.15.447161v1.full",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://mdanderson.elsevierpure.com/en/publications/%CE%B2-catenin-regulates-cripto-and-wnt3-dependent-gene-expression-pro",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves a highly specific scientific finding regarding cellular biology and molecular pathways, which represents a long-tail/obscure scientific claim that requires verification against academic literature."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Stiff substrates inhibit mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:46:19.694815+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 35154,
+        "output_tokens": 3392
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 109,
+          "output_tokens": 304
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 147,
+          "output_tokens": 408
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 347,
+          "output_tokens": 61
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8526,
+          "output_tokens": 597
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8353,
+          "output_tokens": 438
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8958,
+          "output_tokens": 1000
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8714,
+          "output_tokens": 584
+        }
+      ]
+    }
+  }
+}

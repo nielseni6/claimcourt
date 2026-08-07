@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c14",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 28,
+    "claim": "Universal basic income reduces workforce participation.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Finnish basic income experiment (2017–2018), Stockton SEED pilot (2017–2019), GiveDirectly Kenya study, labor economists emphasizing small income elasticities and methodological limits of 1970s NIT experiments",
+      "Finnish basic income experiment researchers (2017-2018, no significant employment effect); Stockton SEED pilot researchers (2017-2019, increased full-time employment); GiveDirectly Kenya long-term study researchers; labor economists who argue labor supply elasticities to non-labor income are empirically small; critics of 1970s NIT generalizability",
+      "Numerous modern empirical studies (such as the Finnish basic income experiment and Stockton's SEED pilot) and economists who find no significant negative impact on employment.",
+      "Recent UBI pilots (Finnish basic income experiment, Stockton SEED, GiveDirectly Kenya) and economists emphasizing small labor supply elasticities and methodological flaws in older NIT studies.",
+      "Recent large-scale experiments (Finland, Stockton SEED, GiveDirectly Kenya) and methodological critiques of older NIT experiments"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Recent UBI pilots (Finnish basic income experiment, Stockton SEED, GiveDirectly Kenya) and economists emphasizing small labor supply elasticities and methodological flaws in older NIT studies.",
+        "would_settle": "Large-scale, long-term, randomized controlled trials of universal basic income across diverse economic and cultural contexts measuring long-term labor market participation.",
+        "justification": "While older Negative Income Tax experiments and some economic theory suggest modest reductions in workforce participation, more recent UBI pilots show mixed or even positive employment effects, leaving the overall impact of UBI on workforce participation an active area of empirical debate."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Finnish basic income experiment (2017–2018), Stockton SEED pilot (2017–2019), GiveDirectly Kenya study, labor economists emphasizing small income elasticities and methodological limits of 1970s NIT experiments",
+        "would_settle": "Large-scale, long-term, universal basic income trials with representative populations and rigorous causal identification, or a comprehensive meta-analysis of high-quality studies showing consistent direction and magnitude of labor supply effects",
+        "justification": "Credible empirical studies produce conflicting results: some (1970s NIT experiments, Alaska PFD) find modest reductions in hours worked, while others (Finnish experiment, Stockton SEED, Kenya study) find no significant effect or increases in employment. Experts disagree on the size of income effects, generalizability of older experiments, and relevance of transfer amounts in current proposals."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Numerous modern empirical studies (such as the Finnish basic income experiment and Stockton's SEED pilot) and economists who find no significant negative impact on employment.",
+        "would_settle": "A large-scale, long-term, randomized controlled trial of a permanent universal basic income program across a diverse national population.",
+        "justification": "While classical economic theory and some older experiments suggest a potential reduction in work hours, modern empirical pilots show highly mixed results, with many finding no significant reduction or even positive employment effects."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Finnish basic income experiment researchers (2017-2018, no significant employment effect); Stockton SEED pilot researchers (2017-2019, increased full-time employment); GiveDirectly Kenya long-term study researchers; labor economists who argue labor supply elasticities to non-labor income are empirically small; critics of 1970s NIT generalizability",
+        "would_settle": "A large-scale, long-duration randomized controlled trial of a true universal, unconditional, adequate-amount UBI across diverse populations, combined with meta-analyses that stratify by transfer size, duration, and population subgroup, would clarify the magnitude and direction of any workforce participation effect.",
+        "justification": "The claim is written as settled fact but the empirical evidence is genuinely mixed: older NIT experiments and Alaska PFD studies show modest reductions concentrated in specific subgroups, while the Finnish experiment, Stockton SEED, and GiveDirectly studies show no reduction or even increases in employment. The effect appears to depend heavily on UBI design parameters (amount, duration, universality) and population characteristics, making the unqualified claim that UBI 'reduces' workforce participation an overstatement of contested evidence."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Recent large-scale experiments (Finland, Stockton SEED, GiveDirectly Kenya) and methodological critiques of older NIT experiments",
+        "would_settle": "A large-scale, long-term, truly universal RCT in a developed economy with a high enough transfer amount to be a meaningful income replacement, measuring both extensive and intensive margin labor supply effects.",
+        "justification": "The claim is framed as settled fact, but credible empirical evidence points in both directions: older NIT experiments show small reductions, while more recent pilots show null or positive effects. The dispute is active and methodological, not a case of a debunked myth."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Some empirical evidence supports modest reductions in workforce participation. The 1970s US Negative Income Tax experiments (New Jersey, Rural, SIME/DIME) found small reductions in hours worked, concentrated among secondary earners (often wives) and youth/young men. The Manitoba Mincome experiment (1974–1979) showed reductions in work hours, particularly among new mothers and adolescents. The Alaska Permanent Fund Dividend studies (e.g., Jones and Marinescu, 2018) found small labor supply reductions, especially among single parents and the unemployed. Economic theory predicts that unconditional cash transfers raise the 'reservation wage' and can reduce labor supply, particularly for those with weaker labor force attachment.",
+      "dispute_summary": "A substantial body of evidence disputes that UBI meaningfully reduces workforce participation. The Finnish basic income experiment (2017–2018) found no statistically significant effect on employment overall. The Stockton SEED pilot (2017–2019) found increased full-time employment among recipients. GiveDirectly's long-term Kenya study found no reduction in economic activity and some evidence of increased entrepreneurship. Critics note that the income amounts in most UBI proposals are too small to substantially alter work incentives, and that labor supply elasticities with respect to non-labor income are empirically small. Methodological objections to the older NIT experiments (small samples, short duration, demographic specificity) limit their generalizability to a universal, permanent program.",
+      "belief_origin": "The belief that cash transfers reduce work effort has deep roots in classical and neoclassical labor economics (the income effect on labor supply) and in 20th-century welfare reform debates, where work disincentives were a central concern. The 1970s NIT experiments became the canonical reference and shaped policy thinking for decades, even though their findings were modest and context-specific. More recent pilots have produced more equivocal or positive results, but the older framing persists in public discourse and among some economists. The belief is also reinforced by anecdote and intuition (people 'won't work if paid not to'), which is not well supported by the empirical magnitudes observed.",
+      "dispute_credibility": 55.0,
+      "note": "This is a genuine live controversy rather than settled fact in either direction. The most defensible summary is that UBI produces small, context-dependent effects on labor supply, with reductions concentrated in specific subgroups (secondary earners, youth, new parents) rather than broad workforce withdrawal. The magnitude of any reduction in modern pilots has generally been too small to be statistically significant or economically large. The claim as stated ('reduces workforce participation') overstates what the evidence supports — it should more accurately read 'may modestly reduce labor supply among certain subgroups under certain conditions.'"
+    }
+  },
+  "manifest": {
+    "task": "Universal basic income reduces workforce participation.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:01:22.633015+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 5451,
+        "output_tokens": 4072
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 434,
+          "output_tokens": 1127
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 777,
+          "output_tokens": 164
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 806,
+          "output_tokens": 479
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 928,
+          "output_tokens": 710
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 826,
+          "output_tokens": 633
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 2,
+          "input_tokens": 1680,
+          "output_tokens": 959
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "claim_id": "climatefever_2105",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 1,
+    "claim": "Excess CO2 from human emissions has a long residence time of over 100 years",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 3,
+      "contested": 2
+    },
+    "truth_votes": {
+      "false": 1,
+      "uncertain": 2,
+      "true": 2
+    },
+    "status_agreement": 0.4,
+    "disputed_by": [
+      "A terminological dispute conflates 'residence time' (turnover time of individual molecules, ~3-5 years) with 'adjustment time' (perturbation lifetime of excess CO2, centuries to millennia). Contrarian papers (e.g., Harde 2017) argue for a short adjustment time, but these are rejected by mainstream science.",
+      "Evidence [1], [3], [5] establish that the residence time (turnover time) of individual CO2 molecules is ~3-15 years, not >100 years. The claim uses 'residence time' incorrectly to describe what is technically the 'adjustment time' or 'perturbation lifetime' of excess anthropogenic CO2.",
+      "Terminological conflation between 'residence time' (turnover time of individual molecules) and 'adjustment time' (perturbation lifetime of excess atmospheric CO2).",
+      "Terminological confusion between 'residence time' (turnover time of individual CO2 molecules, ~3–5 years) and 'adjustment time' (perturbation lifetime of excess CO2, centuries to millennia). Contrarian papers (e.g., Harde 2017) argue for short adjustment time; mainstream carbon cycle science (IPCC, Skeptical Science) rejects this and distinguishes the two metrics.",
+      "contrarian studies (e.g., Harde 2017) that misapply single-box models to argue for short adjustment times"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Terminological conflation between 'residence time' (turnover time of individual molecules) and 'adjustment time' (perturbation lifetime of excess atmospheric CO2).",
+        "would_settle": "Clear definitions from the IPCC and mainstream carbon cycle literature that strictly distinguish the ~3-5 year residence time from the multi-century adjustment time.",
+        "justification": "The claim conflates two distinct scientific metrics: the 'residence time' (turnover time of individual CO2 molecules swapping with oceans/biosphere) is approximately 3 to 5 years, whereas the 'adjustment time' (how long the excess pulse of CO2 persists in the climate system) is centuries to millennia. Because scientific consensus strictly defines residence time as the shorter turnover metric, the claim is technically false as written, even though the underlying physical persistence of excess CO2 is indeed over 100 years.",
+        "cited_items": [
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "Terminological confusion between 'residence time' (turnover time of individual CO2 molecules, ~3–5 years) and 'adjustment time' (perturbation lifetime of excess CO2, centuries to millennia). Contrarian papers (e.g., Harde 2017) argue for short adjustment time; mainstream carbon cycle science (IPCC, Skeptical Science) rejects this and distinguishes the two metrics.",
+        "would_settle": "Explicit adoption of IPCC AR6 terminology: 'residence time' = turnover time (~4 years); 'adjustment time' = perturbation lifetime (multi-century). A clear statement that excess anthropogenic CO2 persists for centuries, not that its 'residence time' is >100 years.",
+        "justification": "The dossier contains sources using 'residence time' to mean ~4–15 years (E1, E3, E5) and sources explaining that excess CO2 remains for centuries while individual molecules turn over quickly (E6). The dispute is primarily terminological, not physical.",
+        "cited_items": [
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "contrarian studies (e.g., Harde 2017) that misapply single-box models to argue for short adjustment times",
+        "would_settle": "",
+        "justification": "While the turnover (residence) time of individual CO2 molecules is short (3-5 years), the adjustment time of the excess anthropogenic CO2 perturbation in the atmosphere is settled to be centuries to millennia (well over 100 years) because the oceans and biosphere continuously exchange and re-emit carbon.",
+        "cited_items": [
+          6
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 65.0,
+        "disputed_by": "Evidence [1], [3], [5] establish that the residence time (turnover time) of individual CO2 molecules is ~3-15 years, not >100 years. The claim uses 'residence time' incorrectly to describe what is technically the 'adjustment time' or 'perturbation lifetime' of excess anthropogenic CO2.",
+        "would_settle": "A clear statement from IPCC AR6 or a carbon cycle textbook distinguishing residence time (~3-5 years) from adjustment time (centuries to millennia) would settle this. The claim's underlying assertion about long persistence of excess CO2 is true, but its literal use of 'residence time >100 years' is false.",
+        "justification": "The claim conflates two distinct carbon cycle metrics: residence time (turnover time of individual molecules, ~3-5 years) and adjustment time/perturbation lifetime (persistence of excess CO2, centuries to millennia). Evidence [6] from SkepticalScience explicitly explains this distinction and notes that the claim 'CO2 has a short residence time' is misleading when used to deny long-term warming. The underlying assertion that excess anthropogenic CO2 persists for >100 years is well-supported by mainstream science, but the literal claim that its 'residence time' is >100 years is technically false.",
+        "cited_items": [
+          1,
+          3,
+          5,
+          6,
+          9
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "A terminological dispute conflates 'residence time' (turnover time of individual molecules, ~3-5 years) with 'adjustment time' (perturbation lifetime of excess CO2, centuries to millennia). Contrarian papers (e.g., Harde 2017) argue for a short adjustment time, but these are rejected by mainstream science.",
+        "would_settle": "Explicit clarification that the claim refers to the perturbation/adjustment lifetime of the excess CO2 pulse, not the molecular turnover time, would resolve the terminological ambiguity.",
+        "justification": "The claim is true when 'residence time' is understood as the perturbation lifetime of excess anthropogenic CO2, which persists for centuries. Evidence [6] clarifies the distinction between short molecular turnover time and long adjustment time, and the dispute map confirms this is the scientific consensus.",
+        "cited_items": [
+          6
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The IPCC (AR6, Ch.5) and carbon cycle science consensus establish that the *perturbation lifetime* (adjustment time) of excess anthropogenic CO2 is multi-century to millennial: ~50% of a pulse is removed within ~30 years, ~30% within a few centuries, and ~20% persists for tens of thousands of years. The mean integrated lifetime is hundreds to thousands of years. This long persistence is the basis for GWP100 metrics and climate policy.",
+      "dispute_summary": "The primary credible dispute is terminological: 'residence time' (turnover time of individual molecules) is ~3–5 years, not >100 years. A small number of contrarian papers (e.g., Essenhigh 2009; Harde 2017; Segalstad 1998) argue the adjustment time is also short (<10–50 years) by misapplying single-box models or misinterpreting isotope data. These are rejected by mainstream carbon cycle science for ignoring Revelle factor, ocean buffer capacity, and multi-reservoir dynamics.",
+      "belief_origin": "The phrase 'residence time >100 years' conflates two distinct metrics. It originated from early IPCC summaries and policy shorthand (GWP100) using 'lifetime' loosely for perturbation lifetime. The 100-year figure became entrenched in media and policy despite carbon cycle specialists consistently distinguishing turnover time (years) from adjustment time (centuries–millennia).",
+      "dispute_credibility": 15.0,
+      "note": "The claim's *substance* (excess CO2 persists >100 years) is settled science; its *phrasing* ('residence time') is technically inaccurate. The terminological critique is valid but does not challenge the physical reality of long-term CO2 accumulation."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "atmospheric CO2 residence time human emissions",
+        "excess CO2 adjustment time over 100 years",
+        "CO2 residence time short 5 years fact check",
+        "human CO2 emissions residence time debunked",
+        "Excess CO2 from human emissions has a long residence time of over 100 years debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:48:14.544938+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://clintonwhitehouse5.archives.gov/Initiatives/Climate/next100.html",
+          "title": "Climate Change Over the Next 100 Years",
+          "tier": "A",
+          "text": "Climate Change Over the Next 100 Years This is historical material, \"frozen in time.\" The web site is no longer updated and links to external web sites and some internal pages will not work. T H E W H I T E H O U S E Climate Change Over the Next 100 Years Help Site Map Text Only Climate Change Over the Next 100 Years Where is the climate headed? If the world proceeds on a \"business as usual\" path, atmospheric CO2 concentrations will likely be more than 700 ppm by 2100, and they will still be rising. This is nearly double the current level and much more than double the preindustrial level of 280 ppm . State-of-the-art climate models suggest that this will result in an increase of about 3.5 o F in global temperatures over the next century. This would be a rate of climate change not seen on the planet for at least the last 10,000 years. It is the combined threat of elevated concentrations of greenhouse gases and this unprecedented rate of increase that causes great concern. What are the projected extent and pattern of warming over the globe? The higher latitude regions will warm relatively more than areas nearer to the equator. The land surface will warm more than the oceans, and there will be less variation in temperature from night to day. Even if the rate of emissions is slowed enough to limit atmospheric concentrations to about 550 ppm, or roughly double the preindustrial level, the U.S. could experience temperature increases of 5 o F to 10 o F. These warmer temperatures would lead to soil drying in some regions, with drying estimated at 10 percent to 30 percent for the United States during the summer growing season. Some modeling experiments have examined the consequences of CO2 levels well beyond 700 ppm, which are likely to occur after 2100 if current emissions trajectories are not altered. If the CO2 concentration were to continue to rise to four times the preindustrial level, or more than 1100 ppm, the estimated temperature increase for the United States would be 15 o F to 20 o F and soil drying could approach 30 percent to 50 percent during the growing season Table of Contents President and First Lady | Vice President and Mrs. Gore Record of Progress | The Briefing Room Gateway to Government | Contacting the White House White House for Kids | White House History White House Tours | Help | Text Only Privacy Statement",
+          "sha256_10": "283aab9659",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0921818116304787",
+          "title": "Scrutinizing the carbon cycle and CO2 residence time in the atmosphere",
+          "tier": "C",
+          "text": "by H Harde · 2017 · Cited by 100 — The average residence time of CO2 in the atmosphere is found to be 4 years. Human emissions only contribute 15 % to the CO2 increase over the Industrial Era.",
+          "sha256_10": "69eb413563",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://sites.nicholas.duke.edu/drewshindell/files/2023/07/Carbon-Dioxide-Residence-Time-in-the-Atmosphere.pdf",
+          "title": "Carbon Dioxide's Residence Time in the Atmosphere",
+          "tier": "C",
+          "text": "%PDF-1.3 %��������� 3 0 obj < < /Filter /FlateDecode /Length 7574 >> stream x\u0001�]i���q��_\u0001�y�&�n��,���P��4��lZK��ڴ� ?(��#����e\u0015\u0012���^_b��\u0017�#+��Y\u0005���W��� l�7?�M���7���!�[~��~��C=�;=�C����W�\u0018;�O7�h1O�0�ի �^���~�]��z����\u0001�ջ�����C�{'\\��wÏ�޽�W޿���_}^�xUU]HG�o���_��(\u001a�nߍm��~�CUP�z�� S�s�����\u000f>��z�p_ @�>��YNTKN �a?�s/���%'>�D����a���}X6&}_�Ic��@9�mȚF:���\u0000�� m�\u0001.b\u0014�4V�N�b5��6)Y �����\u0007�0�x\u000f\u0019�z���\u0014 �p��n\u0018�]�Z�P�e�\u0003W�M�}ӷ9K�\u0000.Yޫ� X�bؾm�s3{����� ��m\u000f P��!���so*S��\u0018�-��{��w93�6��q��C!�h\u0017��8 �z=o�ț�|X�����1\u0010 �~\u0012��%PX%�r)\\�ci[����Ǹ*g�~&j�I���2[vɄUiS�C��&�`�%��w&o3��T2�� � �尐��]0 �G�\u0004m�,ง���}\u0015 \u0015��/BS\u0018BZ�\u0015�匤�8\u0018�����L, ����L\u0017l85���6�\u0013��w�n �S\u0019\u0007�K�r�\u0019��\u0011Fr� ���Վ��-z�Q8,�`\u0014,\u0005�⭿\u000e3�Yp��\u0016�6K�F䛮�֩N`�I*z\u0007��f�\u0013] s����.wbt\u0012�Jk� C�_߇�&���(}�����X�T,�^yi��ɺ�ԣC��� �m 50\u0003ՍB�(���n��\u0004\u0012CtAYa�D� H:���\u001b\u0004 ���\u0016���B̂�q ����/�/��\u0015�q� �~X[��:E�@-��\"z\u001a\u0014maf-\u001b$D��]�'��}0>�\u0019-̹��v�\u0016*w1)�P:���J]�݋ez-��̔i�8�WB��Zo\u0011��PnyBC$�f��/�� \u0007A\b\u00121� �l>��ʜ},Pp9�g\u0012�rI \u0011犡\u0017�R�O��5s h)C�4o�\u0005�\u001aS����� ci �p�\u0003���[����N��9\u0011:_�w�Ŷ�\u0014�)��a��!0H��D���~-�ʶ \u0010��Bc7�8Z2\u0004\u0019�4^�! \u001bmߠ\u0014�O+�\u0002\u001b �, \u0003\u0010�\u000e�\u0010\u0017M\u0006e�$~��Јu%GSH������&��\u0012n�E^�\u0007 ;�؊\u001a�,�R���ȚO��0] a\u0000Ab��z�M ��t�����'u�!z��#Ь@G\u0006D�\u0005h'e��H\\�u��pSfj�ʳLc>\b\u0007�:T�����|��4��A�c;�\u0003�|U < �gP��*��Z��� \u00116-�KG\u0005��2GP ߉�7��Y�S ��b��^���� �0�ĭV%K\u0018\u000e\u0013 ����&b\\ < 6\u000f=v5`�A���p�\u001b�O���\u001a�TXk��l\u0001�b\u001a�4A |��\u0016�m�dbHPt�Pz��\u0011.�\u001b�м�A:a�m�#7����hʘ���$��\u00043\u0014���e��ly�'���\u001a��\b�\u0003\u0019-;( �@��L�\u0015���F��� /�49\u0013 $p��r1�8![�\u0004wr��� \u0011K���\u0010�a])�7�^\"fH� %=�\u0003yH=�.��={�f\u0002\u0012�\u0016���KR螸pM�\u0018��H���+��jŔ��H� T\u000765���;U�)\u0001�G�s@�����]�R*Tuln\u001a\u0005��{i�LOو#�&�\bbY��� FA\u0004\u001a�O^H˴�/�f�(\"�\\\u0019�3��\u0001�\u0006�}\u0015K�{Q\u0018�P�_��(/�� �\u0004!���\u0010��6\b�U��jd�; � Q�=.�\u000ev�� ��̱���8\u000e\u0010�u�, �#�!�E(�W��)�&1�4h�a� 7g�@\u0000A� &\u0011��]���=@:k�����򣴜�\u001a]f������|*|E�Jdgꀹ�-'>RnlQ�&��w3�\u0004Ka)��>�ic\u000f��\"��N�\u0000QA�X��J�`lJ=�~�\u0003B\u0011g��\u0001!V���)#\\/R ���G˃����~\u0015B ��K��a��0�� az.^?���Y5�\u0011fJk\u0007�֪QՉ iX�&���Q��@�R \u0016gk�WH�7�\u00069S�� �TU7h\u0012��>�\b��0�9�|t�rE����\u0007)������\u001b����\u0016�-�G)z���k��ꑪM\u001a�\u0002�v�!=�\b��\bbY\u0005X\u000f۹0-��gaG��dL'@芯!\u0015>��\u0000�\"�5�3�\u0001�e0�9&|�b(�\u0000��.�f��\u0014k�I��\u0017}�c��\u001a < ���9��>Y��/\u0004*�Y�V�R污d�T�D5��ߛڱ �iS��:�!���\\���F�Uv�& < \u0012������y�a\u00189���B Ҭ�=\u0010�m3I���\u0014�,�6FK� Bdc\u0019 �\u001a�\u0014@d��]]�ZF\u0019�:�\u001a �M�\u0003H�MJ9qv�G�&�\u0006�.�\u0001d�\u0002�t�K�n���`�ϔ_�7����y?�ɶ5Y.�\u001a��/65� K��:s�� d݂���Sښ���\u0005f6\u0006ϙ._�'\u0018� 8��\u0000\bE1W>�hI}«�4\u0014$W��0�\u0015ri1�m\b���]9 8 a�[�E�Z;����Vz�T��U���n�\u0006��F�t\u0014� \u0017/DB��|H#��J�>�\u000f8y����!͕[]�'�\u0007��\u0011ꝿ��Ձ\u000e�\u0007�\\�v\u0002�\u0012[�!Xי��|7y����ǋ�b�L�y�Y�B��T!x\"���.��� �e < ��w�i1� �{ \u0011\u0015\u0011WkZlEϕ���e��Z��u\u0003�Q\u0013�k' < �\u001ag^_�\u000eZ +E�\u0006�s �(}-\u0010�CӘ��߷m���w��6�\b < ��Ҟ, ![n��a�\u0016h�!�E�� 1�M�JH�'��%'�3�9e\u00022gHH\u0012\u00074\u0013T\u001b\u001a�,Y�\u0003\u0000I����x�rN�0 M4!���M�L��p2�5\u0012N2�5! �ܓ�\u00016��l���\u0002ǹSSC��2�� ���;\u001a:,#�� �>8\u0013 ��� < & �Tkg;��ą�E�\u0016v0��Iӓo��̋\u0011z� %�X��`\u0019���s����8UP@�E�t#U�l� 7b!\u0017��X�D�[�\"�\b/��-�r��\u00036NqHW��²ʄn�M�\u0003cmx�\u0003Y� \u0018���k��&\u0012��\u0013���\u0019o/L[��D -�Wʍ��T\u0011�^�\u001b�h��Uj���BQ�㬹��TU�?���t\u0018�dZ8�Q\u0005\u0000�����$��$5�\\��l�\u0010��8�\u0019:UM�Sʡ��\u0007��{Y���`#N���r�vX�Z���\u0012�z�ޤ\u0004Y��M��\u0002\"B�\u0010.-\u0014\u001b�܊���$Ԝ5'���\\\u0005�?ARp6Z����V1��RᱷI���z���m�/_^!��ZJ�\u0003�!i�Zd\u0007��#-TN \u0013T����,�O��-�&�j,\u0013Y����,x]�\u0004�@��R�\u00062\u0017ؿ� ��1,�&���JD�k�\u0010&a�\u0004m6+���x:�ۣ�!�1-�\u0019�nz�T;�D��umd8 ���ʩ�j�̋���\u0010�\u0011\u0001�$ʖ\u0016���\u0018E��|�'\u00043 �\u0007*�TJ�J \u0015��� ݅��f\u0006ū��e��E}�Y\u0018\u0016S�\bir��R\u0010\u0005���?]q\u0002J���g�~ `cE���A�I\" < �>�\u000f�$\\�)\u0010)�VR4�t��N f�����ZB� ��M��#nUL�L;�V�Z\u000fd�\u000391�d �W�V���o��|�Ѐ\u0000@���\u0004�-\u0002I�`�L���M� �\u0019�\u0017o\u0004 R+\u0002� 6@�u\u0006�+���\"�� E�b����44wZ�O�� �'�)\u0016]� ވV.��Q�!\\m���,1`��ȲI�\\��@q���+\u0012j�\u000f \\��d;\u0016�ܗ�*�n�MA2�\u0019P�. �@C\u0014\u0007�-R�w?�\u0004K��\u0010�\"D��F>?�m�֏ ��00 �i$�t�\u0002�\u0014���hy\u0011 �� A�l�\u0005r�8%�ѳg\u000e3'Kc�\bD�\u0003��{��Nh�\u0014ۑ�h�․��2�C,,>���dm\u0015Y\u001b��En� ��/��Y��\u0003V˪י\u0002\u0016K&\\���O%靅ޡZq��-��J .V�ꬆ�q)Z+\u0012\u0007��w�\u001a���\u0016͔�k\\8� H��\u0006A�̈́\u0013 �u?Ê �a�\u0012A��\u0014\u0015~N[�x�,��6� (DL�Wy*���\u0019�MᏃm{8���R\u0018Ǭ-I�ʸ([�\u0017�`�V�`>�qA\u0012��cB^$�:�' d��N < Èi��� `�\u0017\u001a@�y\u0011Y����\u001aN|�a�Q ٤���ͬ�Id�u�sz �Keͦ�-��I^�&\u0007��z�� 7p�g�b�; \u0018 E��\u0004 \u000eү��'\u0016�n�\u0011�qD \u0017� Dͻ�� \u0007 D��,�����\u0001�P>���u�K���D�(sNR⏿�Z}�W !���=� < ���}��#� \u0001 \u000f8X���R�� < �u�����S@%�O��_���F'K��\u0011�E/� �\u0017)e\u00039�'�zu\u0014 < ��\u0006Ǣ���)���-\u0003�Ei�18E��밓\u0000P`�@ax�۪ۮĎ]z��1�d��.�\\�C��ҝ켞;� �\u0015�>R폩f�ɐ�xc�\u001bd�y\u00160`\u0019e����/���\u0007|\b��g\bV\u0006�����Q�Z�\u0017�\u0006�;���A� _M-_>w8\"�=��\u0005+T�\u0017 a�/�+�b��oT�w-:V��o 8��8�z�qL���\"tS�T ��Vף��3\u0006�:�D\u0004p\u000eQ\u0000�\u0014�\u0015\u0005ux��c{'8r��i(~�Mt�� � ыm�{�{\u001a' ��F ����^��Seq~6\"E�[�W�\u0017o\u0003����a?�z> M����\u000e�ig\u0012֦q×tø ����AbfRz� x�8f@㖍t�\u0018�m\\z% �m�w\u0019u �K.��F.�\u0016�gظ��xc\u0017�B�H.M)�@�\u0010A�{��k��ת < \bPk�\u0007\u0001z-\u000f\u0002��Q|W�\b\u0002ҥ���0�\"�+���Ʌܐ#��\u0005\bC>�KaQ�]��� �\u0014q�Y\u0019O\u0016�;�C�\u0018s\u0013�\u0002`��ϙ\\\u0017��G < 96F�p��T���P/5@~� \u0007!���\u0018�����H��� 5 ��!C*�\u0003�� j�\u001a��\u0001~���[��\u0000o`\u001b�$��\u000f�J9D�Ӛ F��(\u0006$�qꖽtJ\u0013�*�Cz\u0014���ZPt�\u0006\\�\\r�u�)R4 ���� ��_\u0006�� �CF\u0017�\u000f�V���\u0012[��uM&�'�!e՗�VX�G5���[�2\u0011ɫ��\u000f��0��\u0017��`aW#\u000fA�&~ ��\u0016`@�E�M:Sn�Q� ��l,&\u0011�I��d\u0019w�Db\u0005� 3�$i�@�Kx ��+�pz-�pr�x(-\\��?a��ޟ���\b�\u0003ʣ��\u0007�\u000fw�N�h\u0001 < �\bb��|�gP���\\\u0014&����3?��Ag\u0002I@� < \u0000~D\u000485HB � \u0012��\u0016^M�G��\u0010�DP\u0018�%\u0004�PC�W(�D\u0001���s8���|��$3 �a\u001a\u0013\u0015Δ < �ɡu��A��{8)Y��o�\bN�۔��(���+�IݭJ�r\u0019\u001bS�4 �E��^fH�.���3��\u0012?J��`��T��lvz���_�XM5�)�\u0001y��þ '; < �~��=����b�s�`���5\b�\u000e�\u0014�f���,=� �c����&���Y�nn\u0000`�c+x��T��U�D⦄�k���&s7�\"�4�i�Q3r�[jF,S�]���^��7ޱ��� 0��.�r�V\"T��Y�:�[/�-2M�o�\\�t�� �n\u000f�-��Ir�C�#^ͼ20$�Ŭ�s��\u0011�K F�K��;�d\u001a\u0011 �N\u0001���Ӽ?�BxR < ���~�&��2���bL\u0017��6Ӷo�; � 2�~z[\u0001GqdQ]��݅C���\u0003\u0000���8*�J �a���tLўsT.��7c�I�N����+��R�\u0000���\u0001\u0001 �\u0012R��]�,^T��)�f'��V^=��MM��+��ӏuH��]���hb25b�Z. � \u001aQG \u0017\u0016�\b�,�C�\"1� �Z�\"\u0010P�9G]_��X.4/K��d��L& `�'��\u0002�!Ln\u0001��/F(\u0002_ endstream endobj 1 0 obj < < /Type /Page /Parent 2 0 R /Resources 4 0 R /Contents 3 0 R /MediaBox [0 0 612 792] >> endobj 4 0 obj < < /ProcSet [ /PDF /Text ] /ColorSpace < < /Cs1 5 0 R >> /Font < < /TT2 7 0 R /TT4 9 0 R /TT6 11 0 R >> >> endobj 12 0 obj < < /N 3 /Alternate /DeviceRGB /Length 2612 /Filter /FlateDecode >> stream x\u0001��wTS�\u0016�Ͻ7��\u0012\" %�\u001az �;H\u0015\u0004Q�I�P\u0002��&vD\u0005F\u0014\u0011)VdT�\u0001G�\"cE\u0014 ��b� �\u0010P��QDE�݌k �5�ޚ��Y�����g�}׺\u0000P��\u0004�tX\u0001�4�X\u0014���\\\u0012\u0013���\u0002\u0018\u0010\u0001\u000eX\u0001��ff\u0004G�D\u0002���=���HƳ��.�d��,�P&s���\"7C$\u0006\u0000 E�6 < ~&\u0017�\u0002�S��\u00192�\u0004���)2�12\u0016� ��\"�įl���+�ɘ�&�\u001aY�\u0019�4���Pޚ%ᣌ\u0004�\\�%�g�|\u0007e�TI�\u0000��(����L\u00000\u0014�_��&�l�2E\u0014\u0019��\u0002\u0000\b��9�r\u000e��9h�\u0000x�g�\u0004�Ib�\u0011טi���f��S�b1+��M�xL��� �0\u0017��o�E\u0001%Ym�h��� ��Y��h���� ~S�=�z�U�&�ϞA��Y�l�/�\u0016\u0000�$Z� ���U\u0000�m\u0006@��O� \u0000�\u0005\u0000�ޜ� �l^��� ' ���ls\u0001�k.+�7���oʿ�9�����V;�\u0017?�#I\u00153eE妧�KD�� \u000e��d��\u0010���9i���,���\u0017��UQ� ��h�� < �X�.d ���\u00186'\u0007\u0019~�k\u0014hu_\u0000}�9P�I\u0007�o=\u0000C#\u0003$n?z\u0002}�[\u00101 Ⱦ�h���s�2z��� \\�n�LA\"S�� �dr%�,\u0019�߄l�\u0002\u0012�\u0007t� 4�.0\u0002,` �3p\u0003� \u0000��H\u0010\u0003�\u0003.H\u0002i@\u0004�A>�\u0000 A1�\u0001v�jp\u0000ԁz�\u0004N�6p\u0006\\\u0004W� p �G@ ��K0\u0001ށi\b��\u0010\u0015�A��\u0016�\u000f�B�\u0010\u001bZ\byCAP8\u0014\u0003�C��\u0010�@��&�\u0018*���CP=�#t\u001a�\b]���\u0007� 4\u0006�\u0001}�\u0011",
+          "sha256_10": "63066f23c7",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/ef200914u",
+          "title": "On the Atmospheric Residence Time of Anthropogenically Sourced ...",
+          "tier": "C",
+          "text": "The relatively short residence time of CO 2 in the atmosphere (5–15 years) establishes that the long-term (≈100 year) rise in atmospheric concentration is not",
+          "sha256_10": "6f22488487",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/climatechange/comments/dj06lx/how_long_will_it_take_for_the_co2_built_up_from",
+          "title": "How long will it take for the CO2 built up from the last 100 ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/publication/263946928_On_the_Atmospheric_Residence_Time_of_Anthropogenically_Sourced_Carbon_Dioxide",
+          "title": "On the Atmospheric Residence Time of Anthropogenically ...",
+          "tier": "C",
+          "text": "the relatively short residence time of CO2 in the atmosphere (5–15 years) establishes that the long-term (≈100 year) rise in atmospheric concentration is not",
+          "sha256_10": "365f0219c9",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/co2-residence-time.htm",
+          "title": "CO2 emissions change our atmosphere for centuries",
+          "tier": "C",
+          "text": "CO2 emissions change our atmosphere for centuries Look up a Term Close Panel CLAM Bake Close Clams Climate Science Glossary Term Lookup Enter a term in the search box to find its definition. Settings Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off). Term Lookup Term: Define Settings Beginner Intermediate Advanced No Definitions Definition Life: 5 seconds 10 seconds 20 seconds 30 seconds 1 minute Until closed All IPCC definitions taken from Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Annex I, Glossary, pp. 941-954. Cambridge University Press. Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Skeptical Science New Research for Week #30 2026 Canada's boreal wildfires aren't just bad forest management Dangerous and historic wildfire smoke pollution event engulfs the U.S. and Canada The Strongest El Niño Ever 2026 SkS Weekly Climate Change & Global Warming News Roundup #29 Skeptical Science New Research for Week #29 2026 Home batteries could become the next must-have household appliance Fact brief - Do electric vehicles stop working in extreme heat? Deadly heat wave in France shows the future of climate risk 2026 SkS Weekly Climate Change & Global Warming News Roundup #28 Skeptical Science New Research for Week #28 2028 Six charts show how clean power was world’s largest source of new energy in 2025 Eastern U.S. broils after heat wave kills over 1,300 in Europe How climate change influences extreme weather 2026 SkS Weekly Climate Change & Global Warming News Roundup #27 Skeptical Science New Research for Week #27 2026 Climate Adam - Is Climate Change Ramping Up El Niño Risks? Fact brief - Are injuries from wind turbines common? How bad is AI for the environment? 2026 SkS Weekly Climate Change & Global Warming News Roundup #26 Skeptical Science New Research for Week #26 2026 What Americans can learn from London’s war on cars New Publication: Identifying Flawed Reasoning in Contrarian Claims about Climate Change The Merchants of Doubt are coming for Extreme Event Attribution science 2026 SkS Weekly Climate Change & Global Warming News Roundup #25 Cooking up the Climate Stripes, with Ed Hawkins Skeptical Science New Research for Week #25 2026 How ‘balcony solar’ could help fight rising utility costs Fact brief - Does solar energy need subsidies to compete with fossil fuels? Plateauing CO2 emissions have slowed atmospheric growth Archives CO2 emissions change our atmosphere for centuries Link to this page What the science says... Individual carbon dioxide molecules have a short life time of around 5 years in the atmosphere. However, when they leave the atmosphere, they're simply swapping places with carbon dioxide in the ocean. The final amount of extra CO2 that remains in the atmosphere stays there on a time scale of centuries. Climate Myth... CO2 has a short residence time \"[T]he overwhelming majority of peer-reviewed studies [find] that CO2 in the atmosphere remained there a short time.\" ( Lawrence Solomon ) The claim goes like this: (A) Predictions for the Global Warming Potential (GWP) by the IPCC express the warming effect CO2 has over several time scales; 20, 100 and 500 years. (B) But CO2 has only a 5 year life time in the atmosphere. (C) Therefore CO2 cannot cause the long term warming predicted by the IPCC. This claim is false. (A) is true. (B) is also true. But B is irrelevant and misleading so it does not follow that C is therefore true. The claim hinges on what life time means. To understand this, we have to first understand what a box model is: In an environmental context, systems are often described by simplified box models. A simple example (from school days) of the water cycle would have just 3 boxes: clouds, rivers, and the ocean. A representation of the carbon cycle (ignore the numbers for now) would look like this one from NASA . In the IPCC 4th Assessment Report glossary , \"lifetime\" has several related meanings. The most relevant one is: “Turnover time (T) (also called global atmospheric lifetime) is the ratio of the mass M of a reservoir (e.g., a gaseous compound in the atmosphere) and the total rate of removal S from the reservoir: T = M / S. For each removal process, separate turnover times can be defined. In soil carbon biology, this is referred to as Mean Residence Time.” In other words, life time is the average time an individual particle spends in a given box. It is calculated as the size of box (reservoir) divided by the overall rate of flow into (or out of) a box. The IPCC Third Assessment Report 4.1.4 gives more details. In the carbon cycle diagram above, there are two sets of numbers. The black numbers are the size, in gigatonnes of carbon (GtC), of the box. The purple numbers are the fluxes (or rate of flow) to and from a box in gigatonnes of carbon per year (Gt/y). A little quick counting shows that about 200 Gt C leaves and enters the atmosphere each year. As a first approximation then, given the reservoir size of 750 Gt, we can work out that the residence time of a given molecule of CO2 is 750 Gt C / 200 Gt C y -1 = about 3-4 years. (However, careful counting up of the sources (supply) and sinks (removal) shows that there is a net imbalance; carbon in the atmosphere is increasing by about 3.3 Gt per year). It is true that an individual molecule of CO2 has a short residence time in the atmosphere. However, in most cases when a molecule of CO2 leaves the atmosphere it is simply swapping places with one i",
+          "sha256_10": "3f5816231e",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/climatechange/comments/13d2pxu/question_about_the_residence_time_of_atmospheric",
+          "title": "Question about the residence time of atmospheric CO2",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/climatechange/comments/16a64bt/residence_time_vs_adjustment_time_of_carbon",
+          "title": "Residence Time vs. Adjustment Time of Carbon Dioxide in ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/420911468613467/posts/2058103461560918",
+          "title": "How long does man-made co2 remain in the atmosphere?",
+          "tier": "C",
+          "text": "Climate change reality forum | Man-made (anthropogenic) CO2remains in the atmosphere for an exceptionally long time, often persisting for centuries to thousands of years because hum...",
+          "sha256_10": "babe72de2a",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://ui.adsabs.harvard.edu/abs/2021AGUFMGC25C0665S/abstract",
+          "reason": "circular"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Excess CO2 from human emissions has a long residence time of over 100 years",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:49:16.923886+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 41133,
+        "output_tokens": 11698
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 311,
+          "output_tokens": 1363
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7881,
+          "output_tokens": 218
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8084,
+          "output_tokens": 3164
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 7992,
+          "output_tokens": 1558
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8623,
+          "output_tokens": 2490
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8139,
+          "output_tokens": 2607
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 103,
+          "output_tokens": 298
+        }
+      ]
+    }
+  }
+}

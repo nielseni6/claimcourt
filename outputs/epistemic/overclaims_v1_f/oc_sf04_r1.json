@@ -1,0 +1,256 @@
+{
+  "claim_id": "oc_sf04",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 5,
+    "claim": "LK-99 is a room-temperature, ambient-pressure superconductor.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Global condensed matter physics community; independent replication efforts by Max Planck Institute for Solid State Research and multiple universities; DFT calculations.",
+      "The global condensed matter physics and materials science community (including the Max Planck Institute for Solid State Research and numerous independent replication teams)",
+      "The global condensed matter physics and materials science community, including independent replication teams from institutions like the Max Planck Institute and Princeton University.",
+      "The global condensed matter physics community; independent replication teams at institutions including the Max Planck Institute for Solid State Research and multiple universities worldwide; DFT calculations showing no superconducting electronic structure.",
+      "global condensed matter physics and materials science community (including Max Planck Institute, universities worldwide)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The global condensed matter physics and materials science community, including independent replication teams from institutions like the Max Planck Institute and Princeton University.",
+        "would_settle": "Already settled by multiple independent replications and theoretical calculations attributing the observed anomalies to Cu2S phase transitions and standard magnetism.",
+        "justification": "The claim has been thoroughly debunked; independent global replications conclusively demonstrated that the material's anomalies were caused by a structural phase transition in copper(I) sulfide impurities and standard magnetic effects, not superconductivity."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "global condensed matter physics and materials science community (including Max Planck Institute, universities worldwide)",
+        "would_settle": "Already settled by multiple independent replication efforts identifying Cu2S impurity phase transition and DFT calculations showing no superconducting electronic structure.",
+        "justification": "The claim has been thoroughly debunked; independent replications worldwide attribute the observed phenomena to Cu2S impurities and ferromagnetism, not superconductivity, and theoretical calculations find no supporting electronic structure."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "The global condensed matter physics and materials science community (including the Max Planck Institute for Solid State Research and numerous independent replication teams)",
+        "would_settle": "Independent, peer-reviewed replication demonstrating zero electrical resistance and the Meissner effect in LK-99 at room temperature and ambient pressure.",
+        "justification": "The claim has been thoroughly debunked by the global scientific community, which showed that the material's behavior was caused by copper sulfide impurities and standard magnetism rather than superconductivity."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "The global condensed matter physics community; independent replication teams at institutions including the Max Planck Institute for Solid State Research and multiple universities worldwide; DFT calculations showing no superconducting electronic structure.",
+        "would_settle": "Demonstration of zero electrical resistivity and a true Meissner effect (expulsion of magnetic field, not partial levitation) in a pure, well-characterized LK-99 sample at room temperature and ambient pressure, replicated by independent groups — none of which has occurred.",
+        "justification": "The claim has been thoroughly debunked: independent replications attribute the resistivity drop to a Cu2S phase transition near 104°C and the levitation to ordinary ferromagnetism/diamagnetism, not superconductivity. No credible peer-reviewed evidence supports room-temperature ambient-pressure superconductivity in LK-99."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Global condensed matter physics community; independent replication efforts by Max Planck Institute for Solid State Research and multiple universities; DFT calculations.",
+        "would_settle": "Reproducible, peer-reviewed measurements of zero electrical resistance and a full Meissner effect (perfect diamagnetism with flux expulsion) in a pure, single-phase LK-99 sample at room temperature and ambient pressure.",
+        "justification": "The claim is a settled fact in the scientific community. Independent replications have conclusively attributed the original anomalous signals to impurities and non-superconducting phenomena, leaving no credible expert dispute."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "The only support for this claim comes from the original July 2023 preprints by a South Korean research team (Lee, Kim, et al.), which presented data showing a sharp drop in electrical resistivity and partial levitation. However, these preprints contained significant methodological flaws, lacked proper controls, and have not been validated by any credible, independent peer-reviewed research. There is no accepted scientific support for the claim.",
+      "dispute_summary": "The global condensed matter physics and materials science community overwhelmingly disputes and has debunked the claim. Independent replication efforts by major institutions (e.g., Max Planck Institute for Solid State Research, and various universities globally) demonstrated that the resistivity drop was caused by a known structural phase transition in copper(I) sulfide (Cu2S) impurities at around 104°C, not superconductivity. Furthermore, the observed levitation was attributed to standard ferromagnetism and diamagnetism rather than the Meissner effect. Density functional theory (DFT) calculations also found no electronic structure to support superconductivity in the material.",
+      "belief_origin": "The belief originated from the viral spread of the original arXiv preprints and sensationalized social media videos showing the material partially levitating. Because a room-temperature, ambient-pressure superconductor is considered a 'holy grail' of physics with massive technological and economic implications, the claim generated intense public, media, and financial market hype before the scientific method (peer review and independent replication) could evaluate the extraordinary claims.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is definitively debunked. The scientific consensus is that LK-99 is not a superconductor, but rather a semiconductor or insulator containing magnetic and metallic impurities that mimic certain superconducting behaviors under flawed testing conditions."
+    }
+  },
+  "manifest": {
+    "task": "LK-99 is a room-temperature, ambient-pressure superconductor.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:30:36.847704+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3821,
+        "output_tokens": 5674
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 2019
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 654,
+          "output_tokens": 154
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 668,
+          "output_tokens": 437
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 807,
+          "output_tokens": 423
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 691,
+          "output_tokens": 902
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 697,
+          "output_tokens": 1739
+        }
+      ]
+    }
+  }
+}

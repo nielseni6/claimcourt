@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c02",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 4,
+    "claim": "Saturated fat intake is an independent driver of coronary heart disease.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Meta-analyses by Siri-Tarino et al. (2010), Chowdhury et al. (2014), and the Cochrane review by Hooper et al. (2020) which show no consistent independent association when replacement nutrients and food matrix are considered.",
+      "Meta-analyses of prospective cohort studies and RCTs (Siri-Tarino et al. 2010, Chowdhury et al. 2014, Hooper et al. 2020 Cochrane review) and critics who argue the effect depends on food matrix (e.g., dairy vs. processed meat) and overall dietary pattern, not saturated fat alone.",
+      "Numerous nutritional epidemiologists, cardiologists, and meta-analyses (e.g., Siri-Tarino et al., Chowdhury et al., and Cochrane reviews)",
+      "Prominent nutrition researchers, authors of major meta-analyses (e.g., Siri-Tarino, Chowdhury), and critics of the traditional diet-heart hypothesis who emphasize the role of the replacement nutrient and food matrix.",
+      "Siri-Tarino et al. 2010 meta-analysis (Am J Clin Nutr), Chowdhury et al. 2014 meta-analysis (Ann Intern Med), Hooper et al. 2020 Cochrane review, and researchers advocating the food matrix hypothesis (e.g., Astrup, Mozaffarian); these are credible, peer-reviewed sources that challenge the independent effect of saturated fat on hard CHD endpoints."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Prominent nutrition researchers, authors of major meta-analyses (e.g., Siri-Tarino, Chowdhury), and critics of the traditional diet-heart hypothesis who emphasize the role of the replacement nutrient and food matrix.",
+        "would_settle": "Large, long-term RCTs isolating the reduction of saturated fat without altering other dietary components, or conclusive mechanistic evidence demonstrating a context-independent causal pathway.",
+        "justification": "While major health organizations maintain that saturated fat increases CHD risk primarily via LDL-C elevation, a substantial body of recent meta-analyses and credible experts argue it is not an independent driver, emphasizing that cardiovascular outcomes depend heavily on the replacement nutrient and the specific food matrix."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Meta-analyses of prospective cohort studies and RCTs (Siri-Tarino et al. 2010, Chowdhury et al. 2014, Hooper et al. 2020 Cochrane review) and critics who argue the effect depends on food matrix (e.g., dairy vs. processed meat) and overall dietary pattern, not saturated fat alone.",
+        "would_settle": "Large, long-term RCTs that reduce saturated fat without increasing polyunsaturated fat (or other specific replacements) and measure hard CHD endpoints, or robust Mendelian randomization studies isolating the effect of saturated fat intake independent of replacement nutrients and dietary context.",
+        "justification": "The claim that saturated fat is an independent driver of CHD is actively disputed by credible meta-analyses showing no consistent independent association after accounting for replacement nutrients, while major health bodies still endorse limits based on surrogate endpoints and replacement trials. This constitutes a live scientific controversy, not a settled fact."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Numerous nutritional epidemiologists, cardiologists, and meta-analyses (e.g., Siri-Tarino et al., Chowdhury et al., and Cochrane reviews)",
+        "would_settle": "Large-scale, long-term randomized controlled trials directly comparing different levels of saturated fat intake while strictly controlling for replacement nutrients and food matrices, measuring hard cardiovascular endpoints and mortality.",
+        "justification": "While traditional public health guidelines from the AHA and WHO maintain that saturated fat causes CHD via LDL cholesterol, modern nutritional science heavily debates this, with major meta-analyses showing that saturated fat is not an independent driver of CHD unless replaced specifically with polyunsaturated fats."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 72.0,
+        "disputed_by": "Siri-Tarino et al. 2010 meta-analysis (Am J Clin Nutr), Chowdhury et al. 2014 meta-analysis (Ann Intern Med), Hooper et al. 2020 Cochrane review, and researchers advocating the food matrix hypothesis (e.g., Astrup, Mozaffarian); these are credible, peer-reviewed sources that challenge the independent effect of saturated fat on hard CHD endpoints.",
+        "would_settle": "A large, long-duration randomized controlled trial isolating saturated fat reduction (with carefully controlled replacement macronutrients) and measuring hard CHD endpoints (MI, CHD mortality), combined with mendelian randomization analyses using genetic instruments for saturated fat metabolism and incident CHD, would settle whether saturated fat has an independent causal effect on CHD beyond its impact on LDL-C and beyond replacement-nutrient effects.",
+        "justification": "The claim's 'independent driver' qualifier is the crux of the dispute: while replacing saturated fat with polyunsaturated fat does reduce CHD events in RCTs (Hooper 2020 Cochrane), meta-analyses of prospective cohorts and trials do not consistently show that saturated fat intake alone predicts CHD events independent of the replacement nutrient or food matrix. Major health bodies (AHA, WHO) still endorse limiting saturated fat, but the underlying evidence for an independent effect—rather than a replacement-mediated or LDL-mediated effect—is genuinely debated among credible researchers."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Meta-analyses by Siri-Tarino et al. (2010), Chowdhury et al. (2014), and the Cochrane review by Hooper et al. (2020) which show no consistent independent association when replacement nutrients and food matrix are considered.",
+        "would_settle": "A long-term randomized controlled trial isolating saturated fat intake (not replacement nutrients) with CHD hard endpoints, or a definitive Mendelian randomization study accounting for food matrix effects.",
+        "justification": "The claim is framed as settled fact, but credible meta-analyses of RCTs and cohort studies dispute the 'independent' nature of the association, showing the effect is heavily modified by the replacement nutrient and food matrix, indicating an active scientific debate rather than a closed consensus."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "A large body of observational epidemiology, including the Seven Countries Study and pooled cohort analyses, has historically shown a positive association between saturated fat intake and serum LDL-cholesterol, and between LDL-cholesterol and coronary heart disease (CHD) events. Major health bodies such as the American Heart Association (AHA) and the World Health Organization (WHO) have long recommended limiting saturated fat to reduce CHD risk, based on evidence that replacing saturated fat with polyunsaturated fat reduces CHD events in randomized controlled trials.",
+      "dispute_summary": "Credible dispute comes from meta-analyses of both prospective cohort studies and randomized controlled trials that, when examined in totality, do not find a consistent independent association between saturated fat intake and CHD after accounting for the replacement nutrient or overall dietary pattern. Key publications include a 2010 meta-analysis by Siri-Tarino et al. (Am J Clin Nutr), a 2014 meta-analysis by Chowdhury et al. (Ann Intern Med), and a 2020 Cochrane review by Hooper et al. which found a small but statistically significant reduction in cardiovascular events only when saturated fat is replaced with polyunsaturated fat, not when reduced in isolation. Critics argue that the effect of saturated fat is dependent on the food matrix (e.g., dairy vs. processed meat) and the broader dietary context, and that focusing on a single nutrient oversimplifies the etiology of CHD.",
+      "belief_origin": "The belief that saturated fat is an independent driver of CHD originated from mid-20th-century studies, particularly Ancel Keys' Seven Countries Study, which showed strong ecological correlations. This was reinforced by the diet-heart hypothesis, which posited a direct chain: saturated fat raises LDL-cholesterol, which causes atherosclerosis. Early dietary guidelines (e.g., 1977 McGovern Report) codified this, and the message was amplified by decades of public health campaigning. The idea persists because it is simple, deeply embedded in medical education, and supported by surrogate endpoint evidence (LDL-C), even as more recent data on hard endpoints has complicated the picture.",
+      "dispute_credibility": 55.0,
+      "note": "The dispute is not about whether saturated fat can raise LDL-cholesterol (it does), but whether it is an independent driver of CHD when considered in the context of whole diets and replacement nutrients. The evidence for harm is strongest when saturated fat is replaced with polyunsaturated fat; the evidence for an independent effect is weak. This is a genuine, nuanced scientific controversy, not a settled question."
+    }
+  },
+  "manifest": {
+    "task": "Saturated fat intake is an independent driver of coronary heart disease.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:40:11.640162+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4411,
+        "output_tokens": 5135
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 286,
+          "output_tokens": 530
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 776,
+          "output_tokens": 191
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 793,
+          "output_tokens": 856
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 922,
+          "output_tokens": 937
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 809,
+          "output_tokens": 1276
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 825,
+          "output_tokens": 1345
+        }
+      ]
+    }
+  }
+}

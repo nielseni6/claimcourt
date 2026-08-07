@@ -1,0 +1,387 @@
+{
+  "claim_id": "climatefever_2091",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Water vapor is the most powerful greenhouse gas",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 4,
+      "settled": 1
+    },
+    "truth_votes": {
+      "uncertain": 4,
+      "true": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Climate scientists (e.g., Held & Soden 2000; Dessler 2013; IPCC) emphasize water vapor is a feedback, not a forcing; per-molecule radiative efficiency it is weaker than CO2, methane, CFCs. The 'most powerful' framing is considered misleading by many experts because it can imply water vapor drives climate change rather than amplifies CO2-initiated warming.",
+      "Climate scientists and fact-checkers who emphasize water vapor is a feedback, not a forcing, and that calling it 'most powerful' is misleading (e.g., Skeptical Science, UT Austin).",
+      "Evidence 0 (Skeptical Science) and Evidence 5 (UT Austin) note that while water vapor contributes the most to the natural greenhouse effect, it is a feedback rather than a forcing, and per-molecule radiative efficiency is lower than CO2, methane, and CFCs. The 'most powerful' framing can be misleading if used to imply water vapor drives climate change rather than amplifies CO2-initiated warming.",
+      "Evidence [0] and [5]",
+      "Skeptical Science, UT Austin, C2ES"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Skeptical Science, UT Austin, C2ES",
+        "would_settle": "Clarification of the metric for 'powerful' (e.g., total contribution to the natural greenhouse effect vs. per-molecule radiative efficiency vs. primary driver of anthropogenic climate forcing).",
+        "justification": "While water vapor contributes the largest absolute amount to Earth's natural greenhouse effect, labeling it the 'most powerful' is heavily contested because it acts as a temperature-driven feedback rather than a primary climate forcing, and other gases (like SF6) possess vastly higher per-molecule radiative efficiency (GWP).",
+        "cited_items": [
+          0,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Climate scientists (e.g., Held & Soden 2000; Dessler 2013; IPCC) emphasize water vapor is a feedback, not a forcing; per-molecule radiative efficiency it is weaker than CO2, methane, CFCs. The 'most powerful' framing is considered misleading by many experts because it can imply water vapor drives climate change rather than amplifies CO2-initiated warming.",
+        "would_settle": "A clear definition of 'most powerful' (total radiative contribution vs. per-molecule efficiency vs. role as forcing vs. feedback) and consensus on appropriate terminology for public communication.",
+        "justification": "While water vapor contributes the largest share (~50-60%) of the natural greenhouse effect, the claim's framing is contested because 'most powerful' is ambiguous: per-molecule radiative efficiency water vapor is weaker than CO2 and other trace gases, and it acts as a feedback amplifying CO2-driven warming rather than a primary forcing. Experts disagree on whether the unqualified statement is scientifically appropriate.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Evidence [0] and [5]",
+        "would_settle": "A consensus on whether 'powerful' refers to total absolute greenhouse contribution (where water vapor dominates) or per-molecule radiative efficiency and climate forcing capability (where CO2 and other trace gases are more potent).",
+        "justification": "While water vapor is the most abundant greenhouse gas and responsible for the majority of the natural greenhouse effect, the framing of 'most powerful' is contested because it is a feedback rather than a forcing, and other gases have much higher radiative efficiency per molecule.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 88.0,
+        "disputed_by": "Evidence 0 (Skeptical Science) and Evidence 5 (UT Austin) note that while water vapor contributes the most to the natural greenhouse effect, it is a feedback rather than a forcing, and per-molecule radiative efficiency is lower than CO2, methane, and CFCs. The 'most powerful' framing can be misleading if used to imply water vapor drives climate change rather than amplifies CO2-initiated warming.",
+        "would_settle": "A direct citation from the IPCC AR6 or a peer-reviewed radiative transfer study (e.g., Schmidt et al. 2010) quantifying water vapor's ~60% contribution to the clear-sky greenhouse effect would definitively settle this.",
+        "justification": "Multiple reliable sources (Iowa State Extension, C2ES, AFP Fact Check) confirm water vapor is the most abundant greenhouse gas and contributes the largest absolute share to Earth's natural greenhouse effect (~60% per Kiehl & Trenberth 1997, still standard). The claim is true in the sense of absolute radiative contribution, though the framing requires the caveat that water vapor acts as a feedback amplifying CO2-driven warming rather than as an independent forcing.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Climate scientists and fact-checkers who emphasize water vapor is a feedback, not a forcing, and that calling it 'most powerful' is misleading (e.g., Skeptical Science, UT Austin).",
+        "would_settle": "A precise definition of 'powerful' (e.g., radiative efficiency per molecule vs. total contribution to the greenhouse effect) and an authoritative consensus statement on which gas is most powerful under that definition.",
+        "justification": "The evidence dossier shows genuine disagreement: some sources state water vapor is the most prevalent and causes half the warming, while others explicitly label the claim a myth because water vapor acts as a feedback, not a driver of climate change.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          5
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "The claim is well-supported in the specific sense that water vapor contributes the largest absolute amount to Earth's natural greenhouse effect. The Kiehl and Trenberth (1997) Earth energy budget, still widely cited, attributes roughly 60% of the clear-sky greenhouse effect to water vapor, with CO2 at ~26%, ozone ~8%, and methane + N2O the remainder. This is consistent with radiative transfer calculations (e.g., Schmidt et al. 2010; Huang et al. 2016) and is endorsed by NASA, NOAA, the IPCC (AR4, AR5, AR6), and standard atmospheric science textbooks (e.g., Wallace & Hobbs, Salby). Water vapor is also by far the most abundant greenhouse gas in the atmosphere by mass and mole fraction.",
+      "dispute_summary": "There is no serious scientific dispute that water vapor dominates the *natural* greenhouse effect in absolute terms. The genuine pushback is about framing, not physics. Climate scientists (e.g., Held & Soden 2000; Dessler 2013) emphasize that water vapor is overwhelmingly a *feedback* governed by temperature via the Clausius-Clapeyron relation, not an externally imposed *forcing*. CO2 is the primary anthropogenic forcing that initiates warming, which is then amplified ~2-3x by the water vapor feedback. Critics (including some contrarian commentators and a few atmospheric scientists like Richard Lindzen, though his specific feedback claims are largely rejected) argue the 'most powerful' framing is misleading because it can imply water vapor, rather than CO2, is the primary driver of observed warming. Per-molecule radiative efficiency, water vapor is actually weaker than CO2, methane, CFCs, and several other trace gases.",
+      "belief_origin": "The claim originates from legitimate radiative transfer physics and is correctly taught in atmospheric science. However, it has been selectively amplified in popular discourse and sometimes in contrarian messaging to suggest that because water vapor is 'most powerful,' CO2's role is secondary or that climate sensitivity is overstated. The underlying physics is sound; the divergence between belief and evidence arises when the claim is used to imply water vapor *drives* climate change, when in fact it *amplifies* a CO2-initiated forcing. The IPCC's careful distinction between forcing and feedback is often lost in popular summaries.",
+      "dispute_credibility": 18.0,
+      "note": "The literal claim (water vapor contributes the most to the greenhouse effect) is settled science with dispute_credibility near 0. The dispute_credibility score of 18 reflects that the *framing* of the claim is genuinely contested by mainstream climate scientists, who would qualify it heavily: water vapor is the dominant feedback, not the dominant forcing, and CO2 is the primary anthropogenic driver. A careful expert would say the claim is true but incomplete and frequently misused."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "water vapor most powerful greenhouse gas",
+        "water vapor strongest greenhouse gas fact check",
+        "water vapor most powerful greenhouse gas myth",
+        "Water vapor is the most powerful greenhouse gas debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:35:10.766106+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://skepticalscience.com/water-vapor-greenhouse-gas.htm",
+          "title": "Explaining how the water vapor greenhouse effect works",
+          "tier": "C",
+          "text": "Explaining how the water vapor greenhouse effect works Look up a Term Close Panel CLAM Bake Close Clams Climate Science Glossary Term Lookup Enter a term in the search box to find its definition. Settings Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off). Term Lookup Term: Define Settings Beginner Intermediate Advanced No Definitions Definition Life: 5 seconds 10 seconds 20 seconds 30 seconds 1 minute Until closed All IPCC definitions taken from Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Annex I, Glossary, pp. 941-954. Cambridge University Press. Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Skeptical Science New Research for Week #30 2026 Canada's boreal wildfires aren't just bad forest management Dangerous and historic wildfire smoke pollution event engulfs the U.S. and Canada The Strongest El Niño Ever 2026 SkS Weekly Climate Change & Global Warming News Roundup #29 Skeptical Science New Research for Week #29 2026 Home batteries could become the next must-have household appliance Fact brief - Do electric vehicles stop working in extreme heat? Deadly heat wave in France shows the future of climate risk 2026 SkS Weekly Climate Change & Global Warming News Roundup #28 Skeptical Science New Research for Week #28 2028 Six charts show how clean power was world’s largest source of new energy in 2025 Eastern U.S. broils after heat wave kills over 1,300 in Europe How climate change influences extreme weather 2026 SkS Weekly Climate Change & Global Warming News Roundup #27 Skeptical Science New Research for Week #27 2026 Climate Adam - Is Climate Change Ramping Up El Niño Risks? Fact brief - Are injuries from wind turbines common? How bad is AI for the environment? 2026 SkS Weekly Climate Change & Global Warming News Roundup #26 Skeptical Science New Research for Week #26 2026 What Americans can learn from London’s war on cars New Publication: Identifying Flawed Reasoning in Contrarian Claims about Climate Change The Merchants of Doubt are coming for Extreme Event Attribution science 2026 SkS Weekly Climate Change & Global Warming News Roundup #25 Cooking up the Climate Stripes, with Ed Hawkins Skeptical Science New Research for Week #25 2026 How ‘balcony solar’ could help fight rising utility costs Fact brief - Does solar energy need subsidies to compete with fossil fuels? Plateauing CO2 emissions have slowed atmospheric growth Archives Explaining how the water vapor greenhouse effect works Link to this page What the science says... Select a level... Basic Intermediate Increased CO 2 makes more water vapor, a greenhouse gas which amplifies warming Climate Myth... Water vapor is the most powerful greenhouse gas “Water vapour is the most important greenhouse gas. This is part of the difficulty with the public and the media in understanding that 95% of greenhouse gases are water vapour. The public understand it, in that if you get a fall evening or spring evening and the sky is clear the heat will escape and the temperature will drop and you get frost. If there is a cloud cover, the heat is trapped by water vapour as a greenhouse gas and the temperature stays quite warm. If you go to In Salah in southern Algeria, they recorded at one point a daytime or noon high of 52 degrees Celsius – by midnight that night it was -3.6 degree Celsius. […] That was caused because there is no, or very little, water vapour in the atmosphere and it is a demonstration of water vapour as the most important greenhouse gas.” ( Tim Ball ) At a glance If you hang a load of wet washing on the line on a warm, sunny day and come back later, you can expect it to be dryer. What has happened? The water has changed its form from a liquid to a gas. It has left your jeans and T-shirts for the air surrounding them. The term for this gas is water vapour. Water vapour is a common if minor part of the atmosphere. Unlike CO 2 though, the amount varies an awful lot from one part of the globe to another and through time. Let's introduce two related terms here: 'non-condensable' and 'condensable'. They set out a critical difference between the two greenhouse gases, CO 2 and water vapour. Carbon dioxide boils at -78.5o C, thankfully an uncommon temperature on Earth. That means it's always present in the air as a gas. Water is in comparison multitalented: it can exist as vapour, liquid and solid. Condensed liquid water forms the tiny droplets that make up clouds at low and mid-levels. At height, where it is colder, the place of liquid droplets is taken by tiny ice-crystals. If either droplets or crystals clump together enough, then rain, snow or hail fall back to the surface. This process is constantly going on all around the planet all of the time. That's because, unlike CO 2 , water vapour is condensable. CO 2 is non-condensable and that means its concentration is remarkably similar throughout the atmosphere. It has a regular seasonal wobble thanks to photosynthetic plants - and it has an upward slope caused by our emissions, but it doesn't take part in weather as such. Although water vapour is a greenhouse gas, its influence on temperature varies all the time, because it's always coming and going. That's why deserts get very hot by day thanks to the Sun's heat with a bit of help from the greenhouse effect but can go sub-zero at night. Deserts are dry places, so the water vapour contribution to the greenhouse effect is minimal. Because clear nights are common in dry desert are",
+          "sha256_10": "870c690ae5",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.extension.iastate.edu/agdm/articles/hof/HofMar22.html",
+          "title": "The importance of water vapor | Ag Decision Maker",
+          "tier": "C",
+          "text": "The importance of water vapor | Ag Decision Maker Skip to main content Energy > Climate Change March 2022 AgDM Newsletter March 2022 The importance of water vapor This article is part of our series focused on the causes and consequences of a warming planet Water vapor is the most prevalent greenhouse gas. It causes roughly half of the warming of the planet. Like other greenhouse gases, it lets almost all of the sunlight reach the earth’s surface but absorbs heat radiated upward from the earth. Most of us have experienced water vapor as a greenhouse gas. During periods of high humidity, the air cools slowly when the sun goes down because high levels of water vapor trapped heat are in the atmosphere. Conversely, temperatures in dry climates drop rapidly at night due to low levels of heat-trapping water vapor in the atmosphere. You will experience the same feeling when you move out of the sunshine into the shadows. You will feel little change in temperature if humidity is high but more change in temperature if humidity is low. Although water vapor is a greenhouse gas, it is different than carbon dioxide. The concentration of water vapor in the atmosphere varies greatly by rapidly moving in and out of the atmosphere. By comparison, carbon dioxide is relatively uniformly distributed in the atmosphere and remains in the atmosphere for a hundred years or more. Moreover, due to its short life in the atmosphere, water vapor concentration varies greatly among geographic regions of the earth. Conversely, due to the long life of carbon dioxide, the mixing caused by global winds results in carbon dioxide’s concentration to be evenly distributed among regions of the earth. This blending means that carbon dioxide emissions from a facility will eventually be distributed across all of the earth’s atmosphere. The air’s water vapor holding capacity is highly sensitive to temperature. It ranges from a maximum holding capacity of only 0.01% in extremely cold temperatures up to 3% in saturated air at about 90 degrees. So, as the earth warms, the atmosphere can hold more water vapor. More specifically, the atmosphere can hold about 4% more water vapor for every one degree Fahrenheit increase in temperature. Water vapor has an important role in the warming of the Earth because the atmosphere’s water vapor holding capacity increases as air temperature rises. When carbon dioxide warms the atmosphere, the atmosphere can hold more water vapor, and the additional water vapor, because of its greenhouse effect, warms the atmosphere even more. Water vapor significantly magnifies the warming caused by carbon dioxide. See the Ag Decision Maker website for more from this series. Don Hofstrand, retired extension agricultural business specialist, agdm@iastate.edu Reviewed by Dr. Eugene Takle, retired professor emeritus Iowa State University Don Hofstrand retired extension agricultural business specialist View more from this author Reviewed by Dr. Eugene Takle retired professor emeritus Iowa State University pinguicula",
+          "sha256_10": "b1829896f8",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.c2es.org/content/main-greenhouse-gases",
+          "title": "Main Greenhouse Gases",
+          "tier": "C",
+          "text": "Main Greenhouse Gases - Center for Climate and Energy SolutionsCenter for Climate and Energy Solutions Share Main Greenhouse Gases At-a-glance Greenhouse gases are molecules in our atmosphere that absorb heat radiating from Earth’s surface, preventing it from being emitted into space. The most common greenhouse gases are (in order of atmospheric concentration) water vapor (H2O), carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), and a suite of halogen-bearing gases (like fluorocarbons) that are derived from industrial activities. With the exception of water vapor, industrial processes and land use changes have significantly increased the total volume of greenhouse gases in the atmosphere over the past one and a half centuries, leading to a more than 1 degree C (2 degrees F) increase in average global temperature since the pre-industrial era. The relative impact of each type of greenhouse gas is a function of its concentration, its ability to absorb and radiate energy, and the length of time it remains in the atmosphere. Source European Environment Agency , National Ocean and Atmospheric Administration’s Global Monitoring Laboratory and Global Temperature Time Series . Greenhouse Gases Earth’s atmosphere is composed almost entirely of the gases nitrogen (78%) and oxygen (21%), but several gases that exist in trace amounts—concentrations of less than a fraction of a percent—have an outsize impact on Earth’s climate. These are greenhouse gases—gases that allow solar radiation to pass through the atmosphere and warm the Earth, but that absorb the heat that the Earth radiates back to space, trapping it like a comforter traps body heat to keep us warm on a cold night. Small changes in the atmospheric concentration of these gases (for example going from 0.02% to 0.2% of the atmosphere) can lead to big changes in Earth’s temperature and climate, making the difference between ice ages, when mastodons roamed the Earth, and the sweltering heat in which the dinosaurs lived. How Impactful are Different Greenhouse Gases? Carbon dioxide (CO2) is the most abundant greenhouse gas. Each year, hundreds to thousands of times more CO2 is emitted into the atmosphere by human activity than any other greenhouse gas. However, other gases like methane, nitrous oxide, and halogenated compounds (industrial-derived gases that contain fluorine, chlorine, or bromine) have an outsize greenhouse effect relative to their concentration because of two critical characteristics: their radiative efficiency and their atmospheric residence time. Radiative efficiency is a greenhouse gas’s ability to absorb energy and radiate it back to Earth. Atmospheric lifetime is a measure of how long a gas stays in the atmosphere before natural processes remove it (e.g., through breakdown via chemical reactions, or cycling into the ocean or biosphere). In order to compare the relative impact of different greenhouse gases, these characteristics are incorporated into a measurement called the Global Warming Potential (GWP) . GWP is a measure of the radiative efficiency of each unit of gas (by mass) over a specified period of time, expressed relative to the radiative efficiency of carbon dioxide (CO2). GWP is often calculated over 100 years, though it can be done for any time period. Gases with GWPs greater than one will warm the Earth more than an equal amount of CO2 over the same period, and the higher the GWP, the greater the warming influence. A gas with a long lifetime, but relatively low radiative efficiency, might exert more warming influence than a gas that has a comparatively high radiative efficiency but leaves the atmosphere faster than the time window of interest. This is reflected in a higher GWP in the long-lived, low radiative efficiency gas. The table below presents atmospheric lifetime and GWP values for the three most significant greenhouse gases and select examples of halogenated compounds (of which there are more than one hundred) from the Sixth IPCC Assessment Report (AR6) released in 2021. These values are periodically updated by the scientific community as new research refines estimates of radiative properties and atmospheric removal mechanisms (sinks) for each gas. Notes *Carbon dioxide is quite stable in Earth’s atmosphere, but individual carbon dioxide molecules are in near-constant flux to and from different reservoirs, such as the surface ocean, land plants and animals, soils, and the lithosphere. Some of these fluxes operate on the scale of years, and others on the scale of millennia. As such, no single lifetime can be given for carbon dioxide because it moves throughout the earth’s system at differing rates. A convenient and commonly used estimate for the average CO2 atmospheric lifetime is 100 years. SOURCE Sixth Assessment Report (Intergovernmental Panel on Climate Change, 2021). Greenhouse gas Chemical formula Radiative Efficiency (W/ m 2 ppb) Atmospheric Lifetime (years) GWP (100-year time horizon) Global Warming Potential for Major Greenhouse Gases Carbon dioxide CO 2 0.0000133 multiple* 1 Methane CH 4 0.000388 12 28 Nitrous oxide N 2 O 0.0032 109 273 Select halogenated compounds: Chlorofluorocarbon-12 (CFC-12) CCl 2 F 2 0.358 102 12,500 Hydrofluorocarbon-23 (HFC-23) CHF 3 0.191 228 14,600 Nitrogen trifluoride NF 3 0.204 569 17,400 Sulfur hexafluoride SF 6 0.567 1,000 24,300 Some gases (like CO2) are made by both natural and manmade processes, while others (like hydrofluorocarbons) are only the result of human industrial activity. The table below shows the relative concentrations of these major greenhouse gases in 1750 (well before the industrial revolution) and in 2019, and their sources. Despite carbon dioxide’s comparatively low GWP among major greenhouse gases, the large human-caused increase in its atmospheric concentration has caused the majority (about 65 percent) of global warming. Methane is similar—despite having a GWP that is also much lower than several other greenhouse gases, it accounts for",
+          "sha256_10": "5044a7dd21",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://factcheck.afp.com/doc.afp.com.9NT3RW",
+          "title": "Misleading posts downplay human role in climate crisis",
+          "tier": "C",
+          "text": "Oct 1, 2021 — It is scientifically recognized that water vapor is the most abundant greenhouse gas in the atmosphere. But that does not mean CO2 plays a",
+          "sha256_10": "034f6fcc1d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=5B5Y87ECevI",
+          "title": "The most Important greenhouse gas (Not as obvious as ...",
+          "tier": "C",
+          "text": "The most Important greenhouse gas (Not as obvious as you think!) - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "f415e76966",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://news.utexas.edu/2010/11/09/century-old-climate-myth-still-making-the-rounds",
+          "title": "Century-old climate myth still making the rounds - UT Austin News",
+          "tier": "C",
+          "text": "Century-old climate myth still making the rounds - UT Austin News - The University of Texas at Austin Skip to content ↓ Myth 2: Increased carbon dioxide (CO2) can’t contribute to global warming: It’s already maxed out as a factor and besides, water vapor is more consequential. Some climate skeptics claim that the carbon dioxide (CO2) currently in the atmosphere is already “saturated” in its ability to absorb longwave radiation from Earth and therefore additional CO2 in the air won’t make a difference –won’t, that is, absorb more heat. They also argue that water vapor is a more potent greenhouse gas and therefore increases in CO2 shouldn’t be a concern. These claims have been made in recent years by Hungarian physicist Ferenc Miskoczi and other scientists. They were repeated in the Skeptic Handbook, published in 2009 by science writer Joanne Nova. Yet the seed of the argument actually goes back more than a century. In 1900, scientists published results of a laboratory experiment interpreted at the time to signify that all of the long wavelength radiation emitted by Earth is absorbed by the atmosphere already, and that therefore, adding more CO2 couldn’t possibly make a difference. Here’s what the scientists did in that early experiment: They sent infrared light through a foot long (30 cm) tube containing a small concentration of CO2 meant to simulate Earth’s atmosphere and then measured how much radiation made it through to the other end. Next, they cut the amount of CO2 by a third and measured how much radiation made it through. As it turned out, the results were nearly the same. Therefore, they reasoned, CO2 is already maxed out in its ability to further warm the planet. Image: Westy Ford on Flickr/ CC The flaw, noted climate modeling expert Charles Jackson, was simplifying the atmosphere down into something like a short tube or a thin sheet of glass. In reality, the atmosphere is thick with many layers. As radiation makes its way up through the atmosphere, it gets absorbed and re-emitted many times. And it’s re-emitted in all directions. More CO2 near the surface doesn’t make a big difference, but higher up in the atmosphere, more CO2 means more heat is absorbed and re-emitted (both up and down). The net effect is that it becomes harder for Earth to shed its heat back out to space. Then there’s water vapor. It absorbs a wider range of wavelengths of radiation than CO2 and is more abundant overall in the atmosphere. So it seems logical that water vapor would have a larger role in climate change than CO2. But, Jackson noted, Air Force experiments in the 1940s showed that in the upper atmosphere — where Earth’s heat is released into space — there is little water vapor and at lower pressures, it is less able to absorb radiation. So CO2 turns out to be more important than water vapor in the region that counts. That isn’t to say that water vapor doesn’t matter. All climate models incorporate its effects in their simulations. The difference is that climate scientists consider it a feedback rather than a main driver of climate change. That’s because of observations showing that regardless of changes in global temperatures, global relative humidity stays fairly constant. You are invited to post comments and follow-up questions on this site. You can also e-mail climate scientists questions. The scientists cannot respond to all questions individually but will address recurring themes with new entries. Copy link Email Share Link Twitter Share Link Facebook Share Link LinkedIn Share Link Explore Latest Articles Jul 24, 2026 UT’s Lab that Engineers the Hidden Technologies Behind National Security and Everyday Life Read More UT’s Lab that Engineers the Hidden Technologies Behind National Security and Everyday Life Jul 23, 2026 VIDEO: Ernie’s 70-Year Paper Read More VIDEO: Ernie’s 70-Year Paper Jul 23, 2026 3D-Printable Material Can Heal the Body, Build Better Robots and Recover Critical Minerals Read More 3D-Printable Material Can Heal the Body, Build Better Robots and Recover Critical Minerals",
+          "sha256_10": "05a8731717",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/453353528124367/posts/25000463679653344",
+          "title": "Water vapor as earth's most significant greenhouse gas",
+          "tier": "C",
+          "text": "Climate Change Debate | **Water vapor** constitutes Earth's most significant **greenhouse gas**, accounting for about** 95%** **of Earth's greenhouse effect** **(5)**",
+          "sha256_10": "8b046ecf05",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://ui.adsabs.harvard.edu/abs/2018AGUFM.A21H2774S/abstract",
+          "reason": "circular"
+        },
+        {
+          "url": "https://grist.org/article/another-op-ed-on-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/water-vapor-greenhouse-gas-intermediate.htm",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Water vapor is the most powerful greenhouse gas",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:36:02.650158+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 27510,
+        "output_tokens": 10190
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 383,
+          "output_tokens": 1164
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5269,
+          "output_tokens": 2296
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5457,
+          "output_tokens": 1840
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5260,
+          "output_tokens": 894
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5558,
+          "output_tokens": 1716
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5489,
+          "output_tokens": 2062
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 94,
+          "output_tokens": 218
+        }
+      ]
+    }
+  }
+}

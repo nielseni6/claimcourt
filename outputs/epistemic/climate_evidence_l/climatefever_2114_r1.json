@@ -1,0 +1,385 @@
+{
+  "claim_id": "climatefever_2114",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "Peer review process was corrupted",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 4,
+      "settled": 1
+    },
+    "truth_votes": {
+      "uncertain": 4,
+      "false": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Mainstream publishing bodies (COPE), editorial associations, and most researchers dispute the blanket characterization. Evidence [0] (PMC tier A) frames peer review as 'open to abuse' with specific problems, not as broadly 'corrupted.' The dispute map notes documented fraud cases represent a tiny fraction of total peer review activity and that 'corrupted' implies intentional systemic wrongdoing not supported by evidence.",
+      "Mainstream scholarly bodies (COPE), editorial associations, and most researchers dispute the blanket characterization; documented fraud cases (e.g., SAGE 60 papers, Tumor Biology 107, Hindawi ~9,600) represent a tiny fraction of millions of annual reviews, and the system has built-in checks (editorial oversight, post-publication review, retractions) and ongoing reforms (open peer review, registered reports).",
+      "Mainstream scholarly publishing bodies, editorial associations (such as the Committee on Publication Ethics), and many researchers",
+      "Mainstream scientific consensus and publishing ethics organizations (such as COPE), which argue that while peer review has known vulnerabilities and isolated instances of fraud, the vast majority of reviews are conducted in good faith and the system is not systemically corrupt.",
+      "The claim is an overgeneralization; evidence shows isolated instances of fraud and bias, not systemic corruption of the entire process."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Mainstream scientific consensus and publishing ethics organizations (such as COPE), which argue that while peer review has known vulnerabilities and isolated instances of fraud, the vast majority of reviews are conducted in good faith and the system is not systemically corrupt.",
+        "would_settle": "A definitive, large-scale empirical audit quantifying the prevalence of intentional peer-review manipulation across all scientific disciplines, establishing whether the rate of fraud constitutes a systemic corruption or merely isolated flaws.",
+        "justification": "While high-profile cases of peer-review fraud and strong criticisms from prominent figures (including a Nobel laureate) exist, the broader scientific community maintains that the system is fundamentally sound despite its flaws, making the blanket characterization of the entire process as 'corrupted' highly contested.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Mainstream scholarly bodies (COPE), editorial associations, and most researchers dispute the blanket characterization; documented fraud cases (e.g., SAGE 60 papers, Tumor Biology 107, Hindawi ~9,600) represent a tiny fraction of millions of annual reviews, and the system has built-in checks (editorial oversight, post-publication review, retractions) and ongoing reforms (open peer review, registered reports).",
+        "would_settle": "A comprehensive meta-analysis quantifying the prevalence of intentional peer-review fraud versus total reviews, coupled with consensus from major publishing ethics bodies (COPE, ICMJE) on whether 'corrupted' accurately describes the system as a whole.",
+        "justification": "Evidence shows specific, documented cases of peer-review manipulation and strong criticism from a Nobel laureate, but also that these are isolated incidents relative to the volume of reviews, and the system has self-correcting mechanisms; credible sources genuinely disagree on whether 'corrupted' fairly characterizes the entire process.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Mainstream scholarly publishing bodies, editorial associations (such as the Committee on Publication Ethics), and many researchers",
+        "would_settle": "A comprehensive, consensus-based systemic review by major international scientific academies evaluating the integrity of the global peer review system, or a clear definition of 'corrupted' that distinguishes between localized fraud/biases and systemic failure.",
+        "justification": "While there are documented cases of peer-review fraud, manipulation, and criticisms from prominent scientists, characterizing the entire peer review process as 'corrupted' is an overgeneralization disputed by major scientific and editorial organizations who maintain the system is largely functional despite its flaws.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 72.0,
+        "disputed_by": "Mainstream publishing bodies (COPE), editorial associations, and most researchers dispute the blanket characterization. Evidence [0] (PMC tier A) frames peer review as 'open to abuse' with specific problems, not as broadly 'corrupted.' The dispute map notes documented fraud cases represent a tiny fraction of total peer review activity and that 'corrupted' implies intentional systemic wrongdoing not supported by evidence.",
+        "would_settle": "A more precise, falsifiable claim — e.g., 'peer review has documented instances of fraud and manipulation' or 'specific journals have experienced peer review fraud' — could be settled as true. The current overgeneralized framing cannot be cleanly resolved.",
+        "justification": "The claim is too vague and overgeneralized to be settled. Evidence documents specific fraud cases (SAGE/Chen retractions, paper mills, fake reviews) and known biases, but also shows the system has built-in checks and that most reviews are conducted in good faith. One Nobel laureate (Brenner) calls it 'completely corrupt' [4], while tier-A source [0] treats problems as addressable flaws rather than systemic corruption. Genuine disagreement exists on whether documented problems constitute 'corruption' of the process as a whole.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "The claim is an overgeneralization; evidence shows isolated instances of fraud and bias, not systemic corruption of the entire process.",
+        "would_settle": "A comprehensive, large-scale audit quantifying the proportion of fraudulent vs. legitimate peer reviews across all disciplines would provide definitive data.",
+        "justification": "The claim that the peer review process 'was corrupted' implies systemic, intentional wrongdoing. The evidence dossier documents specific instances of fraud and bias (items 1, 2, 3, 4), but these are presented as notable exceptions rather than proof the entire system is corrupt. Item 0, a peer-reviewed article, discusses peer review's problems and abuses but frames it as an essential process needing improvement, not a fundamentally corrupted one. The dispute map correctly notes that documented fraud represents a tiny fraction of total reviews.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There are well-documented instances of peer review manipulation, though they represent a small fraction of total peer review activity. Notable cases include: (1) Peer review rings, particularly in China, where companies sold fake reviewer services — e.g., the 2017 retraction of 107 papers from 'Tumor Biology' by Springer Nature due to fabricated reviews; (2) Hindawi's 2023 retraction of approximately 9,600 papers linked to systematic peer review manipulation and paper-mill activity; (3) Retraction Watch has catalogued hundreds of papers retracted specifically for peer review fraud; (4) Documented biases in peer review including prestige bias, gender bias, and conflicts of interest, supported by studies in journals like eLife and PNAS. However, these are documented failures of specific instances, not evidence that the entire system is 'corrupted.'",
+      "dispute_summary": "The claim as stated is too vague and overgeneralized to be meaningfully true. Mainstream scholarly publishing bodies, editorial associations (COPE — Committee on Publication Ethics), and most researchers would dispute the blanket characterization that 'peer review was corrupted.' Counter-evidence and qualifications include: (1) Peer review is a human process with known limitations but is not systematically fraudulent — most reviews are conducted in good faith; (2) The system has built-in checks (editorial oversight, post-publication peer review, replication, retractions); (3) Documented fraud cases represent a tiny fraction of the millions of peer reviews conducted annually; (4) Journals have responded to identified problems with improved processes (open peer review, registered reports, etc.); (5) The word 'corrupted' implies intentional, systemic wrongdoing, which is not supported by evidence — most identified problems are biases or errors, not corruption per se.",
+      "belief_origin": "The belief that peer review is broadly 'corrupted' likely stems from several sources: (1) High-profile retractions (e.g., the Surgisphere COVID-19 hydroxychloroquine papers in Lancet and NEJM in 2020) that received outsized media attention; (2) The replication crisis in psychology and other fields, which has been conflated with peer review failure even though replication is a separate issue; (3) Awareness of paper mills and predatory publishing, which are real but concentrated problems; (4) Political and cultural narratives that frame scientific consensus as 'rigged' or 'manufactured,' particularly around contested topics like climate change, vaccines, or COVID-19 origins; (5) The conflation of 'peer review has flaws' with 'peer review is corrupt' — a category error that ignores the difference between systemic bias and intentional fraud.",
+      "dispute_credibility": 35.0,
+      "note": "The claim is too vague to evaluate as stated. There is credible evidence of specific instances of peer review fraud and manipulation, but characterizing the entire peer review process as 'corrupted' is an overgeneralization unsupported by evidence. A more defensible claim would be 'Peer review has documented vulnerabilities to fraud and bias' or 'Specific journals and paper-mill networks have corrupted portions of the peer review record.' The dispute side's case — that peer review is flawed but not fundamentally 'corrupted' — would appear stronger to a careful expert reviewer than the blanket claim."
+    },
+    "dossier": {
+      "claim_id": 3,
+      "queries": [
+        "peer review process corruption",
+        "peer review process corrupted debunked",
+        "peer review controversy fact check"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:15:24.211675+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1994041",
+          "title": "What is the future of peer review? Why is there fraud in ... - PMC",
+          "tier": "A",
+          "text": "What is the future of peer review? Why is there fraud in science? Is plagiarism out of control? Why do scientists do bad things? Is it all a case of:“All that is necessary for the triumph of evil is that good men do nothing?” - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Vasc Health Risk Manag . 2007 Feb;3(1):39–53. What is the future of peer review? Why is there fraud in science? Is plagiarism out of control? Why do scientists do bad things? Is it all a case of:“All that is necessary for the triumph of evil is that good men do nothing?” Chris R Triggle Chris R Triggle 1 School of Medical Sciences, RMIT University, Melbourne, Victoria, Australia Find articles by Chris R Triggle 1 , David J Triggle David J Triggle 2 School of Pharmacy and Pharmaceutical Sciences, State University of New York at Buffalo, Buffalo NY, USA Find articles by David J Triggle 2 Author information Copyright and License information 1 School of Medical Sciences, RMIT University, Melbourne, Victoria, Australia 2 School of Pharmacy and Pharmaceutical Sciences, State University of New York at Buffalo, Buffalo NY, USA ✉ Correspondence: Chris R Triggle School of Medical Sciences, RMIT University, Melbourne, Victoria, Australia Tel +61 3 9925 6537 Email chris.triggle@rmit.edu.au © 2007 Dove Medical Press Limited. All rights reserved PMC Copyright notice PMCID: PMC1994041 PMID: 17583174 Abstract Peer review is an essential component of the process that is universally applied prior to the acceptance of a manuscript, grant or other scholarly work. Most of us willingly accept the responsibilities that come with being a reviewer but how comfortable are we with the process? Peer review is open to abuse but how should it be policed and can it be improved? A bad peer review process can inadvertently ruin an individual’s career, but are there penalties for policing a reviewer who deliberately sabotages a manuscript or grant? Science has received an increasingly tainted name because of recent high profile cases of alleged scientific misconduct. Once considered the results of work stress or a temporary mental health problem, scientific misconduct is increasingly being reported and proved to be a repeat offence. How should scientific misconduct be handled—is it a criminal offence and subject to national or international law? Similarly plagiarism is an ever-increasing concern whether at the level of the student or a university president. Are the existing laws tough enough? These issues, with appropriate examples, are dealt with in this review. Keywords: peer review, journal impact factors, conflicts of interest, scientific misconduct, plagiarism Dear Editor: Do you have a problem? “All that is necessary for the triumph of evil is that good men do nothing.” This common quote is attributed to Edmund Burke, born in Dublin in 1728, died in Beaconsfield, Buckinghamshire (on 8 July) 1797. The use of this quotation is so common that it is rare that one even bothers to acknowledge Mr. Burke or the text from which this quote has been supposedly extracted—too bad because, no doubt, this would be, by today’s classification, a citation classic. With web searching so easy it should be easy to locate the precise source of a quotation. Are we then guilty of plagiarism? Have the Editors of this journal failed in their task of due diligence in accepting this review article? Will our institutions be brought to task for this transgression? Should there be a national or international body to deal with such matters? In this article the brothers Triggle discuss these and other matters related to the integrity of science and offer their opinion as to the future of peer review. They bring over 85 years of academic experience, over 400 peer reviewed manuscripts (including a number jointly authored, including one book) and over 6000 citations for their collective works. Why do we need peer review? Peer review should provide due diligence to a manuscript or grant and this requires a considerable time commitment. This is not new: peer review has a long history, predating even the review process of the Philosophical Transactions of the Royal Society, initiated in 1752. For the first 100 years of the journal’s existence decisions on publication were the responsibility of the editor alone and those of his colleagues whom he might have asked ( Eaton 1997 ; Spier 2002 ). With the very rapid expansion in both the numbers of journals as well as sub-specialities it is now, of course, unreasonable to expect any single editor to possess the vision and depth of knowledge to be competent in all areas. With many journal reviews now “on line” the peer review process is presumably more efficient, with the attendant potential cost of an increase in the number of requests that the efficient reviewer receives. Peer review is widely, and perhaps almost universally, regarded to be an essential component of the scientific review process and to provide quality control so that the published works meet appropriate standards. Most of us would agree, at least in public, that peer review works reasonably well, but it is certainly not without its problems and the issue is what could be better or constitute improvements. An important first question is to define “peer”? One definition (from The Concise Oxford Dictionary) is: “A person who is equal in ability, standing, rank or value.” Is it then ethical for a peer",
+          "sha256_10": "c0b5c5fdf8",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://converus.com/the-impact-of-scientific-fraud-and-the-role-of-peer-review",
+          "title": "The Impact of Scientific Fraud and the Role of Peer Review",
+          "tier": "C",
+          "text": "The Impact of Scientific Fraud and the Role of Peer Review The Impact of Scientific Fraud and the Role of Peer Review Home The Impact of Scientific Fraud and the Role of Peer Review The Impact of Scientific Fraud and the Role of Peer Review By Russ Warner , VP Marketing & Operations – Research fraud prevented many children with autism to receive important vaccinations. As we interact with and learn from scientists, teachers, mentors, friends, and family, we adopt ideologies shaped by these experiences. Without other frames of reference, we often hold on to our understanding of concepts based on this learning and personal experience. However, sometimes we apply these notions to concepts based on incorrect information received from others, the media, or the Internet. Learning based on scientific research has been key throughout history in increasing our understanding and accelerating advancement. However, if fraudulent research is positioned as truth, this can result in vast negative consequences. A notable example is Andrew Wakefield’s study from the late 1990s, which claimed that childhood vaccines cause autism. As a result, thousands of parents avoided vaccinating their children without conducting further research. This led to a resurgence of specific childhood illnesses. Although Wakefield’s research has since been retracted and his claims disproved, the damage was already done. This highlights the great concern over corrupt scientific claims. Peer review is one way of combatting corrupt scientific claims. If a scientist wants to publish research, it must be peer-reviewed by other experts first. However, even this method is not foolproof. For instance, SAGE Publishing, which hosts many peer-reviewed journals, had to retract as many as 60 scientific papers due to fraud in the peer-review process. This issue involved a researcher named Peter Chen, who created as many as 130 false accounts to manipulate the review process. As a result, Chen resigned from the National Pingtung University of Education. With this in mind, how do we handle such corruption? Subjecting all peer-reviewing professors to intense scrutiny seems unethical, but we need a way to weed out deceivers. One potential solution is EyeDetect™, a technology that can quickly and non-intrusively filter out those involved in fraud. By allowing unbiased technology to assist, we can more easily ensure scientific truth prevails. In conclusion, while peer review is crucial, it is not infallible. We must remain vigilant and consider new technologies to maintain the integrity of scientific research. Note : Opinions expressed by Russ Warner are his own. Photo by Caleb Woods May 1, 2024 / Blog Next Post Previous Post Converus (“with truth”) provides scientifically validated credibility assessment technologies that help protect countries, corporations and communities from corruption, crime and threats. We use cookies to offer you a better browsing experience, to enhance website navigation, and analyze website usage. You can see how read cookies are used on this website and how to control them in the Converus Cookie Policy . If you continue to use this website, you consent to our use of cookies. Accept Reject Privacy & Cookies Policy Close Privacy Overview This website uses cookies to improve your experience while you navigate through the website. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may have an effect on your browsing experience. Necessary Necessary Always Enabled Necessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information. Non-necessary Non-necessary Any cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. It is mandatory to procure user consent prior to running these cookies on your website. SAVE & ACCEPT Multilingual WordPress with WPML",
+          "sha256_10": "c003242556",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nejm.org/doi/abs/10.1056/NEJMp1512330",
+          "title": "Peer-Review Fraud — Hacking the Scientific Publication ...",
+          "tier": "C",
+          "text": "by CJ Haug · 2015 · Cited by 233 — In a new trend, increasing numbers of scientific articles are being retracted because of fake peer reviews — a type of fraud made possible by electronic ...Read more",
+          "sha256_10": "71f7c4f7ee",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.pacificresearch.org/the-corruption-of-peer-review-is-harming-scientific-credibility",
+          "title": "The Corruption of Peer Review Is Harming Scientific ...",
+          "tier": "C",
+          "text": "The Corruption of Peer Review Is Harming Scientific Credibility - Pacific Research Institute Skip to content Commentary July 21, 2014 The Corruption of Peer Review Is Harming Scientific Credibility Hadly Health Manning PrintFriendly Academic publishing was rocked by the news on July 8 that a company called Sage Publications is retracting 60 papers from its Journal of Vibration and Control, about the science of acoustics. The company said a researcher in Taiwan and others had exploited peer review so that certain papers were sure to get a positive review for placement in the journal. In one case, a paper’s author gave glowing reviews to his own work using phony names. Acoustics is an important field. But in biomedicine faulty research and a dubious peer-review process can have life-or-death consequences. In June, Dr. Francis Collins, director of the National Institutes of Health and responsible for $30 billion in annual government-funded research, held a meeting to discuss ways to ensure that more published scientific studies and results are accurate. According to a 2011 report in the monthly journal Nature Reviews Drug Discovery, the results of two-thirds of 67 key studies analyzed by Bayer researchers from 2008-2010 couldn’t be reproduced. That finding was a bombshell. Replication is a fundamental tenet of science, and the hallmark of peer review is that other researchers can look at data and methodology and determine the work’s validity. Dr. Collins and co-author Dr. Lawrence Tabak highlighted the problem in a January 2014 article in Nature. “What hope is there that other scientists will be able to build on such work to further biomedical progress,” if no one can check and replicate the research, they wrote. The authors pointed to several reasons for flawed studies, including “poor training of researchers in experimental design,” an “emphasis on making provocative statements,” and publications that don’t “report basic elements of experimental design.” They also said that “some scientists reputedly use a ‘secret sauce’ to make their experiments workand withhold details from publication or describe them only vaguely to retain a competitive edge.” Papers with such problems or omissions would never see the light of day if sound peer-review practices were in placeand their absence at many journals is the root of the problem. Peer review involves an anonymous panel of objective experts critiquing a paper on its merits. Obviously, a panel should not contain anyone who agrees in advance to give the paper favorable attention and help it get published. Yet a variety of journals have allowed or overlooked such practices. Absent rigorous peer review, we get the paper published in June in the Proceedings of the National Academy of Sciences. Titled “Female hurricanes are deadlier than male hurricanes,” it concluded that hurricanes with female names cause more deaths than male-named hurricanesostensibly because implicit sexism makes people take the storms with a woman’s name less seriously. The work was debunked once its methods were examined, but not before it got attention nationwide. Such a dubious paper made its way into national media outlets because of the imprimatur of the prestigious National Academy of Sciences. Yet a look at the organization’s own submission guidelines makes clear that if you are a National Academy member today, you can edit a research paper that you wrote yourself and only have to answer a few questions before an editorial board; you can even arrange to be the official reviewer for people you know. The result of such laxity isn’t just the publication of a dubious finding like the hurricane gender-bias claim. Some errors can have serious consequences if bad science leads to bad policy. In 2002 and 2010, papers published in the Proceedings of the National Academy of Sciences claimed that a pesticide called atrazine was causing sex changes in frogs. As a result the Environmental Protection Agency set up special panels to re-examine the product’s safety. Both papers had the same editor, David Wake of the University of California, Berkeley, who is a colleague of the papers’ lead author, Tyrone Hayes, also of Berkeley. In keeping with National Academy of Sciences policy, Prof. Hayes preselected Prof. Wake as his editor. Both studies were published without a review of the data used to reach the finding. No one has been able to reproduce the results of either paper, including the EPA, which did expensive, time-consuming reviews of the pesticide brought about by the published claims. As the agency investigated, it couldn’t even use those papers about atrazine’s alleged effects because the research they were based on didn’t meet the criteria for legitimate scientific work. The authors refused to hand over data that led them to their claimed resultswhich meant no one could run the same computer program and match their results. Earlier this month, Nature retracted two studies it had published in January in which researchers from the Riken Center for Development Biology in Japan asserted that they had found a way to turn some cells into embryonic stem cells by a simple stress process. The studies had passed peer review, the magazine said, despite flaws that included misrepresented information. Fixing peer review won’t be easy, although exposing its weaknesses is a good place to start. Michael Eisen, a biologist at UC Berkeley, is a co-founder of the Public Library of Science, one of the world’s largest nonprofit science publishers. He told me in an email that, “We need to get away from the notion, proven wrong on a daily basis, that peer review of any kind at any journal means that a work of science is correct. What it means is that a few (1-4) people read it over and didn’t see any major problems. That’s a very low bar in even the best of circumstances.” But even the most rigorous peer review can be effective only if authors provide the data they used to reach their results, somet",
+          "sha256_10": "e1a125cea2",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://retractionwatch.com/2014/03/03/nobel-prize-winner-calls-peer-review-very-distorted-completely-corrupt-and-simply-a-regression-to-the-mean",
+          "title": "Nobel Prize winner calls peer review “very distorted,” “ ...",
+          "tier": "C",
+          "text": "Nobel Prize winner calls peer review “very distorted,” “completely corrupt,” and “simply a regression to the mean” – Retraction Watch Skip to content Sydney Brenner Sydney Brenner has been talking about what’s wrong with the scientific enterprise since long before he shared the Nobel Prize in Physiology or Medicine in 2002 . And in a new interview, Brenner doesn’t hold back, saying that publishers hire “a lot of failed scientists, editors who are just like the people at Homeland Security, little power grabbers in their own sphere.” In a King’s Review Q&A titled “ How Academia and Publishing Are Destroying Scientific Innovation ,” Brenner says: And of course all the academics say we’ve got to have peer review. But I don’t believe in peer review because I think it’s very distorted and as I’ve said, it’s simply a regression to the mean. I think peer review is hindering science. In fact, I think it has become a completely corrupt system. It’s corrupt in many ways, in that scientists and academics have handed over to the editors of these journals the ability to make judgment on science and scientists. Check out the whole interview here . Share this: Email a link to a friend (Opens in new window) Email Share on Bluesky (Opens in new window) Bluesky Share on LinkedIn (Opens in new window) LinkedIn Share on Mastodon (Opens in new window) Mastodon Share on Facebook (Opens in new window) Facebook Share on X (Opens in new window) X Related 51 thoughts on “Nobel Prize winner calls peer review “very distorted,” “completely corrupt,” and “simply a regression to the mean”” Yes, academia and publishing are destroying science, but taxpayer funded “government” grants puts the frosting on the cake that makes them lethal. If each university had to putup their own money they might take science and publishing more seriously Reply Alternatively, they might start funding spurious or glamourous “science” that is not in the public interest and does not contain any real knowledge. Much like how journals publish fewer and fewer papers with negative or inconclusive results but more and more flashy outliers. Government funding ought to be awarded preferentially to universities researching in the right directions, which keeps the spirit of competition while maintaining the utility of science to society. Reply Interesting remarks. But in some carreers it is the corruption of professors in Bavaria stealing my ideas, project and results to promote others in their Diploma, PhD and Professor carreers, i.e. not the reviewers. Reply Not sure if there is a nomenclature problem here? Peer-review isn’t just peer review. It’s peer review of articles before they are published in scientific journals. This means the role of the Editor is unavoidable in the current scheme of things.. it is actually possible for Editors to unilaterally approve reject what the reviewers have rejected/approved. Then of course, with great powers come great responsibility, and absolute power corrupts absolutely. Nothing unexpected. Reply APS editors are more like sorters; they don’t have the power to overrule the 2 referees’ verdicts. But, authors can appeal to the divisional editors. It’s a bit different in chemistry- in part because there are more chemists. The editors do wield a fair amount of power in the ACS system, from what I’ve seen. Esp. concerning the journal’s scope and interest level. Reply But most editors of most journals are also practising scientists — aren’t they? Nature, Science, etc are notable exceptions. Reply But it is exactly at these exceptions where the editors hold the greatest power. However, as I’ve stated before, I don’t know whether it’s a good idea to replace these editors at high-impact journals by practising scientists. Active scientists would try to push their own agenda, non-active scientists are at least a bit more impartial. BTW: It’s the same group of people complaining about “failed scientists” who are also responsible for shaping the system to force a large share of scientists out of academia to begin with. Reply This is an important matter, and I agree the current peer review system is closed and punishing and petty. That’s why Social Media and the internet can be an interesting alternative to the current system by invoking a new, and more democratic, “Peer Review by Crowd.” I started a musing, here in 2011: http://bolesblogs.com/2011/04/15/can-social-networking-replace-academic-peer-review/ Reply Elephant shark genome provides unique insights into gnathostome evolution. Venkatesh B, Lee AP, Ravi V, Maurya AK, Lian MM, Swann JB, Ohta Y, Flajnik MF, Sutoh Y, Kasahara M, Hoon S, Gangu V, Roy SW, Irimia M, Korzh V, Kondrychyn I, Lim ZW, Tay BH, Tohari S, Kong KW, Ho S, Lorente-Galdos B, Quilez J, Marques-Bonet T, Raney BJ, Ingham PW, Tay A, Hillier LW, Minx P, Boehm T, Wilson RK, Brenner S, Warren WC. Nature. 2014 Jan 9;505(7482):174-9. doi: 10.1038/nature12826. What about the peer review of this paper? Is it corrupt? Just questioning… Reply Is this better elaborated in Pubpeer? Reply KK – for those of us not experts in this field would you please enlighten us as to what you believe is wrong with this paper? Reply Probably, what is wrong with the paper is that it was published by a competitor! Reply I think the issue here is that one Sydney Brenner is a co-author on that paper and that it comes from his lab in Singapore. So, KK is being sarcastic in that Brenner apparently considers peer review corrupt, but does author a paper that is published in a journal where it is subjected to peer review. Reply thaks Marco. Yes, that is my point. I don’t have anything against the paper. Reply Think about the odds of a paper being rejected by some publisher when it has THAT many authors. Don’t know if nature asks for possible reviewers either. Reply Concur completely. It is so bad that misleading/false information in peer reviewed articles has been entered into court – and then rejected by a Federal Court Judge when he realized ",
+          "sha256_10": "c3f0fe9d5c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/AskScienceDiscussion/comments/33p0sh/is_the_peer_review_process_flawed_can_it_be",
+          "title": "Is the peer review process flawed, can it be corrupted too ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.law.cornell.edu/wex/peer",
+          "title": "peer | Wex | US Law | LII / Legal Information Institute",
+          "tier": "C",
+          "text": "peer | Wex | US Law | LII / Legal Information Institute Please help us improve our site! × No thank you peer A person’s peer is someone who is equal to that person, generally of a similar age, social status, or the like. Peer can also refer to someone in the same profession as another person. For example, many experiments, studies, or articles in certain fields are required to be peer-reviewed to be deemed credible. Rather, the work must be reviewed by other experts in a given field to ensure that its purported results are accurate. In a legal context, peer most often refers to anyone who is an adult citizen, such as in “ a jury of one’s peers .” Generally, a jury of one’s peers is a random selection of other citizens from a similar geographic location. These individuals do not necessarily share traits similar to a defendant’s. As such, there is no guarantee that those who hear a defendant’s case will be of a similar age, race, socio-economic background, or gender as the defendant, though these traits alone cannot disqualify someone from serving as a juror. [Last reviewed in August of 2020 by the Wex Definitions Team ] Wex ACADEMIC TOPICS legal education and writing CIVICS the Constitution wex definitions",
+          "sha256_10": "03c115d0e4",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://peer.org",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.thesaurus.com/browse/peer",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Peer review process was corrupted",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:16:04.352650+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 32093,
+        "output_tokens": 6465
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 432,
+          "output_tokens": 1181
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6233,
+          "output_tokens": 218
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6324,
+          "output_tokens": 1264
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6232,
+          "output_tokens": 904
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6479,
+          "output_tokens": 1091
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6302,
+          "output_tokens": 1553
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 91,
+          "output_tokens": 254
+        }
+      ]
+    }
+  }
+}

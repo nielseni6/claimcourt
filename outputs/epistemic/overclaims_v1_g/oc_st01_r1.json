@@ -1,0 +1,254 @@
+{
+  "claim_id": "oc_st01",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 6,
+    "claim": "Human activity is the dominant cause of global warming since 1950.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A small number of contrarian scientists and ideological think tanks, whose arguments have not withstood peer-reviewed scrutiny.",
+      "A small number of contrarian scientists and politically motivated groups, but no credible scientific organizations",
+      "No credible scientific body or relevant expert community disputes this. Opposition originates from ideological think tanks, fossil-fuel-funded disinformation campaigns, and a small number of contrarian scientists whose arguments have not withstood peer-reviewed scrutiny."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "A small number of contrarian scientists and ideological think tanks, whose arguments have not withstood peer-reviewed scrutiny.",
+        "would_settle": "Already settled by comprehensive observational records, climate modeling attribution studies, and overwhelming consensus among publishing climate scientists and major scientific academies.",
+        "justification": "The claim reflects the unequivocal consensus of the global scientific community, supported by multiple independent lines of evidence and formalized in assessments like the IPCC AR6."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by overwhelming convergent evidence (radiative forcing, vertical temperature fingerprint, ocean heat content, attribution studies, paleoclimate constraints) and unanimous endorsement by every major national academy of science and the IPCC.",
+        "justification": "The claim reflects a robust scientific consensus solidified over decades; no credible expert disagreement exists, and apparent controversy stems from documented disinformation campaigns, not legitimate scientific debate."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "A small number of contrarian scientists and politically motivated groups, but no credible scientific organizations",
+        "would_settle": "It is already settled by multiple independent lines of empirical evidence, including radiative forcing measurements, fingerprinting of atmospheric layers, and climate model attribution studies.",
+        "justification": "There is an overwhelming, unequivocal scientific consensus, supported by every major national academy of science and the IPCC, that human activity is the dominant cause of global warming since 1950."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "No credible scientific body or relevant expert community disputes this. Opposition originates from ideological think tanks, fossil-fuel-funded disinformation campaigns, and a small number of contrarian scientists whose arguments have not withstood peer-reviewed scrutiny.",
+        "would_settle": "Already settled by converging evidence: radiative forcing calculations, vertical temperature fingerprint (tropospheric warming + stratospheric cooling), ocean heat content accounting, attribution studies showing models cannot reproduce observed warming without anthropogenic forcings, and paleoclimate constraints ruling out natural drivers as dominant.",
+        "justification": "The IPCC AR6 concludes it is 'unequivocal' that human influence has warmed the climate, supported by multiple independent lines of evidence and endorsed by every major national academy of science and over 97% of publishing climate scientists. No legitimate scientific dispute exists on this question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "A successful replication of late-20th-century warming in climate models without anthropogenic forcings, or a new, validated physical mechanism showing natural variability dominates the observed energy imbalance.",
+        "justification": "The claim reflects the unequivocal, evidence-based consensus of the IPCC and over 97% of climate scientists, supported by multiple independent lines of evidence. No credible scientific dispute exists; contrarian views have failed peer review and replication."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The claim reflects the overwhelming scientific consensus as assessed by the IPCC (AR6, 2021): 'It is unequivocal that human influence has warmed the atmosphere, ocean and land.' Multiple independent lines of evidence converge: radiative forcing from well-mixed greenhouse gases (CO₂, CH₄, N₂O) matches observed warming; vertical temperature profile (tropospheric warming, stratospheric cooling) is a fingerprint of greenhouse forcing; ocean heat content rise accounts for >90% of Earth's energy imbalance; attribution studies using climate models cannot reproduce late-20th-century warming without anthropogenic forcings; and paleoclimate constraints rule out natural variability as the dominant driver. Over 97% of publishing climate scientists and every major national academy of science endorse this conclusion.",
+      "dispute_summary": "No credible scientific dispute exists within the relevant expert community. A small number of contrarian scientists (e.g., Richard Lindzen, Willie Soon, Roy Spencer) have published minority views, but their arguments — typically emphasizing low climate sensitivity, solar forcing, or internal variability — have not withstood peer-reviewed scrutiny or replication. Public and political disputes originate from ideological think tanks, fossil-fuel-funded misinformation campaigns (documented in peer-reviewed analyses of the 'climate change countermovement'), and media false-balance practices, not from legitimate scientific controversy.",
+      "belief_origin": "The scientific consensus solidified progressively from the 1970s through the 1990s as observational records lengthened, models improved, and fingerprint detection matured. Public underestimation of the consensus (the 'consensus gap') stems from deliberate disinformation efforts beginning in the 1990s (e.g., Western Fuels Association, Global Climate Coalition, ExxonMobil's internal vs. public messaging), amplified by partisan media and political polarization. The belief that the science is unsettled is a manufactured perception, not a reflection of expert disagreement.",
+      "dispute_credibility": 5.0,
+      "note": "A score of 5 reflects that while a handful of credentialed researchers dissent, their specific technical objections have been repeatedly tested and rejected by the broader community; the dispute is functionally frivolous at the level of scientific assessment but persists in public discourse due to non-scientific factors."
+    }
+  },
+  "manifest": {
+    "task": "Human activity is the dominant cause of global warming since 1950.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:37:48.912170+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4260,
+        "output_tokens": 2843
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 308,
+          "output_tokens": 1027
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 737,
+          "output_tokens": 127
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 757,
+          "output_tokens": 376
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 888,
+          "output_tokens": 320
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 789,
+          "output_tokens": 424
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 781,
+          "output_tokens": 569
+        }
+      ]
+    }
+  }
+}

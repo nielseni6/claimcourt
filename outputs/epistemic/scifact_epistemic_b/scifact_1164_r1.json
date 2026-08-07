@@ -1,0 +1,258 @@
+{
+  "claim_id": "scifact_1164",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 3,
+    "claim": "The G34R/V mutation creates a hypomethylated phenotype at the H3K36 histone.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "true": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Epigeneticists advocating for precise terminology distinguishing histone post-translational modifications from DNA methylation phenotypes",
+      "Researchers questioning whether H3K36me3 reduction is the primary causal lesion vs. other mechanisms (e.g., chromatin remodeling, PRC2, ATRX-DAXX); limited direct biochemical measurements in tumor samples.",
+      "Researchers who question whether H3K36me3 reduction is the primary causal lesion in G34R/V tumors; in vitro reconstitution studies showing modest effects of G34R/V on methyltransferase activity; alternative mechanistic proposals involving PRC2, ATRX-DAXX, or chromatin remodeling complexes",
+      "Some researchers question the direct effect on H3K36me3, proposing alternative mechanisms (e.g., ATRX loss, PRC2 effects) and noting limited direct biochemical evidence."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Quantitative mass spectrometry and Western blotting of H3K36me2/3 levels in G34R/V mutant versus wild-type cells, which has already been extensively performed and confirms the reduction.",
+        "justification": "It is a well-established consensus in epigenetics and neuro-oncology that H3.3 G34R/V mutations sterically hinder the SETD2 methyltransferase, resulting in reduced methylation (hypomethylation) at the H3K36 residue, which subsequently drives the broader DNA hypomethylation phenotype."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Researchers questioning whether H3K36me3 reduction is the primary causal lesion vs. other mechanisms (e.g., chromatin remodeling, PRC2, ATRX-DAXX); limited direct biochemical measurements in tumor samples.",
+        "would_settle": "Comprehensive direct biochemical quantification of H3K36me3 in G34R/V tumors and controlled in vitro reconstitution demonstrating causal steric interference with SETD2/NSD methyltransferases.",
+        "justification": "The claim oversimplifies a multi-step pathway; while G34R/V mutations are associated with reduced H3K36me3 and global DNA hypomethylation, direct evidence for H3K36me3 reduction as a primary phenotype is limited and some researchers argue other mechanisms may dominate."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "Epigeneticists advocating for precise terminology distinguishing histone post-translational modifications from DNA methylation phenotypes",
+        "would_settle": "Definitive biochemical mapping showing that G34R/V directly prevents SETD2 from methylating K36, and that restoring this specific histone mark reverses the downstream epigenetic changes.",
+        "justification": "It is a settled scientific fact that the H3.3 G34R/V mutation leads to a loss of methylation (hypomethylation) at the adjacent H3K36 residue, which in turn drives global DNA hypomethylation. While the claim's phrasing slightly conflates histone modification states with DNA-level phenotypes, the underlying biological link is well-established."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 55.0,
+        "disputed_by": "Researchers who question whether H3K36me3 reduction is the primary causal lesion in G34R/V tumors; in vitro reconstitution studies showing modest effects of G34R/V on methyltransferase activity; alternative mechanistic proposals involving PRC2, ATRX-DAXX, or chromatin remodeling complexes",
+        "would_settle": "Direct biochemical quantification of H3K36me2/me3 levels in G34R/V vs wild-type H3.3 tumors with adequate sample sizes; in vitro methyltransferase assays comparing SETD2 activity on wild-type vs G34R/V mutant histone substrates; genetic rescue experiments showing whether restoring H3K36me3 normalizes the DNA methylation phenotype",
+        "justification": "Multiple studies (Schwartzentruber, Wu, Sturm 2012) report reduced H3K36me3 in G34R/V tumors, but direct biochemical evidence for the histone-level hypomethylation is more limited than for the downstream DNA hypomethylation phenotype, and some in vitro reconstitution studies show only modest effects. The causal primacy of H3K36me3 reduction versus alternative mechanisms remains debated, making the claim's confident framing unwarranted."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Some researchers question the direct effect on H3K36me3, proposing alternative mechanisms (e.g., ATRX loss, PRC2 effects) and noting limited direct biochemical evidence.",
+        "would_settle": "Direct, quantitative comparison of H3K36me3 levels in isogenic G34R/V vs wild-type cells, and in vitro methyltransferase assays with mutant histone substrates.",
+        "justification": "The claim conflates DNA hypomethylation (well-documented) with H3K36 hypomethylation (inferred but directly supported by limited evidence). Credible experts dispute whether the primary effect is on H3K36me3 or other pathways, making the claim contested rather than settled."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "G34R/V mutations occur in histone H3.3 (H3F3A) at a residue immediately adjacent to K36. Multiple studies (Schwartzentruber et al. 2012, Wu et al. 2012, Sturm et al. 2012, and subsequent work) have shown these mutations are associated with reduced H3K36me3 levels, likely because the substitution sterically interferes with SETD2/NSD-family methyltransferase activity or with reader recognition of K36me. The downstream consequence — and the more prominently documented phenotype — is global DNA hypomethylation, because H3K36me3 normally recruits DNMT3A for de novo DNA methylation at certain genomic regions (notably CpG islands and gene bodies). So the chain G34R/V → reduced H3K36me3 → reduced DNMT3A recruitment → DNA hypomethylation is supported, though the H3K36me3 reduction itself is supported by a smaller body of direct biochemical evidence than the DNA hypomethylation phenotype.",
+      "dispute_summary": "The claim as worded is imprecise and conflates two distinct molecular readouts. The well-replicated and clinically robust phenotype is DNA hypomethylation (a genome-wide DNA methylation signature), not 'hypomethylation at the H3K36 histone' per se. Some researchers have questioned whether the primary causal lesion is H3K36me3 reduction or whether G34R/V affects DNA methylation through other mechanisms (e.g., direct effects on chromatin remodeling complexes, PRC2 activity, or ATRX-DAXX function, since G34R/V tumors frequently carry ATRX loss). Direct biochemical measurements of H3K36me3 in G34R/V tumor samples are limited, and some in vitro reconstitution studies have shown modest effects. The framing in the claim is not strongly contested as a mechanism, but it is an oversimplification of a more complex epigenetic reprogramming.",
+      "belief_origin": "The belief originated from the 2012 discovery papers characterizing H3.3 G34R/V as a defining feature of a subset of pediatric high-grade gliomas. Those papers emphasized the striking global DNA hypomethylation phenotype (which is what made these tumors epigenetically distinctive in clustering analyses). The mechanistic link to H3K36 was inferred from the proximity of G34 to K36 on the histone tail and from prior knowledge that K36me3 recruits DNMT3A. Over time, the H3K36me3-reduction step became a commonly cited 'intermediate' in review articles, sometimes stated more confidently than the direct biochemical evidence warrants. The claim as written appears to compress this multi-step pathway into a single statement, attributing the DNA-level phenotype to the histone mark itself.",
+      "dispute_credibility": 38.0,
+      "note": "The underlying biology is real and well-supported, but the claim's wording is mechanistically sloppy. A careful reviewer would note that (a) the directly measured phenotype in patient tumors is DNA hypomethylation, not H3K36 hypomethylation; (b) H3K36me3 reduction is a plausible and partially supported intermediate, not a directly and robustly demonstrated endpoint; (c) G34R/V tumors have additional concurrent alterations (ATRX loss, often TP53 mutation) that contribute to the epigenetic phenotype. The claim is not 'wrong' so much as it is an imprecise compression of a more nuanced mechanism."
+    }
+  },
+  "manifest": {
+    "task": "The G34R/V mutation creates a hypomethylated phenotype at the H3K36 histone.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:46:28.408652+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5315,
+        "output_tokens": 9700
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 395,
+          "output_tokens": 1776
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 930,
+          "output_tokens": 1496
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 971,
+          "output_tokens": 1556
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1028,
+          "output_tokens": 1087
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 983,
+          "output_tokens": 1965
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1008,
+          "output_tokens": 1820
+        }
+      ]
+    }
+  }
+}

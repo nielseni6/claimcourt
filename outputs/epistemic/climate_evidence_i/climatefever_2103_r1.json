@@ -1,0 +1,362 @@
+{
+  "claim_id": "climatefever_2103",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "IPCC were wrong about Amazon rainforests",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Evidence [2] (Simon Lewis, tropical forests expert, University of Leeds) explicitly states the IPCC Amazon claim was 'scientifically defensible and correct, merely that [it used] the incorrect reference.' Evidence [4] (Sunday Times correction) indicates the originating 'Amazongate' story was retracted. The underlying 40% vulnerability figure traces to a peer-reviewed 1999 Nature paper by Nepstad et al., and subsequent research has validated Amazon sensitivity to rainfall reduction.",
+      "Media outlets like The Sunday Times and climate skeptics who highlighted a procedural citation error to claim the underlying science was flawed.",
+      "The Sunday Times (later retracted)",
+      "The claim is disputed by the scientific expert Simon Lewis (University of Leeds) and the broader climate science community, who confirmed the IPCC's Amazon vulnerability statement was scientifically correct though poorly referenced."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Media outlets like The Sunday Times and climate skeptics who highlighted a procedural citation error to claim the underlying science was flawed.",
+        "would_settle": "Independent scientific reviews confirming the robustness of the Amazon vulnerability claim and the formal retraction/correction by the media outlets that originally promoted the 'Amazongate' narrative.",
+        "justification": "While the IPCC made a procedural error by citing a WWF report instead of primary peer-reviewed literature, the underlying scientific conclusion that the Amazon is highly vulnerable to reduced rainfall is robust and well-supported. Media claims that the IPCC was substantively 'wrong' were later retracted.",
+        "cited_items": [
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "The claim is disputed by the scientific expert Simon Lewis (University of Leeds) and the broader climate science community, who confirmed the IPCC's Amazon vulnerability statement was scientifically correct though poorly referenced.",
+        "would_settle": "Nothing further needed; the procedural citation error was acknowledged but the substantive scientific conclusion has been validated by subsequent research.",
+        "justification": "The IPCC's 2007 claim that up to 40% of the Amazon rainforest is sensitive to rainfall reduction was based on a WWF report that itself drew from a peer-reviewed 1999 Nature study (Nepstad et al.). Expert Simon Lewis formally complained that media coverage (Sunday Times) misrepresented this as a scientific error; he stated the IPCC claim was 'basically correct' and 'scientifically defensible,' with a wealth of evidence supporting Amazon vulnerability to drought. The Sunday Times later retracted the story.",
+        "cited_items": [
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "While the IPCC committed a procedural referencing error by citing a WWF report instead of the primary peer-reviewed literature, the scientific claim itself—that up to 40% of the Amazon rainforest is highly sensitive to rainfall reductions—was scientifically accurate and defensible.",
+        "cited_items": [
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 88.0,
+        "disputed_by": "Evidence [2] (Simon Lewis, tropical forests expert, University of Leeds) explicitly states the IPCC Amazon claim was 'scientifically defensible and correct, merely that [it used] the incorrect reference.' Evidence [4] (Sunday Times correction) indicates the originating 'Amazongate' story was retracted. The underlying 40% vulnerability figure traces to a peer-reviewed 1999 Nature paper by Nepstad et al., and subsequent research has validated Amazon sensitivity to rainfall reduction.",
+        "would_settle": "A peer-reviewed assessment or authoritative IPCC statement confirming the Amazon rainfall-vulnerability claim is scientifically supported would settle this; the existing evidence already does so.",
+        "justification": "The IPCC's 2007 AR4 had a procedural citation error (citing a WWF grey-literature report rather than the primary peer-reviewed source), but the substantive scientific claim that up to 40% of the Amazon is vulnerable to rainfall reduction was correct and supported by peer-reviewed literature (Nepstad et al. 1999, Nature). The Sunday Times 'Amazongate' story was retracted, and leading forest scientists confirmed the IPCC's underlying claim was scientifically sound.",
+        "cited_items": [
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The Sunday Times (later retracted)",
+        "would_settle": "A formal IPCC statement or peer-reviewed consensus paper explicitly reaffirming the 40% Amazon vulnerability figure.",
+        "justification": "The claim that the IPCC was wrong is false. The IPCC's statement was scientifically sound, based on peer-reviewed research by Nepstad et al. (1999), and the procedural citation error was corrected. The Sunday Times, which originally promoted the error, later retracted the story.",
+        "cited_items": [
+          2,
+          4
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The claim that the IPCC was \"wrong\" is supported strictly in a procedural sense. In its 2007 Fourth Assessment Report (AR4), the IPCC cited a non-peer-reviewed World Wildlife Fund (WWF) grey-literature report to support the assertion that up to 40% of the Amazon rainforest is highly sensitive to even slight reductions in rainfall, rather than directly citing the primary peer-reviewed literature.",
+      "dispute_summary": "Climate scientists and subsequent reviews dispute the claim that the IPCC was substantively wrong. The WWF report's assertion was directly derived from a peer-reviewed 1999 study in *Nature* by Daniel Nepstad and colleagues. Nepstad and other forestry experts confirmed that the 40% vulnerability figure was scientifically robust and actually conservative, as subsequent research has repeatedly validated the high sensitivity of the Amazon to drought and rainfall reduction.",
+      "belief_origin": "The belief arose during the 2009–2010 \"Climategate\" era, when critics and media outlets (most notably *The Sunday Times*) highlighted procedural citation errors in the IPCC report, labeling it \"Amazongate\" to cast doubt on climate science. Although *The Sunday Times* later retracted the story, apologized, and admitted the IPCC's claim was scientifically sound, the narrative that the IPCC fabricated or erred on the science of Amazon vulnerability persisted in skeptic circles.",
+      "dispute_credibility": 90.0,
+      "note": "The dispute credibility is rated 90 because the scientific consensus and the retraction of the original critical reporting confirm that the IPCC's substantive conclusion was correct, despite a minor referencing error."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "IPCC Amazon rainforest claim error",
+        "IPCC Amazon rainforest wrong debunked",
+        "IPCC Amazon rainforest glacier correction fact check",
+        "IPCC AR4 Amazon rainforest false claim",
+        "IPCC were wrong about Amazon rainforests debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:52:05.712533+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.epw.senate.gov/public?a=Files.Serve&File_id=9CC0E46E-56BE-4728-9099-92DBDA199BFC",
+          "title": "THE IPCC GETS THE SCIENCE WRONG",
+          "tier": "A",
+          "text": "%PDF-1.5 %���� 126 0 obj < > endobj 148 0 obj < >/Filter/FlateDecode/ID[ < 78F079A1A8BD1843B7B8AABA9C4E6FEE> ]/Index[126 73]/Info 125 0 R/Length 102/Prev 95552/Root 127 0 R/Size 199/Type/XRef/W[1 2 1]>>stream h�bbd\u0010``b`V\u0001\u0012 -@�i!��:\u0002b)�$܀\u0004�j\u0010K D聈l��%��\bRw H��\u0006��Az�@F\u0005\u0002 ��@�Q\u0017H�\u0014�X�@�����\u0017���q$\u0011���]\u0000\b0\u0000�V � endstream endobj startxref 0 %%EOF 198 0 obj < >stream h�b```e``��������A�\u0001\u0001\u0004\u0018��r, ��30L\u0001�t�D0t0p4��@���\u0018)\u0002�AX\u0014,\u0012��ϴ@� _�~@���Ƽf)� �\u0007xt�-�rjr`�[�������\u0005� \u0010;�\u0019\u0018��4\u0013��\u0005H3206\u0000)n\u0006�bK0��Q �\u0000qz\u001b$ endstream endobj 127 0 obj < >/Metadata 9 0 R/PageLayout/OneColumn/Pages 124 0 R/StructTreeRoot 15 0 R/Type/Catalog>> endobj 128 0 obj < >/ExtGState < >/Font < >/XObject < >>>/Rotate 0/StructParents 0/Type/Page>> endobj 129 0 obj < >stream h��Ymo�6\u0012�� z���R\u0014A�R'��I�u��\u0019F�؊��z��U����3\u0014%K�]+���p0\u0018R�p�pf�p�\u0011:0΄A�\u0002�`�XԒ�@ߊ\u0019IߚY�Q\u001b�BmY�\u0012�c�{R�I\u0001�1� E_\u0016�:P\u0003z��\u0006&8�苉 \u001a�In�a�\u0014�\u001a�I)��uh(\bZϤ��j\u0003\u001a � g�\u0012*\u0007�ΑV�F RL�@C�)Aӝa�M=�)# A`�K,� < �R�P`F ��N��\u0000\u000e]� y� �ԣ��q�5�Ra-\u000f[Ht o�W��;4\u0000\\x� < �@#���\u00138\u001a\u0004\u0015V��S�D�l\u0018�ِY\u00024[�\u0001Cx��\u0007��� hv±3�\u0014g�Z�Z�Z�ڤڦڥڧ:ԵM�l�g�>��٨��� �h\u0004|��\u0013|N�wzw[����e��?0��y�8#�� < � ��ʋ�Lp�\u0019�ˢ\u000e�\u0011��ŬЙU� < �T��\u0017��bY�+&���\u0015�~5��Q/�7�/���\u0013 �h\u0018*S���!S�b�d\u001a�jX\u0003\u0018r\u0014�y$ �-�m\u0010t�� ��g8 \u0006hB�\u0003\u0018j\u0014��6\u0018GLw�H�Y��˸�ّ.3\u0000���p�\u0006H�(\u0012� \u0012�2 \u0010�E@�I'2%\u0001E�L�!\u0014; ��\u0002%(l �3OV >3�!�� kVq�P�\u000eP��\u0019��l�q$��\u0019N��&�|�ď! |\u0017$\bV V�?(T��\u0019(L��!R�(\u0012� � 3�\u0017��Y� ��Akһ̯\u0019E�Q,r\u0007, ��xp� %G�Х���5,��\u0016�NgYft�y�i [EX,] \b�5,��\u0016�.X�$� \u0003�>�\u0002� t�lr�(�\u0005���\\ȀD�\u0018���)x\u0004hf=n� E� �j-\u0011\u0015��M\u0016� �.eH^d�{?�2J�a\u0017��� ��f1�2VfA�6��u,\u000f��Y~|p�_��K�/ ��^\u0017o�� �T�V�x��^,o�Y~�md < �6��y{B�� ��e>9)V@t^�+��W�bR\u0015U�_\u0014q�⶞\u0017-��:�_=9�\u0004�iu�\u0014;�����ݓ�����)6q{;+ohK����& n���II1P��Aq���^]��9�\u000f�Z� X*&�4��\u0016�% B%�� ΀�L[~~�\u0000��>��Vh��/ �\u0010ë���B?�/\u0016�pz����vqZ\u000f\u0016Y��O!T��5��8�!\u0010���*y�r0ar9z[�?� k\u001a��U��=� �? �Ӿ�M��'?�:���]\u0012}���]���mu�~��xz�]�i�֖ ���j�~ M����X6\u0006�z�ձ���\u0017i �C Qu}`�>�b��� ��=�� x�%�\u0001�5�P���89��}c�G�B��!���=1X��N0}'\b� ��[��x�s´m������^���\u0007_�B���&>�53�llԬ�\u0013�R�B?7�\u0010� < �6\u0006�\u0011�&��xZ�H̛�4馷�Tu�KUq� ��2D=u˅Z�~ ��#� ��\u000eEo2�\u000f < �{M��� �lYy� Y��\u0016����q�����V\u0018J�ݹ\\��ۃ�(��QA/�O�7劽.��w��b��>��\b\u0006b�(���soͷ\u0013P�WD��=�\\?��R�\u0010���uγ�e!�+ \u001a�鶍�����#\u001a�\u0012��ǯ$ \u0003���\u0019+$\u001b塣)\u001a�+H��R\"�\\,�-p\b��m*\u0011\u0003ޤ͘Om*� ͥ6�7c\u0001��6�G��\u0010��k�p�6 r��u��.��v\u001b��`��$�KmҩaOIm��\u000e��2in�i#GiJOq݁��\u0007�f� ����N\"��9N��@����Z2������,�sY\u0007���uۆA�\u0017!S �\u0011�&y\u0003��C X�\u0017�,�莋��6\u001a�\u0002\u001b�Vg*��G����ɠ�k6\u0014Z{S\u0013\u000eݰ�Zt\u0018;\u001a\u0003���[����\u0016Y�#��ﻤr�≯�=ȸ1�{4��g�ś���xX}���C���y����}AP��͖#�ak@\u0012a�\u0003�6��|Jߍ\\:H]=q#]�]�5^��L��H�����sRۧv3��I�֌ �W\u0005�����H��x[\u000fl%ޚL�yiK\u0003�mg ��n|+��\u000e�j\u0017鳉���!�5���W�S��8iXZ\u000f6�rS�F:���!� l\u0013\"��\\��d��{��i�7EJ[�� ��.�:a;�+ͦ\u0007��&��yn�{���b�a���ج�?�K�\b�_Jh�ǒ�\u0017�\"Uӏ��vi�B\u0011�&g7I�\b�āx��^�`\u001a\u0006ʖ��CG[���9^`�Dv�T�l��IX}��$�m��y� RF��wOALf\u0013K�Ey\u0002ܶ C�G�}wN* %��\u0006�ZS\u0013 h� \u0010���Zo�5��cGs+�sj'�m ��J�����c�令�{i��f��),�\u0012.��>�gt˩�\u00143r�r��Ӛ�@ݖ��\u000e(�)[9u�i\u000fr*�n��ndl [�7��\u001a�>\u0014�0��5��:�߿;��䦘Ϊ��'EU�~X�ܮʻ ��/٪�\u0017U�]-�����S\u000e�?����� < �Z��9�Uu�}���%�K�����S�& �����?�E?\u0018i��g�s(z�8]l\u0012�aT\u0004�~D�z?*�Ƶ�Q�V�/�'��\b �b�K���х b�/�o\u0001\u0006\u0000 � � endstream endobj 130 0 obj < >stream H�\\��n�0\u0014�� < �����Ͼ�H(R��R\u0016mG��\u0007 �H �,����T i�\u0012>���w��nv����&�\u0015�v�gs�.��x �7\u0007�$/L׷����ߞ�)Ic��v��y7 Ǥ�M�;����f���x��I� : ��d��n��&�_��ӟ�0�̬V���\u0018��Lo�ٛt){�u�}?� bͿ\u0011n�7��S� ;��ևf8����2�K�V� ���;˲ñ�hBR\u0017\u0018�e�\u0016ّ xCހ��ϑK�/1���9� \u0017��\\��Y\"�\u0014�����5y �2�\"�2�\"�2�\"�Z�\u00053�\"�>� �\u0015�\u00023�.�[�\u0016̾,�r�ˡ/ǹ �r��a.�^ z\u0011z < ��\u0002Oa��VX+�\u0015��RKg��p \u0004� �\u0017� �\u0005��D~\u0002�\b���\u0017A/�^\u0004�� 9n�Zٗ�/���S��Tz* < �� O���S��Tz* < �� O�:+ֹ��\u0014Y�1UAƘ�$ÿ����Q�w$�l >stream H��T�n�@\u0010}�W��.�7;{��\u0015�*�P��\u0002�% BQ0�@�ФT�=3� !��\u0001E��^f��9�3�6�n�z�y������y9 \u0003���q ��dt:�p�N�7��!��\u0000M?Ԩ,M� �\u0007�\u0015Z� < @�� �h`q����\u001a���M29�pϪd4[͛\u0001��@�r��XS`X/�dTU\u0004\u0001է\u0004�ҮE����#¸\u0002��D�����G���v�[U�\u00052m\u0014\u00036����n�ߴ�Zi��Z@�Y\u000f�8p�\u0016\u0007�\\�\u0018�J�2�����o3�V,$:�9\u0002��z�h��9�U�e��#d|O���@��o\u001a�ST�#\\���F\u0016b#S+`,sQ�J b%�X�?%�j�� \u0013����:@e=\u0014+U�L+�&�=�Y�\u000f�tY�M\u0001j� ȴ��h����\u0003��K�D�\u00165/ < ж�\u001b �ѵ��5 [��e_%=�����\u0016\u0015���OO )���b�5 4ٽ�q����X+\u0015 ��\u000eW❐�\u0013F�w� 0��B?�H�8\u0015m^tR� < �1�~ы�lj����xL\u00155�)g\u0003Q��ԋ�pFٹo�y� �|�9�v��=�v��(�ɽ�ڇ�\u001a/��;a��Z=��Z������l�=NUt\\n��!��T\u00009���\u0002@�� �Kwo��\u0005[���fZ;����Ϝ9�5�o��Bo����hK@�ՠlG�k�\u0005��&���4_!�R��,N�jH�F2�\u0011�,ɭ������N�j���m]�`{��\u0018� o5�F\u0007= OJ\u0012J��b\u000fx죅�f\u0000/'� oy�|�D.Nw��sw�\u001a&\u000e�?�� ,�{�\u0018��x�!�����2�B�K'��Տt��ZW�#\u0015x,N�I5\\v�L����%o޵�Gq < �\u0006��y��K�\u0001\u0000\u0013��� endstream endobj 132 0 obj < >stream H�|U�n�0 }�W�Q\u001ajŒ�\u0001�\u0002� ؀b�귴\u000f��$�ڤ��\u0016���G��^6\u0004�i���\u000e\u000f�R㪂ǲ���n=�6MF���$IMj��(\u001a/d�IsJ�\u0017,WצΩ� S���O��E'�8�J\u0019ϏL=h'\u000eW+��\u0011�k��T˦Ut�G��c�q��yʏR�bDҊ\u0017�,xŒ�����f2=���� \u000fG���� .3yM�B\u00003� �d�E�]\b���x,dZ73�M���1M�x���vM��ӳ�o'd :88:�w8���`�3&s[��[&\u0015��W�iz�ݣ �h\u001a\u0017��Lg�Xc 57�J��T.g�\u0004I\u0012�\u0017�!�\u0005�'\\� �R�Z���\u0004+��d �ӝ�U��P�LQ�@�� \\/��%����~O�]�^ۙ�7lߊ�%�����' Q8�mx����V��X�-�H��\u0010تU׮e\"�\u0003 �c�� ��Z��t�AbȆ�\u0004 �k8�#ĵ-\\��*��f�\u0013!� �6\u0003�&c5 f v 4\u0001�\u0007A�\u0017�\u0006 -\u0010���9\"�HX��x&����>׹:�%��ιp�wxE �s�on�ڥ|\u0000A>W_��O��\\h+Ԋ\u000eu�zޠ\u0007r,;�1�*��\b��:\u000f�\u000f�G>Wp^*YM���\u0000��D��\u0003�A��0u50h�\u0000ԥ�I\u0005\u0006�#���E �\u00026G�|O�V\u0003q�ډZ� �\u000e��\u00158\u0017\u0003�P��\u0002�b�]�ù���$�C�~\u000f�R�հr��$��(�A`��E1උ\"\u0004\u0002y �Ң�|d2���� < 솜p`�C�GfZ���8�t蓅ޡ�&�;��Z9-B\u0003�N���J�\u000f���M$EA��\u0010���'J�(�]j�\u000f����Q�_]�έ7|�b��P��ɝ �\u0010W \u0005(�p��[�YE��j���Q�s\u0015�.���\u0005�\\ .\u0006�U���7,� =�T܉R^�\u000f��u���VR��\u0017/^BH�=\b����\\�'ʥ\u0010}1�V\u0004��[q��[�� �P���+�+�\u0000\u0011��L endstream endobj 133 0 obj < >stream H����j\u001bA ���\u0014����x�{hB�9@\u001b\u001a(t�B)�C�\u0014g��\u000e&}�J�ݵ�n�[zaG��fd}�&��h\\�\u0016 �w# �\u0016�W!x@{6\u0012�e�s���l�\u0000r\\�\\�h�\u0005NO�7\u0017�.�j8;;�Dg�ٹM!1�\u0004�2��y3{�e�.k|a��X�Q��l�3�>�:���\u0000,ҷE* ��j��WZ�SHZk XG���[q3_�\\ld�\u0004|��x �Q�BT 2�gi�V�=��;�����J\u0016b \u0013 �P�hi�8�\u0004���� N�\u001bi�r>o+=i\u001b��?\u001b�uY�}W �u%UE��\u001aذ6�\u0014�/�I�| aAC$�.�\u0018�=�G zg���W�\u0014���Jg) ñ\u0018����2d�X�B��(\u000f�]aw�Y%\u0013�sO0�d�d�\u0005x �C�\u0014\u0019���T@s�q d ԙ�c~aLSC$�Z�j < ��\u0015� �|�F�Zzq�H\u0013�j��5qG �h��\u0011C {\u0012t�)X\u0016��� �i�\b�u���v\u0010��ݑ{\"\u001b���r�\u001b���s�4��\u0011�]\u0018�\\�4\u000f�� &�p < � �[ 8�q\u0010�Ț��W��\u0001�j��i \u000f�\u0006��� �$\u0018 < ��\\�� ��\u0019�E\u000f�B\u0014� wM*X1��@�xM��y�u~ < ���\u0000��Vڴ��q�G�vY��\u001b�� �Z\u0005k����\u0010mk9�L�%�` �\u0005�y� �D��me��\\\u0004\u0004x�)��5O���`݋�\u00116dq\u001a�O� i��\"90Z|\u0002v�G��bW�䙥au �Hj�� ������>E\u00116Q��[� ��ٗh\u0015�I�� �L�8\b���� < ���4v�CgPu�\u0013\u001b�O �\u0016`\u0000��� endstream endobj 134 0 obj < >stream H��TMo�0 ��W�( �����V\u0014X� RlC�z��\u0018\\[E2�IP�-��GR��vY� v�MI�3E>��l���\u0016�\u0006��z\u0002 �Qƣ}:�\u0014K�8��V4��\u0014��1\"���E���\b�2�\u0002h���\u000ek x��b���� ��q�\u0011�\u000e�)EM�ϴO[\u0019.�\u001a_K\u0004���ߢ�Y\u0010(��\u0003-�\"��Q^Ug��_g0�^l�\u0015 M���`����S < �;��n�\u001bO��2�\u001b�h8k�Ï/\u0014^�n\"����٣���i: j\u0006# c�N\u0019)Z�\u0005�j���\u0003;�/'��y/;3`Y��O��}�FP�\u000f1ә����f��Te���*�K\u00028�:/�\u0011cZUit|N \u000f�xd�",
+          "sha256_10": "fc8cc76974",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.epa.gov/sites/default/files/2016-08/documents/response-volume2.pdf",
+          "title": "Section 5: Claims That IPCC Errors ...",
+          "tier": "A",
+          "text": "%PDF-1.5 %���� 1978 0 obj < > endobj xref 1978 21 0000000016 00000 n 0000002212 00000 n 0000002542 00000 n 0000002732 00000 n 0000003108 00000 n 0000003147 00000 n 0000003226 00000 n 0000004331 00000 n 0000004836 00000 n 0000005307 00000 n 0000005559 00000 n 0000006337 00000 n 0000006583 00000 n 0000006630 00000 n 0000009324 00000 n 0000009556 00000 n 0000011200 00000 n 0000013227 00000 n 0000015000 00000 n 0000001994 00000 n 0000000734 00000 n trailer < ]/Prev 336635/XRefStm 1994>> startxref 0 %%EOF 1998 0 obj < >stream h��UmL�W\u0014>m)o�Xy T�K)\u0015��]�� ���\u0002m)�:E���ZQ�|���\u0016\u0005[\u0006����/��方-��q1\u0019[ܦٔ�%�d\u0004�d?�Q\u0013���ν�Kˇ������=�� < �ܤ/\u0000�\u0001�b�\u0001�YP@t(�\u0001\u0019�e�E�&��X\u0011˲\b\u0012@� �\u0005¬\u0015ĕ�O�����Y1�x퟉ޒϾx}��ߥy�t��\u0007%Oo4�{g�0���׆k����öw�?^���km�tܽ�ҏ < �kP�� < ~�����\u0007��;]����~b3V�o\u001a'V]�i�~��tq���4۬��w&u�#�m�x�����1e�7՚g��C���\u0014��̸2}����1e�v����\"}�ɼ�U�F��^�f����zf\\�W>�5\u0013LM�NΛFU\u0006�T�9�Yj�N\u001b���H $�4NVW\\o�7l��\u0017U�+M�t�Kv��V� �Յ\u0005�er�L[��a]V�zm�J��1)'1W�e7mޒ���OC�\\\u0012'c�����QVJ-e���\u0013�`#�(�lM��N��v��Kp ��&gc�.��\u0000�\u0012�F\\¶ < �� �\u0013�;�K5D7�u!��B�Q){h�%�\"��0˜4\u0015i��\u0013��tr5j^T}sS���زo�6>�����N� ����x�d�D� ;·�:��\u0013\u0004u#�� �R�} �E��m�T�\u0000a��:t�4�O�\u001a\\ܖH}\u0014,z� ��칅z\u0004�R�\u0005\u0012� < �Q��D+� < #��\"�/x�8Y�D J^��\u000e��\u0017��S8�ԲlYa]0�*� ˆD� -\u0019\u0000�npq花 �#H�� j5Gw��8d�Xe�\u001b�f��� \b\u0013�:�����]�E\u0017\u00021^R�\u001b\u0000k� < �\u0000���\u0006��ӓ#�~�~!�X��ǎu�\u0019����z�\u0016N��\u0002Cx �2Htb�\u0002$��\u0010#Ȍ\u0010b=!Z\"�!���T(I�\u0015�d\u0017�� 1��Ia,��\u0010��\u000f^%!��Yd��L�Q4Q���K�% i@�����4� 1o�$���1��\\����\u000f��8}? ~*(� ^i�W� Y��\u001b�gg�\\\u0003��O�;�8�\u0018�?��#���\u0018��꧓\u0002� �D�Ǹ}L�U\u0005xW]i[s��Պa 6l�^!�\u0007s !� �~\u0012��0\u0002\\}\"�Ӊb|� N`��\u0012#3�\u0018�3D\u0016�V} �; \u0006 < �A���| :\u0019ܻ@6t�̩\u0001������{��X��G < ��\u0016���� �\u0007\u000f j�ܻG�nU�'V$U&oSm_�#e纪TCZu�1�>�v�m�5�F]��Ә6�s�r-چMś�\u0014�\u0015䇂�#\u0017�\u0007�\u000e�;=��w��� \u0011����O�\u0001\u0000�B�F endstream endobj 1997 0 obj < >/Filter/FlateDecode/Index[340 1638]/Length 63/Size 1978/Type/XRef/W[1 2 1]>>stream h���A\u0001\u0000 ��v���W|����d�'��XD�\u0006��sx\u000e��9 < ��� ��sx\u000e��9 < �Gϟ\u0000\u0003\u0000\u001bs : endstream endobj 1979 0 obj < >/Metadata 338 0 R/OCProperties < >/OCGs[1980 0 R]>>/PageLabels 326 0 R/PageLayout/OneColumn/Pages 328 0 R/PieceInfo < >>>/StructTreeRoot 340 0 R/Type/Catalog>> endobj 1980 0 obj < >/PageElement < >>>>> endobj 1981 0 obj < >/ExtGState < >/Font < >/ProcSet[/PDF/Text/ImageC]/Properties < >/XObject < >>>/Rotate 0/StructParents 0/Tabs/S/Type/Page>> endobj 1982 0 obj [/ICCBased 1991 0 R] endobj 1983 0 obj < > endobj 1984 0 obj < >stream H��V�n�F\u0010��y\\\u0002�jo�l\u0011\u0004�(�p� ��4\u000f� hi%��H�����;�K�b'-��0���3gn��z,+7�\u0016O\u000e޼\u0019��o& ����$\u0007�\u001b��T*.2PR�-�VA��3T�=�� ش~SZ�I,Z :E��:\u0001\b!d\u0006� ov\u0002&5|��@ �ɯ\u0010x\u0000$�iO /\b\u0012�pe~� \u0000 A �\u0004� �\\�\u0011�'����^��=�\u000e�W�1 a < ���� yH�\u0001{8� |;_�4\\$By��6���*�2n3��A4� \u00062�Bj\u0018\b������\u0005JQ�I�։w�\u0018���#� ����h�/c\\Y�� ��m�\u0004Zi�� *E�Y�M��\u001ao�\u000e'��^MGwJ�\u0016n]�TW����n�`꺲+��\u0019�\u0001�h�\"�\u0000# #�\u0004\u0018Zݺ% /W��\u0000Wժ�6�ٹ�;a�#��'\u0010c d��j\u0005y\u0011 b�o��n ��.\u001a$�) ����~�G�O|�2��\u000e-ػ�Z�\u0015&o�\u0018׍sն&T���E�ڀ�2g���|_���#�%\u0005\u0002�Pw����^{���+�3wD��9�ʨl`� �Eإ�dtZ���uFY1��N\u0019푤G:E\u0010��W�~�b �jZ�?��}\u0014��\u0003�;ܴm�� �0\u0002�EIOn\u0005\u000f�Q�^�!��el\u000f��\u0016�*2 �u� ���0F7S���\u0010�\u0013���kC%v)?TƏ\u0002ҿ�� \u00116W�|� 㵦�)�+�a+$!N�x4Hٌc�~�RV�S��\u0012��\u0006�a 㲠�#m�\u0014\u000f5T�u疴�-j\\`Y 26��e�H��\u0012�,{��e�O~�v��h\u0013dg4/\u0016��z]R#,]d\u0019\u0005u\u0014i�:�aW�O[�$������\u0014/ Um e�nXS�Z�8���&�l��T\u0012xM��Q�%=��\u001bV`��[�g�D��\u0017m��>o\u0004�:d[�T\u0006�8 ȟ1hE�-)n���#��b\u0000���Q����Tҧ gj�\u0000^�S�\u0002hv g�/���l�S\u0004P\u001aM�:�P� � \u0001}�\b �_ ���w��a�\u0010�Ka��\u0017���mr��o?\u0013\u0016�\u0014\u0016��8X쏚FkI��s�\u0005� �\u0012��e6GMW� ~�;�b��1�\u0018�뮫wp? ��o�P8���I\u001a[ �\u0006�p�Ex?�� �g��i����j�Y�4-6eU�yܫ q r@m\u0002\u000e��Y�B �:\u0014xB�u\u0018�\u0012�\u0013���\b0\u0000�D?` endstream endobj 1985 0 obj < > endobj 1986 0 obj < > endobj 1987 0 obj < > endobj 1988 0 obj < > endobj 1989 0 obj < > endobj 1990 0 obj < > endobj 1991 0 obj < >stream hޜ�wTT�\u0016�Ͻwz��0�\u0019z�.0��. \u0004Q\u0018f\u0006\u0018�\u0000� Ml��@D\u0011\u0011\u0001E���\u0001��H��b!(�`\u000fH\u0010Pb0���dF�J|yy����ǽ��g�s��{��.\u0000$O ./\u0005�\u0002 �'�\u0007z8�W�Gб�\u0000\u0006x�\u0001�\u00000Y驾A��@$/7\u0017z�� ��� \u0001H��e��O���OҬT�\u0000\u0000�_��lN:K��\"N�\u0014���3\"��$�\u0019F��/JP�rb�[䥟}\u0016�Q��d [��S��l1��x{��#b�G�\u0005\u0019\\N��o�X3I��\u0015�[ql2��\u000e\u0000�$� 8�x\u0011����\u000f\u000et\u0011�r\u0000p��/8� \u0016p�\u0004�C���f�q�\u0002�.K�njm͠{r2�8\u0002��?�����.)ɩL^6\u0000�g�,\u0019qm�\"[�Z[Z\u001a�\u0019�~Q����7%��\"� ��3�������R�\u0000`̊j��\u000f[�~\u0000:�\u0002 w�\u000f��!\u0000$E}k���yh�y�\u0017\bRm��333�� ������:� }�=#�v����ʉe �\u0004tq�X)I)B>==���� � < ��8��X\u001aȉ��9 ��\u0010\u0001\u0012yP�����\u000f\u0005�\u0017�:�8��\u0005���p���΍� �\u0012\u0018Lg �\u0019�k�k Ѐ\u0000$\u0001\u0015�\u0003\u0015�\u0001t�!0\u0003V�\u00168\u00027�\u0002��`\u0010\u000e�\u0002\u0016�\u0007ɀ\u000f2A.� @\u0011�\u0005��JP\u0003�A#h\u0001'@\u00078 .���:� �\u0007`\u0004���`\u0006�\u0001�\u0010\u0004a!2D��!UH 2�� \u0006d\u000f�A>P \u0014\u000eECq\u0010\u000f\u0012B��\u0016�\b*�*�Z�\u0011�\u0016:\u0005]��B\u0003�=h\u0014��~���\bL���2� \u001b� � ����5p �\u0006����N�\u0002������\u0005�:|\u0007 ��ó\b@�\b QC \u0011\u0006��!\u0011H,�G6 �H9R�� ]H/r \u0019A��w( ���� Q�(OT\b��JCm@\u0015�*QGQ�� �-�(j\u0006� MF+� �6h/�*t :\u0013]�.G7��З�w���7\u0018 ����Xa < 1�\u0004�:L1�\u0000�\u0015s 3�\u0019��b�Xy�\u0001�\u000e�eb\u0005�\u0002�~�1�9� v �\u0016Gĩ��p�\b \u000f��+�5���\u0006q\u0013�y�\u0014^ o��ó���\u0012|=� \u0003?��'H\u0013t\bv�`B\u0002a3���B�DxHxE$\u0012Չ��\u0000\"���XA \u0000\u0013� P\u0015�4�407�7�\u0012\u0014\u0015�\u0014�&�9�$�A�n�0�;T242�1t.�5�4ld������+�s�;#�\u0011�\u0011 \u0011���V�]= i\u0011Y\u00109�FgM֚�k\u0015�&�=\u0013%\u0019Ō:\u0019��\u000e�n����c�1gc�b�cfX.�}��lGv\u0019{�c�)�L��Ŗ�N���퉛�w�/���p+�/\u0013 < \u0013j\u0012�\u0012�\u0012�$.$�%�&㒣�O�dx���\u0014�����T�Ԃԑ4���i3|o~C:��&�S@\u0015�L� u�[��\u0019�\u0019U\u0019o3C3OfIg�����wdO��|�\u000e����;W-ws��z���\u001b� 1\u001b�7jl��8��c��͉̈́��3�+�{�%lKW�r����� [� $ �\u0005��l��lGm�n��a�c��O���kE&E�E �Y�׾2��⫅��;�K,K\u000e�����\u001a����h�tiN�� �=�e��²�{��^-_V^���O�o�§�s���]�?T�Wީr�j�V��Q=w�}`����\u001a嚢�������zԶ�iו � �8��>���k�׍ E ���� < ��h��ؤ�T� 7 ���E ����7�-�-���֢�����o�� :�}��$�d�wZ�U�Q� ۡ����������΁S+Nuw�v�}o����j���Ȟ)9K8�v�\\ι���/�]\u0018��~pq���=\u0001=���/]��~�b�S�+vWN_��z�\u001a�Z�u���}\u0016}m?X���o��~��F�M�]\u0003�\u0007�\u000e: ^��z��m���לּ30\u00142tw8rx�.��佤{/�gܟ��!�a�#�G叕 ����c��șQ�Ѿ'AO ��ƞ���Ӈ�����\u0013�\u0013��f���ܧn>[�l�y���邟��~���_ �Y53���r���W򯎼^��{����7�s�o�� }�x��>���|�\u0007쇊�z �>yz�����\u0000\u0003\u0000���� endstream endobj 1992 0 obj < > endobj 1993 0 obj < >stream ����\u0000\u0010JFIF\u0000\u0001\u0002\u0000\u0001&\u0000 \u0000\u0000��\u0000\u000eAdobe\u0000d�\u0000\u0000\u0000\u0001��\u0000�\u0000\u0012\u000e\u000e\u000e\u000e\u000e\u0015\u000e\u000e\u0015\u001b\u0012\u0012\u0012\u001b\"\u0019\u0016\u0016\u0019\"\"\u0017\u0018\u0018\u0018\u0017\"# \"!!\" #!.333.!>BBBB>DDDDDDDDDDDDDDD\u0001\u0014\u0011\u0011\u0015\u0011\u0015\u0019\u0015\u0015\u0019\u0016\u0013\u0014\u0013\u0016 \u001a\u001a\u001a\u001a !\u001b \u001b!# \"$$\" #$$$$$$$,,,,,,44444====DDDDDD��\u0000\u0011\b\u0000 \u0001&\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0001B\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0003\u0000\u0001\u0002\u0004\u0005\u0006\u0007\b \u0001\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0002\u0003\u0004\u0005\u0006\u0007\b \u0010\u0000\u0001\u0004\u0001\u0003\u0002\u0004\u0002\u0005\u0007\u0006\b\u0005\u0003 3\u0001\u0000\u0002\u0011\u0003\u0004!\u00121\u0005AQa\u0013\"q�2\u0006\u0014���B#$\u0015R�b34r��C\u0007%�S���cs5\u0016���&D�TdE£t6\u0017�U�e���u��F'���������������Vfv��������7GWgw��������\u0011\u0000\u0002\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0005\u0006\u0007\u0007\u0006\u0002;\u0001\u0000\u0002\u0011\u0003!1\u0012\u0004AQaq\"\u0013\u00052��\u0014��B#�R��3$b�r��CS\u0015cs4�%\u0006\u0016���\u0007&5��D�T�\u0017dEU6te����u��F���������������Vfv��������'7GWgw����������\u0000 \u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000�\u0017?������1ig��[$n�V\u000f\u001b�3�\u0005�zlfO�>��v7� � < �%:?󿯓�\u00077Ҟ=1��\u0017Q�>��լ�%��2v�u�Y �3�L�?�E �y��������q}\u0016j�G�>���S�?�����W)���>_I� d��=��_.��O�.�y��_�o�����\u0013�\u0000Ͼ�������\u0000>���\u001a���c�{?䏤���9���4�\u0000�{�I*w����+�\u0002���!Ԗ�۵�\u000e��Q�\u0000�}C�\u0005_yO���F����%����o��س~��\u0000;w�\u000f���C��~��� tG׾�?�T~et} �>?Yy�}g�h�\u001a\\",
+          "sha256_10": "0105b43751",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2010/mar/24/sunday-times-ipcc-amazon-rainforest",
+          "title": "Forests expert officially complains about 'distorted' Sunday Times article",
+          "tier": "B",
+          "text": "Forests expert officially complains about 'distorted' Sunday Times article | Trees and forests | The Guardian Skip to main content Skip to navigation A small boat is trapped in a pond near Santarem, Brazil, after water levels of the Amazon river fell by some two metres. Photograph: Daniel Beltra/Greenpeace A small boat is trapped in a pond near Santarem, Brazil, after water levels of the Amazon river fell by some two metres. Photograph: Daniel Beltra/Greenpeace This article is more than 16 years old Forests expert officially complains about 'distorted' Sunday Times article This article is more than 16 years old Press Complaints Commission told that newspaper story gives impression that IPCC made false Amazon rainfall claim A leading scientist has made an official complaint to the Press Complaints Commission over an \"inaccurate, misleading and distorted\" newspaper story about a supposed mistake made by the UN's panel on global warming. Simon Lewis, an expert on tropical forests at the University of Leeds, says the story, published by the Sunday Times in January, is wrong and should be corrected. He says the story is misleading because it gives the impression that the Intergovernmental Panel on Climate Change (IPCC) made a false claim in its 2007 report that reduced rainfall could wipe out up to 40% of the Amazon rainforest. The Sunday Times story was widely followed up across the world, and, in the wake of the discovery of a high-profile blunder by the IPCC over the likely melting of Himalayan glaciers , helped fuel claims that the IPCC was flawed and its conclusions unreliable. Lewis said: \"There is currently a war of disinformation about climate change-related science, and my complaint can hopefully let journalists in the front line of this war know that there are potential repercussions if they publish misleading stories. The public deserve careful and accurate science reporting.\" The Sunday Times piece was originally headlined \"UN climate panel shamed by bogus rainforest claim\", though this was later changed on the website version. It said the 40% destruction figure was based on an \"unsubstantiated claim by green campaigners who had little scientific expertise\". The IPCC report attributed the claim to a report from campaign group WWF, which contained no reference to back the statement. Lewis said he was contacted by the Sunday Times before the article was published and told them the IPCC's statement was \"poorly written and bizarrely referenced, but basically correct\". He added that \"there is a wealth of scientific evidence suggesting that the Amazon is vulnerable to reductions in rainfall\". He also sent the newspaper several scientific papers that supported the claim, but were not cited by that section of the IPCC report. Lewis says in his PCC complaint (PDF, published by ClimateProgress.org) that he told The Sunday Times \"the IPCC statement itself was scientifically defensible and correct, merely that [it used] the incorrect reference... To state otherwise is to materially mislead the reader.\" Lewis also complains that the Sunday Times used several quotes from him in the piece to support the assertion that the IPCC report had made a false claim. \"Despite repeatedly stating to the Sunday Times that there is no problem with the sentence in the IPCC report, except the reference.\" Lewis said he made the PCC complaint, which runs to 31 pages, only after other attempts to raise his concerns failed. A letter to the Sunday Times, he says, was not acknowledged or printed, and a comment he posted on its website was deleted. \"As a professional scientist I have to clear this mess up, it's important to protect my reputation in terms of providing accurate scientific information to the public.\" The Sunday Times said it that printed two letters in response to the article . It said it was \"currently dealing with Simon Lewis's complaint and hope to resolve the issue\". Explore more on these topics Trees and forests Newspapers & magazines Water Intergovernmental Panel on Climate Change (IPCC) Press Complaints Commission Climate crisis Climate science Share Reuse this content Comments ( … ) Sign in or create your Guardian account to join the discussion Most viewed Most viewed",
+          "sha256_10": "3fc7e20e20",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2010/jan/20/ipcc-himalayan-glaciers-mistake",
+          "title": "IPCC officials admit mistake over melting Himalayan glaciers | Glaciers | The Guardian",
+          "tier": "B",
+          "text": "IPCC officials admit mistake over melting Himalayan glaciers | Glaciers | The Guardian Skip to main content Skip to navigation The Himalayas. The row centres on the IPCC’s 2007 report, which said 'glaciers in the Himalayas are receding faster than in any other part of the world.' Photograph: Getty The Himalayas. The row centres on the IPCC’s 2007 report, which said 'glaciers in the Himalayas are receding faster than in any other part of the world.' Photograph: Getty This article is more than 16 years old IPCC officials admit mistake over melting Himalayan glaciers This article is more than 16 years old Senior members of the UN's climate science body admit a claim that Himalayan glaciers could melt away by 2035 was unfounded The UN's climate science body has admitted that a claim made in its 2007 report - that Himalayan glaciers could melt away by 2035 - was unfounded. The admission today followed a New Scientist article last week that revealed the source of the claim made in the 2007 report by the Intergovernmental Panel on Climate Change (IPCC) was not peer-reviewed scientific literature – but a media interview with a scientist conducted in 1999. Several senior scientists have now said the claim was unrealistic and that the large Himalayan glaciers could not melt in a few decades. In a statement (pdf) , the IPCC said the paragraph \"refers to poorly substantiated estimates of rate of recession and date for the disappearance of Himalayan glaciers. In drafting the paragraph in question, the clear and well-established standards of evidence, required by the IPCC procedures, were not applied properly.\" It added: \"The IPCC regrets the poor application of well-established IPCC procedures in this instance.\" But the statement calls for no action beyond stating a need for absolute adherence to IPCC quality control processes. \"We reaffirm our strong commitment to ensuring this level of performance,\" the statement said. The IPCC says the broader conclusion of the report is unaffected: that glaciers have melted significantly, that this will accelerate and affect the supply of water from major mountain ranges \"where more than one-sixth of the world population currently lives\". Jean-Pascal van Ypersele , vice-chair of the IPCC, added that the mistake did nothing to undermine the large body of evidence that showed the climate was warming and that human activity was largely to blame. He told BBC News : \"I don't see how one mistake in a 3,000-page report can damage the credibility of the overall report. \" The Indian environment minister, Jairam Ramesh, said earlier in the week: \"The [glaciers] are indeed receding and the rate is cause for great concern … [but the claim is] not based on an iota of scientific evidence.\" The Indian government criticised the IPCC's glaciers claim in November at the launch of its own discussion paper, written by geologist Vijay Kumar Raina , which admitted that while some glaciers in the Himalayas were retreating, it was \"nothing out of the ordinary. Nothing to suggest as some have said that they will disappear.\" At the time, the chairman of the IPCC, Rajendra Pachauri , dismissed the report as not peer-reviewed and said: \"With the greatest of respect this guy retired years ago and I find it totally baffling that he comes out and throws out everything that has been established years ago.\" Georg Kaser, an expert in tropical glaciology at the University of Innsbruck in Austria and a lead author for the IPCC, said he had warned that the 2035 prediction was clearly wrong in 2006, months before the report was published. \"This [date] is not just a little bit wrong, but far out of any order of magnitude,\" he said. \"All the responsible people are aware of this weakness in the fourth assessment. All are aware of the mistakes made,\" he said. \"If it had not been the focus of so much public opinion, we would have said 'we will do better next time'. It is clear now that working group II has to be restructured.\" The reports of the IPCC collate the work of thousands of scientists and are assessed through a process of peer-review and then approved by the 192 governments who are members of the UN Framework Convention on Climate Change. Its work is seen as the most comprehensive account of global warming. The chair of the IPCC, Rajendra Pachauri, has made no personal comment on the glacier claim: But yesterday, at an energy conference in Abu Dhabi, he responded to British newspaper articles criticising his chairmanship of the IPCC. \"They can't attack the science so they attack the chairman. But they won't sink me. I am the unsinkable Molly Brown . In fact, I will float much higher,\" he told the Guardian. The row centres on the IPCC's \"fourth assessment\" report in 2007 , which said \"glaciers in the Himalayas are receding faster than in any other part of the world and, if the present rate continues, the likelihood of them disappearing by the year 2035 and perhaps sooner is very high if the Earth keeps warming at the current rate.\" The claim appears in the full report, but not in the more widely read \"Summary for policymakers\". The claim was attributed to a report by the campaign group WWF, but in the New Scientist article, Guardian writer Fred Pearce noted that WWF had cited a 1999 interview in the magazine with Indian glaciologist Syed Hasnain as the source of the claim. Hasnain told the magazine last week that \"it is not proper for IPCC to include references from popular magazines or newspapers\". Additional reporting: Ian Wylie Explore more on these topics Glaciers Intergovernmental Panel on Climate Change (IPCC) Climate crisis India Mountains Climate science Rajendra Pachauri news Share Reuse this content More on this story More on this story Rajendra Pachauri says glaciers mistake in IPCC report was 'human failure' Climate scientist says Himalayan glacier report is 'robust and rigorous' UN climate scientists review Himalayan glaciers claim A mistake over Himalayan glaciers should not melt our",
+          "sha256_10": "1578c86a8d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.thetimes.com/uk/science/article/the-sunday-times-and-the-ipcc-correction-5lg9pj2pnwv",
+          "title": "The Sunday Times and the IPCC: Correction",
+          "tier": "C",
+          "text": "The Sunday Times and the IPCC: Correction Accessibility Links Skip to content The Sunday Times and the IPCC: Correction Previous Article Next Article The Flash Sale £1 for 3 months Enjoy unlimited access to all articles. Ends soon. Subscribe now Continue reading Enjoy unlimited digital access. Subscribe now Already have an account? Log in ›",
+          "sha256_10": "21c2adf21e",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/271018473802726/posts/1431594727745089",
+          "title": "Amazon rainforest is not the lungs of the world",
+          "tier": "C",
+          "text": "Sanningen Om Klimatet? | An interesting comment in an interview with Dan Nepstad who is executive director of and senior scientist at the Earth Innovation Institute, co-founde...",
+          "sha256_10": "9bfec912b1",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://skepticalscience.com/IPCC-false-predictions-Amazon-rainforests.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://arxiv.org/html/2401.12566v1",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.realclimate.org/docs/Lewis_S_Times_PCC_Complaint_As_Sent[1].pdf",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "IPCC were wrong about Amazon rainforests",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:52:39.070529+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 62057,
+        "output_tokens": 6330
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 289,
+          "output_tokens": 1641
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 11839,
+          "output_tokens": 143
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 12274,
+          "output_tokens": 1416
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 11985,
+          "output_tokens": 760
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 13210,
+          "output_tokens": 1002
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 12365,
+          "output_tokens": 1297
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 95,
+          "output_tokens": 71
+        }
+      ]
+    }
+  }
+}

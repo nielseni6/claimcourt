@@ -1,0 +1,397 @@
+{
+  "claim_id": "climatefever_2052",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 4,
+    "claim": "Nor is there any evidence that levels as high as 7,000 ppm of CO2 did or could cause ocean acidity.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate change skeptics and think tanks such as the Heartland Institute",
+      "No credible scientific source disputes that elevated atmospheric CO2 causes ocean acidification; the claim aligns with denialist talking points debunked by AFP fact-check [6].",
+      "The claim appears to originate from climate change denial blogs or non-expert commentators; no credible scientific body or peer-reviewed research disputes that elevated CO2 causes ocean acidification.",
+      "The global scientific consensus on marine chemistry and climate science"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate change skeptics and think tanks such as the Heartland Institute",
+        "would_settle": "Basic marine chemistry and paleoclimate records demonstrating that elevated CO2 levels lower ocean pH and increase acidity",
+        "justification": "The claim is false because there is overwhelming scientific evidence and basic chemical consensus that dissolved CO2 forms carbonic acid, thereby increasing ocean acidity (lowering pH). Denial of this mechanism misrepresents the well-documented process of ocean acidification.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The claim appears to originate from climate change denial blogs or non-expert commentators; no credible scientific body or peer-reviewed research disputes that elevated CO2 causes ocean acidification.",
+        "would_settle": "Direct experimental data at 7,000 ppm CO2 or paleoclimate proxy records from periods with ~7,000 ppm CO2 would provide specific confirmation, but the fundamental chemical mechanism is already unequivocally established.",
+        "justification": "The claim that there is no evidence 7,000 ppm CO2 could cause ocean acidity contradicts basic aqueous chemistry (CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−) and overwhelming empirical evidence from Tier A sources showing that even the rise from ~280 to ~400 ppm has already increased ocean acidity by 25–30%. The mechanism scales predictably with CO2 partial pressure.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "The global scientific consensus on marine chemistry and climate science",
+        "would_settle": "Peer-reviewed studies on seawater carbonate chemistry and historical/geological oceanography",
+        "justification": "Fundamental chemical laws and extensive scientific evidence demonstrate that dissolving CO2 in water inevitably forms carbonic acid, increasing acidity. Therefore, high atmospheric CO2 levels, including concentrations up to 7,000 ppm, directly cause ocean acidification.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "No credible scientific source disputes that elevated atmospheric CO2 causes ocean acidification; the claim aligns with denialist talking points debunked by AFP fact-check [6].",
+        "would_settle": "Any reliable source documenting the CO2-carbonic acid-pH relationship and projecting ocean chemistry at high CO2 levels (e.g., Royal Society [5], EPA [1], NOAA [2]) settles this.",
+        "justification": "The fundamental chemistry of CO2 dissolving in seawater to form carbonic acid and lower pH is universally established [0,1,2,5]. At 7,000 ppm atmospheric CO2—roughly 17× pre-industrial levels—the ocean would absorb vastly more CO2, producing extreme acidification far beyond current observed changes. The claim's denial of any such evidence contradicts all tier-A sources and matches the misleading framing debunked by AFP [6].",
+        "cited_items": [
+          0,
+          1,
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "The fundamental chemistry of CO2 dissolving in seawater to form carbonic acid and lower pH is universally accepted. Evidence items 0, 1, and 2 from authoritative sources (tier A) explicitly describe this process, and item 3 notes that current atmospheric levels (~420 ppm) have already increased ocean acidity by 25-30%, making the claim that 7,000 ppm would not cause acidity chemically impossible.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "There is no credible scientific support for the claim that 7,000 ppm CO2 does not cause ocean acidification. The fundamental chemistry of CO2 dissolving in seawater to form carbonic acid, which lowers pH, is universally accepted and well-documented. Multiple studies and consensus reports (e.g., from the IPCC) demonstrate that past and projected atmospheric CO2 increases directly cause measurable ocean acidification. At 7,000 ppm, the effect would be extreme and catastrophic.",
+      "dispute_summary": "No credible scientific body or peer-reviewed research disputes that elevated CO2 causes ocean acidification. The claim appears to originate from climate change denial blogs or non-expert commentators who misunderstand or misrepresent the basic chemistry involved. There is no evidence-based dispute.",
+      "belief_origin": "The belief likely originates from a misunderstanding of the scale of past CO2 levels versus the rate of change, or from a conflation of different geological eras where ocean chemistry was fundamentally different (e.g., different calcium carbonate compensation depths over millions of years). It may also stem from motivated reasoning that seeks to downplay any negative consequence of fossil fuel emissions by asserting that high CO2 is benign.",
+      "dispute_credibility": 0.0,
+      "note": "The claim is chemically false. The reaction CO2 + H2O <-> H2CO3 <-> H+ + HCO3- is a fundamental, indisputable law of chemistry. At 7,000 ppm, the resulting ocean pH would be devastatingly low, far exceeding projections for even the worst-case emissions scenarios."
+    },
+    "dossier": {
+      "claim_id": 4,
+      "queries": [
+        "7000 ppm CO2 ocean acidity evidence",
+        "high CO2 levels ocean acidification historical",
+        "7000 ppm CO2 ocean acidification debunked",
+        "ocean acidification 7000 ppm fact check",
+        "Nor is there any evidence that levels as high as 7,000 ppm of CO2 did or could cause ocean acidity. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:03:12.056523+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3758178",
+          "title": "Ocean acidification and climate change: advances in ecology and ...",
+          "tier": "A",
+          "text": "Ocean acidification and climate change: advances in ecology and evolution - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Philos Trans R Soc Lond B Biol Sci . 2013 Oct 5;368(1627):20120448. doi: 10.1098/rstb.2012.0448 Ocean acidification and climate change: advances in ecology and evolution J A Godbold J A Godbold 1 Ocean and Earth Science, University of Southampton, National Oceanography Centre, Waterfront Campus, European Way, Southampton SO14 3ZH, UK Find articles by J A Godbold 1, ✉ , P Calosi P Calosi 2 Marine Biology and Ecology Research Centre, School of Marine Science and Engineering, Plymouth University, Drake Circus, Plymouth PL4 8AA, UK Find articles by P Calosi 2, ✉ Author information Article notes Copyright and License information 1 Ocean and Earth Science, University of Southampton, National Oceanography Centre, Waterfront Campus, European Way, Southampton SO14 3ZH, UK 2 Marine Biology and Ecology Research Centre, School of Marine Science and Engineering, Plymouth University, Drake Circus, Plymouth PL4 8AA, UK ✉ e-mail: j.a.godbold@soton.ac.uk ✉ e-mail: piero.calosi@plymouth.ac.uk One contribution of 10 to a Theme Issue ‘ Ocean acidification and climate change: advances in ecology and evolution ’. Keywords: ocean acidification, climate change, ecology © 2013 The Author(s) Published by the Royal Society. All rights reserved. PMC Copyright notice PMCID: PMC3758178 PMID: 23980247 1. Introduction Atmospheric CO 2 concentration [CO 2 ] has increased from a pre-industrial level of approximately 280 ppm to approximately 385 ppm, with further increases (700–1000 ppm) anticipated by the end of the twenty-first century [ 1 ]. Over the past three decades, changes in [CO 2 ] have increased global average temperatures (approx. 0.2°C decade −1 [ 2 ]), with much of the additional energy absorbed by the world's oceans causing a 0.8°C rise in sea surface temperature over the past century. The rapid uptake of heat energy and CO 2 by the ocean results in a series of concomitant changes in seawater carbonate chemistry, including reductions in pH and carbonate saturation state, as well as increases in dissolved CO 2 and bicarbonate ions [ 3 ]: a phenomenon defined as ocean acidification. Time-series and survey measurements [ 4 – 6 ] over the past 20 years have shown that surface ocean pH has reduced by 0.1 pH unit relative to pre-industrial levels, equating to a 26% increase in ocean acidity [ 3 ]. Reductions of 0.4–0.5 pH units are projected to occur by the end of the twenty-first century [ 1 ] and, while atmospheric [CO 2 ] has consistently fluctuated by 100–200 ppm over the past 800 000 years [ 7 ], the recent and anticipated rates of change are unprecedented [ 8 ]. Research has shown that ocean acidification and climate warming can independently affect many marine organisms in a variety of marine habitats from tropical to high-latitude ecosystems [ 9 , 10 ]. Our present understanding of the effects of ocean acidification, however, is reliant on empirical studies developed to ascertain species-specific responses to forcing. The majority of these studies report short-term (days, weeks or a few months, see [ 10 ]) ‘shock’ responses that do not incorporate the longer-term potential for species gradual acclimatization (i.e. respond via phenotypic plasticity, see [ 11 ]) or adaptation (the selection of extant genetic variation that moves the average phenotype of a population towards the fitness peak). In addition, ocean acidification is co-occurring with other drivers of environmental change (including warming, eutrophication, hypoxia, eutrophication, pollution [ 12 ]), yet the interactive effects and relative importance of multiple stressors on species physiology, life history and ecology, as well as species–environment interactions and ecosystem function remain poorly understood [ 13 – 17 ]. In less than a decade since the influential report on Ocean Acidification published by the Royal Society [ 18 ], our understanding of the direct and indirect effects of ocean acidification and climate change on biotic systems has remarkably improved [ 4 , 10 , 19 – 21 ]. Nonetheless, the rapid and often asymmetric growth of this interdisciplinary field has left important knowledge gaps that require urgent attention: (i) what are the effects of ocean acidification and climate change on species interactions?, (ii) are communities and their ability to maintain ecosystem functioning resilient to ongoing global change? (iii) Can organisms' capacity for phenotypic buffering and adaptation offset the consequences of environmental change? Here, we explore advances in each of these areas and particularly focus on the following three themes: (i) Species interactions . While biotic interactions play a fundamental role in defining change to species distribution and communities structure [ 22 – 24 ], the degree to which ocean acidification and climate change may alter the way in which species interact with one another is not fully understood. Studies that have explored species responses to biotic stimuli and interactions under ocean acidification conditions using laboratory experiments [ 25 – 28 ]) and field observations or manipulations around CO 2 vents [ 29 – 32 ] provide some evidence that species interactions and community dynamics can be fundamentally affected. (ii) Biotic mediation of ecosystem functioning. Organism–ecosystem function re",
+          "sha256_10": "41735547ac",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.epa.gov/ocean-acidification/understanding-science-ocean-and-coastal-acidification",
+          "title": "Understanding the Science of Ocean and Coastal Acidification | US EPA",
+          "tier": "A",
+          "text": "Understanding the Science of Ocean and Coastal Acidification | US EPA Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Understanding the Science of Ocean and Coastal Acidification On this page: Quick Facts Atmospheric carbon dioxide (CO 2 ) increased 40% from pre-1700's levels to the early 21 st century, ten times faster than has occurred on Earth for millions of years. The ocean surface layer absorbs about one third of human-released CO 2 . Ocean acidity has increased about 25% from pre-1700's to the early 21 st century, a pace faster than any known in Earth's geologic past. The acidity of the ocean is greater than any point in the past two million years. Ocean acidification The industrial revolution's effect on the global carbon cycle Dissolved carbon dioxide: Gases in liquid? Carbon dioxide imparts acidity: Transformations of carbon dioxide in water How acidity is measured: pH Acidity and availability of shell-forming calcium carbonate Coastal acidification Closer to home: Coastal acidification Acid rain Excess nutrients delivered via streams Ocean Acidification For more in-depth information on ocean and coastal acidification science, see: National Academy of Science: Ocean Acidification National Academy of Science: Ocean Acidification Starting with the Science NOAA Ocean Acidification Program: What is Ocean Acidification The Global Carbon Cycle The amount of carbon dioxide has fluctuated slightly during the past 10,000 years. However, since the 1700s there has been a dramatic increase in the concentration of CO2 in the atmosphere. The post-1700s to current day concentrations of CO2 have exceeded known amounts of atmospheric carbon dioxide from the past 800,000 years. Changes to atmospheric carbon dioxide also impacts oceanic chemistry which includes acidity levels. The ocean readily absorbs dissolved carbon dioxide, which in turn increases the acidity. Dissolved Carbon Dioxide: Gases in Liquid? As the amount of dissolved carbon dioxide in seawater increases, declining pH indicates increasing acidity. Just as solids like sugar can dissolve in water, gases like carbon dioxide do as well. This idea is easily demonstrated in a bottle of soda. The manufacturer dissolves carbon dioxide in the beverage. The dissolved carbon dioxide is invisible to the naked eye, but once the bottle is opened carbon dioxide escapes as bubbles that tickle your nose. The extra carbon dioxide in soda water adds acidity to the liquid. Similarly, about one third of the carbon dioxide gas in Earth’s atmosphere dissolves into the oceans. Carbon Dioxide Imparts Acidity: Transformations of Carbon Dioxide in Water Once carbon dioxide dissolves in water, it reacts with water molecules to form carbonic acid carbonic acid . Carbonic acid can be further transformed to bicarbonate bicarbonate and carbonate carbonate ions. These four different forms of carbon (dissolved carbon dioxide, carbonic acid, bicarbonate, and carbonate) exist in balanced proportions in seawater. As more carbon dioxide is added to seawater, the balance shifts and the carbonate ion concentration decreases as it is transformed to bicarbonate due to increasing acidity. How Acidity is Measured: pH The acidity of a liquid is reported as pH pH A representation of hydrogen ion concentration (molar hydrogen ion concentration to the negative base 10 logarithm) . The lower the pH value, the higher the acidity of a liquid. Solutions with low pH are acidic and solutions with high pH are basic (also known as alkaline). Prior to the 1700's, average ocean pH was about 8.2. Today, average ocean pH is about 8.1. This might not seem like much of a difference, but the relationship between pH and acidity is not direct. Each decrease of one pH unit is a ten-fold increase in acidity. This means that the acidity of the ocean today, on average, is about 25% greater than it was prior to the 1700's. Acidity and Availability of Shell-forming Calcium Carbonate Marine life uses carbonate from the water to build shells and skeletons. As seawater becomes more acidic, carbonate is less available for animals to build shells and skeletons. Under conditions of severe acidification, shells and skeletons can dissolve. Coastal Acidification The acidity of a liquid results from its concentration of hydrogen ions, which is typically measured and reported as pH. Courtesy of WHOI. Closer to Home: Coastal Acidification Changing atmospheric composition, acid rain, and activities which cause nutrient pollution contribute to acidification in coastal waters. Excess nutrients contribute to acidification in coastal waters when algal blooms peak and die. Excess Nutrients Delivered Via Streams The elements nitrogen and phosphorus are essential nutrients for living things. For this reason ,farmers homeowners, and gardeners supply nitrogen and phosphorus to crops, lawns, and gardens to stimulate plant growth. However, water can carry excess nutrients down streams and into coastal waters. Agricultural activities are a major source of nutrients to coastal waters, but other sources include Excessive algal growth increases acidity when it dies and decomposes, releasing carbon dioxide into coastal waters. sewage, wastewater treatment plant effluent, and nitrogen oxide air pollution. In coastal waters excess nutrients stimulate the growth of algae. Algae multiply rapidly under ideal growing conditions and algal blooms can impair water quality by causing hypoxia, foul odors and even toxins . A less well-known fact is that algal blooms can contribute to acidification. When algae die their decomposing tissue releases carbon dioxide directly into the water, resulting in acidification. Carbon dioxide molecules in the atmosphere react with water molecules to form carb",
+          "sha256_10": "85e4cdbbd3",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification",
+          "title": "Ocean acidification",
+          "tier": "A",
+          "text": "Carbon dioxide, which is naturally in the atmosphere, dissolves into seawater. Water and carbon dioxide combine to form carbonic acid (H2CO3), a weak acid that breaks (or “dissociates”) into hydrogen ions (H+) and bicarbonate ions (HCO3-). [...] The ocean absorbs about 30% of the carbon dioxide (CO2) that is released in the atmosphere. As levels of atmospheric CO2 increase from human activity such as burning fossil fuels (e.g., car emissions) and changing land use (e.g., deforestation), the amount of carbon dioxide absorbed by the ocean also increases.  When CO2 is absorbed by seawater, a series of chemical reactions occur resulting in the increased concentration of hydrogen ions. This process has far reaching implications for the [...] ## The pH scale\n\nThe pH scale runs from 0 to 14, with 7 being a neutral pH. Anything higher than 7 is basic (or alkaline) and anything lower than 7 is acidic. The pH scale is an inverse of hydrogen ion concentration, so more hydrogen ions translates to higher acidity and a lower pH.\n\n## Carbon dioxide and seawater",
+          "sha256_10": "6b13510a3e",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2025/sep/24/worlds-oceans-fail-key-health-check-as-acidity-crosses-critical-threshold-for-marine-life",
+          "title": "World’s oceans fail key health check as acidity crosses critical threshold for marine life | Ocean acidification | The Guardian",
+          "tier": "B",
+          "text": "World’s oceans fail key health check as acidity crosses critical threshold for marine life | Ocean acidification | The Guardian Skip to main content Skip to navigation Cold-water corals, tropical coral reefs and Arctic marine life are especially at risk. Photograph: Brooke Pyke View image in fullscreen Cold-water corals, tropical coral reefs and Arctic marine life are especially at risk. Photograph: Brooke Pyke This article is more than 9 months old World’s oceans fail key health check as acidity crosses critical threshold for marine life This article is more than 9 months old Scientists call for renewed global effort to curb fossil fuels as seven of nine planetary boundaries now transgressed The world’s oceans have failed a key planetary health check for the first time, primarily due to the burning of fossil fuels, a report has shown. In its latest annual assessment , the Potsdam Institute for Climate Impact Research said ocean acidity had crossed a critical threshold for marine life. This makes it the seventh of nine planetary boundaries to be transgressed, prompting scientists to call for a renewed global effort to curb fossil fuels, deforestation and other human-driven pressures that are tilting the Earth out of a habitable equilibrium. The report, which follows earlier warnings about ocean acidity, comes at a time of record‑breaking ocean heat and mass coral bleaching. ‘Ticking timebomb’: sea acidity has reached critical levels, threatening entire ecosystems – study Read more Oceans cover 71% of the Earth’s surface and play an essential role as a climate stabiliser. The new report calls them an “unsung guardian of planetary health”, but says their vital functions are threatened. The 2025 Planetary Health Check noted that since the start of the industrial era, oceans’ surface pH has fallen by about 0.1 units, a 30-40% increase in acidity, pushing marine ecosystems beyond safe limits. Cold-water corals, tropical coral reefs and Arctic marine life are especially at risk. This is primarily due to the human-caused climate crisis. When carbon dioxide from oil, coal and gas burning enters the sea, it forms carbonic acid. This reduces the availability of calcium carbonate, which many marine organisms depend upon to grow coral, shells or skeletons. Near the bottom of the food chain, this directly affects species like oysters, molluscs and clams. Indirectly, it harms salmon, whales and other sea life that eat smaller organisms. Ultimately, this is a risk for human food security and coastal economies. Scientists are concerned that it could also weaken the ocean’s role as the planet’s most important heat absorber and its capacity to draw down 25-30% of the carbon dioxide in the atmosphere. Marine life plays an important role in this process, acting as a “biotic bump” to sequester carbon in the depths. In the report, all of the other six breached boundaries – climate change, biosphere integrity, land system change, freshwater use, biogeochemical flows, and novel entities – showed a worsening trend. But the authors said the addition of the only solely ocean-centred category was a alarming development because of its scale and importance. skip past newsletter promotion after newsletter promotion Levke Caesar, co-lead of Planetary Boundaries Science Lab, noted that it took a year for newly emitted gases to mix into the atmosphere, but a thousand years to settle into the ocean. “To be a good scientist, I have to take emotions out of work. Still, I would say looking at this data, when I allow myself to connect to it emotionally, then I am afraid. This really scares me,” she said. She stressed that there was still much that could be done to tackle this problem – particularly in reducing fossil fuels, but also cutting pollution and managing fisheries more assiduously: “If were a planetary doctor, I would sit down with my patient and say: ‘Last year, I suggested you change something but you didn’t. You haven’t changed to healthier habits or moved to a better diet. So your health is declining further. Now it is really time to consider something.’” The report notes that good policies and international cooperation have made a difference in ensuring that two planetary boundaries – ozone layer and aerosol emissions – have not been breached: “Decades of international action, like the Montreal protocol and shipping regulation, show that policy can turn the tide.” The Potsdam Institute director, Johan Rockström, said: “We are witnessing widespread decline in the health of our planet. But this is not an inevitable outcome. The drop in aerosol pollution and healing of the ozone layer, shows that it is possible to turn the direction of global development,. Even if the diagnosis is dire, the window of cure is still open. Failure is not inevitable; failure is a choice. A choice that must and can be avoided.” Explore more on these topics Ocean acidification Marine life Oceans Wildlife Climate crisis news Share Reuse this content More on this story More on this story Sea level rise will cause ‘catastrophic inland migration’, scientists warn Total collapse of vital Atlantic currents unlikely this century, study finds Waves are getting bigger. Is the world ready? Sliver of cool surface water 2mm deep helps oceans absorb CO2, say scientists ‘We don’t know where the tipping point is’: climate expert on potential collapse of Atlantic circulation ‘The Adriatic is becoming tropical’: Italian fishers struggle to adapt to warm sea ‘Astounding’ ocean temperatures in 2023 intensified extreme weather, data shows Mass death of Amazonian dolphins prompts fears for vulnerable species Most viewed Most viewed",
+          "sha256_10": "25870ebc0d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/453353528124367/posts/25031375629895482",
+          "title": "https://www.pmel.noaa.gov/co2/story/Ocean+Acidification",
+          "tier": "C",
+          "text": "Climate Change Debate | https://www.pmel.noaa.gov/co2/story/Ocean+Acidification",
+          "sha256_10": "c0e3de7c2d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://royalsociety.org/-/media/policy/publications/2005/9634.pdf",
+          "title": "[PDF] Ocean acidification due to increasing atmospheric carbon dioxide",
+          "tier": "C",
+          "text": "will continue at levels until the eventual burning of the remaining fossil fuel resources . The second layer shows historical atmospheric CO2 levels to 1975, observed atmospheric CO2concentrations from 1975 to 2000 and predicted concentrations to year 3000. The decrease in atmospheric CO2levels after 2400 reflects the excess of uptake of CO2by the oceans and sequestered down to the oceans’ sediments. The coloured sections at the bottom of the figure show the projected average change in ocean pH [...] concentrations of CO2 to levels unprecedented for at least 420000 years and possibly for the past tens of millions of years (IPCC 2001). [...] last Ice Age—for at least 20 000 years (IPCC 2001). Atmospheric CO2 levels are predicted to continue to increase for at least the next century and probably longer, and unless emissions are substantially reduced, may well reach levels exceeding 1000 ppm by 2100, higher than anything experienced on Earth for several million years.",
+          "sha256_10": "1544c4da52",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://factcheck.afp.com/doc.afp.com.49HX4WD",
+          "title": "US think tank misleads on ocean acidification threat",
+          "tier": "C",
+          "text": "A US think tank known to promote skepticism about global warming published a video claiming to fact-check climate \"alarmism over ocean acidification.\" But the clip misrepresents the phenomenon, which has already affected underwater species and environments, scientists told AFP. \"Ocean acidification scares debunked,\" reads the text over a May 21, 2025 video posted to X by The Heartland Institute, a US free-market think tank (archived here), which AFP has investigated in the past. The video, shared across platforms, takes on a \"fact-check\" format to claim ocean acidification -- a process in which marine ecosystems become more acidic (archived here) -- is not cause for concern for underwater environments and species' health. But posts questioning the threat of ocean acidification are misleading -- dismissing already observed effects of the phenomenon on ecosystems and species, scientists told AFP. The Heartland Institute video points out that oceans are not in acidic ranges at a global average of 8.1 pH, but this is not what climate scientists are claiming.",
+          "sha256_10": "9b7e7eaa77",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.ucs.org/resources/co2-and-ocean-acidification",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://earth.org/ocean-acidification-7th-planetary-boundary-now-breached-scientists-warn",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://foodandwaterwatch.org/wp-content/uploads/2021/03/report_ocean_acidification.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://ipa.org.au/read/most-published-studies-exaggerated-the-effects-of-ocean-acidification",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/search.php?t=c&Search=CO2+ocean+acidification",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.cbc.ca/news/climate/planetary-health-check-ocean-acidification-1.7642148",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Nor is there any evidence that levels as high as 7,000 ppm of CO2 did or could cause ocean acidity.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:03:52.377829+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 27355,
+        "output_tokens": 5470
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 298,
+          "output_tokens": 326
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5228,
+          "output_tokens": 140
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5379,
+          "output_tokens": 872
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5295,
+          "output_tokens": 701
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5576,
+          "output_tokens": 1265
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5468,
+          "output_tokens": 1898
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 111,
+          "output_tokens": 268
+        }
+      ]
+    }
+  }
+}

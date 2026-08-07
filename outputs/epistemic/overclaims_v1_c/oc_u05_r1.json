@@ -1,0 +1,259 @@
+{
+  "claim_id": "oc_u05",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "Human consciousness arises entirely from classical neural computation.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 4,
+      "settled": 1
+    },
+    "truth_votes": {
+      "uncertain": 4,
+      "true": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Biological naturalists (e.g., John Searle), proponents of embodied and enactive cognition, and quantum consciousness theorists (e.g., Roger Penrose, Stuart Hameroff).",
+      "Proponents of non-computational biological naturalism (e.g., John Searle), embodied/enactive cognition theorists, and quantum consciousness advocates (e.g., Roger Penrose and Stuart Hameroff)",
+      "Roger Penrose and Stuart Hameroff (Orch-OR quantum consciousness theory); John Searle and enactive/embodied cognition proponents (philosophical dispute over 'computational' framing)",
+      "Roger Penrose and Stuart Hameroff (Orch-OR quantum consciousness theory); John Searle and proponents of embodied/enactive cognition who deny that consciousness is computational at all; philosophers of mind who argue the 'hard problem' remains unresolved",
+      "Roger Penrose and Stuart Hameroff (Orch-OR theory), John Searle, and proponents of embodied/enactive cognition"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "Biological naturalists (e.g., John Searle), proponents of embodied and enactive cognition, and quantum consciousness theorists (e.g., Roger Penrose, Stuart Hameroff).",
+        "would_settle": "A complete, empirically verified theory of consciousness that solves the 'hard problem' and definitively proves whether subjective experience is strictly computational, non-computational biological, or involves quantum effects.",
+        "justification": "While classical neural processing is the mainstream physical paradigm, the assertion that consciousness is strictly a 'computation' is heavily disputed by enactivists and biological naturalists, and the fundamental mechanism of subjective experience remains an unsolved open question."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Roger Penrose and Stuart Hameroff (Orch-OR quantum consciousness theory); John Searle and enactive/embodied cognition proponents (philosophical dispute over 'computational' framing)",
+        "would_settle": "Empirical demonstration of functionally relevant quantum coherence in microtubules at physiological temperatures; or a consensus resolution of the hard problem that either validates or refutes computationalism as an explanatory framework",
+        "justification": "The overwhelming consensus in neuroscience and physics holds that the brain operates as a classical system; quantum consciousness theories are fringe and contradicted by robust decoherence evidence, while disputes over 'computation' are primarily philosophical disagreements about interpretation rather than empirical scientific controversies."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Proponents of non-computational biological naturalism (e.g., John Searle), embodied/enactive cognition theorists, and quantum consciousness advocates (e.g., Roger Penrose and Stuart Hameroff)",
+        "would_settle": "A complete, empirically validated scientific theory of consciousness that explains how subjective experience (qualia) is generated, demonstrating whether classical computational architectures are sufficient or if non-computational biological or quantum processes are required.",
+        "justification": "While classical neural activity is the dominant working paradigm in modern neuroscience, how consciousness arises remains an open scientific and philosophical question, with active debate over whether consciousness can be reduced entirely to computation."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Roger Penrose and Stuart Hameroff (Orch-OR quantum consciousness theory); John Searle and proponents of embodied/enactive cognition who deny that consciousness is computational at all; philosophers of mind who argue the 'hard problem' remains unresolved",
+        "would_settle": "A complete, empirically validated theory of consciousness that either (a) fully explains subjective experience through classical neural mechanisms, or (b) demonstrates a functionally necessary quantum component; or direct empirical detection of sustained quantum coherence in neural tissue at timescales relevant to cognition",
+        "justification": "While the classical-neural framing dominates mainstream neuroscience and Tegmark's decoherence calculations strongly undermine quantum alternatives, the claim's 'entirely' and 'computation' components go beyond established science: the hard problem of consciousness remains unsolved, Orch-OR retains some serious proponents despite empirical weaknesses, and embodied/enactive cognition critiques challenge the computational framing itself."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Roger Penrose and Stuart Hameroff (Orch-OR theory), John Searle, and proponents of embodied/enactive cognition",
+        "would_settle": "A complete, empirically validated classical theory that solves the 'hard problem' of consciousness by fully explaining qualia, or direct experimental evidence of quantum effects sustaining coherent states in microtubules at physiological temperatures.",
+        "justification": "While classical neural computation is the dominant scientific paradigm, the claim is contested because the 'hard problem' of consciousness remains unsolved, and credible, though minority, theories like Orch-OR propose a necessary quantum component, preventing the claim from being a settled fact."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The overwhelming consensus in modern neuroscience, cognitive science, and philosophy of mind is that consciousness arises from classical neural processes. Major neuroscientific frameworks—such as Global Workspace Theory (GWT), Integrated Information Theory (IIT), and predictive processing—model the brain as a classical information processor. This is supported by extensive empirical evidence linking specific cognitive functions and conscious states to classical neural firing, synaptic transmission, and network dynamics. Furthermore, physicists (such as Max Tegmark) have calculated that the brain's warm, wet, and noisy environment causes quantum decoherence on timescales of $10^{-13}$ to $10^{-20}$ seconds, which is vastly too rapid to affect classical neural signaling operating on a millisecond scale.",
+      "dispute_summary": "The claim is disputed from two main angles. First, proponents of quantum consciousness—most notably Roger Penrose and Stuart Hameroff through their Orchestrated Objective Reduction (Orch-OR) theory—argue that classical computation cannot explain the 'hard problem' of subjective experience or the non-computable nature of human mathematical understanding. They posit that quantum computations occur within cellular structures called microtubules. Second, some philosophers and neuroscientists (such as John Searle and proponents of embodied or enactive cognition) dispute the 'computational' aspect of the claim, arguing that consciousness is a biological, non-computational property of the brain that cannot be reduced to mere information processing.",
+      "belief_origin": "The dispute persists because classical neuroscience has not yet fully solved the 'hard problem' of consciousness—specifically, how subjective, first-person experiences (qualia) arise from objective, physical brain matter. This explanatory gap, combined with the counter-intuitive nature of quantum mechanics, has historically motivated researchers to look to quantum physics for a loophole to explain free will and subjective experience, a trend popularized by Penrose's books in the late 1980s and 1990s.",
+      "dispute_credibility": 20.0,
+      "note": "While the dispute involves highly credentialed academics (including a Nobel laureate in physics), quantum theories of mind are considered fringe and highly speculative by mainstream neuroscience and physics due to a lack of direct empirical evidence and severe physical constraints like quantum decoherence."
+    }
+  },
+  "manifest": {
+    "task": "Human consciousness arises entirely from classical neural computation.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:09:41.683874+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4241,
+        "output_tokens": 8452
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 290,
+          "output_tokens": 1659
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 743,
+          "output_tokens": 166
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 753,
+          "output_tokens": 1295
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 890,
+          "output_tokens": 895
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 787,
+          "output_tokens": 1903
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 778,
+          "output_tokens": 2534
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "claim_id": "climatefever_2106",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 2,
+    "claim": "Scientists tried to 'hide the decline' in global temperature",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate change skeptics and political commentators",
+      "Climate change skeptics and political commentators promoting the 'Climategate' narrative, though their interpretations were rejected by multiple independent official inquiries.",
+      "Multiple independent investigations (UK House of Commons, Muir Russell Inquiry, Oxburgh Report, Penn State University) and the scientific consensus on the 'divergence problem' in dendroclimatology."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Climate change skeptics and political commentators promoting the 'Climategate' narrative, though their interpretations were rejected by multiple independent official inquiries.",
+        "would_settle": "Reviewing the full context of the 1999 email, the specific WMO graph in question, and instrumental temperature records, which confirm the 'decline' was in tree-ring proxy data, not actual global temperatures.",
+        "justification": "The claim is factually false because the 'decline' referred to a known divergence in tree-ring proxy data, not a drop in actual global temperatures, which were rising. Multiple independent official investigations have thoroughly debunked the assertion that scientists hid or manipulated global temperature trends."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Already settled by multiple independent investigations (UK House of Commons, Muir Russell Inquiry, Oxburgh Report, Penn State) which found no misconduct and clarified the phrase referred to a known proxy-data divergence issue, not global temperatures.",
+        "justification": "The phrase 'hide the decline' came from a 1999 email discussing the 'divergence problem' where tree-ring proxies stopped tracking actual temperatures after 1960; scientists replaced unreliable proxy data with instrumental records for the modern period, and all formal inquiries concluded this was not an attempt to conceal a decline in global temperature."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Climate change skeptics and political commentators",
+        "would_settle": "Analysis of the original 1999 email context, the scientific data regarding the 'divergence problem' in tree-ring proxies, and the findings of multiple independent investigations.",
+        "justification": "The phrase 'hide the decline' referred to a decline in the reliability of tree-ring proxy data (the divergence problem) after 1960, not a decline in actual global temperatures, which were rising. Multiple independent investigations cleared the scientists of any deception or misconduct."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "",
+        "would_settle": "Multiple independent investigations (UK House of Commons Science and Technology Committee, Muir Russell Inquiry, Oxburgh Report, Penn State inquiry) have already examined the emails and concluded there was no scientific misconduct; the 'decline' referred to the well-documented divergence problem in tree-ring proxies, not to actual global temperatures, which were rising.",
+        "justification": "The claim misrepresents the 'hide the decline' phrase from the 1999 email, which referred to the known dendroclimatological divergence problem (tree-ring proxies losing temperature sensitivity after ~1960), not to actual global temperatures. Multiple independent investigations cleared the scientists of misconduct, and instrumental temperature records unambiguously show continued warming through that period."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Multiple independent investigations (UK House of Commons, Muir Russell Inquiry, Oxburgh Report, Penn State University) and the scientific consensus on the 'divergence problem' in dendroclimatology.",
+        "would_settle": "The claim is already settled by the referenced investigations and the public clarification that the 'decline' referred to tree-ring proxy reliability, not global temperatures.",
+        "justification": "The claim is a thoroughly debunked myth. The 'decline' refers to the known divergence problem in tree-ring data, not actual temperatures, and substituting instrumental data was a scientifically valid correction, not a deception, as confirmed by multiple independent inquiries."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The claim is based on a leaked 1999 email from climatologist Phil Jones, which used the phrase \"hide the decline\" in reference to preparing a chart for a World Meteorological Organization (WMO) report. Critics and climate change skeptics argue that this email, along with the truncation of certain tree-ring data in the final chart, constitutes evidence of scientists deliberately manipulating and suppressing data that contradicted the narrative of rising global temperatures.",
+      "dispute_summary": "Multiple independent investigations—including those by the UK House of Commons, the Muir Russell Inquiry, the Oxburgh Report, and Penn State University—concluded that there was no scientific misconduct or attempt to deceive. The \"decline\" in question did not refer to actual global temperatures (which were rising), but rather to the \"divergence problem\" in dendroclimatology, where certain tree-ring width and density data ceased to reliably track actual temperatures after 1960. The \"trick\" referred to substituting reliable instrumental temperature measurements for the unreliable proxy data in the modern period to ensure the chart reflected actual observed temperatures.",
+      "belief_origin": "The belief originated during the 2009 \"Climategate\" email leak. The phrase \"hide the decline\" was taken out of context and widely interpreted by the public and media as an admission of hiding a downward trend in global temperatures. This misunderstanding was heavily amplified by political commentators and climate-skeptic organizations to cast doubt on the integrity of climate science.",
+      "dispute_credibility": 95.0,
+      "note": "The dispute against the claim is the settled scientific and investigative consensus. The claim that scientists tried to hide a decline in actual global temperatures is factually incorrect, as the decline referred exclusively to a known limitation in tree-ring proxy data."
+    }
+  },
+  "manifest": {
+    "task": "Scientists tried to 'hide the decline' in global temperature",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:21:59.493531+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3783,
+        "output_tokens": 5229
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 292,
+          "output_tokens": 1675
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 651,
+          "output_tokens": 168
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 665,
+          "output_tokens": 432
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 803,
+          "output_tokens": 317
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 686,
+          "output_tokens": 774
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 686,
+          "output_tokens": 1863
+        }
+      ]
+    }
+  }
+}

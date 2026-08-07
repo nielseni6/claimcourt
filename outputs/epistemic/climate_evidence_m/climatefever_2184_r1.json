@@ -1,0 +1,407 @@
+{
+  "claim_id": "climatefever_2184",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "We have had ice ages and warmer periods when alligators were found in Spitzbergen.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "No alligator fossils have ever been recovered from Spitsbergen/Svalbard. The Triassic marine reptile fossils from Spitsbergen (249 Ma) include archosauromorphs described as 'distant relatives of modern crocodiles' and a 'crocodile-like reptile,' but these are not alligators — alligators (Alligatoridae) did not evolve until the Late Cretaceous, roughly 200 million years later. The famous Eocene alligator fossils come from Ellesmere Island in the Canadian Arctic Archipelago, not Spitsbergen.",
+      "Paleontological evidence and geographic records",
+      "Paleontologists and geologists dispute the specific geographic claim, noting that no alligator or crocodilian fossils have ever been discovered in Spitsbergen.",
+      "Paleontologists and geologists note that no alligator or crocodilian fossils have ever been discovered in Spitsbergen (Svalbard); the Early Eocene alligator fossils are from Ellesmere Island in the Canadian High Arctic, thousands of kilometers away."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Paleontologists and geologists dispute the specific geographic claim, noting that no alligator or crocodilian fossils have ever been discovered in Spitsbergen.",
+        "would_settle": "Definitive paleontological records or a peer-reviewed paper confirming the discovery of alligator fossils in Spitsbergen.",
+        "justification": "The claim is a known geographical error that conflates the Eocene alligator fossils found on Canada's Ellesmere Island with the paleontological record of Spitsbergen, which is famous for ancient marine reptiles and fossil forests but contains no alligator remains.",
+        "cited_items": [
+          1,
+          3,
+          8
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Paleontologists and geologists note that no alligator or crocodilian fossils have ever been discovered in Spitsbergen (Svalbard); the Early Eocene alligator fossils are from Ellesmere Island in the Canadian High Arctic, thousands of kilometers away.",
+        "would_settle": "Discovery of definitive alligatorid fossils in Spitsbergen's Paleogene deposits would overturn the verdict, but the well-sampled fossil record there shows only plants, turtles, and other reptiles — not crocodilians.",
+        "justification": "The claim conflates two separate High Arctic fossil localities: alligatorids are documented from Ellesmere Island (Early Eocene, ~52–53 Ma), while Spitsbergen's rich fossil record yields Triassic marine reptiles (ichthyosaurs, amphibians) and Paleogene plants but no crocodilian remains.",
+        "cited_items": [
+          1,
+          3,
+          5,
+          8
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "While alligator fossils from the warm Eocene epoch have been discovered in the High Arctic on Ellesmere Island, no alligator fossils have been found in Spitsbergen (Svalbard), which has a distinct fossil record of marine reptiles and temperate flora.",
+        "cited_items": [
+          1,
+          3,
+          8
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "No alligator fossils have ever been recovered from Spitsbergen/Svalbard. The Triassic marine reptile fossils from Spitsbergen (249 Ma) include archosauromorphs described as 'distant relatives of modern crocodiles' and a 'crocodile-like reptile,' but these are not alligators — alligators (Alligatoridae) did not evolve until the Late Cretaceous, roughly 200 million years later. The famous Eocene alligator fossils come from Ellesmere Island in the Canadian Arctic Archipelago, not Spitsbergen.",
+        "would_settle": "A confirmed paleontological inventory of crocodilian/alligatorid fossils from Spitsbergen (none exist) versus Ellesmere Island (where they do) would settle this. The evidence already does.",
+        "justification": "The claim conflates two distinct Arctic paleontological sites. Spitsbergen's Triassic fossils (items 1, 3) are marine reptiles that predate alligators by ~200 million years, while the Eocene alligator fossils (item 8) are from Ellesmere Island, Canada — thousands of kilometers away. No alligator fossils have been found in Spitsbergen.",
+        "cited_items": [
+          1,
+          3,
+          8
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Paleontological evidence and geographic records",
+        "would_settle": "Discovery of alligatorid fossils in Spitsbergen's Paleogene strata",
+        "justification": "The claim that alligators were found in Spitsbergen is false. While the Arctic was warm enough for alligators during the Eocene, fossil evidence of them comes from Ellesmere Island, not Spitsbergen. Spitsbergen has rich fossil forests and marine reptiles, but no alligator fossils.",
+        "cited_items": [
+          1,
+          3,
+          8
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "While no alligator fossils have been found in Spitsbergen specifically, the broader scientific premise is well-supported: during the Early Eocene (around 50–53 million years ago), the Arctic was ice-free and warm enough to support alligatorids. Fossil evidence of early alligator relatives (such as *Allognathosuchus*) and giant tortoises has been recovered from the high Arctic on Ellesmere Island, Canada. Spitsbergen (Svalbard) itself has rich Paleogene fossil deposits proving it once had a warm-temperate climate, featuring lush deciduous forests, swamp cypresses, and turtles.",
+      "dispute_summary": "Paleontologists and geologists dispute the specific geographic claim, noting that no alligator or crocodilian fossils have ever been discovered in Spitsbergen. The claim is a factual error that conflates Spitsbergen's famous fossil forests with the Eocene alligator fossils found thousands of miles away on Ellesmere Island in the Canadian Arctic Archipelago.",
+      "belief_origin": "The belief stems from the conflation of two famous high-Arctic paleontological discoveries in popular science writing and climate-skeptic rhetoric. Because both Spitsbergen's fossilized temperate forests and Ellesmere Island's fossilized alligators are frequently cited to demonstrate that the Arctic was once warm, the two locations became merged in public discourse, resulting in the erroneous claim of 'alligators in Spitsbergen.'",
+      "dispute_credibility": 90.0,
+      "note": "The dispute is highly credible because the specific claim is a geographical error. However, the underlying paleoclimate concept—that the Arctic once hosted alligatorids during past warm periods—is a settled scientific fact, just localized to Ellesmere Island rather than Spitsbergen."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "alligator fossils Spitzbergen",
+        "Spitzbergen crocodilian fossils Eocene climate",
+        "alligators in Spitzbergen debunked",
+        "Spitzbergen warm period alligators fact check",
+        "We have had ice ages and warmer periods when alligators were found in Spitzbergen. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:21:01.738326+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.reuters.com/fact-check/global-temperature-has-risen-not-fallen-since-medieval-period-2024-07-25",
+          "title": "Fact Check: Global temperature has risen, not fallen, since medieval period",
+          "tier": "A",
+          "text": "## Browse World. The data show the planet has warmed consistently and that it’s because of human emissions. Social media accounts shared part of a statement, opens new tab made by Plimer, a well-known climate-sceptic, opens new tab who discredits anthropogenic (manmade) climate change, from an interview published on YouTube, opens new tab (timestamp 1:14:05) in August 2022. “Whilst it is true that the warming depends on the decision of which baseline to use, it is not correct to say that the climate warmed only 0.7 C since the 1850s nor it is generally true that the global climate cooled down 4 degrees since the middle ages,” Carlo Buontempo, director of Copernicus Climate Change Service (C3S) at the European Centre for Medium-Range Weather Forecasts (ECMWF), said in an email. Data show that global average temperatures have risen 1.5 degrees C since the 1850s and the claim that the planet has cooled by four degrees Celsius since medieval times is not supported by scientific evidence. *   About Reuters, opens new tab. *   #### World-Check, opens new tab.",
+          "sha256_10": "7faa22b7b3",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://phys.org/news/2025-11-oldest-oceanic-reptile-ecosystem-age.html",
+          "title": "Oldest oceanic reptile ecosystem from the Age of Dinosaurs found on Arctic island",
+          "tier": "C",
+          "text": "Oldest oceanic reptile ecosystem from the Age of Dinosaurs found on Arctic island share this! 31 Tweet Share Email November 13, 2025 Oldest oceanic reptile ecosystem from the Age of Dinosaurs found on Arctic island by Swedish Museum of Natural History edited by Stephanie Baum , reviewed by Robert Egan Stephanie Baum Scientific Editor Meet our editorial team Behind our editorial process Robert Egan Associate Editor Meet our editorial team Behind our editorial process Editors' notes This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: fact-checked peer-reviewed publication trusted source proofread The GIST Add as preferred source Earliest oceanic tetrapod ecosystem from 249 million years ago. A pod of the small-bodied ichthyopterygian ('fish-lizard') Grippia longirostris hunting squid-like ammonoids (top left). The marine amphibian Aphaneramma captures the bony fish Bobastrania (foreground). The gigantic ichthyosaur Cymbospondylus lurks in the depths (bottom right). Fossil of these ancient marine reptiles and amphibians are today preserved on the Arctic island of Spitsbergen in the Svalbard archipelago. Credit: Robert Back More than 30,000 teeth, bones and other fossils from a 249 million-year-old community of extinct marine reptiles, amphibians, bony fish and sharks have been discovered on the remote Arctic island of Spitsbergen. These record the earliest radiation of land-living animals into oceanic ecosystems following cataclysmic extinction and extreme global warming at the dawn of the Age of Dinosaurs. The fossils were found in 2015, but took nearly a decade of painstaking work to excavate, prepare, sort, identify, and analyze. The long-awaited research findings have now been published by a team of Scandinavian paleontologists from the Natural History Museum at the University of Oslo, and the Swedish Museum of Natural History in Stockholm. The paper is published in the journal Science . Spitsbergen in the Svalbard archipelago is world famous for producing marine fossils from the beginning of the Age of Dinosaurs. These are preserved in rock layers that were once mud at the bottom of a sea stretching from mid-to-high paleolatitudes and bordering the immense Panthalassa super-ocean. Most spectacular are the remains of bizarre marine reptiles and amphibians that represent the earliest adaptive specialization of land-living animals for life in offshore habitats. Fossil excavation on the island of Spitsbergen in the Svalbard archipelago. Research involved a team of Scandinavian paleontologists from the Natural History Museum at the University of Oslo and the Swedish Museum of Natural History in Stockholm. Credit: Natural History Museum, University of Olso The aftermath of Earth's greatest extinction Textbooks suggest that this landmark evolutionary event took place after the most catastrophic mass extinction in Earth history, some 252 million years ago. Termed the end-Permian mass extinction , this \"great dying\" wiped out over 90% of all marine species , and was driven by hyper-greenhouse conditions, oceanic deoxygenation, and acidification linked to massive volcanic eruptions initiating the breakup of the ancient Pangaean supercontinent. Timing the recovery of marine ecosystems after the end-Permian mass extinction is one of the most debated topics in paleontology today. The long-standing hypothesis is that this process was gradual, spanning some eight million years, and involved a stepwise evolutionary progression of amphibians and reptiles successively invading open marine environments. However, the discovery of the new and exceptionally rich fossil deposit on Spitsbergen has now upended this traditional view. The Spitsbergen fossil deposit is so dense that it actually forms a conspicuous bonebed weathering out along the mountainside. This accumulated over a very short geological timeframe, and therefore provides unprecedented insights into the structure of marine communities from only a few million years after the end-Permian mass extinction. Stratigraphic dating has pinpointed the age of the Spitsbergen fossil bonebed to around 249 million years ago. Fossil dig site on the island of Spitsbergen in the Svalbard archipelago. Excavations and research involved a team of Scandinavian paleontologists from the Natural History Museum at the University of Oslo and the Swedish Museum of Natural History in Stockholm. Credit: Natural History Museum, University of Oslo Revealing a rapid recovery and rich diversity Careful collection of the remains from 1 m 2 grids covering 36 m 2 has also ensured that over 800 kg of fossils, including everything from tiny fish scales and shark teeth to giant marine reptile bones and even coprolites (fossilized feces) were recovered. The Spitsbergen fossil bonebed reveals that marine ecosystems bounced back extremely rapidly, and had established complex food chains with numerous predatory marine reptiles and amphibians by as little as three million years after the end-Permian mass extinction. Most surprising is the sheer diversity of fully aquatic reptiles, which included archosauromorphs (distant relatives of modern crocodiles) and an array of ichthyosaurs (\"fish-lizards\") ranging in size from small squid-hunters less than one meter long to gigantic apex-predators exceeding five meters in length. A computer-based global comparative analysis of the various animal groups further highlights the Spitsbergen fossil bonebed as one of the most species-rich marine vertebrate (backboned animal) assemblages ever discovered from the dawn of the Age of Dinosaurs. It also suggests that the origins of sea-going reptiles and amphibians are much older than previously suspected, and likely even preceded the end-Permian mass extinction. This ecosystem reset would have opened new feeding niches, and ultimately, laid the foundations for modern marine communi",
+          "sha256_10": "5d41d0e768",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/geologypage/posts/oldest-oceanic-reptile-ecosystem-from-the-age-of-dinosaurs-found-on-arctic-islan/1443801544444733",
+          "title": "Geology Page - Oldest oceanic reptile ecosystem from the...",
+          "tier": "C",
+          "text": "Geology Page - Oldest oceanic reptile ecosystem from the...",
+          "sha256_10": "466fc22b7a",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencenorway.no/dinosaurs-palaeontology-svalbard/gigantic-collection-of-fossils-concealed-an-ancient-surprise/2579666",
+          "title": "Ancient fossil discovered on Svalbard reveals rapid post- ...",
+          "tier": "C",
+          "text": "Ancient fossil discovered on Svalbard reveals rapid post-extinction recovery Jump to main content Annonse Enormous amounts of fossils lie packed together like hailstones in the Svalbard fossil bonebed. Like this bone that once belonged to a huge ichthyosaur. Together, they reveal an incredibly old and rich ecosystem, according to a new Norwegian study. Gigantic collection of fossils concealed an ancient surprise Ingrid Spilde Ingrid Spilde journalist Published 20 December 2025 - 00:01 “We aren’t sure how the bonebed was formed,” says Aubrey Jane Roberts, a palaeontologist at Norway’s Natural History Museum. She does, however, know very well how it was discovered. During an expedition to the Marmier Mountain on Svalbard in 2015, the researchers walk in a line up the mountainside. They are searching for fossils. Suddenly, someone shouts. It's Stig Larsen. He is volunteering for the fieldwork because he's incredibly good at spotting fossils in the grey rock pile. Now Larsen has found a whole heap of them. An approximately five-centimetre thick layer in the mountainside consists almost exclusively of bones. As the researchers dig, vertebrae and shark teeth and pieces of ribs emerge in droves. Annonse Some process or other has gathered the fossils into a layer that extends across and into the mountainside. Not as whole skeletons, but jumbled and mixed together. Like loose jewels in a pirate's treasure. In the years that follow, the researchers continue to excavate many square metres of this layer. They take everything home to Oslo in plastic bags. And now, after thousands of hours of examination, they present the bones and the enormous significance they believe they may have, in Science . The discovery graces the cover of a recent issue of the highly regarded scientific journal. “For researchers, this is like getting on the cover of Rolling Stone Magazine for a rock band,” says Professor Jørn Hurum, who has also worked on the discovery for several years. Reveals life just after the catastrophe Several features make this discovery very special, according to Roberts. The most obvious thing is the amount and density of fossils. Just in this small piece there are several fossilised faeces, a vertebra, and many bone fragments and fish teeth, like the one Roberts points to with her fingernail. The researchers have to crush the rocks to remove the fossils. Here are some of the rocks that are still intact. So far, the researchers have registered more than 30,000 pieces of bones, teeth, and faeces. “It’s really unusual to find accumulations of marine fossils like these,” says Roberts. Age is another special feature of the bonebed. “The layer was formed 249 million years ago,” says Roberts. “This is just three million years after the largest mass extinction event in Earth's history.” Some 252 million years ago, huge volcanic eruptions led to such drastic climate changes that the ocean measured over 40 degrees Celsius at the equator. Up to 90 per cent of all life in the oceans died out. At that time, Svalbard lay at the bottom of a huge marine bay. This means that the bonebed gives us a picture of how marine life recovered shortly after the catastrophe. And this is where the surprise comes in. Top predators and a mystery reptile The third feature of the bonebed is the incredible amount and variety of species found there. Roberts and her colleagues have found a wide variety of fish and lobe-finned fish. Annonse And a whole bunch of sharks. Some of them are really huge. Sharks have skeletons made of cartilage, which breaks down easily. Often, all that remains are teeth. But here researchers found this piece of fossilised cartilage. And there are also remains of armoured amphibians and reptiles. And perhaps as many as five different species of ichthyosaurs, in completely different sizes. Some are large apex predators. This is the vertebra of a huge ichthyosaur at least five metres long. The owner of the vertebrae in this box – Omphalosaurus – was a relative of ichthyosaurs in the medium-sized class. But some of the reptiles are also small, perhaps only a metre long. This bone fragment comes from the small, primitive ichthyosaur Grippia . The bonebed on Svalbard is full of such remains, and has therefore been named the Grippia bonebed. The researchers have also found bones of a mysterious, crocodile-like reptile that no one has yet been able to identify. “It’s a mystery reptile, an undescribed species that we’ve found lots of vertebrae of,” says Roberts. The long vertebra from the unknown reptile is very different from the flat vertebra of an Omphalosaurus . Thousands of fossilised faeces have turned up too. Inside the faeces are remains of bones, fish scales, squid, and sponges. You can read more about the so-called coprolites here . Astonishingly early ecosystem Taken together, the fossils form a picture of an astonishingly rich ecosystem, with several different levels of animals eating each other, according to the researchers. “The bonebed shows that a complex ecosystem of vertebrates emerged very quickly after the extinction,” says Roberts. “This is the world's oldest ecosystem in which marine reptiles are the top predators,” says Hurum. “The oldest ocean where reptiles ruled is therefore much older than the dinosaurs – and we found it on Svalbard.” This is how the researchers outline the ancient ecosystem on Svalbard. (Image: Natural History Museum) This early ecosystem is surprising. Previously, researchers assumed that it took many millions of years for life to recover from the catastrophe. That such a diverse network of vertebrates appears to have developed in just a few million years is therefore remarkable. This, in turn, may provide new knowledge about how evolution works and how life is able to cope with major disasters. “It's important for understanding what could happen in our future as well,” says Roberts. Strange and unknown animals The researchers at the Natural History Museum have spent se",
+          "sha256_10": "88425a2c05",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://groups.seas.harvard.edu/climate/eli/research/equable/evidence_alligator.html",
+          "title": "Crocodilian Fossils",
+          "tier": "C",
+          "text": "Crocodilian Fossils Crocodilian Fossils Home Climate Evidence Theories References Nearest Living Relative Analysis Oxygen Isotope Analysis Convective Cloud Feedback Hadley Cells Polar Stratospheric Clouds Tropical Cyclones Following the process described as nearest living relative analysis, a scientist can use an animal fossil to obtain estimates for the climate. Scientists often use crocodilian fossils to investigate the past climate because crocodilians can live in only a limited range of temperatures. The areas that they can inhabit are limited because crocodilians are eco-therms, so their body temperatures depend upon the energy that they absorb from the environment (Markwick, 1994). Scientists regularly choose the American Alligator as the representative species to obtain the \"climatic tolerances of all living crocodilians\" (Ibid.). This species can live within the range of 4°C and 39°C, but it typically inhabits regions with temperatures between 25°C and 35°C. Therefore, it tends to inhabit tropical or subtropical areas. However, scientists have discovered crocodilian fossils in North America up to latitudes of about 50°N. As a result, they have estimated that mean annual temperatures in interior North America must have been greater than 16°C, that cold month mean temperatures were greater than 7°C, and that mean annual temperature ranges were less than 21.1°C (ibid.). The crocodilian fossils, therefore, paint a very different picture of the past climate than the current one and reveal that equable climates existed during the Cretaceous and the Eocene. Crocodilian Fossil Distribution in the Eocene (left) and in the Pleistocene and early Holocene (right) (Both from Markwick, 1994) Website Written and Designed by Mark E. Piana",
+          "sha256_10": "a55d8a92b4",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.researchgate.net/publication/228334011_Fossil_leaves_as_palaeoclimate_proxies_in_the_Palaeogene_of_Spitsbergen_Svalbard",
+          "title": "(PDF) Fossil leaves as palaeoclimate proxies in the Palaeogene of ...",
+          "tier": "C",
+          "text": "Palaeogene fossil fl oras from Spitsbergen are among the richest from the Arctic. The aim of this study was to improve our understanding of the ecophysiology",
+          "sha256_10": "106826edc5",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=k_ExSr1UeYA",
+          "title": "Powerful Alligator Myths: DEBUNKED!",
+          "tier": "C",
+          "text": "Powerful Alligator Myths: DEBUNKED! - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "596aeb97d9",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/overseasadventuretravel/posts/-traveltrivia-norways-svalbard-archipelago-has-passed-some-unusual-laws-due-to-i/1235857035252366",
+          "title": "🤔 #TravelTrivia: Norway’s... - Overseas Adventure Travel",
+          "tier": "C",
+          "text": "🤔 #TravelTrivia: Norway’s... - Overseas Adventure Travel",
+          "sha256_10": "c40df96609",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2010/08/100824132417.htm",
+          "title": "How giant tortoises, alligators thrived in High Arctic 50 million years ago",
+          "tier": "C",
+          "text": "How giant tortoises, alligators thrived in High Arctic 50 million years ago | ScienceDaily Science News from research organizations How giant tortoises, alligators thrived in High Arctic 50 million years ago Date: August 25, 2010 Source: University of Colorado at Boulder Summary: A new study of the High Arctic climate roughly 50 million years ago helps to explain how ancient alligators and giant tortoises were able to thrive on Ellesmere Island well above the Arctic Circle, even as they endured six months of darkness each year. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A new study of the High Arctic climate roughly 50 million years ago led by the University of Colorado at Boulder helps to explain how ancient alligators and giant tortoises were able to thrive on Ellesmere Island well above the Arctic Circle, even as they endured six months of darkness each year. The new study, which looked at temperatures during the early Eocene period 52 to 53 million years ago, also has implications for the impacts of future climate change as Arctic temperatures continue to rise, said University of Colorado at Boulder Associate Professor Jaelyn Eberle of the department of geological sciences, lead author of the study. The team used a combination of oxygen isotope ratios from fossil bone and tooth enamel of mammals, fish and turtles that lived together on Ellesmere Island to estimate the average annual Eocene temperature for the site. They also were able to tease out temperature estimates for the warmest and coldest months of the year, critical data that should help scientists better understand past and future biodiversity in the High Arctic as the climate warms, including the geographical ranges and species richness of animals and plants. The team concluded the average temperatures of the warmest month on Ellesmere Island during the early Eocene were from 66 to 68 degrees Fahrenheit (19-20 degrees C), while the coldest month temperature was about 32 to 38 degrees F (0-3.5 degrees C). \"Our data gathered from multiple organisms indicate it probably did not get below freezing on Ellesmere Island during the early Eocene, which has some interesting implications,\" she said. A paper on the subject was published in this month's issue of Earth and Planetary Science Letters . Co-authors included Henry Fricke from Colorado College, John Humphrey and Logan Hackett from the Colorado School of Mines, Michael Newbrey from University of Alberta, Edmonton, and Howard Hutchison from the University California, Berkeley. The National Science Foundation funded the study. \"This is arguably the most comprehensive data set for the early Eocene High Arctic, and certainly explains how alligators and giant tortoises could live on Ellesmere Island some 52 to 53 million years ago,\" said Eberle, who also is the curator of fossil vertebrates at the University of Colorado Museum of Natural History. During the Eocene, Ellesmere Island -- which is adjacent to Greenland -- probably was similar to swampy cypress forests in the southeastern United States today, said Eberle. Eocene fossil evidence collected there in recent decades by various teams indicate the lush landscape hosted giant tortoises, aquatic turtles, large snakes, alligators, flying lemurs, tapirs, and hippo-like and rhino-like mammals. The bone and tooth enamel of vertebrate fossils contains biogenic apatite -- a mineral that is fossilized after the death of living organisms and which can be used as a \"flight recorder\" to infer paleoclimate conditions. Since all of the fossil materials were from the same stratigraphic layer and locality, the oxygen isotope ratios from the animals are linked to the temperatures of both ingested river water and precipitation at the time, allowing them to better estimate temperatures in the Eocene both annually and seasonally, she said. \"We use the water that the animals were drinking as a proxy for paleotemperature,\" said Eberle. \"In mammal fossils, for example, we can analyze the oxygen isotope ratios in a sequence along the length of a large fossil tooth and estimate the warm-month and cold-month averages during the Eocene because teeth grow year round. When it comes to oxygen isotope values in tooth enamel, what we found for these creatures is that you are what you drink,\" she said. The team looked at teeth from a large, hippo-like mammal known as Coryphodon, as well as bones from bowfin fish and shells and bones from aquatic turtles from the Emydidae family, the largest and most diverse family of contemporary pond turtles. While Coryphodon and bowfins grew throughout the year, the turtles exhibited shell growth only during summer months, much like turtles that live today in non-equatorial areas. \"By looking at a host of animals with different physiologies, we were better able to pin down warm- and cold-month temperatures,\" she said. \"Many aspects of biodiversity and species richness are related more to seasonal temperatures and ranges such as cold-month means rather than to mean annual temperature.\" Bowfins -- which have a long dorsal fin and powerful jaws -- inhabit a variety of waters today from the Saint Lawrence River drainage in Quebec south to Florida and Texas. The team also compared the ranges of bowfins, aquatic turtles and giant tortoises of today with their ranges in the Eocene to help them estimate temperatures, according to co-author Newbrey, an expert in both contemporary and extinct fishes. Eberle said the new study implies Eocene alligators could withstand slightly cooler winters than their present-day counterparts, although data from captive alligators show they are heartier than other members of the crocodilian family and can survive short intervals of subfreezing temperatures by submerging themselves in the water. In contrast, the existence of large land tortoises in the Eocene High Arctic is still somewhat puzzling, said Eberle, since today's large tortoises inhabit places like the Galapagos Islands wh",
+          "sha256_10": "b868868942",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/968580683281312/posts/2169091376563564",
+          "title": "Climate's changed before has to be ...",
+          "tier": "C",
+          "text": "Climate Science and Environmental Issues | Climate's changed before has to be among the top ten most misleading and ridiculous myths used to confuse the non-science based laypersons understandi...",
+          "sha256_10": "59d99de2e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/Transmed/posts/heres-a-fact-that-stopped-us-in-our-tracks-svalbard-is-warming-7-times-faster-th/1456178896537383",
+          "title": "Svalbard is warming 7 times faster than the global average. ...",
+          "tier": "C",
+          "text": "Here’s a fact that stopped us in our tracks: Svalbard is warming 7 times faster than the global average. In February 2025, researchers recorded temperatures consistently above 0°C. In what should have been the depths of Arctic winter, they found rain, melting snow, and pools of water. Scientists described it as the “new Arctic reality.” Standing here, surrounded by glaciers that have existed for thousands of years, it’s hard to comprehend how quickly things are changing. Yet year after year, the ice retreats a little further. The Arctic is often called Earth’s air conditioner and right now, it’s working overtime. When it warms, the effects don’t stay local. Sea levels rise, weather patterns shift, food chains are disrupted, wildlife is directly affected. What we do in cities, industries and supply chains far away ultimately reaches here, shaping these fragile ecosystems. These changes are a powerful reminder that building a sustainable future means understanding our connection to every place on Earth and acting to protect both the environment and the communities that depend on it. #Transmed #TransmedGoingGreen #FootprintsTravel #ClimateReality #ArcticWarming | Transmed",
+          "sha256_10": "5d17c26706",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://skepticalscience.com/print.php?r=12",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "We have had ice ages and warmer periods when alligators were found in Spitzbergen.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:21:48.617729+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 31087,
+        "output_tokens": 8891
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 298,
+          "output_tokens": 3212
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5981,
+          "output_tokens": 147
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6132,
+          "output_tokens": 798
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6012,
+          "output_tokens": 943
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6306,
+          "output_tokens": 1984
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6253,
+          "output_tokens": 1551
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 105,
+          "output_tokens": 256
+        }
+      ]
+    }
+  }
+}

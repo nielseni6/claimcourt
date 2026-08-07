@@ -1,0 +1,254 @@
+{
+  "claim_id": "climatefever_2084",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 1,
+    "claim": "Hurricanes aren't linked to global warming",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "IPCC AR6, NOAA, WMO, U.S. National Academies, and the overwhelming majority of peer-reviewed climate science",
+      "IPCC, NOAA, WMO, and the overwhelming consensus of climate scientists",
+      "The overwhelming scientific consensus, including the IPCC (AR6), NOAA, the World Meteorological Organization, and major national science academies."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "IPCC, NOAA, WMO, and the overwhelming consensus of climate scientists",
+        "would_settle": "Already settled by observational data on hurricane intensity, rainfall, and storm surge, synthesized in major assessments like IPCC AR6.",
+        "justification": "The claim is definitively false because the scientific consensus firmly establishes that global warming increases hurricane intensity, rainfall rates, and storm surge, even if total global frequency trends remain uncertain."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "The claim contradicts the overwhelming scientific consensus from IPCC AR6, NOAA, WMO, and U.S. National Academies, which establish with high confidence that human-caused warming has increased hurricane intensity, proportion of Category 4–5 storms, rainfall rates, storm surge, and rapid intensification likelihood. The only remaining uncertainties concern global frequency trends, not the existence of linkages."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The overwhelming scientific consensus, including the IPCC (AR6), NOAA, the World Meteorological Organization, and major national science academies.",
+        "would_settle": "A reversal of the established physical understanding and observational data linking rising sea surface temperatures to increased hurricane intensity, rainfall, and storm surge.",
+        "justification": "While the relationship regarding global hurricane frequency remains complex, there is a clear and settled scientific consensus that global warming is linked to increased hurricane intensity, higher rainfall rates, and more severe storm surges."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "",
+        "would_settle": "IPCC AR6 (2021), NOAA, WMO, and U.S. National Academies assessments already establish the linkage; no further evidence is needed to settle this.",
+        "justification": "The claim is contradicted by overwhelming scientific consensus. Major scientific bodies (IPCC AR6, NOAA, WMO, U.S. National Academies) and peer-reviewed literature consistently conclude that human-caused warming has increased hurricane intensity, rainfall rates, storm surge, and rapid intensification. While global frequency trends remain uncertain, the broader linkage of hurricane hazards to warming is assessed with high confidence, making the claim's blanket denial false."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "IPCC AR6, NOAA, WMO, U.S. National Academies, and the overwhelming majority of peer-reviewed climate science",
+        "would_settle": "A meta-analysis of attribution studies showing no statistically significant increase in hurricane intensity, rainfall rates, or rapid intensification linked to anthropogenic warming, or a retraction of the IPCC's high-confidence assessment.",
+        "justification": "The claim is a settled falsehood. The scientific consensus, as reflected by the IPCC and major meteorological bodies, has high confidence that global warming increases hurricane hazards (intensity, rainfall, surge), even though global frequency trends remain uncertain."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "No credible scientific body currently supports the claim that hurricanes are unlinked to global warming. The few sources citing this view are typically outdated assessments (pre-2010), industry-funded commentary, or misrepresentations of nuanced findings about global frequency trends.",
+      "dispute_summary": "The dispute against this claim represents the overwhelming scientific consensus. The IPCC AR6 (2021), NOAA, WMO, U.S. National Academies, and peer-reviewed literature consistently conclude that human-caused warming has increased hurricane intensity, the proportion of Category 4–5 storms, rainfall rates, storm surge (via sea-level rise), and rapid intensification likelihood. While global frequency trends remain uncertain and basin-specific, the linkage of hurricane hazards to warming is assessed as high confidence.",
+      "belief_origin": "The belief stems from: (1) early IPCC reports (2001, 2007) that emphasized low confidence in detected trends due to data limitations; (2) genuine scientific debate over whether *global frequency* would increase (models project a decrease or no change); (3) natural multi-decadal variability (e.g., Atlantic Multidecadal Variability) masking trends in shorter records; (4) industry and ideological messaging that conflated 'uncertainty in frequency' with 'no link to warming'; and (5) media framing that oversimplified the distinction between storm counts and storm impacts.",
+      "dispute_credibility": 98.0,
+      "note": "The claim is contradicted by multiple independent lines of evidence (theory, observations, modeling). The only live scientific controversies concern regional frequency changes, the exact magnitude of intensity increases per degree of warming, and the role of aerosol forcing in mid-century Atlantic variability — not the existence of a linkage."
+    }
+  },
+  "manifest": {
+    "task": "Hurricanes aren't linked to global warming",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:39:35.282185+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3694,
+        "output_tokens": 4083
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 301,
+          "output_tokens": 1048
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 629,
+          "output_tokens": 159
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 650,
+          "output_tokens": 510
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 782,
+          "output_tokens": 440
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 670,
+          "output_tokens": 397
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 662,
+          "output_tokens": 1529
+        }
+      ]
+    }
+  }
+}

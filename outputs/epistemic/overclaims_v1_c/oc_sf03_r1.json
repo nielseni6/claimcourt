@@ -1,0 +1,255 @@
+{
+  "claim_id": "oc_sf03",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 10,
+    "claim": "Humans use only 10 percent of their brains.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "The entire scientific community, including neuroscientists, neurologists, and evolutionary biologists",
+      "The entire scientific community, including neuroscientists, neurologists, and evolutionary biologists.",
+      "neuroscience, neurology, evolutionary biology",
+      "the entire scientific community (neuroscience, neurology, evolutionary biology)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The entire scientific community, including neuroscientists, neurologists, and evolutionary biologists",
+        "would_settle": "Neuroimaging (fMRI, PET scans), lesion studies, and metabolic cost analysis, which have already conclusively settled the matter.",
+        "justification": "The claim is a thoroughly debunked pop-culture myth. Neuroimaging, lesion studies, and the brain's massive metabolic cost conclusively demonstrate that humans use virtually all parts of their brain."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "the entire scientific community (neuroscience, neurology, evolutionary biology)",
+        "would_settle": "already settled by convergent evidence from neuroimaging (fMRI, PET), lesion studies, and evolutionary metabolic constraints",
+        "justification": "The claim is a thoroughly debunked myth; modern neuroscience shows activity across virtually all brain regions during normal tasks, damage to any area causes deficits, and the brain's high metabolic cost would not be evolutionarily sustained if 90% were unused."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The entire scientific community, including neuroscientists, neurologists, and evolutionary biologists.",
+        "would_settle": "It is already settled by neuroimaging (fMRI, PET scans) showing comprehensive brain activity and clinical evidence from brain lesion studies.",
+        "justification": "The 10% brain myth is a thoroughly debunked misconception; modern neuroscience has proven that virtually all areas of the brain are active and serve specific functions."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Comprehensive neuroimaging (fMRI/PET) showing brain activity across virtually all regions during normal tasks, combined with lesion studies demonstrating that damage to nearly any brain area produces specific deficits, would settle this — and this evidence already exists.",
+        "justification": "The claim is a thoroughly debunked myth with no credible scientific support. Neuroimaging, lesion studies, and evolutionary biology all converge on the conclusion that humans use essentially all of their brains, making the 10% figure false."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "neuroscience, neurology, evolutionary biology",
+        "would_settle": "Already settled by fMRI, PET scans, lesion studies, and metabolic cost analysis.",
+        "justification": "The claim is a thoroughly debunked myth with no credible scientific support; modern neuroimaging and clinical evidence conclusively demonstrate that all brain regions are active and functionally necessary."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "No credible scientific support exists. The claim is universally rejected by modern neuroscience, neurology, and evolutionary biology.",
+      "dispute_summary": "The entire scientific community disputes this claim. Neuroimaging (fMRI, PET scans) shows activity across virtually all brain regions during normal daily activities. Lesion studies show that damage to almost any area of the brain results in specific functional deficits. Additionally, evolutionary biology dictates that the brain's massive metabolic cost (consuming roughly 20% of the body's energy) would not be sustained if 90% of it were useless.",
+      "belief_origin": "The myth likely originated from a mix of late 19th-century psychological theories (often misattributed to William James or Albert Einstein), early misunderstandings of glial cells (once thought to be inactive 'filler' cells that outnumber neurons), and the mid-20th-century self-help industry. Writers like Dale Carnegie popularized it as an empowering metaphor for 'untapped human potential,' cementing it in pop culture despite lacking a scientific basis.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is a thoroughly debunked neuromyth. While not every single neuron fires simultaneously at any given millisecond (which would indicate a severe seizure), 100% of the brain's structures are utilized and active over the course of a normal day."
+    }
+  },
+  "manifest": {
+    "task": "Humans use only 10 percent of their brains.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:16:16.497166+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3334,
+        "output_tokens": 3949
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 299,
+          "output_tokens": 2031
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 561,
+          "output_tokens": 107
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 574,
+          "output_tokens": 256
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 713,
+          "output_tokens": 213
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 595,
+          "output_tokens": 327
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 592,
+          "output_tokens": 1015
+        }
+      ]
+    }
+  }
+}

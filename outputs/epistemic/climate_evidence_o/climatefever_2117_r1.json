@@ -1,0 +1,392 @@
+{
+  "claim_id": "climatefever_2117",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "Global sea level data shows that sea level rise has been increasing since 1880 while future sea level rise predictions are based on  physics, not statistics.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 4,
+      "false": 1
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A minority of researchers who use semi-empirical (statistical) models for sea level projections or argue that apparent acceleration in historical tide gauge data may be overstated due to decadal variability or artifacts.",
+      "A minority scientific perspective questions the clarity of acceleration and uses semi-empirical (statistical) models, but these are not the primary basis for mainstream projections.",
+      "Minority scientific perspectives argue the acceleration may be overstated or limited to the satellite era due to tide gauge artefacts or decadal variability; semi-empirical statistical models exist but are not mainstream for projections.",
+      "Minority views question the magnitude of acceleration, and semi-empirical (statistical) models exist as alternatives to purely process-based projections, though they are not the mainstream approach.",
+      "Scientific consensus on climate modeling and IPCC reports"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "A minority of researchers who use semi-empirical (statistical) models for sea level projections or argue that apparent acceleration in historical tide gauge data may be overstated due to decadal variability or artifacts.",
+        "would_settle": "Mainstream scientific consensus (e.g., IPCC AR6) confirming that sea level has risen and accelerated since the late 19th century, and that authoritative future projections rely primarily on process-based physical models rather than purely statistical extrapolations.",
+        "justification": "Reliable evidence and scientific consensus confirm that global mean sea level has risen by approximately 25 cm since 1880 with an accelerating rate, and that mainstream future projections are fundamentally driven by process-based physical models (accounting for thermal expansion and ice melt) rather than purely statistical methods.",
+        "cited_items": [
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Minority scientific perspectives argue the acceleration may be overstated or limited to the satellite era due to tide gauge artefacts or decadal variability; semi-empirical statistical models exist but are not mainstream for projections.",
+        "would_settle": "Longer, more precise tide gauge reconstructions and extended satellite records to better separate decadal variability from long-term acceleration; continued process-based model intercomparisons (e.g., ISMIP6) to constrain ice-sheet contributions.",
+        "justification": "Tier A evidence (IPCC/Wikipedia) confirms ~25 cm global mean sea level rise since 1880 with a clear acceleration in the rate (from ~1.4 mm/yr to ~4.6 mm/yr). Future projections in IPCC assessments rely on process-based physical models (thermal expansion, ice-sheet/glacier mass loss), not purely statistical extrapolation.",
+        "cited_items": [
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Scientific consensus on climate modeling and IPCC reports",
+        "would_settle": "",
+        "justification": "While global sea levels have indeed risen since 1880 as shown in [2] and [3], the claim that future predictions are based on physics and not statistics is false; sea level projections rely on both process-based physical models and semi-empirical statistical models.",
+        "cited_items": [
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "Minority views question the magnitude of acceleration, and semi-empirical (statistical) models exist as alternatives to purely process-based projections, though they are not the mainstream approach.",
+        "would_settle": "IPCC AR6 assessment and NOAA sea level reconstructions confirming both the long-term rise since 1880 and the use of process-based physical models for projections.",
+        "justification": "Evidence [2] (Wikipedia, tier A) and [3] (Our World in Data, tier C) confirm global mean sea level has risen ~25 cm since 1880 with an accelerating rate (from ~1.4 mm/yr early 20th century to ~4.62 mm/yr in 2013–2022). Future projections in IPCC assessments are primarily process-based, modeling thermal expansion, glacier/ice sheet mass loss, and land water storage. The 'physics, not statistics' framing is a simplification—statistical methods are used for calibration and some semi-empirical models exist—but the core characterization is accurate.",
+        "cited_items": [
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "A minority scientific perspective questions the clarity of acceleration and uses semi-empirical (statistical) models, but these are not the primary basis for mainstream projections.",
+        "would_settle": "Explicit statements from IPCC assessment reports on the physical basis of sea level projections would further confirm.",
+        "justification": "Evidence [2] and [3] show that global sea level has risen ~25 cm since 1880 with an accelerating rate, and [2] describes future projections grounded in physical processes like thermal expansion and ice melt, not mere statistical extrapolation.",
+        "cited_items": [
+          2,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "The scientific consensus, as summarized by the IPCC AR6 and multiple peer-reviewed studies (e.g., Church & White, 2011; Hay et al., 2015; Dangendorf et al., 2019), holds that global mean sea level has risen since the late 19th century with a long-term acceleration in the rate. Tide gauge and satellite data show an increase from ~1.4 mm/yr (1901–1990) to ~3.7 mm/yr (2006–2018). Future projections rely on process-based physical models that separately account for thermal expansion, glacier and ice sheet mass loss, and land water storage, as in the IPCC assessment reports. These physics-based approaches are widely considered the most reliable for long-term projections.",
+      "dispute_summary": "A minority scientific perspective argues that the apparent acceleration may be overstated or limited to the satellite era, citing possible artefacts in tide gauge reconstructions or decadal variability that obscure a clear monotonic signal. Separately, some researchers use semi-empirical (statistical) models that relate past sea level to temperature, which could be seen as contradicting the 'physics, not statistics' claim. However, these views are not mainstream, and the statistical models are often used as sensitivity checks rather than replacements for physical models.",
+      "belief_origin": "The claim captures the prevailing expert view, so there is no major gap between belief and evidence. The phrase 'increasing since 1880' may be interpreted as continuous year-on-year acceleration, though in reality the acceleration is a longer-term trend with decadal fluctuations. The 'physics, not statistics' framing simplifies the fact that physical models use statistical methods for calibration and observational constraints.",
+      "dispute_credibility": 15.0,
+      "note": "The dispute is marginal. The core assertions—sea level rise since 1880 with a long-term acceleration and a physics-based approach to projections—are robust and enjoy high confidence in the expert community."
+    },
+    "dossier": {
+      "claim_id": 4,
+      "queries": [
+        "global sea level rise data since 1880",
+        "future sea level rise predictions physics based",
+        "sea level rise predictions statistics not physics",
+        "Global sea level data shows that sea level rise has been increasing since 1880 while future sea level rise predictions are based on  physics, not statistics. fact check",
+        "Global sea level data shows that sea level rise has been increasing since 1880 while future sea level rise predictions are based on  physics, not statistics. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:36:21.083309+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sea",
+          "title": "Sea",
+          "tier": "A",
+          "text": "Sea - Wikipedia Jump to content From Wikipedia, the free encyclopedia Large body of salt water This article focuses on human experience, history, and culture of the collective seas of Earth. For natural science aspects, see more at Ocean . For individual seas, see List of seas on Earth . For other uses, see Sea (disambiguation) and The Sea (disambiguation) . The Mediterranean Sea , an enclosed sea flowing into the Atlantic Ocean A sea is a large body of salt water . There are particular seas and the sea . The sea commonly refers to the ocean , the interconnected body of seawaters that spans most of Earth. Particular seas are either marginal seas , second-order sections of the oceanic sea (e.g. the Mediterranean Sea ), or certain large, nearly landlocked bodies of water. The salinity of water bodies varies widely, being lower near the surface and the mouths of large rivers and higher in the depths of the ocean; however, the relative proportions of dissolved salts vary little across the oceans. The most abundant solid dissolved in seawater is sodium chloride . The water also contains salts of magnesium , calcium , potassium , and mercury , among other elements, some in minute concentrations. A wide variety of organisms , including bacteria , protists , algae , plants, fungi , and animals live in various marine habitats and ecosystems throughout the seas. These range vertically from the sunlit surface and shoreline to the great depths and pressures of the cold, dark abyssal zone , and in latitude from the cold waters under polar ice caps to the warm waters of coral reefs in tropical regions . Many of the major groups of organisms evolved in the sea and life may have started there. The ocean moderates Earth's climate and has important roles in the water , carbon , and nitrogen cycles . The surface of the water interacts with the atmosphere, exchanging properties such as particles and temperature, as well as currents . Surface currents are the water currents that are produced by the atmosphere's currents and its winds blowing over the surface of the water, producing wind waves , setting up through drag slow but stable circulations of water, as in the case of the ocean sustaining deep-sea ocean currents . Deep-sea currents, known together as the global conveyor belt , carry cold water from near the poles to every ocean and significantly influence Earth's climate. Tides , the generally twice-daily rise and fall of sea levels , are caused by Earth's rotation and the gravitational effects of the Moon and, to a lesser extent, of the Sun . Tides may have a very high range in bays or estuaries . Submarine earthquakes arising from tectonic plate movements under the oceans can lead to destructive tsunamis , as can volcanoes, huge landslides , or the impact of large meteorites . The seas have been an integral element for humans throughout history and culture. Humans harnessing and studying the seas have been recorded since ancient times and evidenced well into prehistory , while its modern scientific study is called oceanography and maritime space is governed by the law of the sea , with admiralty law regulating human interactions at sea. The seas provide substantial supplies of food for humans, mainly fish , but also shellfish , mammals and seaweed , whether caught by fishermen or farmed underwater. Other human uses of the seas include trade , travel, mineral extraction , power generation , warfare , and leisure activities such as swimming , sailing , and scuba diving . Many of these activities create marine pollution . Definition [ edit ] Further information: List of seas on Earth Oceans and marginal seas as defined by the International Maritime Organization The sea is the interconnected system of all the Earth's oceanic waters, including the Atlantic , Pacific , Indian , Southern and Arctic Oceans . [ 1 ] However, the word \"sea\" can also be used for many specific, much smaller bodies of seawater, such as the North Sea or the Red Sea . There is no clear distinction between seas and oceans , though generally seas are smaller, and are often partly (as marginal seas or particularly as a mediterranean sea ) or wholly (as inland seas ) enclosed by land . [ 2 ] However, an exception to this is the Sargasso Sea which has no coastline and lies within a circular current, the North Atlantic Gyre . [ 3 ] : 90 Seas are generally larger than lakes and contain salt water, but the Sea of Galilee is a freshwater lake . [ 4 ] [ a ] The United Nations Convention on the Law of the Sea states that all of the ocean is \"sea\". [ 8 ] [ 9 ] [ b ] Physical science [ edit ] Further information: Ocean § Physical properties , and Physical oceanography Composite images of the Earth created by NASA in 2001 Earth is the only known planet with seas of liquid water on its surface, [ 3 ] : 22 although Mars possesses ice caps and similar planets in other solar systems may have oceans. [ 11 ] Earth's 1,335,000,000 cubic kilometers (320,000,000 mi 3 ) of sea contain about 97.2 percent of its known water [ 12 ] [ c ] and covers approximately 71 percent of its surface. [ 3 ] : 7 [ 17 ] Another 2.15% of Earth's water is frozen, found in the sea ice covering the Arctic Ocean , the ice cap covering Antarctica and its adjacent seas , and various glaciers and surface deposits around the world. The remainder (about 0.65% of the whole) form underground reservoirs or various stages of the water cycle , containing the freshwater encountered and used by most terrestrial life : vapor in the air , the clouds it slowly forms, the rain falling from them, and the lakes and rivers spontaneously formed as its waters flow again and again to the sea. [ 12 ] The scientific study of water and Earth's water cycle is hydrology ; hydrodynamics studies the physics of water in motion. The more recent study of the sea in particular is oceanography . This began as the study of the shape of the ocean's currents [ 18 ] but has since expanded into a large and multidisci",
+          "sha256_10": "a92910a997",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://oceanservice.noaa.gov/facts/oceanorsea.html",
+          "title": "What's the difference between an ocean and a sea?",
+          "tier": "A",
+          "text": "What's the difference between an ocean and a sea? Home Ocean Facts What's the difference between an ocean and a sea? What's the difference between an ocean and a sea? In terms of geography, seas are smaller than oceans and are usually located where the land and ocean meet . Typically, seas are partially enclosed by land . Seas are found on the margins of the ocean and are partially enclosed by land. Here, you can see that the Bering Sea is part of the Pacific Ocean. Many people use the terms \"ocean\" and \"sea\" interchangeably when speaking about the ocean, but there is a difference between the two terms when speaking of geography (the study of the Earth's surface). Seas are smaller than oceans and are usually located where the land and ocean meet. Typically, seas are partially enclosed by land. The Sargasso Sea is an exception. It is defined only by ocean currents. Get Social More Information Office of Coast Survey A History of Charting America's Waters NOAA 200th Anniversary Web Site Last updated: 06/16/24 Author: NOAA How to cite this article Contact Us",
+          "sha256_10": "7c3cf42512",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sea_level_rise",
+          "title": "Sea level rise",
+          "tier": "A",
+          "text": "Sea level rise - Wikipedia Jump to content From Wikipedia, the free encyclopedia Rise in sea levels due to climate change This article is about the current and projected rise in the world's average sea level. For sea level rise in general, see Past sea level . \"Rising seas\" redirects here. For the song, see Rising Seas (song) . The global average sea level has risen about 25 centimetres (9.8 in) since 1880. [ 1 ] Sea surface height change from 1992 to 2019: Blue regions are where sea level has gone down, and orange/red regions are where sea level has risen (the visualization is based on satellite data). [ 2 ] The sea level has generally been rising since the end of the Last Glacial Maximum , which was around 20,000 years ago. [ 3 ] Between 1901 and 2018, the average sea level rose by 15–25 cm (6–10 in) , with an increase of 2.3 mm (0.091 in) per year since the 1970s. [ 4 ] : 1216 This was faster than the sea level had ever risen over at least the past 3,000 years. [ 4 ] : 1216 The rate accelerated to 4.62 mm (0.182 in) /yr for the decade 2013–2022. [ 5 ] Climate change due to human activities is the main cause of this persistent acceleration. [ 6 ] : 5, 8 Between 1993 and 2018, melting ice sheets and glaciers accounted for 44% of sea level rise, with another 42% resulting from thermal expansion of water . [ 7 ] : 1576 Sea level rise lags behind changes in the Earth 's temperature by decades, and sea level rise will therefore continue to accelerate between now and 2050 in response to warming that has already happened. [ 8 ] What happens after that depends on future human greenhouse gas emissions . If there are very deep cuts in emissions, sea level rise would slow down between 2050 and 2100. It could then rise by between 30 cm (1 ft) and 1.0 m ( 3 + 1 ⁄ 3 ft) between the early 2020s and 2100, or by approximately 60 cm (2 ft) to 130 cm ( 4 + 1 ⁄ 2 ft) from the 19th century to 2100. With high emissions it would instead accelerate further, and could rise by 50 cm (1.6 ft) or even by 1.9 m (6.2 ft) by 2100. [ 9 ] [ 6 ] [ 4 ] : 1302 In the long run, sea level rise would amount to 2–3 m (7–10 ft) over the next 2000 years if warming stays to its current 1.5 °C (2.7 °F) over the pre-industrial past. It would be 19–22 metres (62–72 ft) if warming peaks at 5 °C (9.0 °F) . [ 6 ] : 21 The expected increase in flood hazard potential is often exceedingly large even for modest sea-level rise scenarios, ranging from 10 to 1000 for rises of 0.5 m or less. [ 10 ] Rising seas affect every coastal population on Earth. [ 11 ] This can be through flooding, higher storm surges , king tides , and increased vulnerability to tsunamis . There are many knock-on effects. They lead to loss of coastal ecosystems such as mangrove swamps . There may be a reduction in crop yields because of increasing salt levels in irrigation water. Damage to ports disrupts sea trade. [ 12 ] [ 13 ] The sea level rise projected by 2050 will expose places currently inhabited by tens of millions of people to annual flooding. Without a sharp reduction in greenhouse gas emissions, this may increase to hundreds of millions in the latter decades of the century. [ 14 ] Local factors such as tidal range or land subsidence will greatly affect the severity of impacts. For instance, sea level rise in the United States is likely to be two to three times greater than the global average by the end of the century. [ 15 ] [ 16 ] Yet, of the twenty countries with the greatest exposure to sea level rise, twelve are in Asia, including Indonesia , Bangladesh and the Philippines. [ 17 ] The resilience and adaptive capacity of ecosystems and countries also varies, which will result in more or less pronounced impacts. [ 18 ] The greatest impact on human populations in the near term will occur in low-lying Caribbean and Pacific islands including atolls . Sea level rise will make many of them uninhabitable later this century. [ 19 ] Societies can adapt to sea level rise in multiple ways. Managed retreat , accommodating coastal change , or protecting against sea level rise through hard-construction practices such as seawalls [ 20 ] are hard approaches. There are also soft approaches such as dune rehabilitation and beach nourishment . Sometimes these adaptation strategies go hand in hand. At other times choices must be made among different strategies. [ 21 ] Poorer nations may also struggle to implement the same approaches to adapt to sea level rise as richer states. Sea level rise has been studied through an environmental justice framework, as its impacts are not evenly distributed across populations. [ 22 ] Research suggests that socially and economically vulnerable communities are often more at risk to coastal flooding and have fewer resources for adaptation or relocation. [ 23 ] Sea level rise can also contribute to the displacement or relocation of coastal and island populations, including some Indigenous communities whose cultural practices are closely connected to ancestral lands. Relocation efforts may involve challenges related to maintaining community organization and farming practices as well. [ 24 ] Observations [ edit ] Earth lost 28 trillion tonnes of ice between 1994 and 2017: ice sheets and glaciers raised the global sea level by 34.6 ± 3.1 mm. The rate of ice loss has risen by 57% since the 1990s − from 0.8 to 1.2 trillion tonnes per year. [ 25 ] Between 1901 and 2018, the global mean sea level rose by about 20 cm (7.9 in) . [ 6 ] More precise data gathered from satellite radar measurements found an increase of 7.5 cm (3.0 in) from 1993 to 2017 (average of 2.9 mm (0.11 in) /yr). [ 7 ] This accelerated to 4.62 mm (0.182 in) /yr for 2013–2022. [ 5 ] Paleoclimate data shows that sea level had never risen as fast over at least the past 3,000 years. [ 4 ] : 1216 A research paper published in October 2025 updated the global sea level curve for the last 11,700 years, finding that global mean sea-level rise since 1900 is faster than in any century over at ",
+          "sha256_10": "375ddf2593",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://ourworldindata.org/data-insights/global-mean-sea-levels-have-increased-by-around-25-centimeters-since-1880",
+          "title": "Global mean sea levels have increased by around 25 ...",
+          "tier": "C",
+          "text": "Global mean sea levels have increased by around 25 centimeters since 1880 | Our World in Data Data Insights Global mean sea levels have increased by around 25 centimeters since 1880 November 19, 2024 Global mean sea levels have increased by around 25 centimeters since 1880 Hannah Ritchie Download There are two key drivers of sea level rise. First, water expands as it gets warmer. Second, ice on land — in the form of ice sheets and glaciers — melts and adds water to ocean basins. Both of these processes have accelerated due to climate change. The effect is shown in the chart, based on data from the US’s National Oceanic and Atmospheric Administration . It combines two sources: recent data from the University of Hawaii Sea Level Center and a publication from Church and White (2011). On this chart, the rise in sea level is measured relative to the average from 1993 to 2008. Levels had risen by almost 20 centimeters between 1880 and this period, and 5 more centimeters since. Combined, that’s around 25 centimeters. Explore more data on the impacts of climate change → Related topic pages: Climate Change Copy link Our latest Data Insights See all Data Insights Today Three-quarters of eggs produced in the United Kingdom are free-range Hannah Ritchie and Pablo Rosado Growing up in the United Kingdom in the 1990s and early 2000s, almost all the eggs in our supermarket came from battery hens, those raised in small wire enclosures. The living conditions in these cages are terrible . Birds get the space equivalent of an A4 sheet of paper. They don’t have the room to carry out their natural behaviors, such as nesting, perching, or dust bathing. That has changed in recent decades. You can see this in the chart, which shows the conditions under which eggs are produced in the UK. Free-range eggs have increased from just 10% to 75%. The use of caged hens has fallen, and the types of caged enclosures have also changed. Battery cages were banned in 2012, so legally, all cages since then have been “enriched” ones, which provide slightly more space. Still, these do not give hens the freedom and room they’d have in barns or free-range farms. Studies suggest that moving hens from enriched cages to cage-free systems reduces the time they spend in pain by more than half. And given that most eggs in the UK are now free-range, it’s possible to reduce this pain even further. Read Hannah’s article on what the conditions of hens look like under caged versus cage-free systems Continue reading July 23 Global population growth peaked six decades ago Esteban Ortiz-Ospina and Pablo Arriagada The increase in the world’s population is not exponential. The global population is growing , but the growth rate has declined since its peak six decades ago. The chart shows the annual rate of global population growth according to historical estimates and projections from the UN World Population Prospects. The growth rate peaked in 1963 at over 2% per year, and since then, it has more than halved, falling to less than 1% by 2020. The UN demographers expect rates to continue falling until the end of the century, eventually leading to negative growth rates and a shrinking global population. Explore how these projections change with different assumptions in our new population simulation tool Continue reading July 21 Rich countries have ten times as many doctors per person as poor ones Hannah Ritchie and Pablo Arriagada A person’s access to doctors depends heavily on the income level of the country they live in. High-income countries have around ten times as many doctors per person as low-income ones. You can see this in the chart, which shows the number of medical doctors per 1,000 people. The global average is around 1.9 doctors per 1,000. Low-income countries have around one-fifth of that figure. These figures include generalist physicians and specialists. Explore more data on healthcare spending and access Continue reading July 18 Nearly half of young children in Guatemala suffer from stunting Esteban Ortiz-Ospina Chronic malnutrition in early childhood can slow development and growth, leaving children shorter than expected for their age. That’s the focus of the chart: the share of children under five who are stunted, meaning they are much shorter than expected for healthy growth. The consequences of stunting persist beyond childhood, affecting both physical health and cognitive development. Guatemala has one of the highest stunting rates in the world: almost half of children younger than five are stunted according to survey estimates published by the World Health Organization. Guatemala’s rate is the highest in its region, by far. In the chart, you can see it compared to a selection of other nearby countries – its rate is twice that of Haiti, the next-highest country and a much poorer one. My colleagues Hannah Ritchie and Tuna Acisu recently wrote about what countries with high stunting today can learn from Japan. Over the 20th century, Japan reduced childhood stunting from over 70% to under 5%, and the decline from around Guatemala's current level to under 5% took place within a generation. Read their article, “Childhood stunting fell dramatically over the 20th century” Continue reading July 16 Fertility rates across many countries have converged, despite starting from very different levels Hannah Ritchie In the thirty years since I was born, fertility rates in my country, the United Kingdom, have not changed much. In 1993, the fertility rate was 1.8 births per woman. Thirty years later, it had dropped only slightly, to 1.6 births. Elsewhere, the change has been much more dramatic; fertility rates have dropped sharply and are now similar to those in the UK. You can see this in the chart, which shows the change in fertility rates from 1993 (in blue) to 2023 (in red). In Qatar and Iran, rates dropped from almost 4 births per woman to 1.7. Fertility rates have fallen a lot across Asia and South America, too — Malaysia and Colombia are ",
+          "sha256_10": "fdfe077045",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/198455902158792/posts/1297772965560408",
+          "title": "Global sea level has risen by 25 cm since 1880",
+          "tier": "C",
+          "text": "appassionati di eventi e temperature estreme,@extremetemps,extremegroup | Il livello del mare è aumentato di 25 cm dal 1880 e ora sta aumentando rapidamente",
+          "sha256_10": "6172ba6405",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.merriam-webster.com/dictionary/future",
+          "title": "FUTURE Definition & Meaning",
+          "tier": "C",
+          "text": "**:** existing or occurring at a later time. … He deprecates the doctrine of a future life, not as being impossible, but because it distracts people from the unique importance of the life they have. That a belief in a future life must have a powerful influence in determining the nature of the present, there can be no reasonable doubt. **:** of, relating to, or constituting a verb tense expressive of time yet to come. a verb in the future tense. promised to do better in the future. **:** something (such as a bulk commodity) bought for future acceptance or sold for future delivery. **:** the future tense of a language. **:** a verb form in the future tense. ## Examples of *future* in a Sentence. **:** of, relating to, or being a verb form in the future tense. **:** a contract traded on an exchange in which a party agrees to buy or sell a quantity of a bulk commodity (as soybeans) at a specified future date and at a set price.",
+          "sha256_10": "48b4bf67f4",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/channel/UCSDvKdIQOwTfcyOimSi9oYA",
+          "title": "Future",
+          "tier": "C",
+          "text": "About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC Future - YouTube",
+          "sha256_10": "5f3b200356",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://genius.com/artists/Future",
+          "title": "Future Lyrics, Songs, and Albums",
+          "tier": "C",
+          "text": "Future Lyrics, Songs, and Albums | Genius Future 5,152 AKA: Meathead, Nayvadius DeMun Cash, Future Hendrix, Big Pluto, Nayvadius Cash, Nayvadius DeMun Wilburn, Nayvadius Wilburn, Nayvadius D. Wilburn, Future Hndrxx, and The Wizrd @Future About Future Nayvadius DeMun Cash (born November 20, 1983), professionally known as Future, is an American rapper and singer from Kirkwood, Atlanta, Georgia. He is signed to Epic Records. He is the cousin of Rocko and Rico Wade and a former associate of the Dungeon Family . He first rapped under the stage name Meathead. Future has made himself known for his extensive use of auto-tune, producing a flurry of hit singles such as “Fuck Up Some Commas” and “Turn On The Lights,” among others. Future is also known for his chorus singing on features such as “Buy The World,” “U.O.E.N.O,” “Loveeeeee Song” and “Pain.” At one point, Future was engaged to singer Ciara and they had a child, Future Jr., but they broke up soon after—due to Future apparently not wanting a very extravagant wedding. He is closely associated with well-known Atlanta producers DJ Esco , Southside , Metro Boomin , Sonny Digital & Zaytoven . He’s the first artist in history to have back-to-back number one album debuts after releasing FUTURE and HNDRXX a week apart from each other in 2017. Future earned his first number one song in his career with Drake ’s 2021 hit “Way 2 Sexy.” Popular Future songs Mask Off Future Like That Future, Metro Boomin & Kendrick Lamar Love Me Lil Wayne Jumpman Drake & Future King's Dead Jay Rock, Kendrick Lamar, Future & James Blake X 21 Savage & Metro Boomin Low Life Future Life Is Good Future Tapout Rich Gang March Madness Future Show all songs by Future Popular Future albums The Real Me (Physical Edition) 2026 The Real Me 2026 WE DON’T TRUST YOU 2024 I NEVER LIKED YOU (EXTENDED) 2022 I NEVER LIKED YOU 2022 Monster (Re-Release) 2019 Show all albums by Future Future Q&A When did Future's first album release? What is the most popular album by Future? What is the most popular song by Future? When did Future start making music? Home F Future ⇽ Back to List of Artists",
+          "sha256_10": "774f275c19",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://datahub.io/core/sea-level-rise",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.blueplanetaquarium.com/blog/whats-the-difference-between-the-ocean-and-the-sea",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/Has-sea-level-rise-accelerated-since-1880.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://phys.org/news/2026-05-scientists-knowledge-sea.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/05/260522023116.htm",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Global sea level data shows that sea level rise has been increasing since 1880 while future sea level rise predictions are based on  physics, not statistics.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:37:20.188620+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 32022,
+        "output_tokens": 9253
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 1824
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6129,
+          "output_tokens": 1534
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6410,
+          "output_tokens": 1819
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6111,
+          "output_tokens": 1023
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6512,
+          "output_tokens": 1430
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6439,
+          "output_tokens": 1253
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 117,
+          "output_tokens": 370
+        }
+      ]
+    }
+  }
+}

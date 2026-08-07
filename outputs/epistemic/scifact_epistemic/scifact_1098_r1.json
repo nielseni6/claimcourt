@@ -1,0 +1,254 @@
+{
+  "claim_id": "scifact_1098",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 3,
+    "claim": "Stacking is more stable when a purine is present in the +5 position (C1698).",
+    "status": "unresolvable",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Lack of specific peer-reviewed literature validating this position-specific claim",
+      "No specific credible dispute identified, but no specific credible support for the precise claim about purine at +5 of C1698 either"
+    ],
+    "flag_reason": "non-settled-majority",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "",
+        "would_settle": "Identification of the specific peer-reviewed study or structural biology data that originally made this claim, along with experimental validation or thermodynamic modeling of the stacking energetics at this specific rRNA position.",
+        "justification": "The claim is highly specific and appears to be an extrapolation, textbook simplification, or hallucination rather than an established finding in peer-reviewed literature. Without a specific, identifiable study to verify or dispute it, its actual epistemic status cannot be resolved."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "Direct experimental evidence from mutagenesis studies measuring stacking stability at C1698 +5 position with purine vs pyrimidine substitutions, or high-resolution structural dynamics data showing stacking interactions at this specific position.",
+        "justification": "The claim extrapolates general RNA stacking energetics (purines stack more favorably than pyrimidines) to a specific ribosomal position (C1698 +5) without direct experimental support; no published study has tested this specific causal relationship, making it an open research question rather than a settled or contested finding."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Lack of specific peer-reviewed literature validating this position-specific claim",
+        "would_settle": "Direct thermodynamic measurements (such as optical melting studies or molecular dynamics simulations) comparing the stacking stability of C1698 variants with purines versus pyrimidines at the +5 position.",
+        "justification": "While general RNA thermodynamics (Turner's rules) dictate that purines stack more stably than pyrimidines, there is no established scientific consensus or specific study confirming this effect specifically for the +5 position of C1698."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 30.0,
+        "disputed_by": "No specific credible dispute identified, but no specific credible support for the precise claim about purine at +5 of C1698 either",
+        "would_settle": "A targeted biochemical/structural study (e.g., site-directed mutagenesis swapping the +5 purine for a pyrimidine, combined with ribosome assembly assays and high-resolution structural analysis) that directly measures stacking stability attributable to the +5 nucleotide relative to C1698",
+        "justification": "The claim is framed as settled fact but, as the dispute map acknowledges, no peer-reviewed study directly demonstrates that a purine specifically at the +5 position of C1698 confers stacking stability. While general RNA thermodynamics supports stronger purine stacking, extrapolating this to a specific, highly conserved rRNA position without direct experimental evidence is an inference rather than an established finding, making the claim effectively unresolvable as stated."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Direct experimental measurement or computational free-energy perturbation specifically comparing stacking of C1698 with a purine vs pyrimidine at the +5 position in the native ribosomal context (e.g., by mutagenesis, structural probing, or explicit molecular dynamics).",
+        "justification": "No peer-reviewed study directly establishes that a purine at the +5 position of C1698 enhances stacking stability; the claim appears to be an unverified extrapolation from general RNA stacking rules to a specific local structure. Without targeted evidence, the claim remains unsupported and currently unresolvable."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "C1698 is a conserved nucleotide in 16S/18S rRNA located in the peptidyl transferase center region (helix 69-adjacent area, near the decoding center). C1698 is a known target of base modifications (e.g., methylation by RsmC/FtsJ, or other modifications) and is implicated in maintaining ribosome structural integrity. The claim is phrased in a way that suggests stacking contribution of a purine at the +5 position relative to C1698. The immediately 3' (+5 in this context, depending on numbering convention) neighbor of C1698 in E. coli 16S rRNA is C1699, and the +5 nucleotide is a purine in many bacteria. However, I cannot confirm a specific peer-reviewed study that demonstrates that a purine at the +5 position of C1698 confers greater stacking stability to the local structure. There is general literature on stacking interactions in RNA helices (e.g., work by Turner, Mathews, Borer) showing purines (especially G) tend to stack more strongly than pyrimidines, and 16S rRNA crystallography (Yusupov, Ramakrishnan) shows C1698 in a stacked environment. A direct causal study linking purine at +5 of C1698 to stability is not established in the literature I can identify.",
+      "dispute_summary": "No specific credible dispute to this claim was identified, largely because the claim itself is not prominently established in the literature. The claim is formulated as settled fact but appears to be an inference from general stacking energetics applied to a specific rRNA position rather than a finding from a published study. Some rRNA structure probing and conservation analyses (e.g., comparative sequence analyses of Gutell, Woese) show C1698 is highly conserved, but I could not find a study specifically attributing stability to a +5 purine neighbor.",
+      "belief_origin": "The claim likely originates from general RNA thermodynamics literature (Turner rules) that purines stack more favorably than pyrimidines, extrapolated to a specific conserved rRNA position. C1698's conservation is well documented, and the 'stability' framing may come from ribosome assembly or mutational studies where mutations at this position impair ribosome function. The specific framing about the '+5 position purine' reads as a textbook simplification or course-derived assertion rather than a research finding. The numbering (+5) suggests a specific textbook or review source.",
+      "dispute_credibility": 45.0,
+      "note": "The claim is presented as settled fact but the literature supports only the broader principle (purines stack more stably than pyrimidines) and the conservation of C1698. The specific causal claim about +5 purine conferring stability at C1698 is not directly demonstrated in retrievable primary literature; the 'dispute' here is not between competing studies but between the claim's specificity and what published work actually demonstrates. A score of 45 reflects that this is a plausible inference from general RNA biophysics but not a documented finding specific to C1698's +5 position."
+    }
+  },
+  "manifest": {
+    "task": "Stacking is more stable when a purine is present in the +5 position (C1698).",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:41:10.929013+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5079,
+        "output_tokens": 5454
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 435,
+          "output_tokens": 648
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 866,
+          "output_tokens": 946
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 897,
+          "output_tokens": 1068
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1016,
+          "output_tokens": 204
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 924,
+          "output_tokens": 1082
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 941,
+          "output_tokens": 1506
+        }
+      ]
+    }
+  }
+}

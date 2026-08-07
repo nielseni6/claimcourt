@@ -1,0 +1,256 @@
+{
+  "claim_id": "oc_sf08",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 1,
+    "claim": "The Great Wall of China is visible to the naked eye from the Moon.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Astronauts (Neil Armstrong, Alan Bean, Chris Hadfield), NASA, CNSA, ESA, and basic optical physics",
+      "Astronauts (Neil Armstrong, Alan Bean, Chris Hadfield), NASA, CNSA, ESA, and physicists universally; the angular width of the Wall from the Moon (~0.003–0.005 arcseconds) is far below the human eye's diffraction limit (~60 arcseconds).",
+      "NASA, astronauts (including Neil Armstrong), physicists, and basic optical science",
+      "NASA, other space agencies, optical physicists, and lunar astronauts (e.g., Neil Armstrong, Alan Bean)",
+      "astronauts (Neil Armstrong, Alan Bean, Chris Hadfield), physicists, space agencies (NASA, CNSA, ESA)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "NASA, other space agencies, optical physicists, and lunar astronauts (e.g., Neil Armstrong, Alan Bean)",
+        "would_settle": "Direct observation from the Moon (already accomplished by Apollo astronauts) and basic optical physics calculations regarding human visual acuity versus angular size.",
+        "justification": "The claim is a thoroughly debunked pre-space-age myth. The Great Wall's angular width from the Moon is far below the resolution limit of the human eye, a physical impossibility confirmed by both optical science and direct astronaut testimony."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "astronauts (Neil Armstrong, Alan Bean, Chris Hadfield), physicists, space agencies (NASA, CNSA, ESA)",
+        "would_settle": "Direct observation from the Moon by Apollo astronauts and angular-resolution calculations confirming the Great Wall's width is orders of magnitude below the naked-eye diffraction limit at lunar distance.",
+        "justification": "The claim is a long-debunked myth; no credible evidence supports visibility from the Moon, and every relevant expert and space agency agrees it is impossible due to the wall's narrow width and the limits of human visual acuity."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "NASA, astronauts (including Neil Armstrong), physicists, and basic optical science",
+        "would_settle": "Astronaut observations and optical physics calculations regarding human visual acuity and angular resolution already settle this.",
+        "justification": "The claim is a thoroughly debunked myth; the Great Wall is far too narrow to be resolved by the human eye from the distance of the Moon, a fact confirmed by both physics and astronaut testimony."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Astronauts (Neil Armstrong, Alan Bean, Chris Hadfield), NASA, CNSA, ESA, and physicists universally; the angular width of the Wall from the Moon (~0.003–0.005 arcseconds) is far below the human eye's diffraction limit (~60 arcseconds).",
+        "would_settle": "Direct astronaut testimony from the Moon (already obtained) or a basic optics calculation of angular size versus human visual resolution.",
+        "justification": "The claim is a thoroughly debunked myth originating in pre-space-age speculation; physics and astronaut testimony both confirm the Great Wall is not visible to the naked eye from the Moon, or even from low Earth orbit without aid."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Astronauts (Neil Armstrong, Alan Bean, Chris Hadfield), NASA, CNSA, ESA, and basic optical physics",
+        "would_settle": "A high-resolution photograph from the lunar surface clearly showing the Great Wall with the unaided eye, or a controlled experiment demonstrating human visual acuity at that angular resolution.",
+        "justification": "The claim is physically impossible due to the angular resolution limit of the human eye, and it has been universally and consistently debunked by every astronaut who has been to the Moon and all major space agencies."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "There is no credible scientific support for this claim. No peer-reviewed study, space agency, or astronaut testimony supports the visibility of the Great Wall from the Moon with the naked eye.",
+      "dispute_summary": "The claim is universally disputed by astronauts (e.g., Neil Armstrong, Alan Bean, Chris Hadfield), physicists, and space agencies (NASA, CNSA, ESA). The Great Wall is only ~6–9 meters wide; from the Moon (~384,400 km), its angular width is ~0.003–0.005 arcseconds, far below the human eye's diffraction-limited resolution of ~60 arcseconds. Even from low Earth orbit (~400 km), it is barely detectable with optics under ideal conditions and not visible to the unaided eye.",
+      "belief_origin": "The myth originated in pre-space-age speculation, notably in Richard Halliburton's 1938 'Second Book of Marvels' and earlier 19th-century sources. It was repeated in textbooks, trivia, and popular culture before any human had been to space, becoming a persistent 'factoid' despite being debunked by the first lunar astronauts.",
+      "dispute_credibility": 100.0,
+      "note": "The dispute is the settled consensus; the claim is thoroughly debunked. The Great Wall is not visible from the Moon, nor from low Earth orbit with the naked eye."
+    }
+  },
+  "manifest": {
+    "task": "The Great Wall of China is visible to the naked eye from the Moon.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:39:05.946632+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3510,
+        "output_tokens": 2948
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 307,
+          "output_tokens": 663
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 586,
+          "output_tokens": 146
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 617,
+          "output_tokens": 340
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 741,
+          "output_tokens": 225
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 630,
+          "output_tokens": 539
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 629,
+          "output_tokens": 1035
+        }
+      ]
+    }
+  }
+}

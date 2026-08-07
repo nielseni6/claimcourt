@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2101",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 6,
+    "claim": "Clouds provide negative feedback",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A very small number of contrarian scientists (e.g., Richard Lindzen, Roy Spencer) via the iris hypothesis; no major scientific body supports a net negative cloud feedback.",
+      "A very small number of contrarian scientists (notably Richard Lindzen, Roy Spencer) have argued for negative cloud feedback via the 'iris hypothesis' or low-cloud increase arguments, but these have not withstood observational scrutiny and are not supported by any major scientific body.",
+      "IPCC AR6, mainstream climate scientists, satellite observational data (CERES, MODIS)",
+      "Richard Lindzen and Roy Spencer (historically, via the 'iris hypothesis', though their arguments have failed replication and are rejected by major scientific bodies)",
+      "Richard Lindzen, Roy Spencer (historically); no current credible scientific body"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Richard Lindzen and Roy Spencer (historically, via the 'iris hypothesis', though their arguments have failed replication and are rejected by major scientific bodies)",
+        "would_settle": "Long-term satellite observations of cloud cover, altitude, and optical depth changes in response to surface warming, which have already been collected and analyzed (e.g., via CERES and MODIS) to show a positive feedback.",
+        "justification": "The scientific consensus, as solidified in the IPCC AR6, concludes that net cloud feedback is positive, not negative. The claim incorrectly conflates the current net cooling radiative effect of clouds (cloud forcing) with their feedback response to a warming climate."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "A very small number of contrarian scientists (e.g., Richard Lindzen, Roy Spencer) via the iris hypothesis; no major scientific body supports a net negative cloud feedback.",
+        "would_settle": "Already settled by IPCC AR6 assessment based on multiple lines of evidence (satellite observations, climate models, process understanding, paleoclimate constraints); further narrowing of uncertainty range would increase confidence but not change the sign.",
+        "justification": "The IPCC AR6 (2021) assesses net cloud feedback as very likely positive (best estimate +0.42 W/m²/K, likely range +0.18 to +0.68 W/m²/K) based on multiple independent lines of evidence. Outlier hypotheses arguing for negative feedback have not withstood observational scrutiny."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IPCC AR6, mainstream climate scientists, satellite observational data (CERES, MODIS)",
+        "would_settle": "Definitive global satellite observations and high-resolution cloud-resolving models showing a net negative change in cloud radiative effect per degree of warming.",
+        "justification": "The scientific consensus, as synthesized in the IPCC AR6, establishes that net cloud feedback is very likely positive (+0.18 to +0.68 W/m²/K), rendering the claim of a net negative cloud feedback false."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "A very small number of contrarian scientists (notably Richard Lindzen, Roy Spencer) have argued for negative cloud feedback via the 'iris hypothesis' or low-cloud increase arguments, but these have not withstood observational scrutiny and are not supported by any major scientific body.",
+        "would_settle": "The question is already settled: IPCC AR6 assesses net cloud feedback as very likely positive (+0.42 W/m²/K, likely range +0.18 to +0.68 W/m²/K), supported by satellite observations (CERES, MODIS), climate models, process understanding, and paleoclimate constraints. Further satellite missions and CMIP-class model intercomparisons would only refine the estimate, not reverse the sign.",
+        "justification": "The claim confuses the current cloud radiative effect (which is net cooling, ~-20 W/m²) with the cloud feedback (the change in that effect per degree of warming). The feedback is assessed as very likely positive by the IPCC and supported by multiple independent lines of evidence; the contrarian arguments for negative feedback have failed replication."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Richard Lindzen, Roy Spencer (historically); no current credible scientific body",
+        "would_settle": "Already settled by multiple converging lines: satellite observations (CERES, MODIS), climate model ensembles, and IPCC AR6 assessment narrowing the uncertainty range to positive values.",
+        "justification": "The claim that clouds provide a net negative feedback is false. The IPCC AR6 assesses the net cloud feedback as very likely positive, supported by satellite data, models, and process understanding, while historical contrarian arguments for negative feedback have failed observational scrutiny."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "There is no credible support for the claim that clouds provide a net negative feedback. The IPCC AR6 (2021) assesses net cloud feedback as *very likely positive* (best estimate +0.42 W/m²/K, likely range +0.18 to +0.68 W/m²/K). This is based on multiple lines of evidence: satellite observations (CERES, MODIS), climate models, process understanding, and paleoclimate constraints. Low-cloud cover decreases with warming (positive feedback), high-cloud tops rise (positive feedback), and cloud optical depth changes are small. The cloud radiative effect *today* is net cooling (~ -20 W/m²), but the *feedback* (change with warming) is positive.",
+      "dispute_summary": "A very small number of contrarian scientists (notably Richard Lindzen, Roy Spencer) have historically argued for negative cloud feedback, primarily via the 'iris hypothesis' (Lindzen et al. 2001) or arguments that low-cloud cover increases with warming. These arguments have not withstood observational scrutiny: satellite data show low-cloud decrease in warming regions, and the iris mechanism is not supported by subsequent analyses. No major scientific body supports a net negative cloud feedback.",
+      "belief_origin": "The belief stems from: (1) Intuitive but incorrect reasoning: 'warming → more evaporation → more clouds → more reflection → cooling', confusing the current cloud radiative effect (cooling) with the feedback (response to warming). (2) Early IPCC reports (TAR, AR4) gave wide uncertainty ranges that *included* negative values, since narrowed. (3) The Lindzen 'iris hypothesis' (2001) received disproportionate media attention despite failing replication. (4) Climate-skeptic messaging amplifying outlier views. (5) Confusion between cloud *forcing* (cooling) and cloud *feedback* (positive).",
+      "dispute_credibility": 5.0,
+      "note": "A dispute_credibility of 5 reflects that while a handful of credentialed scientists have published dissenting views, the evidence against them is overwhelming and the dispute is not considered a live scientific controversy. The consensus is robust across observations, models, and theory."
+    }
+  },
+  "manifest": {
+    "task": "Clouds provide negative feedback",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:06:31.968328+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4209,
+        "output_tokens": 3427
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 297,
+          "output_tokens": 1006
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 730,
+          "output_tokens": 146
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 750,
+          "output_tokens": 523
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 883,
+          "output_tokens": 546
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 777,
+          "output_tokens": 697
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 772,
+          "output_tokens": 509
+        }
+      ]
+    }
+  }
+}

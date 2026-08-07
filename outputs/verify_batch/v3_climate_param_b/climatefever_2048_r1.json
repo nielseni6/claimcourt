@@ -1,0 +1,228 @@
+{
+  "claim_id": "climatefever_2048",
+  "label": null,
+  "result": {
+    "claim_id": 0,
+    "claim": "CO2 is a greenhouse gas but is clearly subordinate to water vapour and other more significant factors determining global climate.",
+    "verdict": "false",
+    "agreement": 0.8,
+    "mean_confidence": 92.5,
+    "votes": {
+      "false": 4,
+      "contested": 1
+    },
+    "checkability_votes": {
+      "well-established": 4,
+      "contested": 1
+    },
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "While water vapor contributes the most to the baseline natural greenhouse effect, climate science firmly establishes it as a temperature-dependent feedback rather than a primary forcing agent. The overwhelming scientific consensus (e.g., IPCC) identifies non-condensing greenhouse gases, primarily CO2, as the fundamental drivers or 'control knobs' of global climate change, refuting the claim that CO2's role is subordinate."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "While water vapour is the most abundant greenhouse gas and contributes the largest share of the natural greenhouse effect, it acts as a feedback (its concentration depends on temperature) rather than a primary forcing. CO2 is the principal non-condensing greenhouse gas that drives long-term climate change; the scientific consensus (e.g., IPCC) identifies it as the dominant factor in observed warming since the mid-20th century."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "While water vapor is the most abundant greenhouse gas and contributes the most to the natural greenhouse effect, it acts as a feedback mechanism rather than a forcing agent. Climate science establishes CO2 as the primary 'control knob' and dominant forcing agent driving modern global climate change."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 75.0,
+        "justification": "While water vapor is indeed the most abundant greenhouse gas and contributes the largest absolute greenhouse effect, the claim that CO2 is 'clearly subordinate' in determining global climate is contested. Mainstream climate science (IPCC) identifies CO2 as the primary driver of anthropogenic climate change, with water vapor acting primarily as a feedback that amplifies CO2-driven warming rather than initiating it. The claim conflates 'contribution to current greenhouse effect' with 'driver of climate change,' and credible sources disagree on this framing."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "While water vapor is the most abundant greenhouse gas and a major contributor to the natural greenhouse effect, the claim that CO2 is 'clearly subordinate' to it and other factors in determining global climate is false. CO2 is the primary control knob on Earth's climate on decadal to centennial timescales because it is a long-lived, well-mixed, non-condensable forcing agent, whereas water vapor acts as a rapid feedback that amplifies the warming initiated by CO2."
+      }
+    ],
+    "mode_decision": {
+      "route": "parametric",
+      "stage": 0,
+      "reasons": [
+        "mode=parametric"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "CO2 is a greenhouse gas but is clearly subordinate to water vapour and other more significant factors determining global climate.",
+    "verification_mode": "parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T19:58:25.587929+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 5,
+        "input_tokens": 1972,
+        "output_tokens": 4926
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 349,
+          "output_tokens": 127
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 361,
+          "output_tokens": 957
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 507,
+          "output_tokens": 511
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 378,
+          "output_tokens": 643
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier",
+          "calls": 1,
+          "input_tokens": 377,
+          "output_tokens": 2688
+        }
+      ]
+    }
+  }
+}

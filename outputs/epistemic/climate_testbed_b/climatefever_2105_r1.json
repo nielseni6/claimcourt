@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2105",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 5,
+    "claim": "Excess CO2 from human emissions has a long residence time of over 100 years",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate change skeptics who conflate molecular residence time with atmospheric adjustment time",
+      "Climate skeptics who argue the residence time is only 3-5 years by conflating individual molecular turnover with the net removal of excess mass.",
+      "Climate skeptics who argue the strict atmospheric residence time of a CO2 molecule is only ~3–5 years, though this conflates molecular turnover with perturbation lifetime",
+      "Climate skeptics who conflate molecular residence time (~4 years) with the adjustment time of excess CO2 mass",
+      "Climate skeptics who conflate molecular residence time (~4 years) with the perturbation lifetime of excess CO2 mass."
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptics who argue the residence time is only 3-5 years by conflating individual molecular turnover with the net removal of excess mass.",
+        "would_settle": "Clear distinction in terminology between molecular residence time and perturbation adjustment time, supported by existing carbon cycle models and isotopic data.",
+        "justification": "The physical fact that an excess pulse of CO2 takes centuries to millennia to be fully removed from the atmosphere is settled consensus science, even though the precise technical term for this macroscopic decay is 'adjustment time' rather than molecular 'residence time'."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptics who conflate molecular residence time (~4 years) with the adjustment time of excess CO2 mass",
+        "would_settle": "Already settled by carbon cycle models, IPCC assessments, and ocean carbonate chemistry (Revelle factor) showing excess CO2 persists for centuries to millennia",
+        "justification": "The claim's intended meaning — that anthropogenic CO2 excess remains in the atmosphere for over 100 years — is robustly supported by mainstream climate science; the dispute is purely semantic, confusing 'residence time' (molecular turnover) with 'adjustment time' (perturbation lifetime)."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Climate change skeptics who conflate molecular residence time with atmospheric adjustment time",
+        "would_settle": "Clear distinction between the residence time of an individual CO2 molecule (~4 years) and the adjustment time of the excess atmospheric CO2 pulse (centuries to millennia).",
+        "justification": "The physical reality that excess anthropogenic CO2 remains in the atmosphere for centuries to millennia is a settled scientific fact. The dispute is semantic, stemming from the conflation of individual molecule turnover rates with the net decay time of the total excess carbon mass."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Climate skeptics who argue the strict atmospheric residence time of a CO2 molecule is only ~3–5 years, though this conflates molecular turnover with perturbation lifetime",
+        "would_settle": "Carbon cycle models (e.g., Joos et al., Archer et al.) and observational studies of isotopic pulse tracers (14C, bomb-spike CO2) consistently show that ~20–30% of an excess CO2 pulse remains in the atmosphere after centuries, confirming the adjustment time exceeds 100 years",
+        "justification": "The underlying claim—that excess CO2 from human emissions persists in the atmosphere for over 100 years—is well-established by IPCC assessments, Earth system models, and ocean carbonate chemistry (Revelle factor). The only 'dispute' is semantic: 'residence time' technically refers to molecular turnover (~4 years), while the relevant quantity is the 'adjustment time' or 'perturbation lifetime' of the excess mass, which is indeed centuries to millennia. The substantive claim is true."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptics who conflate molecular residence time (~4 years) with the perturbation lifetime of excess CO2 mass.",
+        "would_settle": "A precise, universally adopted glossary distinguishing 'molecular residence time' from 'perturbation lifetime/adjustment time' in all public and educational communications.",
+        "justification": "The claim uses 'residence time' colloquially to mean the persistence of excess CO2, which climate science confirms is over 100 years (effective adjustment time). The dispute is purely semantic, not a refutation of the underlying carbon cycle physics."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Mainstream climate science, including IPCC Assessment Reports (AR5, AR6) and carbon cycle modeling (e.g., Archer et al., Joos et al.), strongly supports the premise that a pulse of excess CO2 persists in the atmosphere for centuries to millennia. While natural sinks absorb about 50% of a CO2 pulse within decades, roughly 20% to 30% remains for thousands of years. The 'adjustment time' or 'perturbation lifetime' of the excess CO2 mass is widely calculated to be hundreds of years, with an effective e-folding time well over 100 years.",
+      "dispute_summary": "The primary dispute stems from a semantic and physical conflation of terms. Critics (often climate skeptics) point out that the strict atmospheric 'residence time'—the average time an individual CO2 molecule remains in the air before exchanging with the ocean or biosphere—is only about 3 to 5 years. They argue this invalidates claims of a >100-year lifetime. However, mainstream science explicitly distinguishes between fast molecular turnover (residence time) and the slow net removal of the excess carbon mass (adjustment time), meaning the dispute relies on redefining the claim's terminology rather than refuting the underlying carbon cycle physics.",
+      "belief_origin": "The >100-year timeframe for excess CO2 originates from established ocean carbonate chemistry (the Revelle factor) and Earth System Models showing that ocean and terrestrial sinks saturate and slow down over time. The confusion arises because 'residence time' is the standard atmospheric chemistry term for molecular turnover (~4 years), while 'adjustment time' or 'perturbation lifetime' is the correct term for the decay of an excess mass pulse. Colloquial use of 'residence time' to mean 'how long the excess stays' bridges this gap, creating a persistent semantic battleground.",
+      "dispute_credibility": 20.0,
+      "note": "The claim is physically accurate regarding the persistence of the excess mass of CO2 (adjustment time), but uses the term 'residence time' in a way that is technically imprecise according to strict atmospheric chemistry definitions. A careful expert would recognize the physical truth of the claim while noting the semantic vulnerability that critics exploit."
+    }
+  },
+  "manifest": {
+    "task": "Excess CO2 from human emissions has a long residence time of over 100 years",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:06:05.980322+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4248,
+        "output_tokens": 6330
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 307,
+          "output_tokens": 2812
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 740,
+          "output_tokens": 151
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 754,
+          "output_tokens": 715
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 891,
+          "output_tokens": 813
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 782,
+          "output_tokens": 428
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 774,
+          "output_tokens": 1411
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "claim_id": "climatefever_2040",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 1,
+    "claim": "Any action by Australia to reduce emissions of fossil fuels would not help to protect the reef unless there is an effective international agreement by major emitters.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate policy experts, reef scientists, Australian Academy of Science, Climate Council, IPCC WG3, and international legal scholars dispute the claim's absolute framing. They argue Australia's scope 3 (exported) fossil fuel emissions are ~3x domestic emissions, giving its export policy outsized global leverage; the Paris Agreement (which Australia has joined) constitutes an existing international framework; unilateral action drives technology cost curves and normative pressure; and local reef management (water quality, fishing, crown-of-thorns control) is within Australia's control and buys resilience time.",
+      "Climate policy experts, reef scientists, and environmental organizations who argue that Australia's exported fossil fuel emissions give it outsized global leverage, that the Paris Agreement already constitutes an effective international framework, and that unilateral domestic action drives down technology costs and establishes necessary normative pressure.",
+      "Climate policy experts, reef scientists, and international legal scholars argue that Australian action has outsized leverage through fossil fuel exports, technology cost reductions, and normative pressure, and that the Paris Agreement already constitutes an effective international agreement.",
+      "Climate policy experts, reef scientists, international legal scholars, the Climate Council, the Australian Academy of Science, and IPCC WG3, who argue that (a) Australia's exported fossil fuel emissions are roughly 3x its domestic emissions, giving it outsized global leverage; (b) the Paris Agreement already constitutes an effective international agreement with near-universal participation, partially meeting the claim's condition; (c) unilateral action drives down technology costs and sets normative pressure; and (d) local reef management (water quality, crown-of-thorns control) buys resilience time independent of global action.",
+      "reef scientists, climate policy experts, and environmental organizations such as the Australian Conservation Foundation"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Climate policy experts, reef scientists, and environmental organizations who argue that Australia's exported fossil fuel emissions give it outsized global leverage, that the Paris Agreement already constitutes an effective international framework, and that unilateral domestic action drives down technology costs and establishes necessary normative pressure.",
+        "would_settle": "A definitive scientific and economic consensus on the exact marginal impact of Australia's unilateral domestic and export emission reductions on global temperature trajectories, alongside a universally accepted legal and policy definition of what constitutes an 'effective international agreement'.",
+        "justification": "The claim is a highly contested political and policy argument rather than a settled scientific fact. While Australia's domestic emissions are a small fraction of the global total, experts strongly dispute the conclusion that unilateral action is futile, pointing to the impact of Australia's massive fossil fuel exports, the existence of the Paris Agreement, and the role of national leadership in driving global climate ambition.",
+        "cited_items": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Climate policy experts, reef scientists, Australian Academy of Science, Climate Council, IPCC WG3, and international legal scholars dispute the claim's absolute framing. They argue Australia's scope 3 (exported) fossil fuel emissions are ~3x domestic emissions, giving its export policy outsized global leverage; the Paris Agreement (which Australia has joined) constitutes an existing international framework; unilateral action drives technology cost curves and normative pressure; and local reef management (water quality, fishing, crown-of-thorns control) is within Australia's control and buys resilience time.",
+        "would_settle": "A definitive resolution would require: (1) integrated assessment modeling quantifying the marginal impact of Australian domestic and export emission reductions on Great Barrier Reef outcomes under various global cooperation scenarios; (2) legal clarification of whether the Paris Agreement meets the claim's 'effective international agreement' threshold; (3) attribution studies separating local management effects from global warming effects on reef trajectories.",
+        "justification": "The claim's geophysical premise (global warming drives reef degradation) is well-established, but its policy conclusion — that Australian action provides zero protection absent a fully effective global deal — is actively contested by credible experts who identify multiple pathways (scope 3 emissions, technology leadership, local management, normative influence) through which Australian action materially affects reef outcomes even under imperfect global cooperation.",
+        "cited_items": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "reef scientists, climate policy experts, and environmental organizations such as the Australian Conservation Foundation",
+        "would_settle": "a consensus scientific and economic analysis establishing whether unilateral Australian emissions reductions and fossil fuel policy decisions can measurably influence Great Barrier Reef survival outcomes independent of a global agreement",
+        "justification": "The claim is a subject of intense political and scientific debate; proponents argue Australia's small share of global emissions limits its direct impact, while opponents point to the direct ecological damage of domestic fossil fuel projects and Australia's global policy leverage.",
+        "cited_items": [
+          3,
+          9
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 60.0,
+        "disputed_by": "Climate policy experts, reef scientists, international legal scholars, the Climate Council, the Australian Academy of Science, and IPCC WG3, who argue that (a) Australia's exported fossil fuel emissions are roughly 3x its domestic emissions, giving it outsized global leverage; (b) the Paris Agreement already constitutes an effective international agreement with near-universal participation, partially meeting the claim's condition; (c) unilateral action drives down technology costs and sets normative pressure; and (d) local reef management (water quality, crown-of-thorns control) buys resilience time independent of global action.",
+        "would_settle": "A definitive IPCC or comparable scientific assessment quantifying the marginal contribution of Australian fossil fuel policy (including export policy) to global temperature trajectories and GBR outcomes, combined with a clear legal/policy determination of whether the Paris Agreement framework satisfies the 'effective international agreement' condition in the claim.",
+        "justification": "The geophysical premise that Australia's ~1% share of global annual emissions cannot alone alter the global temperature trajectory driving GBR bleaching is well-supported by IPCC AR6 and climate economics. However, the policy conclusion that Australian action is therefore futile absent a new 'effective international agreement' is genuinely contested: experts dispute both the necessity condition (Paris Agreement arguably already meets it) and the sufficiency of the framing (Australian export policy has outsized leverage, and local management provides independent reef benefits). The dossier itself is too thin to resolve this, but the dispute map and items [3], [6], [7], [9] reflect the contested policy debate.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          6,
+          7,
+          9
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Climate policy experts, reef scientists, and international legal scholars argue that Australian action has outsized leverage through fossil fuel exports, technology cost reductions, and normative pressure, and that the Paris Agreement already constitutes an effective international agreement.",
+        "would_settle": "A comprehensive assessment by an authoritative body like the IPCC or a peer-reviewed study quantifying the marginal impact of Australia's unilateral emission reductions on global temperature and reef health, considering both domestic and exported emissions, under various international agreement scenarios.",
+        "justification": "The claim is contested: while Australia's domestic emissions are a small fraction of the global total, experts disagree on whether unilateral action can indirectly protect the reef by influencing global policy, technology, and fossil fuel markets. The evidence dossier lacks authoritative sources to resolve this debate.",
+        "cited_items": []
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The geophysical basis for the claim is supported by IPCC assessments (AR6 WG1, WG2) and coral reef science: the Great Barrier Reef's primary threat is global ocean warming driven by cumulative global CO2 emissions. Australia contributes ~1% of global annual emissions; its domestic reductions alone cannot measurably alter the global temperature trajectory that drives mass bleaching. The collective-action nature of climate mitigation is a core finding of climate economics (e.g., Nordhaus, Stern) and the UNFCCC process. Australian government intergenerational reports and Productivity Commission analyses have noted that unilateral abatement has negligible direct effect on global climate outcomes without reciprocal action.",
+      "dispute_summary": "Climate policy experts, reef scientists, and international legal scholars dispute the policy conclusion drawn from the geophysical fact. They argue: (1) Australia's exported fossil fuel emissions (scope 3) are ~3x its domestic emissions, so Australian policy on fossil fuel exports has outsized global leverage; (2) the Paris Agreement already constitutes an 'effective international agreement' with near-universal participation, making the claim's condition partially met; (3) unilateral action drives technology cost curves (e.g., solar PV, batteries) and establishes normative pressure; (4) local reef management (water quality, fishing, crown-of-thorns control) is entirely within Australia's control and buys resilience time; (5) 'carbon leakage' risks are manageable with border carbon adjustments. The Climate Council, Australian Academy of Science, and IPCC WG3 emphasize that developed-economy leadership is essential for global ambition.",
+      "belief_origin": "The claim originated in Australian political discourse (late 1990s onward) as a 'carbon leakage' and 'economic competitiveness' argument against the Kyoto Protocol and later domestic carbon pricing. It was amplified by fossil fuel industry groups (e.g., Minerals Council of Australia) and conservative think tanks (IPA, CIS) using the '1% of global emissions' statistic to frame domestic action as futile. The rhetoric persists despite the Paris Agreement's adoption because it serves as a 'delay' discourse: acknowledging the problem while rejecting proportionate national responsibility.",
+      "dispute_credibility": 35.0,
+      "note": "The claim conflates a geophysical truth (global warming requires global mitigation) with a contested policy inference (Australia should wait for others). Expert consensus holds that Australia's high per-capita emissions, fossil fuel export role, and capacity for leadership create obligations to act irrespective of full global coordination. The dispute credibility is low for the policy conclusion but the underlying collective-action problem is real."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "Australia fossil fuel emissions reduction impact Great Barrier Reef",
+        "does unilateral Australia emissions reduction help reef without international agreement",
+        "Australia emissions reduction reef protection ineffective without global agreement",
+        "Australia unilateral climate action reef protection debunked",
+        "Any action by Australia to reduce emissions of fossil fuels would not help to protect the reef unless there is an effective international agreement by major emitters. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:27:35.294888+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Australia",
+          "title": "Australia",
+          "tier": "A",
+          "text": "Australia - Wikipedia Jump to content Coordinates : 25°S 133°E ﻿ / ﻿ 25°S 133°E ﻿ / -25; 133 From Wikipedia, the free encyclopedia Country in Oceania This article is about the country. For the continent, see Australia (continent) . For other uses, see Australia (disambiguation) . Not to be confused with Australasia , Austrasia , or Austria . Commonwealth of Australia Flag Coat of arms Anthem: \" Advance Australia Fair \" [ N 1 ] Show globe (Australian states and territories) Show territories with boundaries of Australia's exclusive economic zone Commonwealth of Australia External territories of Australia Capital Canberra 35°18′29″S 149°07′28″E ﻿ / ﻿ 35.30806°S 149.12444°E ﻿ / -35.30806; 149.12444 Largest city Sydney (metropolitan) Melbourne (urban) [ N 2 ] National language English Religion ( 2021 ) [ 4 ] 43.9% Christianity 38.9% no religion 3.2% Islam 2.7% Hinduism 2.4% Buddhism 1.7% other 7.2% unanswered [ N 3 ] Demonyms Australian Aussie (colloquial) [ N 4 ] [ 5 ] [ 6 ] Government Federal parliamentary constitutional monarchy • Monarch Charles III • Governor-General Sam Mostyn • Prime Minister Anthony Albanese Legislature Parliament • Upper house Senate • Lower house House of Representatives Independence from the United Kingdom • Federation 1 January 1901 • Balfour Declaration 15 November 1926 • Statute of Westminster Adoption Act 9 October 1942 • Australia Acts 3 March 1986 Area • Total 7,688,287 km 2 (2,968,464 sq mi) [ 7 ] [ 8 ] [ 9 ] ( 6th ) • Water (%) 1.79 (2015) [ 7 ] Population • 2025 (September) estimate 27,724,744 [ 10 ] ( 54th ) • 2021 census 25,890,773 [ 11 ] • Density 3.7/km 2 (9.6/sq mi) ( 237th ) GDP ( PPP ) 2026 estimate • Total $2.099 trillion [ 12 ] ( 22nd ) • Per capita $74,755 [ 12 ] ( 26th ) GDP (nominal) 2026 estimate • Total $2.124 trillion [ 12 ] ( 12th ) • Per capita $75,648 [ 12 ] ( 13th ) Gini (2020) 32.4 [ 13 ] medium inequality HDI (2023) 0.958 [ 14 ] very high ( 7th ) Currency Australian dollar ( $ ) ( AUD ) Time zone UTC +8; +9.5; +10 ( AWST, ACST, AEST [ N 5 ] ) • Summer ( DST ) UTC +10.5; +11 ( ACDT, AEDT [ N 5 ] ) DST not observed in Qld, WA and NT Date format dd / mm / yyyy [ 15 ] Calling code +61 ISO 3166 code AU Internet TLD .au Australia , officially the Commonwealth of Australia , is a country comprising the mainland of the Australian continent , the island of Tasmania and numerous smaller islands . [ N 6 ] It has a land area of 7,688,287 km 2 (2,968,464 sq mi) , making it the sixth-largest country in the world , and is the world's flattest and driest inhabited continent. It is a megadiverse country , and its size gives it a wide variety of landscapes and climates , including deserts in the interior and tropical rainforests along the coast. The ancestors of Aboriginal Australians began arriving from Southeast Asia 50,000 to 65,000 years ago, during the Last Glacial Period . By the time of British settlement, Aboriginal Australians spoke more than 250 distinct languages and had one of the oldest living cultures in the world. [ 17 ] Australia's written history commenced with Dutch exploration of most of the coastline in the 17th century. British colonisation began in 1788 with the establishment of the penal colony of New South Wales . By the mid-19th century, most of the continent had been explored by European settlers and five additional self-governing British colonies were established, each gaining responsible government by 1890. The colonies federated in 1901, forming the Commonwealth of Australia. This continued a process of increasing autonomy from the United Kingdom, highlighted by the Statute of Westminster Adoption Act 1942 , and culminating in the Australia Act 1986 . Australia is a parliamentary democracy with a constitutional monarchy , and a federation comprising six states and ten territories . Its population of almost 29 million is highly urbanised and heavily concentrated on the eastern seaboard. [ 18 ] Canberra is the nation's capital, while its most populous cities are Sydney and Melbourne , each with a population of more than five million. Australia's culture is diverse, and the country has one of the highest foreign-born populations in the world . It has a highly developed economy and one of the highest per capita incomes globally . Its abundant natural resources and well-developed international trade relations are crucial to the country's economy . It ranks highly for quality of life, health , education , economic freedom, civil liberties and political rights. Australia is a middle power , and has the world's thirteenth-highest military expenditure . It is a member of international groups including: the United Nations , the G20 , the OECD , the World Trade Organization , Asia-Pacific Economic Cooperation , the Pacific Islands Forum , the Pacific Community and the Commonwealth of Nations . Australia also participates in the defence, intelligence and security alliances ANZUS , AUKUS and Five Eyes . It is a major non-NATO ally of the United States. Etymology Main article: Name of Australia The name Australia (pronounced / ə ˈ s t r eɪ l i ə / in Australian English ) [ 19 ] is derived from the Latin Terra Australis Incognita ( ' unknown southern land ' ), a name used for a hypothetical continent in the Southern Hemisphere since ancient times. [ 20 ] Several 16th-century cartographers used the word Australia on maps, but not to identify modern Australia. [ 21 ] When the Dutch began visiting and mapping Australia in the 17th century, they called the continent New Holland . The name Australia was popularised by the explorer Matthew Flinders , who circumnavigated the continent in 1803. However, when his account of his voyage was published in 1814, the name Terra Australis was used. [ 20 ] Governor of New South Wales Lachlan Macquarie officially recommended the name Australia to replace New Holland in December 1817. The British Admiralty adopted the name in 1824, and the British Parliament used it in legislation in 1828. [ 20 ] The United ",
+          "sha256_10": "198f125894",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.dcceew.gov.au/climate-change/international-climate-action",
+          "title": "International climate action - DCCEEW",
+          "tier": "A",
+          "text": "## Top navigation main. ## AWE Main. Department of Climate Change, Energy, Enviroment and Water. ## Sidebar first - EN - Climate change international commitments. ## The Paris Agreement. Australia is party to the Paris Agreement which came into force in 2016. It was a major step forward in international efforts to address climate change. The Paris Agreement aims to strengthen the global response to the threat of climate change by:. ## Nationally Determined Contributions. Australia’s 2035 emissions reduction target and implementation of our Net Zero Plan and sector plans will continue to grow our economy, strengthen our industrial competitiveness, and safeguard the health and wellbeing of Australians. Australia’s previous NDC included an emissions reduction target for up to 2030. ### NDC Investment Blueprint. We work with the Department of Foreign Affairs and Trade to negotiate and meet Australia’s obligations under the Paris Agreement. Partnerships are in place with:. ## Footer. DCCEEW footer 06.02.2024. We pay our respects to their Elders past and present.",
+          "sha256_10": "dddd4b38f4",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climatechangeauthority.gov.au/targets-and-progress-review-issues-paper",
+          "title": "Targets and Progress Review Issues Paper",
+          "tier": "A",
+          "text": "Australia's covered emissions exceed the cap, Australia will import international units rather than reduce more emissions domestically.",
+          "sha256_10": "a58f3c7b65",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10958753",
+          "title": "Fuelling the climate and science ‘denial machine’ on social media: A case study of the Great Barrier Reef’s 2021 ‘in danger’ recommendation on Twitter, YouTube and Facebook",
+          "tier": "A",
+          "text": "Fuelling the climate and science ‘denial machine’ on social media: A case study of the Great Barrier Reef’s 2021 ‘in danger’ recommendation on Twitter, YouTube and Facebook - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Public Underst Sci . 2023 Oct 26;33(3):270–289. doi: 10.1177/09636625231202117 Fuelling the climate and science ‘denial machine’ on social media: A case study of the Great Barrier Reef’s 2021 ‘in danger’ recommendation on Twitter, YouTube and Facebook Carly Lubicz-Zaorski Carly Lubicz-Zaorski 1 Queensland University of Technology, Australia; James Cook University, Australia Find articles by Carly Lubicz-Zaorski 1, ✉ , Maxine Newlands Maxine Newlands Find articles by Maxine Newlands , Theresa Petray Theresa Petray 2 James Cook University, Australia Find articles by Theresa Petray 2 Author information Article notes Copyright and License information 1 Queensland University of Technology, Australia; James Cook University, Australia 2 James Cook University, Australia ✉ Carly Lubicz-Zaorski, Digital Media Research Centre, Queensland University of Technology, Kelvin Grove, QLD 4059, Australia. Email: carly.lubicz@hdr.qut.edu.au Issue date 2024 Apr. © The Author(s) 2023 This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License ( https://creativecommons.org/licenses/by-nc/4.0/ ) which permits non-commercial use, reproduction and distribution of the work without further permission provided the original work is attributed as specified on the SAGE and Open Access pages ( https://us.sagepub.com/en-us/nam/open-access-at-sage ). PMC Copyright notice PMCID: PMC10958753 PMID: 37882500 Abstract Australian climate policy has been stifled by a network of free-market and extractive industry-advocating actors, yet there is little empirical evidence to show how these actors and information flows behave in online communication spaces during Australian environmental conflicts. Focusing on the UNESCO 2021 ‘in danger’ recommendation for the Great Barrier Reef for 6 weeks, this mixed-methods study of Twitter, Facebook and YouTube uses social network analysis, including cluster analysis and in-depth close reading. We find that a small, yet significant, mix of ideologically aligned partisan actors are fuelling the ‘denial machine’ in Australia by co-opting a scientific report’s findings to argue that the Great Barrier Reef has recovered, and to contest the need for climate action. This article offers insights into the central actors and tactics that could erode public support for Australian climate policy, with similarities to strategies already established in the United States. It also contributes to furthering multi-platform analyses. Keywords: Australian politics, climate change, environmental communications, Great Barrier Reef, media and science, multi-platform analysis, science communication, social media, social network analysis 1. Introduction to denial machines Communicating even small amounts of scientific uncertainty impacts an audience’s likelihood to support environmental policy ( Aklin and Urpelainen, 2014 ). This understanding has cemented ‘manufacturing’ scientific doubt and controversy as a tried and tested tactic enlisted by actors like free-market thinktanks, extractive industry, contrarian scientists, conservative media and politicians, alternative media/bloggers and lobby groups to derail policies they perceive as economically or ideologically damaging ( Ceccarelli, 2011 ; Oreskes and Conway, 2010 ). These actors are part of a climate ‘denial machine’ ( Dunlap and McCright, 2011 : 144, following Begley, 2007 ), working to undermine climate-related regulation, even if their efforts are not explicitly coordinated and their claims and tactics differ. While this interplay is documented in the United States ( Coan et al., 2021 ; Dunlap and Brulle, 2020 ; Ekberg et al., 2022 ), there is less empirical work mapping these interactions in social media networks within the Australian context during climate change discussions, particularly across multiple communications platforms ( Pearce et al., 2019 ). It is important to understand these interplays in Australia given its history of ‘climate wars’ where a network of pro-fossil fuel and anti-regulation advocates have played a key role in delaying, weakening and repealing climate policy ( Wilkinson, 2020 ). Our research addresses this gap by studying an Australia-centric, yet globally relevant, mediatised environmental conflict event ( Hutchins and Lester, 2015 ): UNESCO’s 2021 recommendation to list the Great Barrier Reef as ‘in danger’. Given the prominence of contemporary communication networks as key sites of knowledge formation, contestation and power ( Castells, 2013 ), interactions were mapped across Twitter (now ‘X’), YouTube and Facebook to understand the central actors in these discussions and what and how information was being furthered in online news-sharing spaces. We found that a scientific report about the Reef’s health that was released in the lead up to the ‘in danger’ decision was reframed and co-opted by a small but significant group of conservative partisan actors to argue that the Reef had recovered, diminishing the need for climate-related action and policy. We find this is consistent with tactics deployed by an established ‘denial machine’ in the United States. We recognise that while this term may",
+          "sha256_10": "751b53ea7e",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://kids.nationalgeographic.com/geography/countries/article/australia",
+          "title": "Australia Country Profile",
+          "tier": "C",
+          "text": "Australia Country Profile - National Geographic Kids | National Geographic Kids Skip to content Search Shop Games Quizzes Personality Quizzes Puzzles Action Funny Fill-In Videos Amazing Animals Weird But True! Party Animals Try This! Animals Mammals Birds Prehistoric Reptiles Amphibians Invertebrates Fish Explore More Magazine history Science Space U.S. States Weird But True! Subscribe menu Koalas are marsupials, related to kangaroos. Koalas are marsupials, related to kangaroos. Photograph by Siu Man Lui, Dreamstime GEOGRAPHY Please be respectful of copyright. Unauthorized use is prohibited. Australia is the only country in the world that covers an entire continent. It is one of the largest countries on Earth. Although it is rich in natural resources and has a lot of fertile land, more than one-third of Australia is desert. Most Australian cities and farms are located in the southwest and southeast, where the climate is more comfortable. There are dense rain forests in the northeast. The famous outback (remote rural areas) contains the country's largest deserts, where there are scorching temperatures, little water, and almost no vegetation. Running around the eastern and southeastern edge of Australia is the Great Dividing Range. This 2,300-mile (3,700-kilometer) stretch of mountain sends water down into Australia's most important rivers and the Great Artesian Basin, the largest groundwater source in the world. Map created by National Geographic Maps PEOPLE & CULTURE Australia is one of the world's most ethnically diverse nations. Nearly a quarter of the people who live in Australia were born in other countries. They come from the United Kingdom and other European countries, but also from China , Vietnam , North Africa, and the Middle East. Australia's warm, sunny climate and abundance of open spaces gives the population a love of the outdoors. The people are also passionate about sports, including swimming, surfing, sailing, tennis, soccer, cricket, rugby, and their own invention, Australian rules football. NATURE Australia's ecosystem is an unusual one because of its remote location. As a result, there are many animal species that occur here and nowhere else in the world, such as the platypus , kangaroo , echidna, and koala . Australia has 516 national parks to protect its unique plants and animals. One of Australia's most amazing sites rises like an enormous whale's back from a flat red-soil desert called the Red Center. This site is called Uluru, and it is a sacred natural formation at the heart of the country. Rising 1,100 feet (335 meters) tall, it is the largest rock in the world! Australia is home to many of the deadliest species of animals on the planet. There are 36 species of poisonous funnel-web spiders in eastern Australia. There are also 20 types of venomous snakes, including the taipan, which attacks without warning and bites repeatedly, killing its victim in minutes. There are several types of rain forests in Australia. Tropical rain forests, mainly found in the northeast, are the richest in plant and animal species. Subtropical rain forests are found near the mid-eastern coast, and broadleaf rain forests grow in the southeast and on the island of Tasmania. GOVERNMENT As a commonwealth of the United Kingdom, Australia's head of state is the British monarch. Many Australians think the country should end its ties to Britain and become a republic. In a vote in 1999, Australians decided against separating from the UK, but the vote was close, and the debate continues. Australia is an important exporter of agricultural goods like wool, wheat, beef, fruit, and wine. The country is also rich in minerals and metals and is the world's fourth largest producer of gold. HISTORY Aboriginal people arrived in Australia about 50,000 years ago. They may have traveled from Asia across land bridges that were exposed when sea levels were lower. The hardy Aborigines have learned to live in the harsh conditions of the outback. Dutch explorers first landed in Australia in 1606, and the British began to settle there in 1788. Many settlers were criminals sent to live in Australia as punishment. For a short time, the newcomers lived peacefully with the Aboriginal people. But soon, fighting broke out over who owned the land. In 1851, gold was discovered in Australia. A rush to find riches brought thousands of new immigrants, and by 1859, six separate colonies existed. In 1901, these colonies joined to form a British commonwealth. Watch \"Destination World\" Watch \"Destination World\" Now Playing 2:40 Africa Up Next 2:47 Antarctica Now Playing 2:38 Asia Now Playing 2:55 Australia Now Playing 3:14 Europe Now Playing 3:19 North America Now Playing 2:42 South America More to explore Countries U.S. states and territories facts and photos Get facts and photos of the U.S. states and territories, and the District of Columbia. Habitats Learn about the different natural environments of plants and animals. Destination World Our Earth is amazing! It’s made up of 7 huge landmasses called continents and each one is unique from the others. From the deserts of Africa to mega cities of Asia, watch as we explore the coolest places and most interesting facts about each of our continents. Legal Terms of Use Privacy Policy Your California Privacy Rights Children's Online Privacy Policy Interest-Based Ads About Nielsen Measurement Do Not Sell My Info Our Sites National Geographic National Geographic Education Shop Nat Geo Customer Service Join Us Subscribe Manage Your Subscription © 1996–2015 National Geographic Society © 2015–2026 National Geographic Partners, LLC",
+          "sha256_10": "58cba3dc1f",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.britannica.com/place/Australia",
+          "title": "Australia | History, Cities, Population, Capital, Map, & Facts",
+          "tier": "C",
+          "text": "Map showing the country of Australia divided into its states and territories with major cities and surrounding bodies of water, including the Indian Ocean, Coral Sea, Tasman Sea, and Pacific Ocean. Flags of all countries of the world. Grouping of various country flags on a world map. ### What is the capital of Australia? The capital of Australia is Canberra, located in the southeast between the larger cities of Sydney and Melbourne. Australia is also one of the largest countries in the world. Australia is separated from Indonesia to the northwest by the Timor and Arafura seas, from Papua New Guinea to the northeast by the Coral Sea and the Torres Strait, from the Coral Sea Islands Territory by the Great Barrier Reef, from New Zealand to the southeast by the Tasman Sea, and from Antarctica in the far south by the Indian Ocean.",
+          "sha256_10": "87f09be329",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/larissawaters/posts/you-cant-save-the-great-barrier-reef-by-making-climate-change-worse-its-that-sim/676269937198719",
+          "title": "You can't save the Great Barrier Reef by making climate change worse",
+          "tier": "C",
+          "text": "Larissa Waters - You can’t save the Great Barrier Reef by...",
+          "sha256_10": "2fefa2430a",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/AustralianConservationFoundation/posts/thats-a-wrap-on-cop30-in-the-closing-days-australia-signed-a-voluntary-pledge-to/1244941850999799",
+          "title": "That's a wrap on COP30. In the closing days, Australia signed a voluntary ...",
+          "tier": "C",
+          "text": "That’s a wrap on COP30. In the closing days, Australia signed a voluntary pledge to transition out of fossil fuels – a welcome step. BUT when the real negotiations kicked off, Australia was missing. Our Pacific neighbours, Torres Strait communities and farmers are already living climate-fuelled heat, fires and floods. They need leadership that shows up when it counts. And without a global deal to end deforestation, the forests that protect our climate and wildlife remain at risk. Australia can’t talk big, then disappear. Nature deserves better. 🌏🔥🌱✊ | Australian Conservation Foundation",
+          "sha256_10": "f973f681b5",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/australian/comments/1k10140/australias_next_government_may_be_great_barrier",
+          "title": "Australia's next government may be Great Barrier Reef's ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/AustralianConservationFoundation/posts/with-new-and-shocking-evidence-the-acf-has-launched-a-new-legal-intervention-for/1312385464255437",
+          "title": "With new and shocking evidence, the ACF has launched a new legal ...",
+          "tier": "C",
+          "text": "With new and shocking evidence, the ACF has launched a new legal intervention for Minister Watt to reconsider the scope of his environmental assessment of Woodside’s Browse offshore gas project. The burning of gas from this project alone will result in the death of approximately 29.35 million individual coral colonies in every future mass bleaching event on the Great Barrier Reef. There’s been six mass bleaching events in the last 10 years. And as our climate heats, mass bleaching events are predicted to happen more often. You do the maths Minister Watt – that’s a lot of dead coral. The Minister is legally required to consider this request. If it is deemed valid, he will be compelled to consider this new evidence. Environmental Justice Australia is representing ACF in this matter. We’ll keep you posted on the outcome. | Australian Conservation Foundation",
+          "sha256_10": "293ab11f0c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.wqad.com/article/news/nation-world/australia-against-endangered-barrier-reef-status/507-abbaf0cd-f994-43f4-83e9-3fe7dd607b8a",
+          "title": "Australia to argue against UNESCO endangered Barrier Reef status",
+          "tier": "C",
+          "text": "The minor Greens party, which wants Australia to slash its emissions by 75% by the end of the decade, called for the government to do more to",
+          "sha256_10": "2a2c5b8d65",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.edo.org.au/2025/09/18/briefing-note-australias-new-emissions-target-falls-short-of-australias-international-obligations-and-what-the-science-says-is-needed",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://earthjustice.org/press/2020/australias-failure-to-protect-great-barrier-reef-prompts-demand-for-un-action",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2025-07-26/un-climate-case-puts-australian-fossil-fuel-industry-on-notice/105558100",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Any action by Australia to reduce emissions of fossil fuels would not help to protect the reef unless there is an effective international agreement by major emitters.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:28:04.564107+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 32249,
+        "output_tokens": 7493
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 322,
+          "output_tokens": 1323
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6123,
+          "output_tokens": 1281
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6496,
+          "output_tokens": 1094
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6082,
+          "output_tokens": 1229
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6646,
+          "output_tokens": 1295
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6465,
+          "output_tokens": 1176
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 115,
+          "output_tokens": 95
+        }
+      ]
+    }
+  }
+}

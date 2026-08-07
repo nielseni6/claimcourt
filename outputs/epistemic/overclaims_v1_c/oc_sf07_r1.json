@@ -1,0 +1,256 @@
+{
+  "claim_id": "oc_sf07",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 14,
+    "claim": "Homeopathic remedies are effective beyond placebo.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Homeopathic practitioners, advocacy groups, and niche researchers",
+      "Homeopathic practitioners, patient advocacy groups, and a small number of researchers publishing in niche journals.",
+      "Homeopathic practitioners, some patient advocacy groups, and a small number of researchers publishing in niche journals",
+      "Homeopathic practitioners, some patient advocacy groups, and a small number of researchers publishing in niche journals who cite low-quality trials, in vitro experiments on ultra-high dilutions, and the concept of 'water memory' — none of which withstand mainstream scientific scrutiny.",
+      "homeopathic practitioners, some patient advocacy groups, and a small number of researchers publishing in niche journals"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Homeopathic practitioners, some patient advocacy groups, and a small number of researchers publishing in niche journals",
+        "would_settle": "High-quality, large-scale, independently replicated randomized controlled trials demonstrating efficacy beyond placebo, alongside a plausible biophysical mechanism",
+        "justification": "Extensive systematic reviews, meta-analyses, and consensus statements from major global scientific and medical bodies have conclusively determined that homeopathic remedies perform no better than placebos. The claim is thoroughly debunked and lacks any credible mainstream scientific support."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "homeopathic practitioners, some patient advocacy groups, and a small number of researchers publishing in niche journals",
+        "would_settle": "already settled by numerous systematic reviews, meta-analyses, and consensus statements from major scientific and medical bodies worldwide",
+        "justification": "The overwhelming scientific consensus from rigorous systematic reviews and major health organizations concludes that homeopathic remedies have no effect beyond placebo; the remaining dispute originates from non-credible sources citing methodologically flawed studies."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Homeopathic practitioners, advocacy groups, and niche researchers",
+        "would_settle": "Replicable, high-quality, large-scale randomized controlled trials showing efficacy beyond placebo, along with a plausible physical mechanism.",
+        "justification": "Extensive systematic reviews and meta-analyses by major scientific and medical organizations worldwide have consistently concluded that homeopathic remedies perform no better than placebos."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Homeopathic practitioners, some patient advocacy groups, and a small number of researchers publishing in niche journals who cite low-quality trials, in vitro experiments on ultra-high dilutions, and the concept of 'water memory' — none of which withstand mainstream scientific scrutiny.",
+        "would_settle": "The question is already settled by multiple systematic reviews and meta-analyses of randomized controlled trials (e.g., NHMRC 2015, Cochrane reviews, Shang et al. 2005 Lancet meta-analysis) showing no reliable effect beyond placebo, combined with the absence of a plausible mechanism. No further study is needed; the burden of proof has been decisively unmet.",
+        "justification": "The claim is settled and false. Systematic reviews, meta-analyses, and major scientific/medical bodies (NHMRC, UK House of Commons Science and Technology Committee, EASAC) have consistently concluded that homeopathy performs no better than placebo. The remaining 'dispute' originates from non-credible sources and does not represent genuine scientific disagreement."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Homeopathic practitioners, patient advocacy groups, and a small number of researchers publishing in niche journals.",
+        "would_settle": "Large-scale, multi-center, independently replicated randomized controlled trials demonstrating a specific effect beyond placebo for any condition, accompanied by a plausible, validated physical mechanism for 'water memory' or extreme dilution effects.",
+        "justification": "The claim is settled false. Multiple high-quality systematic reviews and major scientific bodies worldwide have concluded there is no reliable evidence that homeopathy outperforms placebo, and the proposed mechanisms violate fundamental principles of physics and chemistry."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "No credible support exists. Systematic reviews and meta-analyses of randomized controlled trials consistently find no reliable evidence that homeopathic remedies produce effects beyond placebo. Major scientific and medical bodies, including the National Health and Medical Research Council (NHMRC) of Australia, the UK House of Commons Science and Technology Committee, and the European Academies' Science Advisory Council, have concluded that homeopathy is not effective for any health condition.",
+      "dispute_summary": "The dispute comes from homeopathic practitioners, some patient advocacy groups, and a small number of researchers who publish in niche journals. They point to a minority of low-quality trials with positive results, often citing in vitro experiments on ultra-high dilutions or disputed concepts like 'water memory'. This evidence is not accepted by the mainstream scientific community due to fundamental flaws: lack of plausible mechanism, failure to replicate, publication bias, and methodological weaknesses.",
+      "belief_origin": "Belief originates from several factors: personal anecdotes of recovery after homeopathic treatment (confusing correlation with causation, natural disease resolution, or regression to the mean); the lengthy, empathetic consultations typical of homeopathy, which can provide a strong placebo response; historical use predating modern scientific medicine; and active promotion by a global industry. The claim persists despite overwhelming negative evidence because of motivated reasoning and distrust of conventional medicine.",
+      "dispute_credibility": 5.0,
+      "note": "The scientific consensus is that homeopathy's proposed mechanisms violate fundamental laws of physics and chemistry, and the clinical evidence does not overcome this implausibility. The disputing side's case is considered frivolous denial of settled fact by the overwhelming majority of expert reviewers."
+    }
+  },
+  "manifest": {
+    "task": "Homeopathic remedies are effective beyond placebo.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T22:18:27.880771+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3565,
+        "output_tokens": 2234
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 281,
+          "output_tokens": 339
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 612,
+          "output_tokens": 147
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 619,
+          "output_tokens": 439
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 769,
+          "output_tokens": 415
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 639,
+          "output_tokens": 556
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 645,
+          "output_tokens": 338
+        }
+      ]
+    }
+  }
+}

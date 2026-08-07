@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c04",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 8,
+    "claim": "Minimum-wage increases cause significant job losses.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A large body of empirical labor economists (including Card, Krueger, Dube, and Reich) and research institutions who find null or negligible employment effects using border-discontinuity and other modern causal inference designs.",
+      "Card & Krueger (1994), Dube, Lester & Reich (2016), Cengiz et al. (2019, 2021), and the monopsony literature; the Economic Policy Institute and many academic labor economists argue effects are small or negligible.",
+      "Card and Krueger (1994); Dube, Lester, and Reich (2016); Cengiz, Dube, Lindner, and Zipperer (2019, 2021); the Economic Policy Institute; many academic labor economists; and the monopsony-imperfect-competition literature all credibly dispute the claim, finding small, null, or context-dependent employment effects.",
+      "David Card, Arindrajit Dube, and many labor economists who find small or null employment effects using modern identification strategies like border-discontinuity designs.",
+      "Neumark and Wascher; Meer and West; Congressional Budget Office (supporting job-loss view) vs. Card and Krueger; Dube, Lester, and Reich; Cengiz, Dube, Lindner, and Zipperer; monopsony theorists; Economic Policy Institute; many academic labor economists (finding small/null effects)"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "David Card, Arindrajit Dube, and many labor economists who find small or null employment effects using modern identification strategies like border-discontinuity designs.",
+        "would_settle": "A universally accepted methodological resolution to the debates over spatial heterogeneity, monopsony power, and publication bias in minimum wage research, or a definitive large-scale natural experiment.",
+        "justification": "The employment effects of minimum wage increases remain one of the most actively debated topics in empirical economics, with credible experts and major institutions genuinely split on whether the effects are negative, negligible, or null."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Neumark and Wascher; Meer and West; Congressional Budget Office (supporting job-loss view) vs. Card and Krueger; Dube, Lester, and Reich; Cengiz, Dube, Lindner, and Zipperer; monopsony theorists; Economic Policy Institute; many academic labor economists (finding small/null effects)",
+        "would_settle": "Consensus from high-quality replication studies using agreed-upon identification strategies (e.g., border discontinuity designs with high-frequency payroll data) across multiple minimum-wage increases of varying magnitudes, or a definitive meta-analysis resolving methodological disputes between competing research designs.",
+        "justification": "Credible experts and major research bodies remain split: classical theory and several empirical literatures (Neumark/Wascher, Meer/West, CBO) predict or find job losses, while a large body of recent work using border-based designs and high-frequency data (Card/Krueger, Dube et al., Cengiz et al.) finds small or null effects. The magnitude of any effect is itself debated, and the claim's strong wording ('significant') exceeds what even the positive studies typically show."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "A large body of empirical labor economists (including Card, Krueger, Dube, and Reich) and research institutions who find null or negligible employment effects using border-discontinuity and other modern causal inference designs.",
+        "would_settle": "A methodological consensus on the most valid research designs (e.g., border-county vs. national controls) or a definitive, pre-registered large-scale natural experiment that reconciles the conflicting empirical findings.",
+        "justification": "While classical economic theory predicts job losses, decades of empirical research yield highly conflicting results, with many high-quality studies finding null or negligible effects on employment, leaving the economics community deeply divided."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 92.0,
+        "disputed_by": "Card and Krueger (1994); Dube, Lester, and Reich (2016); Cengiz, Dube, Lindner, and Zipperer (2019, 2021); the Economic Policy Institute; many academic labor economists; and the monopsony-imperfect-competition literature all credibly dispute the claim, finding small, null, or context-dependent employment effects.",
+        "would_settle": "A definitive, well-identified quasi-experimental study (or comprehensive meta-analysis restricted to the most credible identification strategies, e.g., border-pair designs) with sufficient statistical power to detect effects of the magnitude implied by 'significant,' combined with convergence across independent research groups, would settle the magnitude question. Short of that, the question of whether effects are 'significant' in any policy-relevant sense remains unresolved.",
+        "justification": "The claim is framed as settled fact, but the empirical literature is genuinely split: credible studies using rigorous identification strategies find small, null, or mixed effects, while other credible studies and the CBO project disemployment. Major expert bodies disagree, and the magnitude qualifier 'significant' is precisely what the best recent evidence fails to support consistently. This is an active, unresolved empirical debate, not a settled question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Card & Krueger (1994), Dube, Lester & Reich (2016), Cengiz et al. (2019, 2021), and the monopsony literature; the Economic Policy Institute and many academic labor economists argue effects are small or negligible.",
+        "would_settle": "A large-scale, multi-region randomized controlled trial or a definitive meta-analysis that reconciles methodological differences and establishes a clear causal effect size with narrow confidence intervals, accepted by both sides of the debate.",
+        "justification": "The claim is framed as settled fact, but credible experts and high-quality empirical studies are actively split: some find small negative effects, others find null or negligible effects. The magnitude ('significant') is the core point of live academic and policy dispute, making the claim contested rather than settled."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "The claim has partial but contested empirical support. Classical labor-market theory (perfectly competitive model) predicts that a wage floor above equilibrium reduces employment, and this remains the textbook default. Empirical studies finding negative employment effects include Neumark and Wascher's body of work (e.g., 2006, 2007) showing disemployment effects, particularly for teens and low-skilled workers; Meer and West (2016) using county-level variation; the Congressional Budget Office's 2014 and 2019 estimates projecting 500,000 to 1.4 million jobs lost from proposed federal increases; and some studies of the 2007–2009 federal increases. However, the magnitude of effects found is typically small (elasticities often in the -0.1 to -0.3 range for affected groups), and many studies find statistically insignificant effects.",
+      "dispute_summary": "A substantial body of credible research disputes the claim as stated. Card and Krueger (1994) found no employment loss from New Jersey's minimum wage increase; Dube, Lester, and Reich (2016) and Dube (2019) reviewed the literature and concluded that the most credible identification strategies (border-based designs) tend to find small or null effects; Cengiz, Dube, Lindner, and Zipperer (2019, 2021) found no significant disemployment effects from federal minimum wage increases using high-frequency payroll data; and the 'monopsony' literature provides a theoretical foundation (imperfectly competitive labor markets) under which minimum wages need not reduce employment. The Seattle $15 study (Jardim et al., 2022) found reductions in hours but mixed employment effects. Major expert bodies are split: the CBO projects job losses, while the Economic Policy Institute and many academic labor economists argue effects are small or negligible.",
+      "belief_origin": "The belief that minimum-wage increases cause significant job losses originates primarily from classical textbook economics (supply-and-demand applied to competitive labor markets) rather than from a settled empirical consensus. The theory is intuitive and pedagogically dominant, which has given the prediction outsized cultural and political weight relative to the actual empirical record. The empirical literature has been mixed for decades, but the textbook framing persists in policy discourse. Conversely, the strong-form version of the claim ('significant' job losses) is not well supported by the most recent and methodologically rigorous studies, which tend to find small or null effects — meaning the belief in large disemployment effects is somewhat stronger than the best current evidence warrants.",
+      "dispute_credibility": 65.0,
+      "note": "This claim is presented as settled fact but is actually a genuine, ongoing live controversy in labor economics. The dispute is not frivolous — both sides have peer-reviewed research, reputable scholars, and plausible mechanisms. However, the weight of more recent and methodologically rigorous evidence (border designs, high-frequency payroll data, meta-analyses) leans toward small or null employment effects, particularly for moderate increases. The 'significant job losses' framing is closer to a contested theoretical prediction than to an empirical consensus. A careful expert reviewer would treat the claim as overstated rather than as established fact."
+    }
+  },
+  "manifest": {
+    "task": "Minimum-wage increases cause significant job losses.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:43:32.330454+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5106,
+        "output_tokens": 4802
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 435,
+          "output_tokens": 1336
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 871,
+          "output_tokens": 201
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 919,
+          "output_tokens": 635
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1023,
+          "output_tokens": 671
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 932,
+          "output_tokens": 1020
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 926,
+          "output_tokens": 939
+        }
+      ]
+    }
+  }
+}

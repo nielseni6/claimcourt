@@ -1,0 +1,259 @@
+{
+  "claim_id": "scifact_1081",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 1,
+    "claim": "Side effects associated with antidepressants do not represent a mortality risk to postmenopausal women.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 3,
+      "settled": 2
+    },
+    "truth_votes": {
+      "uncertain": 3,
+      "false": 2
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Critics who argue confounding by indication explains the observational mortality associations; some adjusted analyses in specific cohorts that find no statistically significant increase in all-cause mortality after controlling for depression severity and comorbidities.",
+      "Epidemiological studies (e.g., the Women's Health Initiative), geriatric safety guidelines (e.g., Beers Criteria), and clinical literature documenting potentially fatal adverse events.",
+      "Large observational cohorts (e.g., Women's Health Initiative), meta-analyses, and geriatric guidelines (e.g., Beers Criteria) that associate antidepressant use with increased mortality and severe adverse events.",
+      "Large observational studies (e.g., Women's Health Initiative, Smoller et al. 2009), meta-analyses, and regulatory/guideline bodies (AGS Beers Criteria, STOPP/START)",
+      "Women's Health Initiative study (Smoller et al., 2009) and other cohort studies, meta-analyses, and geriatric prescribing guidelines (e.g., AGS Beers Criteria)"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Large observational cohorts (e.g., Women's Health Initiative), meta-analyses, and geriatric guidelines (e.g., Beers Criteria) that associate antidepressant use with increased mortality and severe adverse events.",
+        "would_settle": "Long-term randomized controlled trials powered for mortality outcomes in postmenopausal women, or robust Mendelian randomization studies to resolve confounding by indication.",
+        "justification": "The causal impact of antidepressant side effects on mortality in postmenopausal women is actively debated; while large observational studies show significant mortality associations, experts disagree on whether this is due to direct drug toxicity (e.g., falls, hyponatremia) or residual confounding by indication."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Large observational studies (e.g., Women's Health Initiative, Smoller et al. 2009), meta-analyses, and regulatory/guideline bodies (AGS Beers Criteria, STOPP/START)",
+        "would_settle": "Large-scale randomized controlled trials in postmenopausal women with long-term mortality follow-up, or definitive causal inference methods (e.g., Mendelian randomization, well-controlled sibling designs) that adequately address confounding by indication.",
+        "justification": "The claim asserts no mortality risk from antidepressant side effects in postmenopausal women, but large observational studies (WHI) and meta-analyses report statistically significant associations with increased all-cause mortality, and geriatric guidelines flag antidepressants as high-risk; causality remains debated due to confounding by indication, so the claim is not settled."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Epidemiological studies (e.g., the Women's Health Initiative), geriatric safety guidelines (e.g., Beers Criteria), and clinical literature documenting potentially fatal adverse events.",
+        "would_settle": "Definitive clinical trials or consensus reviews showing that antidepressant side effects carry zero risk of mortality in postmenopausal women.",
+        "justification": "It is a settled medical fact that several side effects of antidepressants—such as hyponatremia, QT prolongation, and falls leading to major fractures—carry inherent, well-documented mortality risks, particularly in older and postmenopausal populations."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 75.0,
+        "disputed_by": "Critics who argue confounding by indication explains the observational mortality associations; some adjusted analyses in specific cohorts that find no statistically significant increase in all-cause mortality after controlling for depression severity and comorbidities.",
+        "would_settle": "A large, long-term randomized controlled trial of antidepressants versus placebo in postmenopausal women with adequate power to detect mortality differences, or a well-designed observational study using target trial emulation or instrumental variable methods to rigorously address confounding by indication.",
+        "justification": "The claim is presented as settled fact but the evidence landscape points the opposite direction: the WHI cohort (Smoller et al., 2009) found a 45% higher all-cause mortality for SSRI users and 32% higher for TCA users in postmenopausal women after adjustment for depression severity and numerous confounders, and additional meta-analyses and cohort studies in older adults consistently replicate associations with increased mortality, falls, fractures, hyponatremia, and GI bleeding. Regulatory bodies (AGS Beers Criteria, STOPP/START) flag antidepressants as high-risk in older adults based on this evidence. While confounding by indication remains a legitimate methodological concern that prevents absolute certainty, the preponderance of high-quality observational evidence, consistency across studies, and regulatory acknowledgment make the claim that antidepressants pose no mortality risk to postmenopausal women false."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Women's Health Initiative study (Smoller et al., 2009) and other cohort studies, meta-analyses, and geriatric prescribing guidelines (e.g., AGS Beers Criteria)",
+        "would_settle": "A large randomized controlled trial or a definitive individual patient data meta-analysis specifically in postmenopausal women with mortality as a primary outcome",
+        "justification": "The claim asserts no mortality risk, but large observational studies like the WHI report significantly increased all-cause mortality with antidepressant use in postmenopausal women, and no consensus supports the claim's safety assertion, making the issue actively contested."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "No major consensus statement or high-quality evidence supports the claim that antidepressant side effects pose no mortality risk to postmenopausal women. Some adjusted analyses in specific cohorts find no statistically significant increase in all-cause mortality after controlling for depression severity and comorbidities, but these are not definitive and do not constitute a settled consensus.",
+      "dispute_summary": "Large observational studies, most notably the Women's Health Initiative (WHI) cohort (Smoller et al., 2009), report that postmenopausal women using SSRIs have a 45% higher all-cause mortality (HR 1.45, 95% CI 1.22–1.72) and TCA users a 32% higher mortality (HR 1.32, 95% CI 1.05–1.66) compared to non-users, after adjustment for numerous confounders including depression severity. Additional meta-analyses and cohort studies in older adults consistently show associations between antidepressant use and increased mortality, falls, fractures, hyponatremia, and gastrointestinal bleeding — each a plausible pathway to mortality. Regulatory agencies and geriatric psychiatry guidelines (e.g., AGS Beers Criteria, STOPP/START) flag antidepressants as high-risk in older adults due to these adverse effects.",
+      "belief_origin": "The belief that antidepressants are safe in postmenopausal women may stem from: (1) randomized controlled trials that largely exclude frail, elderly, or comorbid patients, yielding safety data not generalizable to this population; (2) the perception that SSRIs are safer than older TCAs, leading to an assumption of negligible mortality risk; (3) confounding by indication in observational studies, which allows critics to dismiss mortality associations as artifacts of underlying depression severity rather than drug effects; and (4) clinical guidelines that emphasize depression treatment benefits without quantifying mortality trade-offs in this specific demographic.",
+      "dispute_credibility": 75.0,
+      "note": "The dispute centers on whether observed mortality associations are causal or residual confounding. While no RCT has demonstrated a mortality increase (RCTs are underpowered for mortality), the consistency of observational signals, biological plausibility of side effects (falls, bleeding, hyponatremia, QT prolongation), and expert consensus on heightened vulnerability in postmenopausal women give the dispute substantial credibility. The claim as stated — that side effects do *not* represent a mortality risk — is not supported by current evidence and is actively disputed by credible data."
+    }
+  },
+  "manifest": {
+    "task": "Side effects associated with antidepressants do not represent a mortality risk to postmenopausal women.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:50:40.326694+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4176,
+        "output_tokens": 7515
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 310,
+          "output_tokens": 2139
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 729,
+          "output_tokens": 819
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 753,
+          "output_tokens": 812
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 825,
+          "output_tokens": 1025
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 769,
+          "output_tokens": 1082
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 790,
+          "output_tokens": 1638
+        }
+      ]
+    }
+  }
+}

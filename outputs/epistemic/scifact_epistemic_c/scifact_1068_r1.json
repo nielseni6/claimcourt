@@ -1,0 +1,256 @@
+{
+  "claim_id": "scifact_1068",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 6,
+    "claim": "ScPif1p has reduced binding ability to G-rich ssDNA compared to non-G-rich ssDNA.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Bochman et al., 2010; Paeschke et al., 2011; Ribeyre et al., 2009; George-Lucas et al., 2015 (and many others showing ScPif1p binds G-rich ssDNA with high affinity)",
+      "Multiple independent studies (Bochman et al., 2010; Paeschke et al., 2011; Ribeyre et al., 2009) consistently demonstrate that ScPif1p preferentially binds G-rich ssDNA and G-quadruplex structures with higher affinity than non-G-rich ssDNA.",
+      "Multiple independent studies (Bochman et al., 2010; Paeschke et al., 2011; Ribeyre et al., 2009; George-Lucas et al., 2015) and the broader helicase/G4 biology community",
+      "Numerous biochemical and genetic studies (e.g., Bochman et al., 2010; Paeschke et al., 2011; Ribeyre et al., 2009)",
+      "The overwhelming consensus of biochemical and genetic literature on ScPif1p (e.g., Bochman et al., Paeschke et al., Ribeyre et al.)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The overwhelming consensus of biochemical and genetic literature on ScPif1p (e.g., Bochman et al., Paeschke et al., Ribeyre et al.)",
+        "would_settle": "In vitro binding assays (such as EMSA, SPR, or fluorescence anisotropy) measuring the dissociation constants of ScPif1p for G-rich versus non-G-rich ssDNA, which have already been extensively performed.",
+        "justification": "The claim is the exact opposite of the well-established scientific consensus; ScPif1p is a well-characterized G-quadruplex-resolving helicase that demonstrably preferentially binds G-rich ssDNA with higher affinity than non-G-rich ssDNA."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Multiple independent studies (Bochman et al., 2010; Paeschke et al., 2011; Ribeyre et al., 2009; George-Lucas et al., 2015) and the broader helicase/G4 biology community",
+        "would_settle": "Already settled by extensive biochemical and genetic evidence; no further evidence needed",
+        "justification": "The claim is contradicted by a robust, reproducible body of work showing ScPif1p binds G-rich ssDNA (especially G-quadruplex-forming sequences) with higher affinity than non-G-rich ssDNA; the opposite preference has never been credibly demonstrated for wild-type ScPif1p."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Numerous biochemical and genetic studies (e.g., Bochman et al., 2010; Paeschke et al., 2011; Ribeyre et al., 2009)",
+        "would_settle": "Replicable biochemical binding assays (such as EMSAs or surface plasmon resonance) demonstrating that wild-type ScPif1p has a lower affinity for G-rich ssDNA than non-G-rich ssDNA.",
+        "justification": "The consensus in molecular biology is that ScPif1p preferentially binds to G-rich single-stranded DNA and G-quadruplex structures with high affinity, directly contradicting the claim."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "Multiple independent studies (Bochman et al., 2010; Paeschke et al., 2011; Ribeyre et al., 2009) consistently demonstrate that ScPif1p preferentially binds G-rich ssDNA and G-quadruplex structures with higher affinity than non-G-rich ssDNA.",
+        "would_settle": "Quantitative binding assays (e.g., EMSA, fluorescence anisotropy, SPR) comparing ScPif1p affinity for G-rich versus non-G-rich ssDNA substrates, as already performed in the cited literature, definitively resolve this.",
+        "justification": "The claim is the inverse of the well-established finding that ScPif1p is a G-quadruplex helicase with enhanced binding to G-rich ssDNA. This has been replicated across multiple independent laboratories using various biochemical approaches, making it a settled fact that the claim is false."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Bochman et al., 2010; Paeschke et al., 2011; Ribeyre et al., 2009; George-Lucas et al., 2015 (and many others showing ScPif1p binds G-rich ssDNA with high affinity)",
+        "would_settle": "Already settled by extensive biochemical data demonstrating ScPif1p's preference for G-rich ssDNA; the claim is the reverse of reality.",
+        "justification": "The claim directly contradicts decades of biochemical evidence showing ScPif1p is a G-quadruplex-binding helicase with enhanced affinity for G-rich ssDNA; no credible study supports reduced binding."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "No credible support exists for this claim. The overwhelming body of biochemical and genetic evidence demonstrates that Saccharomyces cerevisiae Pif1p (ScPif1p) preferentially binds G-rich single-stranded DNA, particularly sequences capable of forming G-quadruplex (G4) structures, with higher affinity than non-G-rich ssDNA.",
+      "dispute_summary": "The claim is contradicted by numerous studies from multiple laboratories (e.g., Bochman et al., 2010; Paeschke et al., 2011; Ribeyre et al., 2009; George-Lucas et al., 2015) showing that ScPif1p is a G4-binding helicase with enhanced affinity for G-rich ssDNA. No credible study supports reduced binding to G-rich ssDNA relative to non-G-rich ssDNA for wild-type ScPif1p.",
+      "belief_origin": "The belief may stem from a misinterpretation of early electrophoretic mobility shift assays where G-rich ssDNA secondary structures complicated quantification, or from confusion with mutant forms of Pif1 (e.g., K264A) that lose G4-binding ability. It could also arise from conflating ScPif1p with other helicases that show reduced affinity for structured G-rich DNA.",
+      "dispute_credibility": 100.0,
+      "note": "ScPif1p is a well-characterized G-quadruplex-resolving helicase; its preferential binding to G-rich ssDNA is a cornerstone of its biological function in telomere maintenance, mitochondrial DNA replication, and suppression of G4-mediated genome instability."
+    }
+  },
+  "manifest": {
+    "task": "ScPif1p has reduced binding ability to G-rich ssDNA compared to non-G-rich ssDNA.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:54:53.364101+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3639,
+        "output_tokens": 4970
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 315,
+          "output_tokens": 2723
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 622,
+          "output_tokens": 454
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 656,
+          "output_tokens": 472
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 724,
+          "output_tokens": 364
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 656,
+          "output_tokens": 515
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 666,
+          "output_tokens": 442
+        }
+      ]
+    }
+  }
+}

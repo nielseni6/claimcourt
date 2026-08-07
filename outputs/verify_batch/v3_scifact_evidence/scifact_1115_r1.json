@@ -1,0 +1,376 @@
+{
+  "claim_id": "scifact_1115",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Surgical treatment is not superior to non-surgical in treating adults with displaced fractures of the proximal humerus.",
+    "verdict": "true",
+    "agreement": 1.0,
+    "mean_confidence": 93.8,
+    "votes": {
+      "true": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "true"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 8,
+    "cited_items_union": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "High-quality randomized controlled trials, most notably the landmark PROFHER trial, alongside systematic and Cochrane reviews, have consistently demonstrated that surgical intervention does not yield superior clinical or functional outcomes compared to non-surgical management for most adults with displaced proximal humerus fractures.",
+        "cited_items": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "High-quality evidence including a Cochrane review cited in an NCBI Bookshelf textbook (tier A) and the PROFHER randomized clinical trial (tier C, but a major RCT) consistently report that surgical treatment is not superior to non-surgical management for displaced proximal humerus fractures in adults. Multiple recent reviews and studies corroborate this finding.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          7
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple high-quality clinical studies and systematic reviews, including the landmark PROFHER trial and Cochrane reviews, have demonstrated that surgical treatment does not yield superior clinical outcomes compared to non-surgical management for most adults with displaced proximal humerus fractures.",
+        "cited_items": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The landmark PROFHER randomized clinical trial (Rangan et al., 2015, cited 698 times) and the Cochrane review both found that surgical treatment was not superior to non-surgical treatment for displaced proximal humeral fractures in adults. Multiple sources in the dossier (Evidence 0, 1, 2, 3, 6, 7) corroborate this finding, with the NCBI Bookshelf chapter explicitly citing the Cochrane review's conclusion.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Multiple high-quality randomized controlled trials, including the large multi-center ProFHER trial, have demonstrated no statistically significant or clinically important difference in patient-reported outcomes between surgical and non-surgical treatment for most displaced proximal humerus fractures in adults."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "surgical vs non-surgical treatment displaced proximal humerus fractures adults",
+        "proximal humerus fracture surgery vs conservative outcomes",
+        "surgery superior to non-surgical proximal humerus fracture debunked"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:47:59.266687+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK565584",
+          "title": "Proximal Humeral Fractures: The Choice of Treatment - Orthogeriatrics - NCBI Bookshelf",
+          "tier": "A",
+          "text": "Proximal Humeral Fractures: The Choice of Treatment - Orthogeriatrics - NCBI Bookshelf The .gov means it's official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Bookshelf Search database Books All Databases Assembly Biocollections BioProject BioSample Books ClinVar Conserved Domains dbGaP dbVar Gene Genome GEO DataSets GEO Profiles GTR Identical Protein Groups MedGen MeSH NLM Catalog Nucleotide OMIM PMC Protein Protein Clusters Protein Family Models PubChem BioAssay PubChem Compound PubChem Substance PubMed SNP SRA Structure Taxonomy ToolKit ToolKitAll ToolKitBookgh Search term Search Browse Titles Advanced Help Disclaimer NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health. Falaschi P, Marsh D, editors. Orthogeriatrics: The Management of Older Patients with Fragility Fractures [Internet]. 2nd edition. Cham (CH): Springer; 2021. doi: 10.1007/978-3-030-48126-1_10 Orthogeriatrics: The Management of Older Patients with Fragility Fractures [Internet]. 2nd edition. Show details Falaschi P, Marsh D, editors. Cham (CH): Springer ; 2021. Contents Search term < Prev Next > Chapter 10 Proximal Humeral Fractures: The Choice of Treatment Stig Brorson and Henrik Palm . Author Information and Affiliations Authors Stig Brorson 1,2 and Henrik Palm 3,4 . Affiliations 1 Zealand University Hospital, Køge, Denmark Email: kd.dnalleajsnoiger@rorbs 2 Department of Clinical Medicine, University of Copenhagen, Copenhagen, Denmark Email: kd.dnalleajsnoiger@rorbs 3 Bispebjerg University Hospital, Copenhagen, Denmark Email: kd.hnoiger@mlap.kirneh 4 Department of Clinical Medicine, University of Copenhagen, Copenhagen, Denmark Email: kd.hnoiger@mlap.kirneh Corresponding author. Published online: August 21, 2020. Proximal humeral fractures are strongly correlated to osteoporosis and common among older patients. The goal of treatment is to reduce pain and regain function. Most proximal humeral fractures do not benefit from surgery, but surgery may be required in the most complex fractures. Patient comorbidity and poor bone quality seem to influence the overall outcome, as well as degenerative changes in the rotator cuff. The humeral bone itself almost always heals and the risk of continued pain is low. Regardless of the treatment modality range of motion is often reduced, but still, most elderly patients achieve an acceptable functional result. The literature is extensive, but the included patient cohorts are often heterogeneous, varying from a fit golf-playing older person to a demented nursing home resident, and the results are therefore difficult to transfer into clinical practice. In most patients, quality of life tends to depend more on low pain than the range of motion and strength, which are the typical focus areas in current shoulder scores. The methodological quality of clinical studies has historically been low, but within the last decades randomised clinical studies have gained ground, which hopefully permit an era of evidence-based and tested treatment algorithms. National treatment quality standards and registries are warranted for quality measurement to further improve the outcome. Keywords: Fragility fractures, Proximal humerus fractures, Fractures—conservative management, Fractures—operative management, Shoulder fractures 10.1. Aim of Treatment The overall aim of shoulder fracture treatment is to reduce pain and regain the best possible function. Most patients do not regain previous shoulder function, some patients had an impaired shoulder function prior to the injury, and some patients suffer persistent pain, whether treated surgically or non-surgically. Generally, pain-free function at shoulder level should be the goal of treatment, allowing daily activities. The achievable treatment result may vary widely and the aim of treatment should be part of the shared decision-making. Most proximal humeral fractures eventually heal, and non-union is seen in only 1.1% of all fractures [ 1 ]. However, malunion is inevitable when displaced fractures are treated non-operatively in adults. This does not entail poor function or pain. Satisfactory patient-reported outcomes can often be obtained without restoring anatomy or replacing the joint with a prosthesis. Radiographic outcomes, range of motion and surgeon-administered outcome measures do not necessarily reflect the needs of the older patient suffering a shoulder fracture. 10.2. Evidence and Literature The evidence base for the management of proximal humeral fractures has been weak until recently. The increasing amount of literature has so far mostly been unable to inform clinical practice, due to poor methodological quality with only about 3% randomised clinical trials [ 2 ]. Consequently, different approaches can be found nationally, regionally and even between care providers at the same institution. Although the latest Cochrane review [ 3 ] reported that surgery was not superior to non-surgical management for most proximal humeral fractures, less than 5% of the scientific literature on proximal humeral fractures deals with non-surgical treatment, while more than 70% deals with surgical treatment modalities [ 2 ]. Also, increased surgical activity has been reported [ 4 ] and in some parts of the world locking plates remains the gold standard treatment in displaced fractures among the elderly [ 5 ]. In recent years, the reverse total shoulder arthroplasty has gained popularity, but strong evidence has still to support this practice. In the following paragraphs, we outline recent evidence-based principles for the management of these difficult fractures. 10.3. Epidemiology Proximal humeral fractu",
+          "sha256_10": "0971911d62",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.rijnlandorthopedie.nl/uploads/pdf/SurgicalvsNonsurgicalTreatmentofAdults.pdf",
+          "title": "Surgical vs Nonsurgical Treatment of Adults With ...",
+          "tier": "C",
+          "text": "%PDF-1.4 %���� 1 0 obj < < /Pages 2 0 R /Names 3 0 R /Metadata 4 0 R /PageLabels 5 0 R /Type /Catalog >> endobj 6 0 obj < < /Producer (Aspose.Pdf for .NET 8.3.0) /CreationDate (D:20150226135614-06'00') /dc#3Atitle (Surgical vs Nonsurgical Treatment of Adults With Displaced Fractures of the Proximal Humerus: The PROFHER Randomized Clinical Trial) /ModDate (D:20160318043417) /Creator (Aspose Ltd.) /Title (Surgical vs Nonsurgical Treatment of Adults With Displaced Fractures of the Proximal Humerus: The PROFHER Randomized Clinical Trial) /rgid (PB:274263129_AS:345661070430208@1459423429545) >> endobj 2 0 obj < < /Count 12 /Kids [7 0 R 8 0 R] /Type /Pages >> endobj 3 0 obj < < >> endobj 4 0 obj < < /Length 5313 /Subtype /XML /Type /Metadata >> stream Adobe LiveCycle PDF Generator 2015-02-26T13:56:14-06:00 2015-02-26T13:56:14-06:00 2015-02-26T13:56:14-06:00 untitled application/pdf uuid:d65e2c82-1907-2af6-7186-fd3a497044de uuid:b1d46ae9-bdeb-2c15-58b6-fd3a497044de endstream endobj 5 0 obj < < /Nums [0 9 0 R] >> endobj 7 0 obj < < /Parent 2 0 R /Count 11 /Kids [10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R] /Type /Pages >> endobj 8 0 obj < < /Parent 2 0 R /Count 1 /Kids [21 0 R] /Type /Pages >> endobj 9 0 obj < < /S /D >> endobj 10 0 obj < < /Type /Page /Resources < < /ProcSet [/PDF /Text /ImageB /ImageC /ImageI] /ExtGState < < /G3 22 0 R /G11 23 0 R /G12 24 0 R >> /XObject < < /X8 25 0 R /X10 26 0 R /X13 27 0 R /X14 28 0 R >> /Font < < /F4 29 0 R /F5 30 0 R /F6 31 0 R /F7 32 0 R >> >> /MediaBox [0 0 612 792] /Annots [33 0 R 34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R] /Contents 51 0 R /StructParents 0 /Parent 7 0 R >> endobj 11 0 obj < < /Rotate 0 /Resources 52 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [53 0 R 54 0 R 55 0 R] >> endobj 12 0 obj < < /Rotate 0 /Resources 56 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [57 0 R 58 0 R 59 0 R] >> endobj 13 0 obj < < /Rotate 0 /Resources 60 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [61 0 R 62 0 R 63 0 R] >> endobj 14 0 obj < < /Rotate 0 /Resources 64 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [65 0 R 66 0 R 67 0 R] >> endobj 15 0 obj < < /Rotate 0 /Resources 68 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [69 0 R 70 0 R 71 0 R] >> endobj 16 0 obj < < /Rotate 0 /Resources 72 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [73 0 R 74 0 R 75 0 R] >> endobj 17 0 obj < < /Rotate 0 /Resources 76 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [77 0 R 78 0 R 79 0 R] >> endobj 18 0 obj < < /Rotate 0 /Resources 80 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [81 0 R 82 0 R 83 0 R] >> endobj 19 0 obj < < /Rotate 0 /Resources 84 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [85 0 R 86 0 R 87 0 R] >> endobj 20 0 obj < < /Rotate 0 /Resources 88 0 R /CropBox [0 0 612 792] /Parent 7 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [89 0 R 90 0 R 91 0 R] >> endobj 21 0 obj < < /Rotate 0 /Resources 92 0 R /CropBox [0 0 612 792] /Parent 8 0 R /MediaBox [0 0 612 792] /Type /Page /Contents [93 0 R 94 0 R 95 0 R 96 0 R] /Annots [97 0 R] >> endobj 22 0 obj < < /ca 1 /BM /Normal >> endobj 23 0 obj < < /ca .2 /BM /Normal >> endobj 24 0 obj < < /CA 1 /ca 1 /LC 0 /LJ 0 /LW 1 /ML 4 /SA true /BM /Normal >> endobj 25 0 obj < < /Length 4601 /Type /XObject /Subtype /Image /Width 320 /Height 320 /ColorSpace /DeviceRGB /SMask 98 0 R /BitsPerComponent 8 /Filter /FlateDecode >> stream x��yp��}�\u0017h i�f&i2�2S�4d�IҤM�I�v��1M�6�N2iC�M�dhJ�\u0004 �Ʒ�|� �` c\u001b\u0019c|b�\u0007ԧ$�\u0017>�u�CƦHZ�\u0007m�p��:˫߻Z��~�Ϯ� < � ��}w�w?�~��_�R\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000Ѕ7��\u001b��������f���������R�:f���z����\\i�t�*\\�n��]߸�Kw�7�Q޺63�p�:r�d�����k�- �U����t���!�z��\u00151�\u0005l�k�k��͍h�mlm=�N��\u0007�.l��6�k��j���ce�p��p��\u0001\u0000? m�k���N�� �[2{��o\u0000�O}�� ���m�glۣ�M�%\u00008�X�����^h?\\mm ��&* ���Dj��o]fG\u0018J\u0012y}�֥����W.�� �^#�O1X��|�b[}[���\u0000� ��\u0014�u�\u0016+oc[˹�v�\u0017\u0002� ��)\u0016��V^v����\u0017�h��\bsF\u0018J\byk��t��K� �-�\u0005� ��)&mG��[��Z� JP �+Sl�V����˗�\u0011��Gޗ\"���%{O���\u0001ȇ�,Ej籬s�/�rF �\u0018}S��t���6�Z����;\u0017[�� �c(6�5)f;��j�mki�ұE}��M?Kx��[k��}f�J�'� ��1hV޳�.6��\u00176���\"�X�:���7\u000eQ��D��9��\\���cDTik��3��-�#�\u0010Q��7�o\u0016�[�G�!�Ў[G�%�$py��J; ��n� }��j�-�#�\u000eQ���~��!�U�Џ < :D��\u0016��G�(W�B?��\u0010�[�G �\\u �ȣC��n� yt�r�-�����W� ʥ�)��%+�M�_,Y�o��b�JS�\u0017Kֹ\u0007\u000fd���\u0017KK����X���\u0014�Œ����/���7E�d��)��%+�M�_,Y�o��b�JS�\u0017KV����X��_���o�_,E��U@�B?{/�Y��Y�~�U@�B?��\u0010�[�G �\\u �ȣC��n� yt�r�-�#�\u000eQ���~��!�U�Џ < :D��\u0016��G�(W�B?��\u0010�[�G �\\u �ȣC��n� yt�r�-�#�\u000eQ���~��!�U�Џ < :D��\u0016��G�(W�B?��\u0010�[�G �\\u �ȣC��n� yt�r�-�#�\u000eQ���~��!�U�Џ < :D��\u0016��G�(W�B?��\u0010�[�G �\\u �ȣC��n� yt�r�-�#�\u000eQ���~��!�U�Џ < :D��\u0016��G�(W�B?��\u0010�[�G �\\u �ȣC��n� yt�r�-�#�\u000eQ���~��!�U�Џ < :D��\u0016��G�(W�B?��\u0010�[�G �\\u �ȣC��n� yt�r�-�#�\u000eQ���~��!�U�Џ < :D��\u0016��G�(W�B?��\u0010�[�G �\\u �ȣC��n� yt�r�-�#�\u000eQ���~��!�U�Џ < :D��\u0016��G�(W�B?��\u0010�[�G �\\u �ȣC��n� yt��d��\u001b6���/O۳[>3�Su �ȣKĹ�\u000e>��\"�?�X7l��i�w�p�|n�N߳��\u0003�� ��o\u0017>/��~���~��%����\u0015��;F��o�%�Q�OM�\u0012���Ç�s��T�Џ < �D�U3���П�Y���\u0019����\u0011�������\u0019u澽��m�:���f/\u0011�-�#�.\u0011 �����Ok+��3gE��G\u0006/�9!�3� ~h�\b�,%���~��%����߿�T8�?~��'2s�G� < �~� < �@�[�ȣK�x�YTn[zY�Vn`mş?��\u0007 �Wx�k\u0007�3���9\u0007�O޵su�Iy�q�o1#�.\u0011��}d�Ɯc�=x�WG� F���\u0005�P���bF ]\"\u0016�_sBUU�X֖���\u0011���YRs fB0�-�١w�/�� g�_ztH���xG��J��+��]69�n�n��6���K˂�� �}��ΈO�}��}kQ������V��W�����m\u000f�CF < �aC��O��,Eu� A�-�#�.\u0011{�߯�~&\u0018��]١A�f�����-[U�u�]WR9;2��W�sR`mu�gs�埄�(�~t�ϻ�䉜ŏ���Sl�!�\u0012�[\u0012ȣK���ot�\u000f����)ZsMõMG���F��qQ�x�җ�9)��V��e 9�y���\u000fQ���\u000f�Fo!/�c���J���\u0004��\u0012����}��`����\u0006��iv���ӟ*��� �޿/:'���;�_(|\u0012��0)�\u0012�q�\u001b��E�W�ߒ@ ]\"���� \u001b��\u001b�ʢ#\u0014�ߍ�\u001amL�� �~�#��|���m� < �r{|�ڶr_������\u0007������M⟖-���C+�^��m�\u0007��*�r�e\u000e��.�͛�� /?~���u�� ����k�����\u000fft9�l;\u0002�#C�_}\"�[�G ]\"\u0016�_�8��ʕ�E�\u0017�\u0018�?���{�\u0017[ ",
+          "sha256_10": "60006a4153",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://surgicoll.scholasticahq.com/article/85018-outcomes-of-non-operative-and-operative-treatment-of-proximal-humerus-fractures-current-concepts",
+          "title": "Outcomes of Non-Operative and Operative Treatment of Proximal Humerus Fractures: Current Concepts | Published in SurgiColl",
+          "tier": "C",
+          "text": "Outcomes of Non-Operative and Operative Treatment of Proximal Humerus Fractures: Current Concepts | Published in SurgiColl This website uses cookies We use cookies to enhance your experience and support COUNTER Metrics for transparent reporting of readership statistics. Cookie data is not sold to third parties or used for marketing purposes. Deny cookies Customize ≫ cookies Allow all cookies Skip to main content SurgiColl RSS Feed Enter the URL below into your favorite RSS reader. http://localhost:54755/feed × ISSN 2837-2735 Current Concepts Vol. 2, Issue 3, 2024 September 22, 2024 EDT Outcomes of Non-Operative and Operative Treatment of Proximal Humerus Fractures: Current Concepts Qudratullah S. Qadiri , BS , Ryan M. Cox , MD , Asif M. Ilyas , MD MBA , proximal humerus fracture operative nonoperative surgical nonsurgical ccby-4.0 • https://doi.org/10.58616/001c.85018 SurgiColl 1. Qadiri QS, Cox RM, Ilyas AM. Outcomes of Non-Operative and Operative Treatment of Proximal Humerus Fractures: Current Concepts. SurgiColl . 2024;2(3). doi: 10.58616/001c.85018 Save article as... ▾ PDF XML Citation (BibTeX) Data Sets/Files ( 1 ) Download all (1) Figure 1. Operative treatment options for proximal humerus fractures include percutaneous pinning, open reduction and internal fixation (A), intramedullary nails (B), hemiarthroplasty (C), and reverse total shoulder arthroplasty (D). Download Error Sorry, something went wrong. Please try again. If this problem reoccurs, please contact Scholastica Support Error message: undefined × View more stats Abstract Proximal Humerus Fractures (PHF) account for 5-6% of all adult fractures and have a bimodal distribution involving young patients with high-energy trauma or, more commonly, older patients with low-energy falls. Whenever possible, particularly with non- or minimally displaced fractures, PHFs can be treated non-operatively. Many recent studies have demonstrated no outcome difference between non-operative treatment and any common operative option. Operative treatment options for PHFs include percutaneous pinning, open reduction and internal fixation (ORIF), intramedullary nails (IMN), hemiarthroplasty (HA), and reverse shoulder arthroplasty (rTSA). Generally displaced three or four-part fractures are indicated for operative fixation. However, the ProFHER (Proximal Fracture of the Humerus: Evaluation by Randomization) trial demonstrated satisfactory results may be achieved when PHFs are managed non-operatively. This review will focus on the latest evidence and outcomes following non-operative and operative treatment of proximal humerus fractures (PHF). Introduction Since the earliest recorded medical texts, the management of fractures of the proximal humerus has challenged physicians. 1 The management recommendations for non-operative reduction established by ancient Romans and Greek medical authorities remained unchanged through medieval and early modern medicine consisting primarily of the Hippocratic mode of reduction by forceful extension and manipulation followed by bandaging and delayed splinting. 2 , 3 The methods of reduction were largely non-operative until the nineteenth century with the introduction of ether anesthetics in 1846, antiseptic surgical methods in 1867, and Rontgen’s discovery of the X-Ray in 1895. 2 Subsequently, although unpopular at the time, American surgeon Samuel D. Gross recommended open reduction of proximal humerus fractures in his 1862 textbook, “…cut down upon the dislocated bone, and push it back into its natural position. The broken pieces being placed in contact, and the wound carefully closed, I should not apprehend any bad results from inflammation and its consequences”. 4 Although we are now in a time of advanced diagnostic and operative technologies, controversies regarding the optimal treatment of complex fractures of the proximal humerus still persist. Fractures of the proximal humerus are the third most common upper extremity fractures in the United States and account for 5-6% of all adult fractures. 5 These injuries have a bimodal distribution involving young patients with high-energy trauma or, more commonly, older patients with low-energy falls. Studies that focused exclusively on non-operative treatment yielded a 98% rate of radiographic union. Still, these results are offset by a high overall complication rate of 48%, including varus malunion and osteonecrosis. 6 Operative treatment options for proximal humerus fractures include percutaneous pinning, open reduction and internal fixation (ORIF), intramedullary nails (IMN), hemiarthroplasty (HA), and reverse total shoulder arthroplasty (rTSA). [ Figure 1 ] This review will focus on the latest evidence and outcomes following non-operative and operative treatment of proximal humerus fractures (PHF). Figure 1. Operative treatment options for proximal humerus fractures include percutaneous pinning, open reduction and internal fixation (A), intramedullary nails (B), hemiarthroplasty (C), and reverse total shoulder arthroplasty (D). Classification of Fractures The utility of fracture classifications is their ability to guide treatment and inform prognosis while maintaining high inter-observer reliability. Unfortunately, proximal humerus fracture classifications have historically had low inter-observer reliability. 7 Moreover, several variables affect outcomes following proximal humerus fractures beyond fracture characteristics, including patient age, comorbidities, bone quality, and associated injuries. However, the two most commonly referenced classifications include the Neer and Arbeitsgemeinschaft für Osteosynthesefragen/Orthopaedic Trauma Association (AO/OTA) classifications. Neer Classification The most commonly used classification of proximal humerus fractures is the Neer classification. 8 Neer based this classification system on the anatomic relationship of four segments on plain radiographs: the greater tuberosity, lesser tuberosity, articular surface (anatom",
+          "sha256_10": "ba1bc97d88",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1058274623000551",
+          "title": "Surgical treatment is not superior to nonoperative ...",
+          "tier": "C",
+          "text": "by E Hohmann · 2023 · Cited by 26 — Surgical treatment is not superior to nonoperative treatment for displaced proximal humerus fractures: was 3.3 times higher, following surgical treatment. were",
+          "sha256_10": "ba6f1e9a29",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESigIB7keqTehTeIO5Zg3D0xguWBtOMFNVJ6f0KG0nNfkngwMY_MWlVfjKmv1ucjwqwU6EsVBEXsFNgJl4AxxL_Up6Y5dOIwXeXrOjAzuTubR2I_Vqczee32US8AR_VhMhmcXhPmpvv71phXy0mKCAGwDeHgYHYHyIcIdezHdHWZNY6QAhdQe0TLmKCMMO6ZUqTW2uViI5OlAxsiKYnNui6DNV7Cqe7FXhLuvqB6CXQiXI6mo-Yu8Bu7ABvzQZW8ypEnFqMG4wk4AfUpMP-W3eXq_dpznDQ_hnUYzjGZOaUG0NrIEyt3Y3nOSnkyk7uDcpJEDaxjLyS3pl6SUqRx3JHFCWLjl928sCXLViSA%3D%3D",
+          "title": "and Four-Part Proximal Humerus Fract",
+          "tier": "C",
+          "text": "by R Manjunatha · 2024 · Cited by 3 — This study compared the functional outcomes of conservative versus surgical management of three- and four-part proximal humerus fractures in ...Read more",
+          "sha256_10": "155c00227f",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAESagHuR6pN86lqG3zyHowu90iy9cdlvCgbW7zaQK14entYGGNfmdUmrz9w-Anpu2Yj0V-YRdVgOUXx01pb_suyyceOtTF__ga7MWESFfJkj0Pimhgo3JgG3_9-o2l5F-VwdY1ZRDEyjs9qfIc%3D",
+          "title": "Conservative Versus Operative Treatment of Proximal ... - PMC",
+          "tier": "C",
+          "text": "by JC Katthagen · 2024 · Cited by 22 — Conservative treatment of PHF is associated with a lower overall number of surgical/injury-related complications, but more MAE, more TE, and higher mortality.Read more",
+          "sha256_10": "2ab288630c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "/goto?url=CAEScQHuR6pNLa0YBNNJ_BNaDabywdalLcL8_zZGV9mbVGj-GrcTIIq6QHnmUzpto124VAYqOz-cu7Bvswr_MjASA9hn4iyGs9lqXM4XlGHYZ_mu68dKc6PSPhpSRDh_huzeqVSXWnkDX_OvxzT5IEin-Air",
+          "title": "Surgical vs Nonsurgical Treatment of Adults With ...",
+          "tier": "C",
+          "text": "by A Rangan · 2015 · Cited by 698 — Health and cost consequences of surgical versus conservative treatment for a comminuted proximal humeral fracture in elderly patients. Injury.Read more",
+          "sha256_10": "1144719607",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/os.12486",
+          "title": "Surgical and Non‐Surgical Treatment for 3‐Part and 4‐Part ...",
+          "tier": "C",
+          "text": "Jun 17, 2019 — surgical treatment did not show obvious advantages over non-surgical treatment for complex fractures of the proximal humerus32.",
+          "sha256_10": "23d179a7cf",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2024.1436000/full",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim is a specific medical finding regarding the comparative effectiveness of surgical versus non-surgical treatments, which relies on clinical trial data, meta-analyses, and scientific consensus that must be verified against medical literature."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Surgical treatment is not superior to non-surgical in treating adults with displaced fractures of the proximal humerus.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:48:18.611917+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 32105,
+        "output_tokens": 4039
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 109,
+          "output_tokens": 453
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 150,
+          "output_tokens": 271
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 349,
+          "output_tokens": 80
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7851,
+          "output_tokens": 613
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7458,
+          "output_tokens": 640
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8184,
+          "output_tokens": 1035
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 8004,
+          "output_tokens": 947
+        }
+      ]
+    }
+  }
+}

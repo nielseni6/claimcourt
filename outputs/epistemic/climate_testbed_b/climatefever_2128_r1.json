@@ -1,0 +1,253 @@
+{
+  "claim_id": "climatefever_2128",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 2,
+    "claim": "Less than half of published scientists endorse global warming",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Virtually all major global scientific academies, peer-reviewed consensus studies (e.g., Cook et al., 2013; Lynas et al., 2021), and surveys of actively publishing scientists.",
+      "virtually all major global scientific bodies and multiple independent peer-reviewed consensus studies (Oreskes 2004, Cook et al. 2013, Lynas et al. 2021)"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Large-scale, methodologically rigorous surveys and bibliometric analyses of publishing scientists, which have already been repeatedly conducted.",
+        "justification": "Multiple independent, peer-reviewed studies and scientific organization surveys consistently demonstrate that well over 90% of publishing scientists (and over 97% of climate scientists) endorse anthropogenic global warming, thoroughly debunking the claim."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "virtually all major global scientific bodies and multiple independent peer-reviewed consensus studies (Oreskes 2004, Cook et al. 2013, Lynas et al. 2021)",
+        "would_settle": "already settled by existing literature analyses showing 97–99.9% endorsement among actively publishing climate scientists",
+        "justification": "The claim is decisively refuted by numerous peer-reviewed studies and the official positions of every major scientific academy, which consistently find that over 97% of publishing climate scientists endorse human-caused global warming."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Virtually all major global scientific academies, peer-reviewed consensus studies (e.g., Cook et al., 2013; Lynas et al., 2021), and surveys of actively publishing scientists.",
+        "would_settle": "A comprehensive, representative survey of published scientists or a systematic review of peer-reviewed literature, both of which have already been conducted repeatedly and show a 97% to 99.9% consensus.",
+        "justification": "Multiple peer-reviewed studies analyzing the scientific literature and surveying active researchers consistently show that 97% to over 99% of published scientists agree that global warming is occurring and is human-caused."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "Peer-reviewed consensus studies (e.g., Oreskes 2004, Cook et al. 2013, Lynas et al. 2021) consistently find 97-99.9% of actively publishing climate scientists endorse human-caused global warming, directly refuting the claim.",
+        "justification": "The scientific consensus on human-caused global warming is among the most thoroughly studied and well-established findings in modern science, with multiple independent peer-reviewed analyses converging on 97%+ endorsement among actively publishing climate scientists. The claim's persistence is attributable to misinformation campaigns, not genuine scientific dispute."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "A comprehensive, methodologically sound survey of actively publishing climate scientists showing endorsement below 50% would be required, but multiple such studies already show the opposite.",
+        "justification": "Multiple peer-reviewed studies (Oreskes 2004, Cook et al. 2013, Lynas et al. 2021) consistently find 97-99.9% consensus among publishing climate scientists, directly refuting the claim."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "No credible scientific support exists for this claim. Proponents of this view typically rely on flawed, non-peer-reviewed petitions (such as the Oregon Petition, which allowed anyone with a general science degree to sign) or deliberate misinterpretations of consensus studies—for instance, falsely categorizing academic papers that take 'no position' on the cause of climate change as actively rejecting the consensus.",
+      "dispute_summary": "The claim is decisively refuted by multiple peer-reviewed studies and the official positions of virtually all major global scientific bodies. Research analyzing the scientific literature (e.g., Oreskes 2004, Cook et al. 2013, Lynas et al. 2021) consistently demonstrates that between 97% and 99.9% of actively publishing climate scientists and peer-reviewed climate papers endorse the consensus that human activity is driving global warming.",
+      "belief_origin": "This belief is sustained by motivated messaging from politically aligned think tanks and fossil fuel interest groups seeking to delay climate policy. They exploit public unfamiliarity with scientific consensus-measuring methodologies, promote non-expert petitions, and benefit from media 'false balance' where a tiny minority of contrarians is given equal weight to the overwhelming majority of experts.",
+      "dispute_credibility": 100.0,
+      "note": "The dispute against the claim represents the established, overwhelming consensus of the global scientific community, rendering the original claim entirely debunked."
+    }
+  },
+  "manifest": {
+    "task": "Less than half of published scientists endorse global warming",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:03:45.052090+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3519,
+        "output_tokens": 4681
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 290,
+          "output_tokens": 2189
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 596,
+          "output_tokens": 128
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 617,
+          "output_tokens": 415
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 751,
+          "output_tokens": 284
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 636,
+          "output_tokens": 303
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 629,
+          "output_tokens": 1362
+        }
+      ]
+    }
+  }
+}

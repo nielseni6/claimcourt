@@ -1,0 +1,375 @@
+{
+  "claim_id": "climatefever_2084",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 4,
+    "claim": "Hurricanes aren't linked to global warming",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "NOAA/GFDL, NASA, AP News, and peer-reviewed literature (PMC/NIH) all establish clear links between global warming and hurricane intensity, rainfall, and proportion of major storms; IPCC AR6 attributes changes in major tropical cyclone proportion to human-induced climate change with high confidence.",
+      "Overwhelming scientific consensus from NOAA, NASA, and peer-reviewed research",
+      "Some nuance exists regarding overall hurricane frequency trends, but the scientific consensus establishes clear links between global warming and increased hurricane intensity, rainfall, and storm surge.",
+      "The overwhelming scientific consensus and the provided evidence from NOAA, NASA, and peer-reviewed literature.",
+      "none"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The overwhelming scientific consensus and the provided evidence from NOAA, NASA, and peer-reviewed literature.",
+        "would_settle": "Any reliable scientific source detailing the links between anthropogenic climate change and hurricane characteristics (intensity, rainfall, storm surge).",
+        "justification": "High-tier scientific sources (NOAA, NASA, NIH) unanimously agree that while global warming may not increase the overall frequency of hurricanes, it is definitively linked to increases in hurricane intensity, rainfall rates, and coastal inundation.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Some nuance exists regarding overall hurricane frequency trends, but the scientific consensus establishes clear links between global warming and increased hurricane intensity, rainfall, and storm surge.",
+        "would_settle": "Already settled by multiple authoritative assessments (IPCC AR6, NOAA, NASA, peer-reviewed literature).",
+        "justification": "Multiple tier-A sources (NOAA GFDL, NASA, AP News, PNAS) confirm that global warming is linked to increased hurricane intensity, rainfall rates, proportion of major hurricanes, and coastal flood risk from sea-level rise, directly contradicting the claim of no link.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "none",
+        "would_settle": "none",
+        "justification": "Scientific consensus and observational data show clear links between global warming and increased hurricane intensity, higher rainfall rates, and elevated storm surge risks, directly contradicting the claim that they are not linked.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "NOAA/GFDL, NASA, AP News, and peer-reviewed literature (PMC/NIH) all establish clear links between global warming and hurricane intensity, rainfall, and proportion of major storms; IPCC AR6 attributes changes in major tropical cyclone proportion to human-induced climate change with high confidence.",
+        "would_settle": "Authoritative scientific consensus (IPCC AR6, NOAA, NASA) and the cited evidence items conclusively establish that hurricanes are linked to global warming, particularly regarding intensity, rainfall rates, and the proportion reaching Category 4-5 strength.",
+        "justification": "Multiple tier-A sources (NOAA/GFDL, NASA, AP News, peer-reviewed PNAS commentary) directly contradict the claim, documenting that anthropogenic warming increases hurricane rainfall rates, intensities, and the proportion of major storms. The claim's framing as 'settled fact' is the inverse of the scientific consensus.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Overwhelming scientific consensus from NOAA, NASA, and peer-reviewed research",
+        "would_settle": "A credible, peer-reviewed study showing no projected or observed increase in hurricane intensity or rainfall rates in a warming world.",
+        "justification": "The claim is false. Authoritative sources (NOAA GFDL, NASA) and peer-reviewed research (PMC) show global warming is linked to increased hurricane intensity, rainfall rates, and the proportion of Category 4-5 storms, even if overall frequency may not increase.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "There is a strong scientific consensus that global warming does not necessarily increase the overall frequency of hurricanes, but it demonstrably increases the proportion of the most intense storms (Category 4-5) and makes them wetter and more destructive. The Intergovernmental Panel on Climate Change (IPCC) Sixth Assessment Report states it is 'likely' that the global proportion of major tropical cyclone intensities has increased over the last four decades, and attributes this to human-induced climate change with high confidence. Studies show that a warmer ocean provides more energy for storms, and a warmer atmosphere holds more moisture, leading to significantly higher rainfall rates during landfalling hurricanes, as seen in events like Hurricane Harvey (2017).",
+      "dispute_summary": "The claim 'Hurricanes aren't linked to global warming' is credibly disputed by the overwhelming majority of climate scientists and scientific bodies. The dispute is based on robust observational data and climate modeling. While there is a credible, nuanced scientific debate about the precise attribution of long-term frequency trends due to data limitations before the satellite era, there is no credible dispute against the link between warming and increased hurricane intensity and rainfall. Arguments against any link often rely on cherry-picking short-term data, conflating overall frequency with intensity, or citing outdated research.",
+      "belief_origin": "The belief that there is no link often originates from a misunderstanding of the scientific nuance. Early IPCC reports (e.g., 2001) were more cautious, stating no long-term trend was detectable, a finding that was accurate for overall frequency at the time but has since been refined. This outdated information persists. Additionally, motivated messaging often conflates 'no increase in total number of storms' with 'no link at all,' ignoring the critical and well-established links to storm intensity and rainfall. The natural variability of hurricane seasons also allows short, quiet periods to be falsely presented as counter-evidence to a long-term warming trend.",
+      "dispute_credibility": 5.0,
+      "note": "The dispute is against the claim as stated. The claim 'Hurricanes aren't linked to global warming' is a sweeping denial of a well-established relationship. The credible scientific dispute is not about whether a link exists, but about the precise magnitude and nature of the link for specific metrics like overall frequency. Therefore, the credibility of a dispute asserting zero link is extremely low."
+    },
+    "dossier": {
+      "claim_id": 4,
+      "queries": [
+        "hurricanes global warming link",
+        "hurricanes global warming fact check",
+        "hurricanes not linked to global warming debunked",
+        "global warming effect on hurricane intensity",
+        "Hurricanes aren't linked to global warming debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:15:10.445987+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.gfdl.noaa.gov/global-warming-and-hurricanes",
+          "title": "Global Warming and Hurricanes – Geophysical Fluid Dynamics Laboratory",
+          "tier": "A",
+          "text": "Global Warming and Hurricanes – Geophysical Fluid Dynamics Laboratory Skip to content Contents Summary Statement Global Warming and Atlantic Hurricanes Statistical relationships between SSTs and hurricanes Analysis of century-scale Atlantic tropical storm and hurricane frequency Analysis of other observed Atlantic hurricane metrics Model simulations of greenhouse warming influence on Atlantic hurricanes Other possible human influences on Atlantic hurricane climate Summary for Atlantic Hurricanes and Global Warming Global Tropical Cyclone Activity and Climate Warming Recent Relevant GFDL Papers and Animations WMO Task Team onTropical Cyclones and Climate Change Early GFDL Research on Global Warming and Hurricanes Related links Back to top Global Warming and Hurricanes An Overview of Current Research Results This site authored and maintained by: Tom Knutson, Senior Scientist, NOAA/GFDL Any views expressed here are the author’s and do not represent official views of NOAA or the U.S. government. A State of the Science Fact Sheet, reviewed and vetted by NOAA, is found here . Last Revised: Nov. 20, 2024 Recent Assessments of Tropical Cyclones and Climate Change: NOAA State of Science Fact Sheet on “Atlantic Hurricanes and Climate Change” (May 2023). Intergovernmental Panel on Climate Change Sixth Assessment Report, Working Group I , (2021) ScienceBrief Review on Tropical Cyclones and Climate Change , (2021). WMO Task Team assessment on tropical cyclones and climate change, published (2019; 2020) in the Bulletin of the American Meteorological Society : “Tropical Cyclones and Climate Change Assessment. Part I: Detection and Attribution” “Tropical Cyclones and Climate Change Assessment: Part II. Projected Response to Anthropogenic Warming” 1. Summary Statement Two frequently asked questions on global warming and hurricanes are the following: What changes in hurricane activity are expected for the late 21st century, given the pronounced global warming scenarios from IPCC models? Have humans already caused a detectable increase in Atlantic hurricane activity or global tropical cyclone activity? The IPCC AR6 presents a strong body of scientific evidence that it is unequivocal that humans have caused the earth’s climate to warm, with a likely human contribution of 0.8 to 1.3 degrees Celsius to global mean temperature since the late 1800s. But what does this anthropogenic global warming mean for Atlantic hurricane activity, or global tropical cyclone activity? Here, we address these questions, starting with those conclusions where we have relatively more confidence. The main text of this web page gives more background discussion. “ Detectable ” change here will refer to a change that is large enough to be clearly distinguishable from the variability due to natural causes. Our main conclusions are: Likelihood Statements The terminology here for likelihood statements follows these conventions for the assessed likelihood of an outcome or result: Very Likely: > 90%, Likely: > 66% More Likely Than Not (or Better Than Even Odds) > 50% Sea level rise – which human activity has very likely been the main driver of since at least 1971 according to IPCC AR6 – should be causing higher coastal inundation levels for tropical cyclones that do occur, all else assumed equal. Tropical cyclone rainfall rates are projected to increase in the future ( medium to high confidence ) due to anthropogenic warming and accompanying increase in atmospheric moisture content. Modeling studies on average project an increase by about 14% (+6 to +22%) globally for rainfall rates averaged within about 100 km of the storm for a 2 degree Celsius global warming scenario. Tropical cyclone intensities globally are projected to increase ( medium to high confidence ) on average (by 1 to 10% according to model projections for a 2 degree Celsius global warming). This change would imply an even larger percentage increase in the destructive potential per storm, assuming no reduction in storm size. Rapid intensification is also projected to increase. Storm size responses to anthropogenic warming are uncertain. The global proportion of tropical cyclones that reach very intense (Category 4 and 5) levels is projected to increase ( medium to high confidence ) due to anthropogenic warming over the 21st century. There is less confidence in future projections of the global number of Category 4 and 5 storms, since most modeling studies project a decrease (or little change) in the global frequency of all tropical cyclones combined. For the above tropical cyclone projections, the IPCC AR6 generally concluded there was high confidence as compared to medium-to-high confidence in the WMO assessment . Additional research was published between the reports, which can affect confidence levels. Also, confidence levels for assessment statements can vary between authors within a given report . In terms of detection and attribution , much less is known about human contributions to hurricane/tropical cyclone activity changes to date, compared to the case for global mean temperature. Recent findings include: In the northwest Pacific basin, observations show a poleward shift in the latitude of maximum intensity of tropical cyclones. This change is assessed to be detectable (i.e., not explainable by natural variability alone) with medium confidence by IPCC AR6 ) or low-to-medium confidence ( WMO Task Team report ). One study finds an increase in the fraction of tropical cyclone intensity “fixes” (6-hourly observations) that are at least Category 3 intensity both globally and in the Atlantic basin, over the period 1979-2017. These observed changes have not been confidently attributed to anthropogenic forcing. The global increase was assessed to be detectable (i.e., not explainable by natural variability alone) with medium confidence by IPCC AR6 . The increase in proportion of Category 3-5 intensity “fixes” was reported to be mostly due to a global decrease in the number of ",
+          "sha256_10": "031eb4eeac",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://science.nasa.gov/earth/climate-change/a-force-of-nature-hurricanes-in-a-changing-climate",
+          "title": "A Force of Nature: Hurricanes in a Changing Climate - NASA Science",
+          "tier": "A",
+          "text": "A Force of Nature: Hurricanes in a Changing Climate - NASA Science Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 5 min read NASA Astronaut Chris Williams Closes Out Space Station Mission article 2 days ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Technology Technology Living in Space Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, or Speakers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago 5 min read NASA’s Juno Takes Temperature of Jupiter’s Fiery Moon Io article 3 days ago Highlights 5 min read Establishing Crew Exposure Limits of Martian Dust article 4 days ago 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 1 week ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 3 weeks ago Highlights 3 min read A Million-Panel Project article 2 days ago 7 min read Lucia S. Tsaoussi, Ph.D. article 2 days ago 4 min read Olympic Mountain Glory article 3 days ago Highlights 2 min read MCMC Science article 20 hours ago 1 min read MCMC Webserver article 23 hours ago 5 min read NASA’s MAVEN Illuminates New Understanding of Auroras at Mars article 2 days ago Highlights 3 min read Hubble Spies One-Sided Spiral article 1 day ago 1 min read Exoplanet Travel Bureau: Proxima Centauri b article 3 days ago 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 1 week ago Highlights 2 min read MCMC Science article 20 hours ago 1 min read Amendment 66: B.2 Heliophysics Foundational Research Step-2 Due Date Announced and Correction article 21 hours ago 1 min read Request for Information – Potential [Placeholder for Prize] article 21 hours ago Highlights 2 min read Michael T. Lippert article 24 hours ago 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 5 days ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 1 week ago Highlights 1 min read Request for Information – Potential [Placeholder for Prize] article 21 hours ago 4 min read NASA Announces New Spacecraft Technology Demonstration Mission at Moon article 1 day ago 2 min read Robotic Servicing Mission Launches with NASA Support article 3 days ago Highlights 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Highlights 5 min read NASA to Support Blue Origin New Glenn Rocket Testing, Advance Artemis article 1 day ago 2 min read Look for NASA+ Now Streaming on Amazon Fire TV article 2 days ago 2 min read NASA to Showcase Agency’s Newest Wind Tunnel in Virginia article 3 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago 7 min read A Force of Nature: Hurricanes in a Changing Climate NASA Science Editorial Team Jun 01, 2022 Article Contents In Brief: Recipe for a Hurricane What Do the Models Show? What Do Observations Show? What Does That Mean for Me? Two hurricanes and two tropical storms in the Atlantic basin on September 4, 2019 as seen from the GOES-16 satellite. NASA/Joshua Stevens By Angela Colbert, Ph.D., NASA’s Jet Propulsion Laboratory In Brief: Due to global warming, global climate models predict hurricanes will likely cause more intense rainfall and have an increased coastal flood risk due to higher storm surge caused by rising seas. Additionally, the global frequency of storms may decrease or rem",
+          "sha256_10": "57bb4db535",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://apnews.com/article/fact-check-climate-change-hurricanes-florida-151966812108",
+          "title": "Climate change doesn't cause hurricanes. But it may increase their ...",
+          "tier": "A",
+          "text": "Climate change doesn’t cause hurricanes. But it may increase their frequency and intensity | AP News Menu World SECTIONS Iran war Russia-Ukraine war Español China Asia Pacific Latin America Europe Africa TOP STORIES Bridges and infrastructure hit as US struck deeper inside Iran France and Spain battle wildfires as more than 250,000 people are forced to flee homes Iran-backed Houthis fire missiles at Saudi Arabia in response to airstrikes in Yemen Newsletters The Afternoon Wire Our personalization engine sends you what you may have missed throughout the day. The Morning Wire Our flagship newsletter breaks down the biggest headlines of the day. See All Newsletters U.S. SECTIONS Immigration Weather Education Transportation Abortion LGBTQ+ Notable Deaths America at 250 TOP STORIES Maine Democratic delegates choose Troy Jackson as new nominee to face US Sen. Susan Collins Attorney for family of man killed by Madison police says the officer should be criminally charged Wisconsin's capital city cancels signature events, grapples with fallout from police shooting Newsletters The Afternoon Wire Our personalization engine sends you what you may have missed throughout the day. See All Newsletters AP QUIZZES Weekly News Quiz Politics SECTIONS 2026 Elections Election Results Election calendar White House Congress Supreme Court The latest AP-NORC polls TOP STORIES Trump orders new signs outside Smithsonian saying some exhibits are inaccurate Trump administration admits grants for clean energy were canceled based on politics Supreme Court litigator gets 6 years in prison for tax evasion case after gambling millions on poker Newsletters Ground Game Your guide to the biggest stories in politics, policy and U.S. elections. See All Newsletters Sports SECTIONS FIFA World Cup NFL MLB WNBA Tennis NBA Golf NHL TOP STORIES Former Cowboys QB Tony Romo arrested on suspicion of operating a vehicle while under the influence Scrutiny of WNBA intensifies as mounting discord around the league looms over All-Star festivities 49ers coach Kyle Shanahan hurt in a car crash, limited as training camp opens Newsletters The Sports Wire Get AP’s in-depth sports reporting tailored to your interests. See All Newsletters Entertainment SECTIONS Movies Fashion Television Celebrity Interviews Music Books TOP STORIES Rick Moranis met with standing ovation at 'Spaceballs' sequel Comic-Con panel Newsletters AP Entertainment Wire AP’s entertainment, media, fashion and culture coverage, personalized to your interests. See All Newsletters Business SECTIONS Tariffs Inflation Financial Markets Financial Wellness Technology TOP STORIES Americans rewire their grocery shopping routines while digesting the biggest price jump in 50 years The 'rockets and feathers' effect: Inflation eases but grocery bills do not Science SECTIONS Space Animals The Ancient World Climate Medicine TOP STORIES SpaceX launches Starship on another test flight, this time with the most advanced Starlinks Newsletters Quizzes Games Fact Check Oddities TOP STORIES Raccoon goes on drunken rampage in Virginia liquor store and passes out on bathroom floor Viral phenomenon in Argentina has young people identifying themselves as animals Chicken wings advertised as 'boneless' can have bones, Ohio Supreme Court decides Ghana's fantasy coffins are a colorful celebration of life and legacy Fatou, the world's oldest gorilla living in captivity, celebrates her 69th birthday at Berlin Zoo Lettuce introduce you to the live frog found in this grocery store salad bag Be Well SECTIONS Trending Better health At home Working well For the climate Eating well TOP STORIES Being a night owl may not be great for your heart but you can do something about it Biking to work: Tips to get started, stay safe and look presentable when you arrive As demand for GLP-1 pills and shots surges, healthy habits are still key Photography SECTIONS Photo Essays TOP STORIES One frame captures a mother’s anguish during a search through a collapsed building in Venezuela At the Kaaba during Hajj, a photographer captures sense of unity and devotion How a photographer captured the speed and danger of Pamplona’s bull run Newsletters The World in Pictures Get special access to AP's most compelling images from our global team of photojournalists. See All Newsletters AP Investigations Climate SECTIONS Indigenous peoples and climate Climate Questions Climate Migration India Focus TOP STORIES Heat dome expands across the central United States, creating dangerous conditions for millions Water hauling is the new chore no rancher asked for As Lake Powell shrinks, marinas are having to adapt to dwindling water levels Health TOP STORIES Outbreak of diarrhea-causing parasite linked to 4 more states Salmonella outbreak tied to eggs has sickened 98 people since November US health officials are investigating a new outbreak of a diarrhea-causing parasite There are already more US measles cases this year than in all of 2025 Being a night owl may not be great for your heart but you can do something about it As demand for GLP-1 pills and shots surges, healthy habits are still key Tech SECTIONS Artificial Intelligence Social Media TOP STORIES One Tech Tip: Don't use rice for your device. Here's how to dry out your smartphone Young people are turning to old-school hobbies to get off their phones As gas plants rise to power AI, renewable energy allies are fighting for cleaner alternatives Lifestyle SECTIONS Food & Recipes Gardening Fashion Homes Travel Pets TOP STORIES How the lighthearted social media trend of 'teen takeovers' took a serious turn Cut the number of choices you make each day. Your brain will thank you The bagel’s journey from Jewish immigrant food to American breakfast staple Religion TOP STORIES Replica of the Virgin Mary’s House draws Catholic devotees in the Philippines This Pittsburgh rabbi led the Tree of Life through its darkest days. Now, he says goodbye Orthodox monks are the first to live and pray at a monastery in E",
+          "sha256_10": "da87a5a64b",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3511756",
+          "title": "Hurricanes and rising global temperatures - PMC - NIH",
+          "tier": "A",
+          "text": "Hurricanes and rising global temperatures - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Proc Natl Acad Sci U S A . 2012 Nov 15;109(48):19513–19514. doi: 10.1073/pnas.1216735109 Hurricanes and rising global temperatures Greg J Holland Greg J Holland 1 Earth Systems Laboratory, National Center for Atmospheric Research, Boulder, CO 80301 Find articles by Greg J Holland 1, 1 Author information Article notes Copyright and License information 1 Earth Systems Laboratory, National Center for Atmospheric Research, Boulder, CO 80301 1 E-mail: gholland@ucar.edu . Author contributions: G.J.H. wrote the paper. Issue date 2012 Nov 27. PMC Copyright notice PMCID: PMC3511756 PMID: 23161912 See the article \" Homogeneous record of Atlantic hurricane surge threat since 1923 \" on page 19601. Theoretical and modeling assessments consistently point toward an increase in hurricane intensity with global warming ( 1 – 3 ). For the North Atlantic, the annual number of the most intense hurricanes has been predicted to increase by more than 50% for each 1-°C increase in surface temperatures ( 2 , 4 ). However, there is no consensus on whether current hurricanes have responded to the substantial global warming that has already occurred ( 2 , 3 ); some studies find a substantial increase in intense systems ( 5 – 7 ) whereas others find none ( 8 , 9 ). This presents a conundrum: if we cannot find a current signal, how can we interpret, or even accept, the future projections? A major issue has been the heterogeneity of most of the available hurricane data, which contain inherent trends in observing and analysis methodologies that are difficult to isolate. This masks any real trends and has generated substantial debate on how to interpret information that may appear to have substantial inherent contradictions. In PNAS, Grinsted et al. ( 10 ) provide a valuable contribution to this debate by way of a homogeneous hurricane proxy record. They synthesize storm-surge data into an index that relates to landfalling hurricanes along the US coast. The method has limitations; for example, the index is weighted toward large, slow-moving hurricanes and small, intense hurricanes are probably undersampled, and surge variations caused by angle of approach to the coast are neglected (spatial inhomogeneity is removed by a normalization procedure). There also are potential issues with changing coastal geography, which may introduce an artificial trend. Nevertheless, the power of their approach lies in the consistency of the database and methodology over time. Provided the errors are randomly distributed, a reasonable assumption, there is confidence that low-frequency variations and long-term trends in the index are indicative of real hurricane changes. It is often erroneously assumed that hurricane impacts are related entirely to intensity, whereas wind, surge, and ocean wave damage is actually a complex amalgam of wind strength and duration; in other words, hurricane translation and size also contribute ( 11 ). The degree of complexity has been amply demonstrated by Hurricanes Katrina and Irene ( Fig. 1 ), whose large sizes were the major factor in the damage that resulted. For offshore structures, provided the system is at hurricane strength, translation speed and size determine almost all the damage that has been observed ( 11 ). The surge index provides a physical integration of these factors and this may prove to be its most valuable aspect. Fig. 1. Open in a new tab Wind ( Lower ) with overlaid 3D depiction of the near-coastal ocean wave fields associated with Hurricane Irene (left peak), with a second peak over the open ocean driven by Hurricane Katia. COAWST, Coupled-Ocean-Atmosphere-Wave-Sediment-Transport modeling system. (Fields provided by Brian Bonnlander.) Grinsted et al. ( 10 ) show that the index has increased significantly in conjunction with global increases in surface temperature and that the relationship is strongest for the most extreme events. This proxy hurricane relationship with global change bears further investigation, as it has important implications for coastal and offshore planning. There is no doubt that net storm damage is increasing and has done so for several decades, but there is considerable debate on whether hurricane changes have contributed to this or whether it is entirely a result of demographic and economic trends ( 9 , 12 , 13 ). The surge index clearly indicates a climate trend contribution from hurricane extremes. To take a Hurricane Katrina type, Grinsted et al. ( 10 ) find that our current climate is experiencing twice as many compared with a few decades ago. Extrapolating the linear trend forward suggests a potential for a further doubling by the end of the century. I consider that a continued frequency increase at this level is unlikely, but any substantial increase in Katrina-like hurricanes is a daunting prospect for current planning. The observed markedly stronger increase in extreme indices compared with the mean is an expected outcome of the character of the intensity frequency distribution with its exponential decrease as intensity increases ( 3 ). For example, the resolution of the current North Atlantic hurricane archive is ∼2.5 ms −1 , which is also close to the expected mean intensity change for a 1-°C warming ( 2 ). However, by using a Weibull distribution approximation to the current probability dist",
+          "sha256_10": "076d83ab6c",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://yaleclimateconnections.org/2026/04/global-warming-is-making-the-strongest-hurricanes-stronger",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://factcheck.afp.com/doc.afp.com.9MV3DZ",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://factcheck.africa/false-hurricanes-are-to-an-extent-linked-to-global-warming-7c4fa87d5ddc",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?r=169",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.c2es.org/content/hurricanes-and-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.climatecentral.org/climate-matters/hurricane-strength-attribution",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.facebook.com/groups/453353528124367/posts/26220024494363917",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.forbes.com/sites/louisgritzo/2024/05/16/climate-change-though-quite-real-isnt-spawning-more-hurricanes",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Hurricanes aren't linked to global warming",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:15:32.146212+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 29504,
+        "output_tokens": 3481
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 281,
+          "output_tokens": 484
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5713,
+          "output_tokens": 146
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5749,
+          "output_tokens": 960
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5754,
+          "output_tokens": 446
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6038,
+          "output_tokens": 596
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5875,
+          "output_tokens": 594
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 94,
+          "output_tokens": 255
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c11",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 21,
+    "claim": "Growth-mindset interventions reliably improve student achievement.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Methodologists and educational psychologists (e.g., Macnamara, Burgoyne, Sisk) whose meta-analyses and replication efforts find near-zero average effects, high heterogeneity, and evidence of publication bias.",
+      "Methodologists and educational psychologists (e.g., Sisk et al., 2018; Macnamara & Burgoyne, 2023)",
+      "Methodologists and educational psychologists, including authors of meta-analyses such as Sisk et al. (2018) and Macnamara & Burgoyne (2023), who find highly heterogeneous and often near-zero average effects, and who argue early positive results reflect publication bias and underpowered designs.",
+      "Multiple meta-analyses (Sisk et al., 2018; Macnamara & Burgoyne, 2023) and large-scale replications showing highly heterogeneous effects with near-zero average impacts for many groups",
+      "Multiple meta-analyses (Sisk et al., 2018; Macnamara & Burgoyne, 2023) and large-scale replications; methodologists and educational psychologists"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Methodologists and educational psychologists (e.g., Macnamara, Burgoyne, Sisk) whose meta-analyses and replication efforts find near-zero average effects, high heterogeneity, and evidence of publication bias.",
+        "would_settle": "A consensus derived from multiple independent, pre-registered, large-scale randomized controlled trials across diverse populations that definitively establishes the true average effect size, practical significance, and robust boundary conditions.",
+        "justification": "Although some large-scale trials report modest gains for specific subgroups, recent meta-analyses highlight near-zero average effects and high heterogeneity, leaving the general reliability and practical utility of these interventions actively debated among experts."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Multiple meta-analyses (Sisk et al., 2018; Macnamara & Burgoyne, 2023) and large-scale replications; methodologists and educational psychologists",
+        "would_settle": "Consistent replication of meaningful effect sizes across diverse populations and implementation conditions in well-powered, preregistered trials",
+        "justification": "The claim of reliable improvement is contradicted by meta-analyses showing near-zero average effects and high heterogeneity; experts disagree on whether effects are meaningful or replicable."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Methodologists and educational psychologists (e.g., Sisk et al., 2018; Macnamara & Burgoyne, 2023)",
+        "would_settle": "Consistent results from large-scale, pre-registered, independent multi-site replication trials demonstrating robust and reproducible effects across diverse student populations.",
+        "justification": "While some large-scale studies show modest benefits for specific subgroups, multiple major meta-analyses and replication attempts find highly heterogeneous or near-zero average effects, making the claim of 'reliable' improvement highly contested among experts."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 88.0,
+        "disputed_by": "Methodologists and educational psychologists, including authors of meta-analyses such as Sisk et al. (2018) and Macnamara & Burgoyne (2023), who find highly heterogeneous and often near-zero average effects, and who argue early positive results reflect publication bias and underpowered designs.",
+        "would_settle": "Multiple large-scale, pre-registered, well-powered RCTs across diverse populations and implementation contexts, showing consistent effect sizes above publication-bias-adjusted thresholds (e.g., d > 0.1) that replicate across independent research groups.",
+        "justification": "The word 'reliably' is the crux: meta-analytic evidence shows small, highly context-dependent effects with average impacts near zero for many groups, and methodologists actively dispute the generalizability of early positive findings. This is an active scientific debate, not a settled fact."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Multiple meta-analyses (Sisk et al., 2018; Macnamara & Burgoyne, 2023) and large-scale replications showing highly heterogeneous effects with near-zero average impacts for many groups",
+        "would_settle": "A pre-registered, multi-site randomized controlled trial with adequate power, pre-specified subgroup analyses, and independent replication that consistently demonstrates effect sizes significantly above zero across diverse populations and settings",
+        "justification": "The claim uses 'reliably,' which is directly contradicted by meta-analyses showing highly heterogeneous effects and near-zero average impacts in many contexts. While some studies show modest positive effects, the failure to consistently replicate across populations and settings means the epistemic status is actively contested among credible experts."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "Early experimental studies (e.g., Blackwell et al., 2007; Yeager & Dweck, 2012) and some large-scale trials (e.g., National Study of Learning Mindsets, 2019) report modest positive effects of growth-mindset interventions on grades, particularly for lower-achieving students and in supportive school contexts. However, effect sizes are small (typically d ≈ 0.1–0.2) and not consistently replicated across all populations or settings.",
+      "dispute_summary": "Multiple meta-analyses (Sisk et al., 2018; Macnamara & Burgoyne, 2023) and large-scale replications find highly heterogeneous effects, with average impacts near zero for many groups. Critics argue that positive results are concentrated in underpowered early studies, suffer from publication bias, and depend on specific implementation conditions not routinely met. The claim of \"reliable\" improvement is contested by methodologists and many educational psychologists.",
+      "belief_origin": "Widespread belief stems from influential early studies, Carol Dweck’s bestselling book \"Mindset\" (2006), extensive media coverage, and rapid adoption by schools and commercial programs. The perception of reliability reflects overgeneralization from small-scale efficacy trials to broad effectiveness, amplified by motivational appeal and policy enthusiasm before large-scale replication evidence accumulated.",
+      "dispute_credibility": 80.0,
+      "note": "The evidence does not support the claim that growth-mindset interventions *reliably* improve achievement across contexts; effects are small, conditional, and inconsistent. The dispute is well-founded and represents the prevailing view in contemporary meta-science."
+    }
+  },
+  "manifest": {
+    "task": "Growth-mindset interventions reliably improve student achievement.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:55:48.009302+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3675,
+        "output_tokens": 5246
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 1042
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 624,
+          "output_tokens": 187
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 649,
+          "output_tokens": 961
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 774,
+          "output_tokens": 534
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 660,
+          "output_tokens": 439
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 664,
+          "output_tokens": 2083
+        }
+      ]
+    }
+  }
+}

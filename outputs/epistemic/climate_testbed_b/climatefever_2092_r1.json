@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2092",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "Polar bear numbers are increasing",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "IUCN Polar Bear Specialist Group, U.S. Geological Survey, Environment and Climate Change Canada",
+      "IUCN Polar Bear Specialist Group, U.S. Geological Survey, Environment and Climate Change Canada — all conclude the global population is not increasing, with a long-term declining outlook driven by sea ice loss",
+      "IUCN Polar Bear Specialist Group, U.S. Geological Survey, Environment and Climate Change Canada, and the broader scientific consensus on Arctic wildlife",
+      "IUCN Polar Bear Specialist Group, U.S. Geological Survey, Environment and Climate Change Canada, and the overwhelming consensus of wildlife biologists and Arctic researchers",
+      "The IUCN Polar Bear Specialist Group, wildlife biologists, and Arctic researchers"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IUCN Polar Bear Specialist Group, U.S. Geological Survey, Environment and Climate Change Canada, and the broader scientific consensus on Arctic wildlife",
+        "would_settle": "A comprehensive, up-to-date global census and trend analysis demonstrating a statistically significant net increase in the total polar bear population across all subpopulations",
+        "justification": "The claim is false because global polar bear numbers are not currently increasing; while a few subpopulations have recovered from historical overhunting, the overall global population is stable or declining due to Arctic sea ice loss."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IUCN Polar Bear Specialist Group, U.S. Geological Survey, Environment and Climate Change Canada, and the overwhelming consensus of wildlife biologists and Arctic researchers",
+        "would_settle": "Already settled by comprehensive population assessments and sea-ice habitat projections; continued monitoring of subpopulations would only refine the trajectory",
+        "justification": "The claim confuses a historical recovery from 1960s overhunting with a current global increase; the 2021 IUCN assessment shows only 2 of 19 subpopulations increasing (locally), 3 declining, 6 stable, and 8 data-deficient, with consensus projecting long-term decline due to sea-ice loss."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The IUCN Polar Bear Specialist Group, wildlife biologists, and Arctic researchers",
+        "would_settle": "A comprehensive, up-to-date global census of all 19 subpopulations showing a statistically significant upward trend in total population.",
+        "justification": "While polar bear populations recovered from overhunting in the mid-20th century, current scientific data from the IUCN shows that global numbers are not currently increasing, with most subpopulations being stable, declining, or data-deficient."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "IUCN Polar Bear Specialist Group, U.S. Geological Survey, Environment and Climate Change Canada — all conclude the global population is not increasing, with a long-term declining outlook driven by sea ice loss",
+        "would_settle": "A comprehensive global census across all 19 subpopulations showing a sustained, widespread upward trend would be required; current IUCN data shows only 2 of 19 subpopulations increasing, with the rest stable, declining, or data-deficient",
+        "justification": "The claim conflates a historical recovery from unregulated hunting (1960s–1990s) with a current global increase. The authoritative IUCN assessment shows a mixed picture (3 declining, 6 stable, 2 increasing, 8 data-deficient) with a projected long-term decline due to habitat loss, making the unqualified claim that 'polar bear numbers are increasing' factually incorrect."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IUCN Polar Bear Specialist Group, U.S. Geological Survey, Environment and Climate Change Canada",
+        "would_settle": "A comprehensive global survey showing a statistically significant positive trend across the majority of subpopulations over the last decade, contradicting current IUCN assessments.",
+        "justification": "The claim is a settled falsehood. The scientific consensus, based on the most recent IUCN assessment, is that the global population is not currently increasing; the observed recovery from historical hunting has plateaued, and the long-term trend is projected to decline due to climate change."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "No credible scientific support exists for the claim that global polar bear numbers are currently increasing. The most recent and comprehensive assessment by the IUCN Polar Bear Specialist Group (2021) estimates the global population at approximately 26,000 bears, but notes that data are deficient for many subpopulations. Of the 19 recognized subpopulations, the IUCN reports 3 are in decline, 6 are stable, 2 are increasing, and 8 have insufficient data. The increasing subpopulations are localized and linked to specific conditions (e.g., reduced hunting pressure), not a global trend.",
+      "dispute_summary": "The claim is credibly disputed by the overwhelming consensus of wildlife biologists, Arctic researchers, and conservation bodies. The IUCN Polar Bear Specialist Group, the U.S. Geological Survey, and Environment and Climate Change Canada all conclude that while some subpopulations are stable or locally increasing, the overall long-term outlook is a significant decline due to Arctic sea ice loss. The dispute is based on satellite telemetry, mark-recapture studies, and sea ice projections showing that the primary habitat of polar bears is shrinking, which will negatively impact the majority of subpopulations by mid-century.",
+      "belief_origin": "The belief that polar bear numbers are increasing originates from a misrepresentation of historical population estimates. In the 1960s, polar bear numbers were severely depleted due to unregulated hunting, with a rough global estimate of 5,000-10,000 bears. Following the 1973 Agreement on the Conservation of Polar Bears, which restricted hunting, populations rebounded to the current estimate of ~26,000. This recovery from a depleted state is often cited out of context to imply a current, ongoing increase, ignoring that the recovery plateaued and the primary threat has shifted from hunting to climate change-driven habitat loss.",
+      "dispute_credibility": 95.0,
+      "note": "The claim is a classic example of conflating a past recovery from overhunting with a current trend. The scientific consensus is that the long-term trajectory is negative due to climate change, making the dispute highly credible. The claim is often promoted by climate change contrarians and lacks support from any specialist polar bear research group."
+    }
+  },
+  "manifest": {
+    "task": "Polar bear numbers are increasing",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:04:47.696026+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4114,
+        "output_tokens": 2927
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 279,
+          "output_tokens": 462
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 716,
+          "output_tokens": 148
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 734,
+          "output_tokens": 549
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 863,
+          "output_tokens": 538
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 758,
+          "output_tokens": 598
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 764,
+          "output_tokens": 632
+        }
+      ]
+    }
+  }
+}

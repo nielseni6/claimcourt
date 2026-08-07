@@ -1,0 +1,368 @@
+{
+  "claim_id": "climatefever_2120",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 5,
+    "claim": "Phil Jones says no global warming since 1995",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Phil Jones himself (in the same 2010 BBC interview and in a 2011 follow-up), the BBC, SkepticalScience, and the broader scientific community all reject this characterization.",
+      "The claim is disputed by the full BBC interview transcript, BBC's own follow-up reporting, and climate scientists who emphasize the distinction between statistical significance and the existence of a warming trend.",
+      "The claim misrepresents Phil Jones's statement by omitting the crucial qualifier 'statistically significant' and ignoring his explicit clarification that a positive warming trend existed.",
+      "The full transcript of the BBC interview and subsequent fact-checks",
+      "climate scientists, fact-checkers, and the original BBC interview transcript"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "The full transcript of the BBC interview and subsequent fact-checks",
+        "would_settle": "The exact transcript showing he said 'no statistically-significant global warming' while affirming a positive trend",
+        "justification": "Phil Jones never stated there was 'no global warming'; he explicitly noted a positive warming trend but clarified it had not yet reached statistical significance at the 95% level over the short 15-year period.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The claim is disputed by the full BBC interview transcript, BBC's own follow-up reporting, and climate scientists who emphasize the distinction between statistical significance and the existence of a warming trend.",
+        "would_settle": "The complete interview transcript showing Jones explicitly affirmed a positive warming trend (0.12°C/decade) and 100% confidence that the climate had warmed, plus subsequent data confirming statistical significance.",
+        "justification": "Phil Jones agreed only that 1995–2009 warming was not statistically significant at the 95% level due to the short period, but explicitly stated the trend was positive and he was 100% confident the climate had warmed. The claim drops 'statistically significant' and misrepresents his position.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "climate scientists, fact-checkers, and the original BBC interview transcript",
+        "would_settle": "",
+        "justification": "Phil Jones never stated there was no global warming since 1995; he clarified that while a positive warming trend existed, it had not yet reached the 95% threshold of statistical significance over that short period, and explicitly affirmed he was 100% confident the Earth was warming.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "Phil Jones himself (in the same 2010 BBC interview and in a 2011 follow-up), the BBC, SkepticalScience, and the broader scientific community all reject this characterization.",
+        "would_settle": "Reading Jones's actual quoted words from the 2010 BBC interview, where he affirmed a positive warming trend and stated 'I'm 100% confident that the climate has warmed,' while only noting the trend was not yet statistically significant at the 95% level over the short 1995–2009 window.",
+        "justification": "Jones said there was no 'statistically significant' global warming since 1995 — a statement about the short 15-year trend not meeting the 95% confidence threshold due to natural variability, not a denial of warming. He explicitly affirmed a positive warming trend and 100% confidence that the climate has warmed. The claim strips the crucial qualifier 'statistically significant' and misrepresents his position.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The claim misrepresents Phil Jones's statement by omitting the crucial qualifier 'statistically significant' and ignoring his explicit clarification that a positive warming trend existed.",
+        "would_settle": "The full transcript of the 2010 BBC interview and Jones's subsequent 2011 statement confirming the trend is now statistically significant.",
+        "justification": "The claim is a misrepresentation. Evidence [0] and [1] show Jones said the 1995-2009 warming trend was positive but not statistically significant at the 95% level, not that there was 'no global warming'. He explicitly stated he was '100% confident that the climate has warmed'.",
+        "cited_items": [
+          0,
+          1
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "The claim stems from a 2010 BBC interview where climatologist Phil Jones answered 'Yes, I do' to a question asking if there had been 'no statistically significant global warming' since 1995. However, Jones immediately clarified in the same response that the temperature trend was indeed positive, but had not reached statistical significance at the 95% confidence level due to the short 15-year time frame and natural variability.",
+      "dispute_summary": "Climate scientists, fact-checkers, and Jones himself dispute the characterization that he said there was 'no global warming.' They point to the full transcript showing Jones explicitly distinguished between a lack of short-term statistical significance and an absence of a warming trend. Furthermore, as global temperature data extended beyond 2010, the warming trend since 1995 did achieve statistical significance, rendering the underlying premise of the claim scientifically obsolete as well as textually inaccurate.",
+      "belief_origin": "The belief originates from motivated messaging by climate skeptic blogs and media outlets in 2010. These sources selectively quoted Jones's agreement with the phrase 'no statistically significant global warming,' dropping the word 'statistically' or conflating statistical significance with trend direction to generate headlines claiming a prominent scientist admitted 'no warming since 1995.' This became a foundational talking point for the 'global warming hiatus' narrative, exploiting public misunderstanding of statistical noise in short-term data.",
+      "dispute_credibility": 95.0,
+      "note": "The claim relies on a common statistical fallacy in science communication: conflating a failure to achieve statistical significance over a short, noisy time series with proof that no underlying trend exists."
+    },
+    "dossier": {
+      "claim_id": 5,
+      "queries": [
+        "Phil Jones no global warming since 1995",
+        "Phil Jones global warming since 1995 fact check",
+        "Phil Jones BBC interview 1995 warming trend",
+        "Phil Jones says no global warming since 1995 debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:04:11.549017+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.bbc.com/news/science-environment-13719510",
+          "title": "Global warming since 1995 'now significant' - BBC News",
+          "tier": "B",
+          "text": "Global warming since 1995 'now significant' - BBC News Image caption, Phil Jones's comments last year have become a touchstone for climate \"sceptics\" By Richard Black Environment correspondent, BBC News Climate warming since 1995 is now statistically significant, according to Phil Jones, the UK scientist targeted in the \"ClimateGate\" affair. Last year, he told BBC News that post-1995 warming was not significant - a statement still seen on blogs critical of the idea of man-made climate change. But another year of data has pushed the trend past the threshold usually used to assess whether trends are \"real\". Dr Jones says this shows the importance of using longer records for analysis. By widespread convention, scientists use a minimum threshold of 95% to assess whether a trend is likely to be down to an underlying cause, rather than emerging by chance. If a trend meets the 95% threshold, it basically means that the odds of it being down to chance are less than one in 20. Last year's analysis, which went to 2009, did not reach this threshold; but adding data for 2010 takes it over the line. \"The trend over the period 1995-2009 was significant at the 90% level, but wasn't significant at the standard 95% level that people use,\" Professor Jones told BBC News. \"Basically what's changed is one more year [of data]. That period 1995-2009 was just 15 years - and because of the uncertainty in estimating trends over short periods, an extra year has made that trend significant at the 95% level which is the traditional threshold that statisticians have used for many years. \"It just shows the difficulty of achieving significance with a short time series, and that's why longer series - 20 or 30 years - would be a much better way of estimating trends and getting significance on a consistent basis.\" Professor Jones' previous comment, from a BBC interview in Febuary 2010 , external , is routinely quoted - erroneously - as demonstration that the Earth's surface temperature is not rising. Globally consistent The dataset that Professor Jones helps to compile - HadCRUT3 , external - is a joint project between the Climatic Research Unit (CRU) at the University of East Anglia (UEA), where he is based, and the UK Met Office. Image caption, Phil Jones is back at the scientific helm of CRU, though relieved of administrative leadership It is one of the main global temperature records used by bodies such as the Intergovernmental Panel on Climate Change (IPCC). HadCRUT shows a warming 1995-2010 of 0.19C - consistent with the other major records, which all use slightly different ways of analysing the data in order to compensate for issues such as the dearth of measuring stations in polar regions. Shortly before the UN climate summit in Copenhagen, Phil Jones found himself at the centre of the affair that came to be known as \"ClimateGate\", which saw the release of more than 1,000 emails taken from a CRU server. Critics alleged the emails showed CRU scientists and others attempting to subvert the usual processes of science, and of manipulating data in order to paint an unfounded picture of globally rising temperatures. Subsequent enquiries found the scientists and their institutions did fall short of best practice in areas such as routine use of professional statisticians and response to Freedom of Information requests, but found no case to answer on the charges of manipulation. Since then, nothing has emerged through mainstream science to challenge the IPCC's basic picture of a world warming through greenhouse gas emissions. And a new initiative to construct a global temperature record, based at Stanford University in California whose funders include \"climate sceptical\" organisations, has reached early conclusions , external that match established records closely. More on this story ClimateGate: 'Learn and move on' Published 25 January 2011 2010 sets new temperature records Published 2 December 2010 Related internet links Climatic Research Unit HadCRUT and CRUTEM The BBC is not responsible for the content of external sites.",
+          "sha256_10": "e0e461eeda",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/did-phil-jones-really-say-global-warming-ended-in-1995.html",
+          "title": "Did Phil Jones really say global warming ended in 1995?",
+          "tier": "C",
+          "text": "Did Phil Jones really say global warming ended in 1995? Look up a Term Close Panel CLAM Bake Close Clams Climate Science Glossary Term Lookup Enter a term in the search box to find its definition. Settings Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off). Term Lookup Term: Define Settings Beginner Intermediate Advanced No Definitions Definition Life: 5 seconds 10 seconds 20 seconds 30 seconds 1 minute Until closed All IPCC definitions taken from Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Annex I, Glossary, pp. 941-954. Cambridge University Press. Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Skeptical Science New Research for Week #30 2026 Canada's boreal wildfires aren't just bad forest management Dangerous and historic wildfire smoke pollution event engulfs the U.S. and Canada The Strongest El Niño Ever 2026 SkS Weekly Climate Change & Global Warming News Roundup #29 Skeptical Science New Research for Week #29 2026 Home batteries could become the next must-have household appliance Fact brief - Do electric vehicles stop working in extreme heat? Deadly heat wave in France shows the future of climate risk 2026 SkS Weekly Climate Change & Global Warming News Roundup #28 Skeptical Science New Research for Week #28 2028 Six charts show how clean power was world’s largest source of new energy in 2025 Eastern U.S. broils after heat wave kills over 1,300 in Europe How climate change influences extreme weather 2026 SkS Weekly Climate Change & Global Warming News Roundup #27 Skeptical Science New Research for Week #27 2026 Climate Adam - Is Climate Change Ramping Up El Niño Risks? Fact brief - Are injuries from wind turbines common? How bad is AI for the environment? 2026 SkS Weekly Climate Change & Global Warming News Roundup #26 Skeptical Science New Research for Week #26 2026 What Americans can learn from London’s war on cars New Publication: Identifying Flawed Reasoning in Contrarian Claims about Climate Change The Merchants of Doubt are coming for Extreme Event Attribution science 2026 SkS Weekly Climate Change & Global Warming News Roundup #25 Cooking up the Climate Stripes, with Ed Hawkins Skeptical Science New Research for Week #25 2026 How ‘balcony solar’ could help fight rising utility costs Fact brief - Does solar energy need subsidies to compete with fossil fuels? Plateauing CO2 emissions have slowed atmospheric growth Archives Did Phil Jones really say global warming ended in 1995? Posted on 16 February 2010 by John Cook A headline in the Daily Mail has spread like wildfire, claiming that Phil Jones, ex-director of the University of East Anglia’s Climatic Research Unit, said \"there has been no global warming since 1995\". Not only did Phil Jones not say these words, this interpretation shows a poor understanding of the scientific concepts behind his words. To fully understand what Phil Jones was saying, one needs to read his actual words and understand the science discussed. Here is the relevant excerpt from the BBC interview : BBC: Do you agree that from 1995 to the present there has been no statistically-significant global warming Phil Jones: Yes, but only just. I also calculated the trend for the period 1995 to 2009. This trend (0.12C per decade) is positive, but not significant at the 95% significance level. The positive trend is quite close to the significance level. Achieving statistical significance in scientific terms is much more likely for longer periods, and much less likely for shorter periods. BBC: How confident are you that warming has taken place and that humans are mainly responsible? Phil Jones: I'm 100% confident that the climate has warmed. As to the second question, I would go along with IPCC Chapter 9 - there's evidence that most of the warming since the 1950s is due to human activity. Phil Jones is saying there is a warming trend but it's not statistically significant. He's not talking about whether warming is actually happening. He's discussing our ability to detect that warming trend in a noisy signal over a short period. To demonstrate this, look at the HadCRUT temperature record from 1995 to 2009. The linear trend is that of warming. However, the temperature record is very noisy with lots of short term variability. The noisy signal means that over a short period, the uncertainty of the warming trend is almost as large as the actual trend. Hence it's considered statistically insignificant. Over longer time periods, the uncertainty is less and the trend is more statistically significant. Figure 1: HadCRUT global temperature change in degrees Celsius. Blue is yearly average. Red is linear trend ( HadCRUT ). It bears remembering that the HadCRUT record only covers around 80% of the globe. Analysis by European Centre for Medium-Range Weather Forecasts ( ECMWF ) and NASA GISS ( Hansen 2006 ) find that the areas omitted by HadCRUT are some of the fastest warming regions in the world. Consequently, the HadCRUT record underestimates the warming trend, as demonstrated by the NASA GISS record which covers the whole globe: Figure 2: NASA GISS Global temperature change in degrees Celsius. Blue is yearly average. Red is linear trend ( NASA GISS ). However, even this doesn't give you the full picture. Surface temperature is only a small fraction of our climate with most of global warming going into the oceans. When all the heat accumulating in the oceans, warming the land and atmosphere and melting ice is talli",
+          "sha256_10": "0c8a18b3cd",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://vi-control.net/community/threads/climate-change-and-why-there-is-no-one-left-who-cares.26275/page-4",
+          "title": "Climate Change - And why there is no one left who cares | Page 4",
+          "tier": "C",
+          "text": "Phil Jones NEVER said or implied that there was no warming since 1995. He actually said the complete opposite. , warming he denies exists.",
+          "sha256_10": "5a7584e888",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://controverses.sciences-po.fr/climatewiki/index.php/EXAMPLE_-_Phil_Jones_interview.html",
+          "title": "EXAMPLE - Phil Jones interview - climatewiki - Works",
+          "tier": "C",
+          "text": "B - Do you agree that from 1995 to the present there has been no statistically-significant global warming. Yes, but only just. I also",
+          "sha256_10": "d175ca11af",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.net/pdf/rebuttal/Phil-Jones-says-no-global-warming-since-1995-intermediate.pdf",
+          "title": "Phil Jones and the meaning of 'statistically significant warming'",
+          "tier": "C",
+          "text": "%PDF-1.4 1 0 obj < < /Title (��\u0000P\u0000h\u0000i\u0000l\u0000 \u0000J\u0000o\u0000n\u0000e\u0000s\u0000 \u0000a\u0000n\u0000d\u0000 \u0000t\u0000h\u0000e\u0000 \u0000m\u0000e\u0000a\u0000n\u0000i\u0000n\u0000g\u0000 \u0000o\u0000f\u0000 \u0000'\u0000s\u0000t\u0000a\u0000t\u0000i\u0000s\u0000t\u0000i\u0000c\u0000a\u0000l\u0000l\u0000y\u0000 \u0000s\u0000i\u0000g\u0000n\u0000i\u0000f\u0000i\u0000c\u0000a\u0000n\u0000t\u0000 \u0000w\u0000a\u0000r\u0000m\u0000i\u0000n\u0000g\u0000') /Creator (��\u0000w\u0000k\u0000h\u0000t\u0000m\u0000l\u0000t\u0000o\u0000p\u0000d\u0000f\u0000 \u00000\u0000.\u00001\u00002\u0000.\u00006) /Producer (��\u0000Q\u0000t\u0000 \u00004\u0000.\u00008\u0000.\u00007) /CreationDate (D:20241030011538Z) >> endobj 3 0 obj < < /Type /ExtGState /SA true /SM 0.02 /ca 1.0 /CA 1.0 /AIS false /SMask /None>> endobj 4 0 obj [/Pattern /DeviceRGB] endobj 6 0 obj < < /Type /XObject /Subtype /Image /Width 4317 /Height 367 /BitsPerComponent 8 /ColorSpace /DeviceRGB /Length 7 0 R /Filter /FlateDecode >> stream x���wt�����]�b�r��\u0005��\u0001\u0002I�\u0010 \u0010\u0012B1!�B\u0012\u0012RH(��B �ƽ��K[]����]��;`c @H2�63g��9g�s�s�:��}����֖l�� �\b|?�Y,��\u0006���}�x_��� \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000����\u001b/h���W���Kn��v�5_?�\u0013_Z��[\u0016��6k�'��^��|������?Ǧ�5������Rf_�h��ڹW�u��w�7VkS��\u0007\u0000�G�]^�` b��:ͱ3��m�;���}ס׹���\u0000P\u0006(\u0006� �\u0007�\u0004�����\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0007\u000e��\u0000\u0000���k)\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��Y|�\u0003g|���ov���ԅ�%�q��M�ܛ|�'�\"��|g�� �2��,gޥ��t�Y\u0012Y�;�y�g{ < �iӒ/OY����ݮ-�����\u000f\u0005\u0000��O\u0007�.�N�\u000e�]d�4;\u0007ڽ��۽��t�\u000e�ν��ċ�\u0001�\u0001�\u0002�\"�jA٠x���P\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�U}�۫����]}��l�'�Xx���gi3�\u0017'L?ӟ�HK�/м���y�{= < �Y�y�F7���\u0002w�ܿ. �wQ�%�׷ԙ�w�\u0005����v� �O�o\u0006\u0000\u0000 :�vauj���^^�Osd�� � }\u0005��\u0001�$�B�ZP6( �\"�\u0013� � e�bc�3\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��;��f_����n���\u001am͛���˵9�˒f,��L^ < #i�߿�ﾜ2� U� ����͋nn�\u0001�yq�̋~9�EμK < ��� �j��޸�s?���\u0012\u0000\u0000> tRuX���Ժ����+|�u���\u0012;Ⓨ���wQ\u0015\u0003V\u0005�\u0003EB,\u0018\u0014\u000fV\u0011� E�Յ2C�����\u0012\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��x-\u0005\u0000�\u000f%^K\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�{�{��n��wn�������v�]���w������÷j?��g��'���ڽ�,�򗖭��\"���\u0017�uˢ\u001b���]0?i����$�/��R���Z���y�&?�:7��ma�X�\u0012�oid�e���f/���/>�M��\u0016\u0000\u0000{����Ǝ��ZJ䅔�\u0013/���'����i���Ď�\u0002@\u0019�\u0018�*P (\u0012�\u0016� �\u0007�\b儢��B���PrX{(B�\"�$S��\u0005\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000����\u0014j�J\u0002\u0015�Ձ�b�����5��-��5Mk o�\u000f>SS�VY������g��rw|>s�u럾Z���?v��gOs�F�m�c���� < ���^K�7�!��WK���_��-�L;����7 < 2տa\u0000\u0000�-��\u001b�c��� ָ;\u001b��\u0013^\u0014�7�ZJ�d�F�����=2\u0005�2@1`U� �Y�nw_\u0001� P X\u0015(\u000f\u0014 V �\u0006ŃU�rBQau��pbco��C\u0011\u0012 \u0012ŉ\u0012�Ze�\u0017\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00000�\u000f��4�}C;��+'~��k{���:xthߡ~m��=����V��]���e\u000f�n \u001axR\u001b��NG�s�Oi��Kk3.)Zs���蹏ߵ䚳fz|)Μϝ�:�A��\u001377�ؽ��^K���2�ZJ�͔��)�i���_2��;����\u0004\u0000���n���Ng셔�wRb��D�C�{-e~�+��=�|�N��)v�\u0015\u0000�\u0000ŀU��@�`��lP W�=���~�GS�� \u0000�\u0007���N��J ��\u0003�Y\u0018���un�\u000e�]��7#G9�B�]�� �|���+\u0000�\u0001�\u0001�\u0002�\"�jA٠x��PN(*�.F��S�� � �\u0010��5��D�\u0012�\u0015��5�T��\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000|�U\u000e ׎���7�z��� ю���خC�vj�\u000e\u000e���;��]\u001b � \u0018(�����ڢ�u����Hs�׵�ʛk���̼L+����\u0017/���yڦ ���]g~�c�}-%5�W[�\u0013��R�_K��@��ȜO�>? < ��^��ڴ�KR���T��\u0002\u0000����\u0013i��y\u001b�^99�U�tv# �N��s�x�Ox-E\u0001� P X\u0015(\u000f\u0014 V �\u0006ŃU�rBQau��Pl(9�=\u0014!J\u0011k\u0012ŉ\u0012�ZEѢt�����W\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���; X�>2��_ ��~�ثo ~��������\u000e��94���� ��4k]�� =\u0005�� M�5Z���� TW|Y�Ȼ�$���M�h��.�y����Vh�}֏n=g��s4�'��\u0015�g���7�����׳���Y��O�>£��9��t���R��;;q��� .Ӯ�����\u0019\u0000���Sh7Q�Q'�ne䝔�U�3��\u0014���ٵ+|��U�j��M׹���\u0000P\u0006(\u0006� �\u0007�\u0004�\u0005e���*B9����Pf(6� � �\u0010��5��D�b��hQ�X�(f�4S�� \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��k)\u0000\u0000|��Z \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u000fUC�_��o�y�%�7\u000e =���ѝΎ��988��S� v�6�uUi� EMm\u0019u-[\u0002��i�G*+�]^r�V�qu���r_�H�x���w�����ŷ_>{�Wfi>�-��#��GX� pu���͵��k)qo�,r������\u0012��LIJ�P���֩�m\u0006\u0000`*�\u0014�M�wR�VNz\u000f�=��&��r�k)�g�~��ˤ �� =�΋���W\u0000(\u0003\u0014\u0003V\u0005�\u0003E�Ղ�A�`\u0015��D�\u0011� e�bC�a��\bQ�X�(N�(�*�\u0016��5�bFI3տ�\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 \u0015w>�J�\u0019��\u000f�y㗿:���/k/�8��Ȯ�\u0007���\u001b � \u000f����ƺ�@u[�Vޜ_јVZ����i���Ғ�\u0017�ݠ\u0015��*�e��]�e ߾���`����\u0013� ��~^w���\u0019�-��'�T��\u0003\u0000��c�OGP�p����b��;/�UQb_'�9����^��Q>�k)�#>�9�\u0013 �eS�\u0001�\u0001�\u0002�\"�jA٠x��pr��V\u0017� ņ���C\u0011�\u0014�&Q�(Q�U\u0014-J\u0017k\u0018Ō�Fac�3տ�\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 r��\u0002\u0000�� ��\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�u�\u0003?\u001bؿ�7�}S�կ_{�/ }u��cc�����Ѯ��N���-��P� Њ\u001b*�� �k2���mE\u0015� J )(��������k��|B�Y{I��\u0017e ������ ~��]{���'� < |���{\u000f i;����������pSUsmQC��\u0017(ɪ��.ߦe�o�-y6��ᬬ{����ӷ]���R-������� \u000f�О�g�\u0017�L��4�'%�ZJ�s��9��W�_K�z}s�Oþ��]\u0014{-%e�ٳ�/ON>GKL � �g�������\u0005 �E��3�i ˒�ϙ�|����\"%u�/a����)^�\u0012�?��\u0014�u��T���r~e��\u0017٧OH\\q�����k��\b\u0000\u0000�\u0017�9 ;� < �}�\u0011�^[o� ۭ�\u0013{9E�T'U?�.�N�\u000e�]^�`狧�\u0017Y�Y\u0007�.u�j�|�_۹�\u0013�}���_+My�H�ZP6( �\"�\u0013� � e�bC�a��\bqR�m\u0012ŉ\u0012�ZEѢt��Q�(i\u00146V8J \u0005���\u0012h���\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���\u0014^K\u0001\u0000|D�Z ��\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��*\u0007^�� �Q��ߜ�ů^y���ډ��\u000e ݿk�ξ� -��Z��X�R��T\u0017\u0015V�dWfh�e[ҋVm�\\ۜq߆�w�Z��g��D{��� ��� ߽X��sn�x�ų\u0013�\u0014����Ox\u0012�ym$�(���R|�96�g����,��\u0013������s�\u0012Wؒg,OL>G�M[��-���F_K�� ���u_Nq�3�Z�ǻl��k.���S�?\u0004\u0000���Μ��N^�k)s�7qFܡt��P�.�a� �S;~v���! ?��3���⾖b��Z��?H�x�;��\u0003E�Ղ�A�`\u0015��PTX](3\u0014\u001bJ\u000ek\u000fE�RĚDq�D�VQ�(]�a\u00143J\u001a��\u0015�R� �|�@S�?\u0004\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�o�g�������Ox�w�}]��ߟx��/ ?�_;ph��};�F\u0007;�ڴ`GSUkeQ]��[��]�}G�:ms�s�� < ���� |�w���S���쥋����1{���ٚ�3��I�8Ւ=�D���\u0011��ٵ�>�,[�9U�X�S�{g�}s�W�\u0003���L��\\�{��y�%L?�6-aYʌ�ڬ��\u0013�K���R�O�ڿ�����\b� < ���y\u0017����3\u0000\u0000�_t�t�b�Ͻ��&^�ȭ��k#����:�:�vaujcgW'X��.r䫥إ���\u0017y�Ž��'���Sǿx��?4э\u0004�8E�`\u0015��PTX](3\u0014\u001bJ\u000ek\u000fE�RĚDq�D�VQ�(]�a\u00143J\u001a��\u0015�RG�c�\u0004R\bY\u0011M��\u0019\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000��1ϖti��ӿ��wo���'�w~}��\u001b\u0007\u000f ۩ >�kh�PwWkg���ZS�XZXS�e��o-X�*��ڏ ��o�`���3\u0017�LNN����q��������n�K\"3������n�eo��{&��23i�6���\u0019�Ϛw�6c����+��93ϝ�_��Ϗ=��� $�Kt?���:��=�t�w٬9����3\u0000\u0000�_t��/�\u0012} ��:&���bb�V��n���N�\u000e�]X�Z \\��:��!v/��R�_���x�%\u0014g3'�~7\u0006� &����C,$\"�\u0019� %���\"D)bM�8Q�X�(Z�.�0�\u0019%��� G����Q\u0002)������ \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�ߒ�7��� Nj�������y��v�=G� �;ԯ����=�\u0016�ni\b�i\u0015���u�\u0019�Yږ̍� < ���o�E�3�}�c�+��['��wObKv�q�=t�\u0012�1)�\u0007P��ԔȗP�WT���?��\\��O���,���LK��$)qŬy\u0017k�\u0017^zƙ\u0017��������-q~|���/�2q3=�/�2�~}ߴ�K���6���\u0000\u0000x/�uәs����MuO���n�{C}stRuX��������� Np���� �\"e�o/�� ��}� ��h6�WA��դӵ�mz�+�(B�\"�$�\u0013%����E�b ��Q�(l�p�: + %�BȊHi4���\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�f�Z ��\u0000\u0000>Rx-��R\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000N�gk샯 < ^��� oo������ ��~�\u000f'~����^ݭ 8ط{o���\u000e�g�-��� ��j����Ks�s�\u0016m�~���\u0017_zAB�l-��G�å�%�\u000f�Ns�\u0018�f����S�O���\u0012��\u0019\u0013^Kq_H�|��~���Zb�R���s.Ԗ���sV|b�4���k))q��ƞ��G��f�K\u0019��y\u0017�,�A{?��\u0001\u0000��f�Mg.D��Dܡ��F�b���څթ���˫\u0013�Cl\u0017Y�Y\u0007�.u���I� < 9�Ч��6J���PN���Ƙ �ZM�5��D�b��hQ�X�(f�4 \u001b+ �����G �\u0010�\"R\u001a)�����Xn�\u0002 \u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���o���;�kw���׿��}\u000f < ��葵\u000f=���g7j� < ����m��_xq��O>��\u0013O����/囷���v� 7_��/|��[��p�-w�+��Ō\u0012���\u0003���K���\u0011퍷��rb��K��ރ}{\u000e�� k=CM����`ueS�V�P�]��)o��寮L��\u0014}!%��M���Z'�\u0007MS�ߌ}唤蒣\u000f���L�}�\u0010��H��\u0003���ZS��Y��7��Y��.�f%���?'!�\"����\\x�� \u0016]��\u0012��\u0013\u0017��� ��= �;{��f�2)�7_ < �=�Eބs��>�ͩ��\u0000\u0000�{CGͮ�Μ{�R��/�=���8-z+�q\u00074U'U��.�N�\u000e�]^�` b��:�:�v�����Ľ � ��˟Ȁ�`H�{ eR]L�\u000f�I\u0014'J\u0014k\u0015E���\u001aF1��Q�X�(u\u0014 J ��\u0015��H��LR/i '�u��JY\u0015K,�u�\u0002L\u0019�\u0018�*S�)��ce���*N9����S�M��\u0005\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�!��� ����i�_��+n��\u001b��]��{����U���;>w�W�����\u0007 ��O }�'�~��G�o}���|��w�� 틷�u�\u0017n��ƕ�>����;\u000f?����G۽��Wv ;1� zy�Б�����]�{v�붇6\u0007v\u0006�����u�`�VV_�U�k�z~���枑:�Z����&8\u001b-%�\u0010ib�'6O�{�4!�u��ߍ� < ",
+          "sha256_10": "318ea18b6e",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://wattsupwiththat.com/2011/06/11/phil-jones-does-an-about-face-on-statistically-significant-warming",
+          "title": "Phil Jones does an about face on \"statistically significant\" warming",
+          "tier": "C",
+          "text": "Phil Jones does an about face on \"statistically significant\" warming - Watts Up With That? Skip to content Uncategorized 15 years ago Anthony Watts From the “make up your mind” department: Professor Phil Jones gives evidence to the Commons science and technology committee. Photograph: parliamentlive.tv Climate warming since 1995 is now statistically significant, according to Phil Jones, the UK scientist targeted in the “ClimateGate” affair. Last year, he told BBC News that post-1995 warming was not significant – a statement still seen on blogs critical of the idea of man-made climate change. But another year of data has pushed the trend past the threshold usually used to assess whether trends are “real”. Dr Jones says this shows the importance of using longer records for analysis. Short summary: Post 1995 warming now “significant” according to Jones Story title: Global warming since 1995 ‘now significant’ Full story here: http://www.bbc.co.uk/news/science-environment-13719510 Story submitted by WUWT reader Chris Phillips The climate data they don't want you to find — free, to your inbox. Join readers who get 5–8 new articles daily — no algorithms, no shadow bans. Email Address By subscribing, you agree to our privacy policy and terms of service. 0 0 votes Article Rating Share this: Print (Opens in new window) Print Email a link to a friend (Opens in new window) Email Post More Share on GETTR (Opens in new window) GETTR Tweet Share on Telegram (Opens in new window) Telegram 227 Comments Stephan June 11, 2011 11:04 am He must have sensed a change in his funding! 0 Stop Common Purpose June 11, 2011 11:05 am How Jones has the gall to call himself a “Professor” is beyond me. He is a Common Purpose stooge taking orders from Brandon Gough, the UEA chancellor. 0 Mambo June 11, 2011 11:06 am Using conventional (frequentist) statistical theory this is wrong, you need to specify the “stopping rule”, e.g. test now and then again in 10 years and use p value of .025 (for 5% significance using Bonferroni) – see also http://www.stat.columbia.edu/~cook/movabletype/archives/2011/06/hey_good_news_t.html 0 Milwaukee Bob June 11, 2011 11:07 am Phil Jones? Oh, right! The guy that since “Climate Gate” is statistically INsignificant. 0 HaroldW June 11, 2011 11:08 am See Lucia’s analysis of trend significance (or not!) at http://rankexploits.com/musings/2011/statistical-significance-since-1995-not-with-hadcrut 0 sharper00 June 11, 2011 11:09 am How is it an “about face” and an indicator he needs to “make up [his] mind” by saying what was true in 2010 and what was true in 2011? If I say “It’s hot today” on one day and “It’s cold today” on a different day, is that an about face too? 0 Bob the swiss June 11, 2011 11:09 am Typical political behavior 0 HenryP June 11, 2011 11:10 am interesting – I just finished my report on Gibraltar (UK)…… http://letterdash.com/HenryP/what-hanky-panky-is-going-on-in-the-uk Makes you wonder, does it not? 0 Jeff Mitchell June 11, 2011 11:15 am Heh, but nobody has a reason to believe him now. I don’t. 0 FergalR June 11, 2011 11:16 am Douglas Keenan (who pointed out Jones’ Wang problem) and Lucia say Jones is wrong according to the IPCC’s own methods. http://bishophill.squarespace.com/blog/2011/6/10/jones-post-1995-warming-significant.html?currentPage=2#comments http://rankexploits.com/musings/2011/statistical-significance-since-1995-not-with-hadcrut/ 0 Robo June 11, 2011 11:19 am Debunked by Lucia blackboard climate 0 Henry chance June 11, 2011 11:22 am This from a man the is becoming less significant. Phil is going to need more drama. I also see the end of gubment funding and research money is in jeopardy. 0 Dave June 11, 2011 11:24 am Nothing to see here -Just more lies, manipulation and twisting in wind by one of the most discredited bought and paid for scientist in the world today. 0 Latitude June 11, 2011 11:26 am Yea!! He just said that the drop in temperatures is ‘now significant’………………. 0 Mikael Pihlström June 11, 2011 11:29 am What nonsense, really! Phil Jones last year: BBC: Do you agree that from 1995 to the present there has been no statistically-significant global warming Phil Jones: Yes, but only just. I also calculated the trend for the period 1995 to 2009. This trend (0.12C per decade) is positive, but not significant at the 95% significance level. The positive trend is quite close to the significance level. Achieving statistical significance in scientific terms is much more likely for longer periods, and much less likely for shorter periods. — We all knew that if 2010 would be a warm year the positive trend would change from over 90% to over 95% level significance. There is no change of mind and you know it. 0 Leif Svalgaard June 11, 2011 11:34 am “And a new initiative to construct a global temperature record, based at Stanford University in California some confusion with Berkeley…. 0 Dan Zee June 11, 2011 11:34 am Well, hopefully, people who have done their own research on the global warming issue are laughing at Phil Jones. I’ll just run down the list of reasons why Jones and his folks are so totally wrong. First of all, the Earth has been in an ice age for the last 3 million years with ice ages occurring every 100,000 years or so. In the last 1 billion years, the Earth has been totally free of ice for at least 600 million of those years! Also, historically, our planet is CO2 starved. Levels have been much higher in the past, all without the intervention of man. There was just a report the other day that some of our forests are starting to show signs of recovering because CO2 levels are coming up. The Earth’s climate is probably more tied to the Sun’s activity than CO2 levels. Mars is in danger of losing one of its ice caps because of the Sun, and even Pluto has been warming up. When the Sun’s activity diminishes, such as the two years when there were no sunspots on it, temperatures plunged. The climate goes through cycles. The Roman Empire grew when temperatures war",
+          "sha256_10": "d48d4cebac",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://grokipedia.com/page/Phil_Jones_(climatologist)",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.newscientist.com/article/1960886-recent-warming-trend-is-significant-after-all",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://earthbound.report/2010/08/02/global-warming-the-evidence",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Phil Jones says no global warming since 1995",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:05:20.978683+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 48102,
+        "output_tokens": 7047
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 300,
+          "output_tokens": 2710
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9309,
+          "output_tokens": 182
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9638,
+          "output_tokens": 1089
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8933,
+          "output_tokens": 492
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 10135,
+          "output_tokens": 1266
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9691,
+          "output_tokens": 986
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 96,
+          "output_tokens": 322
+        }
+      ]
+    }
+  }
+}

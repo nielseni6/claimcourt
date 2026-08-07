@@ -1,0 +1,398 @@
+{
+  "claim_id": "climatefever_2160",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 2,
+    "claim": "Renewable energy investment kills jobs",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A widely cited but methodologically flawed 2009 study from Spain's King Juan Carlos University and fossil fuel industry lobbying.",
+      "Numerous macroeconomic studies, academic researchers, and international energy organizations",
+      "The Calzada (2009) King Juan Carlos University study that originated this claim has been thoroughly debunked for using incorrect job-creation figures, cherrypicked recession-year data, faulty crowding-out theory, and undisclosed ExxonMobil funding of the author's affiliated think tanks. Real-world counterexamples (e.g., Navarre, Spain) show falling unemployment alongside heavy renewable investment.",
+      "The claim is disputed by a broad consensus of energy economists and international bodies, as well as multiple studies cited in the evidence dossier showing net job creation from renewable energy investments.",
+      "The claim is primarily supported by a single 2009 Spanish study (Calzada Álvarez) that has been widely criticized for methodological flaws, cherry-picked data, and conflicts of interest (ExxonMobil funding). It is disputed by the overwhelming consensus of energy economists and international bodies (IEA, IRENA, IPCC), as well as multiple independent analyses showing renewable energy creates more jobs per unit of investment than fossil fuels."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "A widely cited but methodologically flawed 2009 study from Spain's King Juan Carlos University and fossil fuel industry lobbying.",
+        "would_settle": "Consensus from international bodies like the IEA, IRENA, and IPCC, along with peer-reviewed macroeconomic studies showing net positive job creation.",
+        "justification": "The claim that renewable energy investment causes net job losses is a debunked myth originating from a flawed 2009 study; overwhelming consensus and empirical evidence show that renewable energy creates significantly more jobs per dollar invested than fossil fuels.",
+        "cited_items": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 88.0,
+        "disputed_by": "The claim is primarily supported by a single 2009 Spanish study (Calzada Álvarez) that has been widely criticized for methodological flaws, cherry-picked data, and conflicts of interest (ExxonMobil funding). It is disputed by the overwhelming consensus of energy economists and international bodies (IEA, IRENA, IPCC), as well as multiple independent analyses showing renewable energy creates more jobs per unit of investment than fossil fuels.",
+        "would_settle": "Direct citations from IEA, IRENA, or IPCC synthesis reports on employment impacts; peer-reviewed meta-analyses of job creation studies across multiple countries; longitudinal data from regions with high renewable penetration (e.g., Navarre, Spain) showing unemployment trends.",
+        "justification": "The primary study claiming net job losses (2.2 jobs lost per green job) has been thoroughly debunked for faulty methodology, underestimating green job creation, cherry-picking recession-era data, and ignoring real-world counterexamples like Navarre, Spain, where heavy renewable investment coincided with the lowest regional unemployment. Multiple independent sources (UKERC, UNEP, U.S. employment data) consistently find renewable energy generates 2-3 times more jobs per dollar invested than fossil fuels.",
+        "cited_items": [
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Numerous macroeconomic studies, academic researchers, and international energy organizations",
+        "would_settle": "N/A",
+        "justification": "The claim that renewable energy investments destroy jobs is a debunked myth based on flawed and outdated methodology. Extensive research shows that renewable energy is more labor-intensive than fossil fuels and generates a net positive impact on employment.",
+        "cited_items": [
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "The Calzada (2009) King Juan Carlos University study that originated this claim has been thoroughly debunked for using incorrect job-creation figures, cherrypicked recession-year data, faulty crowding-out theory, and undisclosed ExxonMobil funding of the author's affiliated think tanks. Real-world counterexamples (e.g., Navarre, Spain) show falling unemployment alongside heavy renewable investment.",
+        "would_settle": "A peer-reviewed meta-analysis or IEA/IRENA consensus report on net employment effects of renewable energy investment.",
+        "justification": "The claim is a debunked myth. Multiple sources (items 3, 5, 7) document that the original study underpinning it was methodologically flawed, and peer-reviewed work (items 1, 6) along with the broader energy-economics consensus shows renewable investment is net job-positive, creating roughly 3x more jobs per dollar invested than fossil fuels.",
+        "cited_items": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "The claim is disputed by a broad consensus of energy economists and international bodies, as well as multiple studies cited in the evidence dossier showing net job creation from renewable energy investments.",
+        "would_settle": "A comprehensive, non-partisan meta-analysis of peer-reviewed studies on the net employment effects of renewable energy investments across multiple countries and time periods would further settle this.",
+        "justification": "The claim is a well-documented myth. Evidence items 5, 6, and 7 directly refute it with data showing renewable energy creates more jobs than fossil fuels, and item 7 debunks the flawed 2.2 jobs lost study. Item 4 provides specific job creation figures, while item 3 highlights the partisan nature of the job-loss claim.",
+        "cited_items": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Proponents of the claim argue that renewable energy investments lead to net job losses by driving up energy costs, which can reduce competitiveness and employment in energy-intensive industries. This argument is often supported by pointing to localized job losses in fossil fuel extraction and refining sectors, which are highly concentrated and often offer high-paying, unionized positions. Some older or conservative-leaning economic analyses (such as a widely cited 2009 study from Spain's King Juan Carlos University) argued that public subsidies for renewables crowd out private investment and destroy more jobs in the wider economy than they create in the green sector.",
+      "dispute_summary": "The overwhelming consensus among energy economists, academic researchers, and international bodies (such as the International Energy Agency, the International Renewable Energy Agency, and the IPCC) is that renewable energy investment has a net positive effect on employment. Renewable energy technologies (like solar and wind) are significantly more labor-intensive per unit of energy produced than fossil fuels, particularly during the manufacturing, construction, and installation phases. Numerous peer-reviewed macroeconomic studies show that green spending creates more jobs per dollar invested than fossil fuel spending, even when accounting for losses in traditional energy sectors.",
+      "belief_origin": "The belief is driven by the high visibility and political salience of concentrated job losses in traditional energy communities (e.g., coal mining regions), contrasted with the more diffuse and geographically scattered creation of new green jobs. It has been heavily reinforced by fossil fuel industry lobbying, political messaging against climate regulations, and early, methodologically flawed economic studies that ignored the broader economic benefits of decarbonization and the declining costs of renewable technologies.",
+      "dispute_credibility": 90.0,
+      "note": "While the macroeconomic consensus strongly disputes the claim of net job loss, experts acknowledge that the transition creates significant geographic and sectoral mismatches, meaning specific communities dependent on fossil fuels do experience real, painful job losses that require targeted transition policies."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "renewable energy investment jobs impact",
+        "renewable energy kills jobs fact check",
+        "renewable energy job creation vs fossil fuels",
+        "Renewable energy investment kills jobs debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:40:02.312347+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.pvfarm.io/blog/how-investing-in-renewable-energy-drives-growth-and-prosperity",
+          "title": "The Economic Impact of Renewable Energy Investment | PVFARM",
+          "tier": "C",
+          "text": "The Economic Impact of Renewable Energy Investment | PVFARM Let's Chat! Remittance: 1710 Keller Parkway, #7053 Keller, TX 76248 ‍ United States Headquarters: 20411 SW Birch Street, Ste. 200 Newport Beach, CA 92660 United States info@pvfarm.io +1 949-804-9647 Resources Product Updates Success Stories Blogs Webinars FAQs FAQs Help Center Sitemap Solutions Layout modelling Civil Energy Electrical Repower Sectors EPC Contractors Developers Manufacturers Company Product About Us Contact Book a Demo Trust Center © 2026 PVFARM All rights reserved. SMS Notification Terms Privacy Policy Renewable Energy",
+          "sha256_10": "9255204cbe",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0047272724001488",
+          "title": "Do renewable energy investments create local jobs?",
+          "tier": "C",
+          "text": "Background: Investments in renewable energy. Spatial distribution of investments in wind and solar energy. Local employment and unemployment effects - Event study. Image 10: Journal of Public Economics. # Do renewable energy investments create local jobs?☆. *   •We estimate the impact of renewable energy investments on local employment in Spain. *   ### Skill-biased labour market effects of environmental policy and green energy transition in Italy. 2025, Energy Policy  Show abstract Wind energy is the leading source of renewable electricity in the U.S., yet achieving over 400 GW of capacity by 2050 for net-zero emissions remains challenging. 2025, Journal of Public Economics  Show abstract The rise of societal goals like climate change mitigation and energy security calls for rapid capacity growth in renewable electricity sources, yet citizens’ support is put to a test when such technologies emit negative local externalities. 2025, Energy Economics  Show abstract Support from local citizens is important for the scale-up of renewable energy.",
+          "sha256_10": "7d9cf6f813",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.esmap.org/Employment-Impacts-of-Clean-Energy-Investments",
+          "title": "Employment Impacts of Clean Energy Investments in Emerging Market ...",
+          "tier": "C",
+          "text": "This review covers studies of energy sector jobs as well as jobs created in upstream sectors resulting from energy-transition-related investments and policy",
+          "sha256_10": "f56224c295",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.cbsnews.com/news/dueling-studies-does-renewable-energy-create-or-destroy-jobs",
+          "title": "Dueling Studies -- Does Renewable Energy Create or Destroy Jobs?",
+          "tier": "C",
+          "text": "Dueling Studies -- Does Renewable Energy Create or Destroy Jobs? - CBS News Watch CBS News Energy becomes a more politicized issue every day. Case in point: A new study showing that the renewable energy industry actually destroys jobs. Coming from Spain's Juan Carlos University , the study \"reveals with high confidence,\" in its own words, that each new job in the green sector destroys 2.2 jobs in other industries. Here's how: Of course, as we all know from experience, reducing complex systems to simple equations can provide some, er, interesting results. Aside from the calculations they're so confident in, the study's creators also happily apply Spain's experience to the United States, though the latter so far lacks the particular incentive structures its overseas peer instituted. There's plenty more commentary on this study elsewhere. Unfortunately, it all falls roughly into two camps: Republicans who love that 2.2-jobs-lost figure , and Democrats who cry foul and brandish a fistful of their own studies. But the second group's reports also tend take strong cues from the political motivations of their authors, like one from Vote Solar covered at Green Wombat , who notes without blinking an eye that the organization wrote the report to influence Nevada regulators. What I have yet to see is a study that examines renewable energy from a non-partisan standpoint. I'm not holding my breath. Instead, I expect the theatrics to continue, with one side promising a tremendous boom from renewables, and the other unalloyed gloom. What's lost in the political in-fighting is any attention to the subtleties of job creation. Is one solar installer better than two coal miners? How do they compare in terms of pay, skills, education? Is the labor cost for renewable energy higher or lower than fossil fuels. And does anyone care that it's probably preferable for it to be lower? For now, these sorts of questions aren't considered particularly important -- only numbers and headlines are. View CBS News In CBS News App Open Chrome Safari Continue",
+          "sha256_10": "d65657cb32",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://climatepower.us/news/fact-check-trumps-war-on-clean-energy-is-costing-jobs-gutting-energy-investment",
+          "title": "FACT CHECK: Trump's War on Clean Energy is Costing Jobs, Gutting ...",
+          "tier": "C",
+          "text": "FACT CHECK: Trump’s War on Clean Energy is Costing Jobs, Gutting Energy Investment | Climate Power Skip to content Skip to content Home > News FACT CHECK: Trump’s War on Clean Energy is Costing Jobs, Gutting Energy Investment February 24, 2026 tags Fact Check Jobs Trump National WASHINGTON, DC – In his State of the Union address today, Donald Trump claimed that his administration has created tens of thousands of jobs and bragged about his “drill baby drill” prioritization of oil and gas, which he said has created record job growth. Unfortunately, the reality is far different from what Trump would like the American people to know. His war on clean energy has halted hundreds of projects nationwide, taken gigawatts of clean energy off the grid, stalled tens of billions in investment and cost hundreds of thousands of jobs. So here’s the truth: FACT : Since Trump’s election, 354 clean energy projects or companies have canceled new projects, delayed investments, or laid off workers. FACT : Trump’s war on clean energy has stalled more than $61.41 billion in clean energy investment, which would have powered the equivalent of 14.23 million homes . FACT : The Trump administration’s loyalty to non-renewable energy has resulted in the loss or delay of 172,988 clean energy jobs between his election and February 17, 2026. FACT: By 2030, Trump’s clean energy cuts in his GOP budget bill are expected to result in a $980 billion loss in cumulative GDP and cost 760,000 jobs , rising to 900,000 by 2032. FACT : Companies announced 385,000 new clean energy jobs between the passage of the Inflation Reduction Act in August 2022 and June 30, 2025. A historic bill that Trump gutted. FACT : Clean energy jobs pay about 21 percent higher than average, and clean energy industries are represented by a union or covered under a project labor agreement at a higher rate than traditional energy employment. FACT: Trump’s cuts to federal clean energy tax investments are expected to reduce the build-out of new clean power generating capacity by 53% to 59% from 2025 through 2035.",
+          "sha256_10": "19ab0f18c5",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://sandersinstitute.org/blog-the-renewable-energy-jobs-myth",
+          "title": "The Renewable Energy Jobs Myth",
+          "tier": "C",
+          "text": "The Renewable Energy Jobs Myth - The Sanders Institute Energy, Environment & Climate The Renewable Energy Jobs Myth by Bill McKibben Source: The Sanders Institute / July 18, 2018 One of the largest myths about addressing climate change is that transitioning to renewable energy from fossil fuels (especially coal) will create a net loss of American jobs. However, renewable energy is doing the opposite of putting Americans out of work. The New York Times reported that in 2016 coal was responsible for 160,119 jobs. In contrast solar employed more than double that amount (373,807 Americans). The number of renewable jobs is also expected to grow significantly in the coming years. Last year, Business Insider reported that “solar and wind jobs are growing at a rate 12 times as fast as the rest of the US economy and… 46% of large firms have hired additional workers to address issues of sustainability over the past two years.” In addition to renewables’ contribution to overall employment in the United States, there are a number of other economic benefits to American workers when we encourage growth in the renewable energy industry: Geographic Distribution While fossil fuel jobs tend to be concentrated in a few states (the vast majority of jobs in coal exist in West Virginia or Wyoming.), renewable energy jobs are spread out around the country. Program Director Liz Delaney at the Environmental Defense Fund points out that “These jobs [in the renewable energy sector] are widely geographically distributed, they’re high paying, they apply to both manufacturing and professional workers, and there are a lot of them.” Supporting and encouraging the renewable energy industry will help hundreds of thousands of Americans find jobs all across the country. These are not simply installation jobs either, maintenance is a large part of the renewable energy industry. Small Businesses Environmental Defense Fund Program Director Delaney also mentions that “70% of the 2.2 million Americans who work in jobs related to energy efficiency are employed by companies with 10 employees or fewer.” These are small businesses, hiring American workers, in one of the fastest growing sectors of the economy. In addition, according to Delaney these jobs are also more difficult to outsource because “many sustainability jobs involve installation, maintenance, and construction.” The renewable energy sector is encouraging small business development in America. Ultimately, encouraging the development of the renewable energy sector is the best path forward for America. Concerns about lost jobs in the fossil fuel and coal industries are legitimate and important to recognize, but those lost jobs should not hinder progress towards a renewable future. This is why training programs should be encouraged to support fossil fuel workers move to other sectors or be trained in budding renewable technology. The New York Times reports that “In Wyoming, home to the nation’s most productive coal region by far, the American subsidiary of a Chinese maker of wind turbines is putting together a training program for technicians in anticipation of a large power plant it expects to supply. And in West Virginia, a nonprofit outfit called Solar Holler… is working with another group, Coalfield Development, to train solar panel installers and seed an entire industry.” These successful test cases demonstrate that America can work towards renewable energy while also supporting and training workers to transition from fossil fuels to renewables in the same way that America is transitioning. The claim that renewable energy is a job killer or a drain on our economy is a myth, perpetrated by the fossil-fuel business and the politicians who do their bidding. Don’t fall for it. Renewable energy is the path forward for American jobs and the future of our planet. Share: Get involved! Sign up to receive updates Full Name (Required) Email (Required) Cell Phone By providing your cell phone number you agree to receive periodic updates. Msg & Data rates may apply. Make a Contribution $50 $100 $500 Other Donate",
+          "sha256_10": "31d55289a1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.climateaction.org/news/new-report-finds-renewable-energy-can-create-three-times-as-many-jobs-compa",
+          "title": "New report finds renewable energy can create three times as many jobs compared to fossil fuels - Climate Action",
+          "tier": "C",
+          "text": "# New report finds renewable energy can create three times as many jobs compared to fossil fuels. A new report by UKERC has found that Renewable energy can create three times as many jobs per million pound invested as compared to fossil fuels. A new report by the UKERC has looked into how many jobs can be created by policy support for investment in low carbon energy and energy efficiency compared to supporting fossil fuel incumbents. The report found that Renewable energy can create three times as many jobs per million pound invested as compared to fossil fuels, and for energy efficiency this rises to a fivefold increase. There is also a need for a new nationwide programme of energy efficiency and heat decarbonisation retrofitting in UK buildings which could help to stimulate ongoing, countrywide demand for low carbon jobs over several decades. The report also states that green skills supply and demand, including access to and provision of training and apprenticeships, will need to be carefully co-ordinated with policies supporting green job creation.",
+          "sha256_10": "1ea7e66d7e",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?r=371",
+          "title": "Renewable energy creates more jobs than fossil fuels",
+          "tier": "C",
+          "text": "Renewable energy creates more jobs than fossil fuels Renewable energy creates more jobs than fossil fuels What The Science Says: The claim that 2.2 conventional jobs are destroyed for every new job created in the alternative energy industry is based on a study which relies on incorrect numbers, cherrypicked dates, faulty theory, flawed methodology, and is disproven by real-world examples. In reality, renewable energy investment and development tends to create more jobs than fossil fuel energy. Climate Myth: Renewable energy investment kills jobs \"for every renewable energy job that the State manages to finance, Spain’s experience...reveals with high confidence, by two different methods, that the U.S. should expect a loss of at least 2.2 jobs on average\" ( Gabriel Calzada Álvarez ) A study published by a Spanish economist claims that investment in renewable energy will result in a net job loss: \"for every renewable energy job that the State manages to finance, Spain’s experience...reveals with high confidence, by two different methods, that the U.S. should expect a loss of at least 2.2 jobs on average\" This study was authored by Gabriel Calzada Álvarez, who happens to be the founder of one libertarian think tank and a fellow of a second, which in recent years received funding from Exxon Mobil . But of course despite this potential conflict of interest, we will evaluate the study's claims on their own merits (or more accurately as we will see, the lack thereof). Underestimating Green Job Creation One key flaw in the Calzada study is in its estimate of green job creation through renewable energy projects. Obviously when evaluating the net effect on Spanish employment, this is a key figure to get right. According to Calzada (page 25), \"Since 2000, the renewable subsidies have created less than 50,200 jobs.\" However, his reference for this figure is unclear. Calzada cites an Instituto Sindical de Trabajo, Ambiente y Salud (ISTAS) study for the beakdown of those jobs (percentage of construction, maintenance, administration, etc.), but not for the 50,200 job claim itself. The number seems to stem from estimated predictions made in 2003 of what the renewable energy job creation would turn out to be, rather than recent estimates of what the numbers did turn out to be. In reality, as noted by a United Nations Environment Programme (UNEP) study , the ISTAS actually estimates that 188,000 green jobs have been created in Spain, the majority since 2000. Getting this figure so wrong invalidates Calzada's conclusions by itself. Falling Unemployment in Navarre Navarre is a region in Spain which has invested heavily in renewable energy, currently obtaining 65% of its energy from renewable sources including 993 megawatts (MW) of wind and almost 100 MW of solar photovoltaic power. So if Calzada's argument is correct and investing in renewable energy kills jobs, we would expect to see high unemployment in this region. The Regional Minister of Innovation, Enterprise and Employment for the Government of Navarre, José María Roig Aldasoro, wrote a letter in response to Calzada's study , in which he noted: \"In Navarre, the development of renewable energies, and above all wind energy, has created wealth, employment and technological development, and I can assert that this can be achieved in any other region or country. Our region’s GDP is among the three highest in Spain, participation by the industrial sector is 12 points higher than the entire country’s, and for many years Navarre has had unemployment rates inferior to Spain’s. Before the beginning of the current world crisis our region enjoyed full employment. Now, after the strong economic and employment crisis that affects Spain in particular, Navarre maintains itself as the Spanish region with the least unemployment.\" Aldasoro went on to note that in 1994, when the first wind farm was erected in Navarre, unemployment in the region was at 12.8%. As more and more renewable energy was installed and worker training centers were opened, the unemployment rate consistently dropped, reaching a level of under 5% in 2007. Navarre provides a real-world example which is hard to jibe with Calzada's claims of job destruction. Cherrypicking Another letter was published in response to the Calzada report by Jesús Caldera, the vice president of the IDEAS Foundation and former minister for public works, and Carlos Mulas-Granados, the executive director of the IDEAS Foundation and former economic advisor to Prime Minister Zapatero. Caldera and Mulas-Granados note that the Calzada report suffers from a common tactic which Skeptical Science readers will recognize: cherrypicking. \"Professor Calzada tries to find a long-term trend, but only cites employment data for the last year during Spain’s serious recession. He argues that solar energy has destroyed 15,000 jobs in the last year, but neglects to cite official figures showing an increase in this job sector of about 500% in the preceding three years. The loss he refers to is thus nothing more than a minor downturn in an economy that is troubled by the recent economic crisis....This is a report which fails to meet even the minimum standards of academic integrity. But worst of all, Professor Calzada’s report ignores – or hides - the positive figures in net employment creation of other renewable energy sectors, such as windmills, where Spain has truly become a world leader.\" Faulty Theory The Calzada report explains the theory behind its faulty numbers on page 37: \"the resources used to create “green jobs” must be obtained from elsewhere in the economy. Therefore, this type of policy tends to create not just a crowding-out effect but also a net destruction of capital insofar as the investment necessary must be subsidized to a great extent and this is carried out by absorbing or destroying capital from the rest of the economy. The money spent by the government cannot, once committed to “green jobs”, be consumed or invested by private",
+          "sha256_10": "7b0bd357c4",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/420911468613467/posts/1990426271661971",
+          "title": "Job Creation: Renewable Energy vs. Fossil Fuels One of the most striking ...",
+          "tier": "C",
+          "text": "Climate change reality forum | Job Creation: Renewable Energy vs",
+          "sha256_10": "72b5abbe17",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.aei.org/articles/the-trouble-with-renewable-energy",
+          "title": "The Trouble with ‘renewable’ Energy | American Enterprise Institute - AEI",
+          "tier": "C",
+          "text": "The Trouble with ‘renewable’ Energy | American Enterprise Institute - AEI The Trouble with ‘renewable’ Energy Benjamin Zycher by Benjamin Zycher Senior Fellow October 10, 2019 Commentary | National Review Economics Latest Work 07.14.2026 | How Can Freedom Fuel Gasoline Be So Cheap? 07.07.2026 | Comment to the Environmental Protection Agency Proposed Rule: Revision of Tier 4 Criteria Pollutant Standards, Part 1: Amendments to Phase-In Schedule for Light-Duty and Medium-Duty Vehicles and Preliminary Comments in Advance of Part 2 Amendments to the Tier 4 Standards and Other Program Elements 06.23.2026 | Comment to the Securities and Exchange Commission: Concept Release on Consolidated Audit Trail and Other Audit Trails and Data Sources 06.22.2026 | Why Geopolitical Supply Chain Shocks Are to Blame for High Food Prices 06.15.2026 | More Beltway Mischief: The Renewable Fuel Standard and Small-Refinery Exemption 06.04.2026 | Good Riddance to the SEC’s Climate Disclosure Requirement “Renewable” electricity — predominantly wind and solar power — is all the rage, described by numerous commentators, politicians, pundits, journalists, and other such “experts” as cost-competitive, clean, and a major part of the solution to the “existential crisis” now purportedly looming large as an attendant effect of anthropogenic climate change. A massive expansion of wind and solar power is a central component of the various proposals subsumed under the heading “Green New Deal” (GND), which has faded from the headlines for now, but which is very likely to return to prominence as next year’s presidential race intensifies. Notwithstanding the romantic view of wind and solar power held by many, they are not cost-competitive, they are very far from clean, and they would do remarkably little to limit greenhouse-gas emissions and anthropogenic climate change, the “crisis” view of which is unsupported by the evidence. Several available analyses show that a major expansion of wind and solar power would increase the emissions of such conventional pollutants as carbon monoxide. Even apart from those problems, the renewable-electricity component of the GND is unworkable as a matter of straightforward electrical engineering, unless one believes that the American electorate will accept constant and widespread blackouts. In the larger context, the opposition to conventional energy that is the core of the GND is fundamentally anti-human, because one major implication of the opposition to fossil fuels is an aversion to increases in the value of human capital and other parameters that have the effect of increasing the demand for conventional energy. Moreover, the authoritarian implications of the GND are serious, however unnoticed. High costs are a major problem with wind and solar power. First, wind flows and sunlight are intermittent: Power generation from windmills and solar panels cannot be scheduled in advance, because the sun does not always shine and the wind does not always blow. This means that wind and solar “capacity factors” — the percentage of the time that wind and solar units actually produce electricity — are much lower than those for such conventional units as coal, gas, and nuclear, new installations of which have capacity factors of 85–90 percent. For onshore wind units, the figure is 40 percent or less, and it is 30 percent or less for solar facilities. Note that a massive expansion of wind and solar power as envisioned in the GND would drive those numbers downward, because the sites with the best wind and sunlight conditions are developed first, with new wind and solar farms necessarily sited at increasingly unfavorable locations. Accordingly, the wind- and solar-power industries would experience scale diseconomies — rising average costs — as more such capacity was added to the market. Wind turbines at a wind farm near Milford, Utah. George Frey/Reuters The lower capacity factors mean that the cost of generating power is vastly higher for renewables than it is for conventional electricity. The Institute for Energy Research estimates that wind power is about twice as expensive as conventional gas-fired power, and that solar power is almost three times as expensive. The ubiquitous claims that wind and solar power now are cost-competitive ignore substantial costs for backup power and much longer transmission lines, and the effects of massive subsidies and guaranteed market shares. In addition, replacement of a given amount of conventional capacity would require far more renewable capacity precisely because of the lower capacity factors characterizing the latter. The GND envisions replacement of about 850 gigawatts of conventional capacity; my own estimate, based on very conservative assumptions, is that the wind and solar capacity required to replace this would be over 2,600 gigawatts, a twentyfold increase over current U.S. wind and solar capacity. That would impose a net annual cost of $357 billion, or about $2,800 every year for each American household. And that does not solve the intermittency problem; doing so would require conventional backup capacity and generation, the additional annual cost of which would be about $77 billion, or over $600 per household. Let us turn now to the adverse environmental effects of wind and solar power, typically ignored in the public discussion but very serious nonetheless. The energy content of wind and sunlight is unconcentrated, meaning that a renewables system would require the use of massive amounts of land. For the GND, the total land requirement would be, conservatively, 15 percent greater than the entire land area of California. The production process for wind turbines, apart from the massive use of steel, concrete, and other such industrial materials, requires significant amounts of such toxic heavy metals as neodymium and dysprosium for the magnets. For the most part these metals are mined in China, where environmental controls are lax, to put it mildly. Such heav",
+          "sha256_10": "dc010f07f5",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": []
+    }
+  },
+  "manifest": {
+    "task": "Renewable energy investment kills jobs",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:40:29.615032+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 30500,
+        "output_tokens": 7048
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 287,
+          "output_tokens": 1588
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5874,
+          "output_tokens": 208
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6071,
+          "output_tokens": 1482
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5893,
+          "output_tokens": 672
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6202,
+          "output_tokens": 1941
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6080,
+          "output_tokens": 949
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 93,
+          "output_tokens": 208
+        }
+      ]
+    }
+  }
+}

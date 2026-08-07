@@ -1,0 +1,372 @@
+{
+  "claim_id": "climatefever_2042",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "Recent research also indicates that the quantity of fossil fuels staying in the atmosphere is much less than previously thought.",
+    "status": "unresolvable",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "unresolvable": 3,
+      "settled": 2
+    },
+    "truth_votes": {
+      "uncertain": 3,
+      "false": 2
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Global scientific consensus (IPCC, NASA, NOAA, Global Carbon Project); direct atmospheric CO2 measurements (Keeling Curve showing rise from ~280 ppm to >420 ppm); isotopic analysis (Suess effect) attributing the rise to fossil fuel combustion; established airborne fraction of ~44%.",
+      "Scientific consensus (IPCC, Global Carbon Project, NOAA)",
+      "The global scientific consensus (including the IPCC, NASA, and NOAA) and direct atmospheric measurements such as the Keeling Curve and carbon isotope analysis.",
+      "The global scientific consensus, supported by organizations like the IPCC, NASA, NOAA, and the Global Carbon Project, directly refutes this claim. Direct measurements show atmospheric CO2 has risen from ~280 ppm to over 420 ppm, and isotopic analysis definitively attributes this rise to fossil fuel combustion.",
+      "scientific consensus (IPCC, NOAA, Global Carbon Project)"
+    ],
+    "flag_reason": "non-settled-majority",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 98.0,
+        "disputed_by": "Scientific consensus (IPCC, Global Carbon Project, NOAA)",
+        "would_settle": "Long-term atmospheric CO2 measurements (e.g., Keeling Curve) and global carbon budget analyses showing the airborne fraction remains stable at roughly 44-50%.",
+        "justification": "The claim is a debunked climate skeptic myth that conflates the short residence time of individual CO2 molecules with the long adjustment time of the atmospheric carbon pool; consensus science confirms the airborne fraction of fossil fuel emissions has remained stable, directly refuting the idea that it is much less than previously thought.",
+        "note": "uncited-downgrade",
+        "cited_items": []
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "scientific consensus (IPCC, NOAA, Global Carbon Project)",
+        "would_settle": "authoritative measurements of the airborne fraction showing ~44% of fossil fuel CO2 emissions remain in the atmosphere",
+        "justification": "The claim contradicts the well-established airborne fraction of ~44% for fossil fuel CO2; no credible recent research indicates a significantly lower fraction, and the consensus is supported by direct atmospheric measurements and isotopic analysis.",
+        "note": "uncited-downgrade",
+        "cited_items": []
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "The global scientific consensus (including the IPCC, NASA, and NOAA) and direct atmospheric measurements such as the Keeling Curve and carbon isotope analysis.",
+        "would_settle": "A peer-reviewed consensus report from major international climate organizations confirming a major downward revision in the atmospheric airborne fraction of anthropogenic carbon dioxide.",
+        "justification": "The claim is a debunked myth that typically arises from conflating the short residence time of individual carbon dioxide molecules with the much longer adjustment time required for the atmospheric system to sequester excess emissions.",
+        "cited_items": [
+          1
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "Global scientific consensus (IPCC, NASA, NOAA, Global Carbon Project); direct atmospheric CO2 measurements (Keeling Curve showing rise from ~280 ppm to >420 ppm); isotopic analysis (Suess effect) attributing the rise to fossil fuel combustion; established airborne fraction of ~44%.",
+        "would_settle": "A peer-reviewed paper in a top-tier journal (Nature, Science, PNAS) presenting new observational evidence showing a substantially lower airborne fraction than the ~44% consensus value, combined with updated IPCC assessment reconciling this finding.",
+        "justification": "The claim contradicts the well-established scientific consensus that approximately 44% of fossil fuel CO2 emissions remain in the atmosphere (the airborne fraction), as confirmed by direct measurements, isotopic analysis, and successive IPCC reports. The claim likely stems from conflating the short residence time of individual CO2 molecules (~4-5 years) with the much longer adjustment time of the total atmospheric carbon pool. The evidence dossier contains no substantive support for the claim—most items are irrelevant (fossil definitions) or inaccessible (corrupted PDF, blocked Nature page)—while the dispute map explicitly characterizes the claim as contrary to mainstream science and associated with fringe literature.",
+        "cited_items": [
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "unresolvable",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "The global scientific consensus, supported by organizations like the IPCC, NASA, NOAA, and the Global Carbon Project, directly refutes this claim. Direct measurements show atmospheric CO2 has risen from ~280 ppm to over 420 ppm, and isotopic analysis definitively attributes this rise to fossil fuel combustion.",
+        "would_settle": "A peer-reviewed study published in a high-impact journal that provides direct atmospheric measurements and isotopic analysis demonstrating that the airborne fraction of fossil fuel CO2 is significantly lower than the established ~44%.",
+        "justification": "The claim is false. Established scientific knowledge, summarized in the dispute map, confirms that a significant portion of fossil fuel emissions remains in the atmosphere, driving the observed rise in CO2. The provided evidence dossier contains no items that support the claim; it is entirely about unrelated topics like paleontological fossils and air quality from wood burning.",
+        "note": "uncited-downgrade",
+        "cited_items": []
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "There is no credible scientific support for the claim that the accumulation of fossil fuel emissions in the atmosphere is significantly less than previously estimated. A small number of contrarian or fringe papers (e.g., by researchers like Hermann Harde or Edwin Berry) have argued that the residence time of CO2 is very short, or have pointed to robust terrestrial carbon sinks (such as CO2 fertilization effects) to suggest that nature absorbs anthropogenic emissions much faster than climate models project. However, these papers are widely rejected by the broader scientific community.",
+      "dispute_summary": "The global scientific consensus—supported by organizations like the IPCC, NASA, NOAA, and the Global Carbon Project—directly refutes this claim. Direct measurements (such as the Keeling Curve) show atmospheric CO2 has risen from ~280 ppm to over 420 ppm since the industrial revolution. Isotopic analysis (specifically the decline of Carbon-13 and Carbon-14, known as the Suess effect) definitively attributes this rise to fossil fuel combustion. Roughly 44% of emitted CO2 remains in the atmosphere (the airborne fraction), and while individual CO2 molecules cycle quickly, the excess atmospheric carbon pulse takes hundreds to thousands of years to be fully sequestered by deep ocean and geological sinks.",
+      "belief_origin": "This belief primarily stems from a common scientific misunderstanding: conflating the 'residence time' of an individual CO2 molecule with the 'adjustment time' of the atmospheric system as a whole. While an individual carbon atom is exchanged with the ocean or biosphere within 4–5 years, the total atmospheric pool cannot deplete that quickly because those sinks also release carbon back into the atmosphere. This distinction is frequently misrepresented in climate-skeptic blogs and motivated political messaging to falsely claim that fossil fuel emissions do not accumulate.",
+      "dispute_credibility": 98.0,
+      "note": "The dispute represents the established, empirically verified scientific consensus. The claim relies on a fundamental misunderstanding of carbon cycle dynamics and atmospheric chemistry."
+    },
+    "dossier": {
+      "claim_id": 2,
+      "queries": [
+        "fossil fuel emissions airborne fraction less than previously thought",
+        "CO2 airborne fraction recent research",
+        "airborne fraction of CO2 decreasing debunked",
+        "Recent research also indicates that the quantity of fossil fuels staying in the atmosphere is much less than previously thought. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:13:13.700358+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fossil",
+          "title": "Fossil",
+          "tier": "A",
+          "text": "Fossil - Wikipedia Jump to content From Wikipedia, the free encyclopedia Preserved remains or traces of organisms from a past geological age \"Dinosaur bones\" redirects here. For the band, see Dinosaur Bones . For other uses, see Fossil (disambiguation) . Examples of animal fossils. Clockwise from top left: Onychocrinus , Palaeosinopa , Gryphaea , and Harpactocarcinus Part of a series on Paleontology Fossils Fossil Fossil preparation Fossil collecting Index fossil Microfossil Trace fossil Transitional fossil Geology Geology Absolute dating Relative dating Biochronology Geochronology Geologic formation Geologic record Geologic time scale Geological map Lagerstätte Stratigraphy Extinction Extinction Extinction event Lazarus taxon Living fossil Pseudoextinction Mass extinction Evolution Evolution Cladistics Convergent evolution Natural selection Phyletic gradualism Punctuated equilibrium Phylogenetic tree Speciation History History of paleontology List of years in paleontology Applications Age of Earth Origin of life History of life Cambrian explosion Ediacaran biota Biogeography Biochronology Biostratigraphy Ecological succession Anagenesis Evolutionary taxonomy Macroevolution Microevolution Cultural impact Cultural depictions of dinosaurs List of films featuring dinosaurs Dinosaur renaissance Paleoart Paleontology portal Category v t e A fossil (from Classical Latin fossilis , lit. ' obtained by digging ' ) [ 1 ] is any preserved remains, impression, or trace of any once-living thing from a past geological age . Examples include bones , shells , exoskeletons , stone imprints of animals or microbes , objects preserved in amber , hair , petrified wood and DNA remnants. The totality of fossils is known as the fossil record . Though the fossil record is incomplete, numerous studies have demonstrated that there is enough information available to give a good understanding of the pattern of diversification of life on Earth, and it can fill gaps in our understanding of the sequence of evolution on earth. [ 2 ] [ 3 ] [ 4 ] Paleontology includes the study of fossils: their age, method of formation, and evolutionary significance. Specimens are sometimes considered to be fossils if they are over 10,000 years old. [ 5 ] [ 6 ] [ 7 ] The oldest fossils are around 3.48 billion years [ 8 ] [ 9 ] [ 10 ] to 4.1 billion years old. [ 11 ] [ 12 ] The observation in the 19th century that certain fossils were associated with certain rock strata led to the recognition of a geological timescale and the relative ages of different fossils. The development of radiometric dating techniques in the early 20th century allowed scientists to quantitatively measure the absolute ages of rocks and the fossils they host. There are many processes that lead to fossilization , including permineralization , casts and molds, authigenic mineralization , replacement and recrystallization, adpression, carbonization , and bioimmuration. Fossils vary in size from one- micrometre (1 μm) bacteria [ 13 ] to dinosaurs and trees, many meters long and weighing many tons. The largest presently known is a Sequoia sp. measuring 88 m (289 ft) in length at Coaldale, Nevada. [ 14 ] A fossil normally preserves only a portion of the deceased organism, usually that portion that was partially mineralized during life, such as the bones and teeth of vertebrates , or the chitinous or calcareous exoskeletons of invertebrates . Fossils may also consist of the marks left behind by the organism while it was alive, such as animal tracks or feces ( coprolites ). These types of fossil are called trace fossils or ichnofossils , as opposed to body fossils . Some fossils are biochemical and are called chemofossils or biosignatures . History of study Main article: History of paleontology See also: Ethnopaleontology For a chronological guide, see Timeline of paleontology . Gathering fossils dates at least to the beginning of recorded history. The fossils themselves are referred to as the fossil record. The fossil record was one of the early sources of data underlying the study of evolution and continues to be relevant to the history of life on Earth . Paleontologists examine the fossil record to understand the process of evolution and the way particular species have evolved. Ancient civilizations Ceratopsian skulls are common in the Dzungarian Gate mountain pass in Asia, an area once famous for gold mines and cold winds. This has been attributed to legends of both gryphons and the land of Hyperborea . Fossils have been visible and common throughout most of natural history, and so documented human interaction with them goes back as far as recorded history, or earlier. There are many examples of Paleolithic stone knives in Europe, with fossil echinoderms set precisely at the hand grip, dating back to Homo heidelbergensis and Neanderthals . [ 15 ] These ancient peoples also drilled holes through the center of those round fossil shells, apparently using them as beads for necklaces. The ancient Egyptians gathered fossils of species that resembled the bones of modern species they worshipped. The god Set was associated with the hippopotamus , therefore fossilized bones of hippo-like species were kept in that deity's temples. [ 16 ] Five-rayed fossil sea urchin shells were associated with the deity Sopdu , the Morning Star, equivalent of Venus in Roman mythology. [ 15 ] Fossil shells from the cretaceous era sea urchin, Micraster , were used in medieval times as both shepherd's crowns to protect houses, and as painted fairy loaves by bakers to bring luck to their bread-making. Fossils appear to have directly contributed to the mythology of many civilizations, including the ancient Greeks. Adrienne Mayor suggests that Protoceratops skulls inspired legends about the griffin ; this hypothesis has been contested by paleontologists like Mark P. Witton and Richard Hing. [ 17 ] A later Greek scholar, Aristotle , eventually realized that fossil seashells from rocks were similar to tho",
+          "sha256_10": "ff14a26352",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://gml.noaa.gov/co2conference/posters_pdf/jones1_poster.pdf",
+          "title": "airborne fraction and carbon cycle feedbacks",
+          "tier": "A",
+          "text": "%PDF-1.4 %���� 376 0 obj < > endobj xref 376 57 0000000016 00000 n 0000001945 00000 n 0000002282 00000 n 0000002428 00000 n 0000002983 00000 n 0000003583 00000 n 0000004763 00000 n 0000005250 00000 n 0000005663 00000 n 0000005864 00000 n 0000006147 00000 n 0000006281 00000 n 0000006318 00000 n 0000006366 00000 n 0000011005 00000 n 0000013697 00000 n 0000015404 00000 n 0000017369 00000 n 0000019934 00000 n 0000020385 00000 n 0000020518 00000 n 0000022253 00000 n 0000026756 00000 n 0000031205 00000 n 0000032569 00000 n 0000035263 00000 n 0000046318 00000 n 0000047680 00000 n 0000055861 00000 n 0000057622 00000 n 0000058115 00000 n 0000061802 00000 n 0000063535 00000 n 0000067804 00000 n 0000069163 00000 n 0000074851 00000 n 0000076190 00000 n 0000081551 00000 n 0000110054 00000 n 0000110302 00000 n 0000110542 00000 n 0000110771 00000 n 0000111011 00000 n 0000111255 00000 n 0000111512 00000 n 0000111747 00000 n 0000115846 00000 n 0000116078 00000 n 0000116306 00000 n 0000116618 00000 n 0000124267 00000 n 0000124514 00000 n 0000124721 00000 n 0000125007 00000 n 0000125085 00000 n 0000001759 00000 n 0000001464 00000 n trailer < < 72E3F5B037E34547AF0AB01FA00EC103>]>> startxref 0 %%EOF 432 0 obj < >stream x�b``0e``?����x�1\u0003*`\u0001c� 6k\u0000��)\u001430�2�3��\u0010��^`�\u0010�\u0010����\u0010P8R~��Å�G8 0�06� �+�7z 5X��\u0015U�`�@��� \u000e\u0017V- 5��ei�\u0015�\u0012�\u000e$0�f��\\�f���D���ι{\u0018�0�`?�4�1\u0001a5#\u0003��e@����I\u0004Hs00�?\b���� �^Ɨ� n\u0017c���a`�o\u0005�f`d\u0005\b0\u0000��,� endstream endobj 431 0 obj < >/Size 376/Type/XRef>>stream x�bbba`b`` Ń\u00053� ���\u0018ţ�\u0001\u0002 \u0000�\u0006 endstream endobj 377 0 obj < >/Outlines 1 0 R/Metadata 11 0 R/PieceInfo < >>>/Pages 10 0 R/PageLayout/SinglePage/OCProperties < >/OCGs[378 0 R]>>/StructTreeRoot 13 0 R/Type/Catalog/LastModified(D:20080104125112)/PageLabels 8 0 R>> endobj 378 0 obj < >/PageElement < >>>/Name(Background)/Type/OCG>> endobj 379 0 obj < >/ColorSpace < >/Font < >/ProcSet[/PDF/Text/ImageC/ImageI]/Properties < >/ExtGState < >>>/Type/Page>> endobj 380 0 obj < > endobj 381 0 obj < > endobj 382 0 obj < > endobj 383 0 obj < > endobj 384 0 obj < > endobj 385 0 obj < > endobj 386 0 obj < > endobj 387 0 obj [/ICCBased 400 0 R] endobj 388 0 obj [/Indexed 387 0 R 139 405 0 R] endobj 389 0 obj < >stream H��W]w��\u0011}ׯ�G G\u0004� `\u0001�9ic٩�D�k3'=��\u0003D�$b\bP@P���{gf\u0001B\u0014m�����bwv>�ܙ����պX�����?�}�ܖ+�~�h���Y������R�{5[m���0_ < ܕ�V,?n�v߬0~�~V�u �X�*�� �*͍���\u000fϞ_���Յ�_^���q&KiE�� 5jF� < ��;��{H߂0RVO�����]��;�Bj���?0��9�ֆt�\u0013�# $\u0019m^��A� \u0015\u0006���)L��I\u0012�Z�� �³$�2\u001b����y � � )�� < �0I�M���|����l��6T�[�yq ���lq6��ח\u0017��C�� g��Gv�\u0017�\u0010s��� ��a�\u0016K�#�\u0016����1+%#�� 1*���b�홷ؖ��o��ݶ쪥���\u0017��:S]��K�\u0007�l8HD� J�� ����dC���\u0016�p~ W&j�:���C�h�U) zlKd� �S[���i��d�S��� < �\u0010�\u000et����\u000e���F\u0015@��\u000e\u001b� haTD�b� �/ �u��e��\u0001�w�Ḿ�\bz\u0005��\u000ff�4f\u0018��&0Ώ \u0019�x\u0010��#��&;��A��\u0013��s%��7}�l�m�:yL�-}� i�M�e��@��ޣ�=�� �S�ׄ_A�}��\u0001FK%\u000e�I5D:�\\��N2¾�� �\u0012�\u0017���C�:�kS�Ӹ�U�\u0003\u0006��ן�阥O}05�$H4;�g��/�gG�\u0010�'�\u0019��85�l�\u000ey�v��ҏ��n7\u000fx#���[���c� ��귢�+�����o < �� < 1qěQ������I;����qb\u001b�\u001af\u0004\u001aĩ!D� rK\u0011���Mr�\u0002T �t� IIډ$��b6Y\u0002{����Ο�^�a�}j��| < �\u0018�^{�3\u000f�Iha\u0014{��S�K�[~��,��1�_$������� � �\u0012�\u0010H�W�a�>���'��%��v�d/o�cK�? ��5͈��~�a:81B�C�}݋&O��X�\u0003K%/�N��v���. �V�L!3�-�\"�>�һ�\u0018��\u0004�fʿр�h`�إ\u0018\u0006q\u0012��4H\u0006\b]���Z��ey��M2HK8s�]�R/�{/ RU;�2���Q� �C?\u001b�\u0007����R?�3�U < � \u0018�me�Ʒ�4���JV��\\�Ҳ����{�޸���gZ{ZEo��p$XH��F����HG�7\u0018�D��n�� \u0007!�u\u0012�_�hQ < ��F\\n� m\u0014RHk\u001b�\u0016g,�\u0010ί�Bf�\u0010�� aT��;���aH�@�?�)��4 �\u0003�͋d��> \u0000��p�QɄ� � 0T�\u0013]�\u0016\u0015i\u0006�-� �\u000e��v\u0001M��������׿�\u0014�\u0018y\u0012�vMO~��e�{6�=����x��\u0005��ig���٠�\u0001��h( Z ��E c� < 0(� ���Ż��}w�O�z�� %T]\"P�ՙAA��5�*�L2D�HD �I��r o϶g�\u000e �ģ�K)56\u0005�S a׮)��A\u0001G�@� �R�\u0003� \u0005�]�� ;Ԫ�aї��1�\u00001 �M ��\u0003w\u0014\u0000��R� 0��]ӻB�{a�U�\u0014b��\"E\u0010B�Nm��y�%\u0010X�B��\u0016p\u0013/Gݢ����u�XԲ\u0004���\u0005D]��e���G�ؐ < Ж�%\u0016mujOUzp \u0005\b�)�>9(�S\u000e���G\u000e�\u0016�a7e٨�a[��n�_�T�d\u0006o�X��'{��\u0016?y@I��N�]\u0001岭;�C/�\u000eq�.{O\u0014�ԝ!�\u001a�5������ABk�=α2\u0005H �,�\u0010^���\u001b�'A︙�\u000691l��lMY� W�BTd�]����\u00170������(�!\u0001�ڢ\u0003!\u0012 < ��t���;,y�U� �X�\u000e\u0005\u000e�u Y˛�\u0019W,�K�9E�s���\u0006v��K\\2\u0001�W�i�\u0005O�������yx��{Q˭�qR\u001b��Y�\u0005���ڃ \u0015�\u0007%�[�\u0004-,*�j�KA�~\u00116��챟\\̷]{�nʆ�#\u0012����Q1\u0014��MB!��O��m��O\u0001�PV�:�}\u0004d�C\"�x�!嵯��)� $$�7H��fy�n � �Tp6 hm]\"ք�j�\"\u0018�yE'^ \u0007� < |��\u0017�K�Ԏ\"\u0007��7�v�?ʮ�؍\u0010MB�� �\u0012��[v�\u001bR$\u000eS��\u0015�ea�gմ����P�\u0011H}�K�u�8b�: >��9n��W��u��%K�ͅ옍 !�&Kh�� �k�*�[d�#�1�{\\��� Sۢٔ\u0013�H��Z �6M���\u0018\u0017թ�Ś �\u0017�\u0007�����\b\u00177UM���|�4�\u0014N�'\\�N���(յw��N\u0011Pv�#I��� ���\u0014誆���Zy\u0015 ��@��� �8�Uԉ*��_�D�\u0014�\u0017u��s \u001b��_�\u0011\u0007R����\u000e���'��� ��]rm\u000e��D���\u0014y\b���\u0017���\u000f$ձ�%�1\u0002��g�rC.��&�\u0016�\u0019z(u\u0007\u000e\u0005� < ������ޕJG�|�kc ��kkZ��:0\u0007Wk\u0011���,Y(RG�/���� s(�F�.#O�xLM��伋\u0007�j@�@�(�b��|mE�\u0003�:��6� �X��߬��q�\u0005���\bvU\u0014+tqǌ >F����9��/���]�5�8�Z\b1��J�H������\u0002H\bV��؍\b\u0013���%����Usf��$���\u0015t.Y���@����q�1��i&�G&��R:T�(v�%Ce����\u0007���a\u0018�h����{\u0014�ܻÏ^�-\u001b�۶t_�U�\u0007�\\��� � l�cw\u001asw�S\u000ee(\u0006���� �$O�ƴC g�=� < �ǖwzӳ\u001b~���=V��f6F ��v� �!��;'�gO 2d��\u0019�ƃ\b � (�9�\u0016�� �� ��&|\b�\u0017 ���\u001aVUO3�t� V����l1\u0005ͫ���� l ��i�aA��~�Ac�掦{0H\u000f�{�[��� ���S�� ����p�\u0010Dx���f�]\u0001���\u0013�G�?U�x�\u000f���}���\b����\u0014�ɚh� w\u0016�\u0011ng�\u0000����89Q�t��RT��X�\u000f��T�\u000f��\u0006u:����;���#�0 9�:�X\"6v��k�\u0000. < � is�( ��=m.F� ��\u0003�>mFEQq/Ӫʎo)aD�'&�9ʨ�a�8p��NkW����޷.\u0010\u0005�=ׅ*�b� �pQU\"Qg:���;\u0017��~�?�#i�[�Kx�_8\u0014�\u000f��Zr�m4\u0006\b�\u0006�\\��sv1���V�6A���;Y���Ρ������*��N��\u0018�Ȇ\u0019��@X��DT���a���I\u0010u�\u0011]��+d�����Ve� ��\u0013\u0001\u0011xh�]R{%\u0011ђ���cx�\u0019�\\�^ ��\u0017������\u0001\"ñ_ < ���� ��m�큘/������4F'��L\u001be�IeE�l^D��*����'�¨ �Z\u0005��y�r E��\u0019\u0005tf�ƀH#��g��{^���vL@;�'0&@;A\u0001jG\u0007\u0002 ��(M@�#�K|��~v�U��� |�+7ڡp$�\u0018�g����#&�N��Hr�*,-�\u000edU \u0014��>�-\u000e��=�k� ?�P��# ���{Ïn����t� \u0011\u0014� ���DB|�%Z9�Of�-;�}_��d,7��4q\u0004�P\u0011��1��`J\u0005�s'l�u�=6V�)���\\P�$C�&��b��`l\u001a\b ��\b��\u001bPI]�P=�\u0010�6��\u0005���*�\\����\u0016�E�\u001a� \u000f�U#\u0001�l�*��Y���Ex9%�̸���\\�\u0016�}��OT4\u000f*j����/elCḤc�)�ݕ��[\u0006`�0i���Z\u001b�)j�J}$�� �`1U�Qٹ�]�>Y�K �*�\u0015 \u0019�U\u0000q� � 8S�q�{��ob*؁`��jу]��VL\u0014¦n�ۨ�P0�X�7x��5^�?\u0011n�۳i�1\u0018\u000f4����\u0005�\u0013Gd��\u0003�α\u0017L��\u0017���\u0016� v��@\u0012������ t� \u0019�!A��t\u0004y\\\u0000�Ϡݾ� A\u0007\u0005 ��X\u0015�,_�:�=��:��br��A��S\u000e=�F��Vk��x\u0015I��}�*jqۭ���c�J���y�an�*グ��}d\u0015\u0019��_�\u0007~с������%\u001aSi��)�M�˲\u0006�\u0002�hk��\u0003a�׍ �Q\u001a(��WD�*�L�vo�D�+� ��\u0001\u0000��\u0011vၣ\u0001�\u0012�6\u000f��0C�!�H o]��\u0002���A[��y{�H{ $�n�xm\u000e�).���R(HH�_��Ʒ���F��3�#�� ~�l�Ķ�W�+F��p?�LL�\u0010oCƁ�WH�����\u0000��&j\u001a����Lc��ؗ*UIAN�\u000e��T0\u0005YZ(���P�2�X0�P�, 0s���ld�����aV�E�5�\u001aի�D [���U@ -ӡ I��Ip�T8�\u0007\u000e/��PzVґ�;�>l#�\u0016���A�0��\u001a^ Na4b:WIV��t(8\u0001�I�k��>}��E��Ɨ�\u0012z�\u00180r\u000e < ��m�=�\u0019�m��\u001bE��� ��v��g�p6�ҲPyV�%���̕68xY����*�e\u0004Q&�~�;� �bHEI���-��w��\u0016 \u0013�����4\u0013�СI�J ���\u0012s��L Fp���\\����a94q�8�1�d1 ���o=S$��橊M�!̂gƦqV�U�J\u0003g����k� � (EZ��\u0018Z���d��\u0002�!\u0004�\u000fі�x���� /N�\u000f\u0017� �",
+          "sha256_10": "0260eeb844",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nature.com/articles/s41467-024-52728-1",
+          "title": "A regression-based approach to the CO 2 airborne fraction",
+          "tier": "B",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2026/jun/26/fossil-fuel-price-surges-worse-air-quality-study-pollutionwatch",
+          "title": "Fossil fuel price surges can lead to worse air quality, study finds",
+          "tier": "B",
+          "text": "Fossil fuel price surges can lead to worse air quality, study finds | Air pollution | The Guardian Skip to main content Skip to navigation In northern Italy, wood combustion is a major source of particulate pollution. Photograph: Kathy deWitt/Alamy View image in fullscreen In northern Italy, wood combustion is a major source of particulate pollution. Photograph: Kathy deWitt/Alamy Fossil fuel price surges can lead to worse air quality, study finds Researchers find increases in toxic chemical in the air in some areas as people switch to cheaper wood burning New research shows that the unreliability of fossil fuel supply chains and consequential price surges can lead to deterioration in air quality as people change their consumption behaviour. The conflict in Ukraine has had well-documented impacts on the immediate environment. Fires from destroyed buildings and industry, movement of military vehicles and extensive wildfires have added to air pollution . The war also disrupted energy supplies and increased fossil gas prices in Europe, spreading the impacts far beyond the conflict zone. Dr Giancarlo Ciarelli , of the University of Helsinki, said the research team asked: “Did householders respond by replacing part of their gas consumption with wood burning and, if so, what were consequences for air quality and public health?” Ciarelli and the team focused on northern Italy, where wood combustion is a major source of particulate pollution. “Even a small shift in heating behaviour could have measurable environmental impacts,” he said. Researchers looked for changes in the amount of benzo[a]pyrene, a chemical found in wood smoke, in the air. Prof Federico Bianchi , also of the University of Helsinki, said: “In areas of northern Italy, residential wood combustion is one of the main sources of benzo[a]pyrene. It is typically attached to tiny particles suspended in the air that we can breathe into our lungs. It is highly toxic and carcinogenic.” Fossil gas consumption in northern Italy decreased by about 18% in December 2022 as people responded to requests to use less energy after Russia’s invasion of Ukraine. Warmer weather helped by reducing heating demand, but this explained only about a third of the decreased gas use. Changes in benzo[a]pyrene varied from place to place, the researchers found. Not everywhere experienced an increase but concentrations increased by more than 10% at 17 of the 63 measurement locations across the Po Valley, with significant increases at five locations, pointing to more local wood burning. Ciarelli said: “What happened in 2022 was a warning. During periods of high energy prices, households may consider switching to fuels that are cheaper or more readily available, including wood. While this can help reduce heating costs, it can also increase air pollution if it occurs on a large scale.” The researchers also carried out a computer simulation to predict what could have happened if wood burning had increased by 30% across the region. For December 2022, an extra 2 million people would have been exposed to particle pollution above the annual legal limit. Deaths attributable to air pollution would have increased from 280 to 314 for the month. This effect has been seen before . In winter 2012-13, at the height of the Greek financial crisis, residents of Thessaloniki turned to wood heating as the cost of heating oil soared. The increased air pollution led to an estimated 200 extra deaths along with new cases of bronchitis and heart and breathing problems, costing the Greek economy more than €230m. Bianchi concluded: “Even though we focused our analysis on Italy, similar air quality impacts could emerge elsewhere during periods of energy stress. The key takeaway is not the specific Italian context but the broader vulnerability of air quality to energy market volatility.” Explore more on these topics Air pollution Fossil fuels Energy features Share Reuse this content Most viewed Most viewed",
+          "sha256_10": "ac222917a0",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.merriam-webster.com/dictionary/fossil",
+          "title": "FOSSIL Definition & Meaning",
+          "tier": "C",
+          "text": "**:** preserved from a past geologic age. **:** of or relating to fossil fuel. **:** a remnant, impression, or trace of an organism of past geologic ages that has been preserved in the earth's crust  compare living fossil. **:** an old word or word element preserved only by idiom (such as *fro* in *to and fro*). A remnant, impression, or trace of an animal or plant of a past geologic age that has been preserved in the earth’s crust is called a *fossil*. Data from fossils are the primary source of information about the history of life on the earth. The embedding of insects in amber and the preservation of mammoths in ice are rare but striking examples of the fossil preservation of soft tissues. ## Examples of *fossil* in a Sentence. **:** a trace or print or the remains of a plant or animal of a past age preserved in earth or rock.",
+          "sha256_10": "e54545b0df",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nhm.ac.uk/discover/what-is-a-fossil.html",
+          "title": "What is a fossil? | Natural History Museum",
+          "tier": "C",
+          "text": "What is a fossil? | Natural History Museum The fossil record is like an encyclopaedia of the history of life on our planet. Collections What is a fossil? By Emily Osterloff and Lisa Hendry Fossils are physical evidence of prehistoric animals and plants. They tell us about the history of our planet, from climate and evolution to diets and diseases. There may be more to these prehistoric remains than you ever realised. When an organism dies and is quickly covered by layers of mud, sand or silt, it has the potential to become a fossil. Rather than rotting away, some parts of its body are replaced by minerals. In some cases, such as for small soft-bodied animals, this process can take just months, or even days. For larger things, such as big dinosaur bones, fossilisation can take thousands of years. Find out more about how fossils form There’s more than just one type of fossil. Two key types are body fossils and trace fossils. What is a body fossil? Fossilised remains of dead plants and animals are known as body fossils. This can include fossil bones, claws, teeth, shells, tree trunks and leaves. What is a trace fossil? Other fossilised signs of a plant or animal are called trace fossils. These can include imprints of skin or feathers, eggs and nests , and organic material such as poo, which are called coprolites . Trace fossils can also be a record of a prehistoric activity, such as footprints and trackways or burrows. What is a subfossil? Subfossils are fossils in the making. They’re remains that have begun the process of fossilisation. Minerals have started to replace the biological components. “They’re somewhere in the middle of the process,” explains our dinosaur researcher Professor Paul Barrett . “They’re usually quite young fossils, often from Ice Age deposits or younger.” Both body fossils and trace fossils can be subfossils. Shark teeth are the most abundant vertebrate fossils. This large tooth belonged to a megalodon , an extinct shark species that may have been up to 24.3m long. It went extinct around 3.6 million years ago. What is the fossil record? The fossil record refers to all the fossils that we know from the rocks around us. “It goes from when we get the first single-celled organisms, all the way through to the ancestors of humans today and Ice Age mammals,” explains Paul. “The fossil record tells us what plants and animals were around at different times in Earth’s history. Taken together, it’s an encyclopaedia of the history of life.” Where are fossils found? You can find fossils anywhere that has rocks of the right age and type. Fossils are usually found in sedimentary rock, which forms when sand, silt, mud or the calcium carbonate shells of sea creatures settle in layers that are then compacted. “We have fossils from animals going way back to almost a billion years in time, all the way through to the present,” says Paul. “Everywhere that there are rocks laid down in conditions that allow fossilisation, there's a chance of finding a fossil.” What kinds of fossils are in an area depends on the location, type and age of the rock. For example, Britain’s White Cliffs of Dover are Late Cretaceous chalk rocks. Chalk is laid down in marine environments. So, in these iconic cliffs we find fossils of ocean-dwelling animals. Ones that lived at the end of the age of the dinosaurs . To find the right spots for fossil hunting, palaeontologists use geological maps. These show the rock layers in a given area. This can provide clues on whether there are fossils hidden beneath the surface and what kinds of organisms they might be. The first geological map of Britain was produced by William Smith in 1815. It paved the way for a better understanding of geological time. What is an index fossil? Index fossils are used to work out the age of sedimentary rocks. They’re chosen on the basis of being very common fossils that are found only in rocks laid down in a narrow period of time. When we find an index fossil in rocks in different locations, it tells us that the rocks formed around the same time. Ammonites make great index fossils due to their rapid evolution and wide distribution. So do trilobites . Trilobites first appeared around 520 million years ago, and they survived for more than 250 million years. In that time more than 20,000 species evolved. What can fossils tell us? People have been finding fossils for a very long time. These objects were often misidentified in the past. For example, ammonite shells were once thought to be coiled snakes turned to stone , and some trilobites were mistaken for butterflies. Scientists now know what fossils are and can use them to understand the history of life on our planet. “Fossils can tell us a lot about not only what an animal looked like but also potentially how it behaved. An animal fossil might include, for example, the preservation of its gut contents, telling you about its diet,” explains Paul. Take the spinosaur Baryonyx . The shape of this dinosaur’s skull and teeth suggest the animal evolved to hunt fish. It might have used its enormous claws to hook food out of rivers, similar to how a grizzly bear fishes for salmon. However, the discovery of Iguanodon bones in what’s thought to be fossilised Baryonyx stomach contents, alongside fish scales, suggests this dinosaur’s diet may have been more varied. We can sometimes see behaviour in fossils too. For example, a fossilised specimen of Citipati osmolskae sitting on a nest of eggs shows us that some dinosaurs were probably protective parents . Without bones nearby, we can’t be certain what species made these fossilised footprints. But trace fossils such as these can provide behavioural insights. They tell us where an animal was at a particular moment in time and how they were interacting with their environment. Image © James St John via Flickr opens in a new window , licensed under CC BY 2.0 opens in a new window Fossils may also reveal breakages from fights or other traumas, or even evidence ",
+          "sha256_10": "269a09e57c",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://research.vu.nl/ws/portalfiles/portal/215476287/New_land_use_change_emissions_indicate_a_declining_CO2_airborne_fraction.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://cgs.umd.edu/research-impact/publications/quantifying-airborne-fraction-trends-and-destination-anthropogenic-co2",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/co2-levels-airborne-fraction-increasing.htm",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://courses.seas.harvard.edu/climate/seminars/pdfs/knorr.grl.2009.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.nbcnewyork.com/news/national-international/store-carbon-dioxide-climate-change/6383117?amp=",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.carbonbrief.org/vast-majority-of-fossil-fuels-must-stay-in-ground-to-stem-climate-crisis",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Recent research also indicates that the quantity of fossil fuels staying in the atmosphere is much less than previously thought.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:13:58.913240+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 45747,
+        "output_tokens": 9280
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 300,
+          "output_tokens": 2821
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8551,
+          "output_tokens": 217
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9162,
+          "output_tokens": 1253
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 8644,
+          "output_tokens": 821
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9665,
+          "output_tokens": 2267
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 9318,
+          "output_tokens": 1493
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 107,
+          "output_tokens": 408
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "claim_id": "t3_21",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "In the Federal Reserve's June 2026 projections, the median dot-plot path signaled a possible rate hike rather than a cut by year-end.",
+    "verdict": "true",
+    "agreement": 1.0,
+    "mean_confidence": 93.5,
+    "votes": {
+      "true": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 5,
+    "cited_items_union": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple sources confirm that the June 2026 dot plot showed a median year-end federal funds rate projection of 3.8%, which is above the current 3.50%-3.75% target range, effectively signaling a rate hike rather than a cut.",
+        "cited_items": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "Multiple sources confirm the June 2026 dot plot's median federal funds rate projection for year-end 2026 was 3.8%, up from 3.4% in March, while the policy rate was held at 3.50%-3.75%. A median projection above the current range signals a possible hike rather than a cut.",
+        "cited_items": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "According to the June 2026 Federal Reserve projections, the median dot-plot projection for the federal funds rate at the end of 2026 was revised upward to 3.8% (from 3.4% in March), which is above the current 3.50%-3.75% range, signaling a rate hike rather than a cut.",
+        "cited_items": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "Multiple sources, including a tier-A Reuters report, confirm that the June 2026 dot plot's median year-end federal funds rate projection rose to 3.8%, above the current 3.50%-3.75% range, with nine of eighteen officials projecting at least one hike. This clearly signals a hike rather than a cut as the median path.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 0.0,
+        "justification": "The Federal Reserve's June 2026 Summary of Economic Projections does not exist yet, as the current date is before June 2026. Therefore, I cannot verify the content of a future projection."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "Fed June 2026 dot plot median projections rate hike",
+        "Federal Reserve June 2026 FOMC dot plot year-end rate path",
+        "Fed June 2026 dot plot rate hike false fact check",
+        "FOMC June 2026 dot plot rate cut debunked"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:22:06.342243+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.reuters.com/business/nearly-half-fed-policymakers-see-2026-rate-hike-cards-2026-06-17",
+          "title": "Nearly half of Fed policymakers see a 2026 rate hike in the cards",
+          "tier": "A",
+          "text": "## Browse World. ## Browse Business. June 17 (Reuters) - Nearly half of Federal Reserve policymakers have lost faith that merely holding borrowing costs steady will be enough to bring inflation back down to their 2% target in the face of the oil price surge after the Iran ​war. Nine of the U.S. central bank's 19 policymakers now believe they will need to raise the Fed's policy rate ‌this year, according to projections published on Wednesday as the Fed announced its decision to leave the policy rate in its current 3.50%-3.75% range. Those views, captured in the Fed's so-called dot plot of individual policymaker's rate-path ​views, illustrate how quickly the debate within the central bank has flipped from a focus on how long to hold rates steady before ​cutting them, to a growing worry -- and for a some, a conviction -- that the Fed will need to raise rates to keep price pressures from higher fuel prices from seeping more broadly into underlying inflation.",
+          "sha256_10": "9084d4735c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.industrialsage.com/federal-reserve-rates-manufacturers-warsh-2026",
+          "title": "Federal Reserve Rates: What It Means for Manufacturers",
+          "tier": "C",
+          "text": "Federal Reserve Rates: What It Means for Manufacturers Home Blog Fed Signals Rate Hike Risk as Warsh Takes the Helm: What Manufacturers Need to Know Kevin Warsh's first FOMC meeting removed the easing bias, shifted the dot plot to 3.8%, and put rate hike risk back on the table. Here's what it means for capital planning. by Wes Garrett July 8, 2026 in Blog , IndustrialSage Headlines Reading Time: 7 mins read 1 SHARES Share on LinkedIn Share on Facebook Share on Twitter Email this Article Federal Reserve rates now decide whether manufacturers can afford their next capital project. The Fed held its benchmark steady in June 2026, but the posture shift around that decision is what manufacturers need to watch. Key Takeaways The FOMC voted unanimously to hold the benchmark federal funds rate at 3.5 to 3.75 percent at Kevin Warsh’s first meeting as Fed chair on June 17, 2026 The Fed removed its easing bias from the policy statement, ending the forward guidance that had signaled future rate cuts The June dot plot shows the median 2026 rate projection at 3.8%, up from 3.4% in March; nine of 18 officials project at least one hike before year-end The Fed raised its PCE inflation forecast to 3.6% by year-end 2026, up sharply from 2.7% projected in March, citing elevated energy prices For manufacturers planning equipment purchases, plant expansions, or acquisitions, the signal is clear: plan for borrowing costs to stay elevated or move higher What the Fed Decided in June 2026 The Federal Open Market Committee met June 16 and 17, 2026, with Kevin Warsh chairing his first meeting as Fed chair. The committee voted unanimously to hold the benchmark federal funds rate in its current range of 3.5 to 3.75 percent, according to the official FOMC statement . For manufacturers, Federal Reserve rates decisions like this one are the clearest available signal for capital planning. The hold itself was widely expected. The posture shift was not. The Fed stripped the so-called easing bias from its policy statement, the forward language that had, for the better part of the prior year, been signaling that rate cuts were coming. That guidance is now gone. In its place, a shorter, more neutral statement: 130 words, compared to 341 for the April release. Warsh has been clear that he prefers direct, minimal communication from the central bank. What Kevin Warsh Is Signaling to Markets Warsh’s approach differs from his predecessor’s in a meaningful way. He declined to submit his own rate projections to the dot plot at this meeting. That restraint reinforced his stated goal of not pre-committing the Fed to a specific path. In contrast, the committee as a whole moved its projections significantly in a hawkish direction. Together, those signals communicate independence of process without softening the message on rates. Why the Dot Plot Shift Matters More Than the Hold A rate hold is a decision not to move. The dot plot is a forward signal about where the committee expects rates to go. These are different things, and the June dot plot carried the bigger news. The median 2026 rate projection moved to 3.8 percent, up from 3.4 percent in March. That alone is significant. More notably, nine of the 18 FOMC officials now project at least one rate hike before year-end. Six of those nine project two separate 25-basis-point increases. The idea that the next move would be a cut is no longer the base case for the majority of the committee. What the Dot Plot Says About Capital Planning For manufacturers, the dot plot functions as a signal for debt-financed capital planning. When the median projection shifts upward, borrowing costs are more likely to hold or rise than to fall. Specifically, companies that deferred capital projects while waiting for rates to drop should treat the June dot plot as a warning. The wait may not pay off. The Inflation Revision Behind the Hawkish Turn The driver of the posture shift is inflation. The Fed raised its year-end PCE inflation forecast to 3.6 percent, up sharply from the 2.7 percent projected in March. Core PCE also moved higher, with the median projection rising to 3.3 percent. The Fed attributed the upward revision primarily to elevated energy prices. Broader goods inflation has also remained stickier than projected. PCE at 3.6 percent is 160 basis points above the Fed’s 2 percent target. At that level, the committee cannot credibly signal that its next move is a cut. The revised projections explain why nine officials now lean toward a hike: the math on inflation does not support easing. FOMC Projection March 2026 June 2026 Median Fed Funds Rate (end-2026) 3.4% 3.8% PCE Inflation Forecast (end-2026) 2.7% 3.6% Core PCE Forecast (end-2026) 2.7% 3.3% Officials Projecting Rate Hike in 2026 Minority 9 of 18 Easing Bias in Statement Present Removed What Higher Federal Reserve Rates Mean for Manufacturers Higher Federal Reserve rates mean manufacturers should plan for elevated borrowing costs, not declining ones. For companies weighing plant expansions, equipment purchases, or acquisitions, the June Fed signals that the financing environment is not moving in their favor in the near term. Specifically, manufacturers who deferred capital projects anticipating that a rate cut would lower financing costs should reassess that assumption. Moreover, companies carrying variable-rate debt on equipment or real estate face increased risk. Even one 25-basis-point hike before year-end would raise their financing costs directly. Capital-intensive projects, like Mesabi Metallics’ new iron ore mine , only get more expensive to finance in a higher-for-longer environment. That said, the hold itself is not negative news. Rates did not go up in June. The risk is forward-looking. Companies with strong balance sheets and fixed-rate financing are well-positioned to act. Companies waiting on favorable rate movement may be waiting longer than projected. Frequently Asked Questions What did the Federal Reserve decide at the June 2026 F",
+          "sha256_10": "25c32636d7",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/article/fed-dot-plot-almost-half-of-fomc-members-project-at-least-one-interest-rate-hike-this-year-183645064.html",
+          "title": "Fed 'dot plot': Almost half of FOMC members project at least ...",
+          "tier": "C",
+          "text": "Fed 'dot plot': Almost half of FOMC members project at least one interest rate hike this year Oops, something went wrong Skip to navigation Skip to main content Skip to right column Fed 'dot plot': Almost half of FOMC members project at least one interest rate hike this year Ben Werschkul · Washington Correspondent Updated June 17, 2026 3 min read The Federal Reserve's latest \"dot plot ,\" outlining policymakers' interest rate projections, revealed a sharp shift in central bankers' expectations. Not only are rate cuts almost surely off the table for the rest of the year, but there is also a sharply higher chance of a hike before the end of 2026. Nine policymakers who participated in the exercise projected at least one hike, with six even suggesting multiple hikes could be in the offing. The Fed released a new dot plot following its June policy meeting. · Yahoo Finance New Fed Chairman Kevin Warsh did not participate in the dot plot, saying in a press conference that while he encouraged his colleagues to continue offering projections, \"I, however, have refrained from offering any projections of my own, consistent with my long-held views.\" That left the forecast from the other 18 members of the Federal Open Market Committee — who offered their projections anonymously — evenly split. Nine policymakers project higher rates, and the other nine suggested that interest rates will be unchanged or lower to end 2026. More from Yahoo Scout What are policymakers' current interest rate projections through 2027? What changes did the Fed's June dot plot reveal? Could the dot plot be discontinued under Warsh's leadership? How does Chairman Warsh view forward guidance policy? The median forecast for interest rates at the end of 2027 remains unchanged at the current rate of 3.50% to 3.75%. The projection is a sharp change from the outlook released in March , which had maintained a median forecast for one rate cut in 2026 and two in total by the end of 2027. The new forward guidance comes after the central bank unanimously stayed put this week, keeping interest rates at 3.50% to 3.75% , in Warsh's first meeting at the helm. Federal Reserve Chairman Kevin Warsh speaks to reporters during his first news conference since taking the helm at the central bank on June 17. (Chip Somodevilla/Getty Images) · Chip Somodevilla via Getty Images The Fed on Wednesday also released a shorter policy statement, dropping language from March that signaled its next move would be to cut rates. Warsh has signaled he is looking to limit or phase out this quarterly exercise in forward guidance . \"I don't believe in forward guidance,\" he told lawmakers during his confirmation. \"The Fed tells the whole world what their dots are going to be, what their forecasts are going to be [and] then they hold on to those forecasts longer than they should.\" Understanding the Fed's rate decisions: Do we want high or low interest rates​? How the Fed's rate decision affects your bank accounts, loans, credit cards, and investments The Fed's dot plot explained: What it means and why it's important Warsh has suggested that he may seek to discontinue the tool, which was first created in 2012, but doing so would require the committee's consensus. He announced on Wednesday that a new communications task force will review the Fed's overall strategy. \"There will be a review about communications broadly, press conferences, dots, meetings, and the like,\" Warsh said, adding that he saw his colleagues as being \"very open about changes.\" \"I think this might be the last time we see the dot plot,\" Gregory Daco, chief economist at EY-Parthenon, told Yahoo Finance, \"which makes it harder for markets to decipher what the Fed is going to do.\" The Fed's dot plot released in March painted a very different picture of the chances of rate hikes this year. · Yahoo Finance Ben Werschkul is a Washington correspondent for Yahoo Finance. Click here for political news related to business and money policies that will shape tomorrow's stock prices Read the latest financial and business news from Yahoo Finance Terms and Privacy Policy Your Privacy Choices More Info",
+          "sha256_10": "bc7464fc35",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://fredblog.stlouisfed.org/2026/06/fomc-summary-of-economic-projections-june-2026",
+          "title": "FOMC Summary of Economic Projections, June 2026 - FRED Blog",
+          "tier": "C",
+          "text": "FOMC Summary of Economic Projections, June 2026 | FRED Blog Skip to main content Search FRED Blog Search for: Recent Posts Unemployment and marriage status US manufacturing employment is down, but each state has its own story Real GDP growth by state: First quarter 2026 Primary deficits: a short history What US assets are held overseas? Recent St. Louis Fed research US manufacturing employment is down, but each state has its own story Real GDP growth by state: First quarter 2026 Primary deficits: a short history What US assets are held overseas? Durable goods inflation and effective tariffs Archives July 2026 June 2026 May 2026 April 2026 March 2026 February 2026 January 2026 December 2025 November 2025 October 2025 September 2025 August 2025 July 2025 June 2025 May 2025 April 2025 March 2025 February 2025 January 2025 December 2024 November 2024 October 2024 September 2024 August 2024 July 2024 June 2024 May 2024 April 2024 March 2024 February 2024 January 2024 December 2023 November 2023 October 2023 September 2023 August 2023 July 2023 June 2023 May 2023 April 2023 March 2023 February 2023 January 2023 December 2022 November 2022 October 2022 September 2022 August 2022 July 2022 June 2022 May 2022 April 2022 March 2022 February 2022 January 2022 December 2021 November 2021 October 2021 September 2021 August 2021 July 2021 June 2021 May 2021 April 2021 March 2021 February 2021 January 2021 December 2020 November 2020 October 2020 September 2020 August 2020 July 2020 June 2020 May 2020 April 2020 March 2020 February 2020 January 2020 December 2019 November 2019 October 2019 September 2019 August 2019 July 2019 June 2019 May 2019 April 2019 March 2019 February 2019 January 2019 December 2018 November 2018 October 2018 September 2018 August 2018 July 2018 June 2018 May 2018 April 2018 March 2018 February 2018 January 2018 December 2017 November 2017 October 2017 September 2017 August 2017 July 2017 June 2017 May 2017 April 2017 March 2017 February 2017 January 2017 December 2016 November 2016 October 2016 September 2016 August 2016 July 2016 June 2016 May 2016 April 2016 March 2016 February 2016 January 2016 December 2015 November 2015 October 2015 September 2015 August 2015 July 2015 June 2015 May 2015 April 2015 March 2015 February 2015 January 2015 December 2014 November 2014 October 2014 September 2014 August 2014 July 2014 June 2014 May 2014 April 2014 March 2014 The FRED ® Blog FOMC Summary of Economic Projections, June 2026 Posted on June 22, 2026 Every quarter, FOMC meeting participants submit their projections of the most likely outcomes for key economic indicators. The committee releases the Summary of Economic Projections (SEP) containing the median, central tendency, and range of their projections for the civilian unemployment rate, headline and core personal consumption expenditures (PCE) inflation rates, real GDP growth, and the appropriate federal funds rate. Projections are generally provided for the current year, the next two years, and the “longer run.” In this post, we examine the June SEP, which includes projections from 18 of the 19 members of the FOMC. It was the first release under the new Fed chair, Kevin Warsh, who did not submit projections. We use ALFRED to look at several recent projections for the unemployment rate, core PCE inflation, and real GDP growth, and the federal funds rate through 2028. Our first ALFRED graph, above, shows the unemployment rate projections for the fourth quarters of 2026, 2027, and 2028 according to the past four SEP releases. Most recently, as shown by the gold bar, the median FOMC participant projects the unemployment rate will average 4.3% in Q4 2026 and Q4 2027 and then fall to 4.2% in Q4 2028. The 2027 and 2028 projections for the most recent release are the same as in the March release. These projections are consistent with a stable labor market near its longer-run unemployment rate. Our second graph, above, contains the core inflation rate projections for the same years as the first graph. They show greater revisions than the unemployment projections. A noticeable change from the most recent projection is that Q4 2026 core inflation has been revised upward from 2.7% to 3.3%. This also is the case for Q4 2027, where it was revised upward from 2.2% in the March projection to 2.5% in June. This suggests the median FOMC participant sees near-term inflation remaining more persistent than previously expected. Our third graph, above, shows the real GDP growth projections for the same years. The most recent projection showed a slight revision downward for Q4 2026 from 2.4% to 2.2%; but it was the same as the March projection for Q4 2027, at 2.3%. For 2028, there was a slight upward revision from 2.1% to 2.2%, but overall the median participant forecasts growth to be stable over the next few years. Our final graph, above, shows the median participant’s projection of the federal funds rate. The most recent projection has been revised upward from 3.4% to 3.8% for Q4 2026. Upward revisions are also visible in the following years. The median participant now projects an average federal funds rate of 3.6% in Q4 2027 and 3.4% in Q4 2028. Notice that there’s no green bar for the December vintage. This is because the SEP projections for the federal funds rate were exactly the same as the September vintage projections. We’re able to see the March vintage in ALFRED because the 2025 vintages also included end-of-year values for 2025, which means there was a change in the data in March when the 2025 projections were no longer reported. How these graphs were created : Search ALFRED for “FOMC unemployment” and take the median projection. Click on “Edit Graph,” choose a bar graph, and add four bars with the same series again. Finally, select the proper vintage for each bar. Change the dates to 2026-01-01 to 2028-01-01. For the other graphs, proceed similarly with “FOMC PCE core,” “FOMC GDP,” and “FOMC federal funds rate.” Suggested by John Fuller and ",
+          "sha256_10": "e4dbcd8237",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://intellectia.ai/blog/fed-interest-rate-decision-june-27-2026",
+          "title": "menu",
+          "tier": "C",
+          "text": "Loading... Fed Interest Rate Decision June 2026: Dot Plot Flips from Cuts to Hikes 2026-06-27 11 mins Written by Jason Huang Content Key Takeaway The Federal Reserve's June 2026 interest rate decision delivered a hawkish surprise that caught many investors off guard. While the Federal Open Market Committee unanimously voted to maintain the federal funds rate at 3.50%-3.75% for the fourth consecutive meeting, the real story unfolded in the Summary of Economic Projections. The closely watched dot plot revealed a dramatic shift in policy expectations, with nine of eighteen officials now anticipating at least one rate hike before year-end, a stark reversal from March projections that had suggested potential cuts. This pivot reflects growing concerns about persistent inflation, with the median PCE inflation forecast for 2026 jumping to 3.6% from 2.7% just three months ago. The year-end federal funds rate projection climbed to 3.8%, up from 3.4% in March, effectively signaling that the Fed now expects to tighten rather than ease monetary policy. For investors navigating these uncertain waters, understanding the implications of this policy shift is crucial for portfolio positioning in the second half of 2026. For traders looking to stay ahead of Fed policy moves, consider using Alphio AI's copy trading feature to mirror successful traders who specialize in macroeconomic analysis and Fed policy interpretation. The FOMC Decision: Unanimous Hold, Divided Future The Federal Reserve's June 17, 2026 meeting marked Kevin Warsh's debut as Fed Chair, and the committee delivered a unanimous 12-0 vote to maintain the target range for the federal funds rate at 3.50% to 3.75%. This decision was widely expected, with markets pricing in a hold at roughly 97% probability according to CME FedWatch data. However, the unanimity on the current rate decision masked significant disagreement about the future policy path. The official statement acknowledged that economic activity continues expanding at a solid pace despite elevated uncertainty, partly due to geopolitical tensions in the Middle East. Job gains have kept pace with workforce growth, and the unemployment rate has remained stable around 4.3%. However, the statement emphasized that inflation remains elevated relative to the Committee's 2 percent goal, partly reflecting supply shocks that have driven price increases in certain sectors, particularly energy. Notably, the June statement dropped language from previous meetings about possible additional adjustments, delivering a shorter, more inflation-centered message that removed what markets had interpreted as an easing bias. This subtle but significant change in communication set the stage for the hawkish revelations in the dot plot. The Dot Plot's Dramatic Transformation The Summary of Economic Projections released alongside the FOMC statement contained the real market-moving news. The dot plot, which anonymously shows where each Fed official expects rates to be at year-end, underwent a dramatic transformation that fundamentally altered the policy outlook. Nine out of eighteen committee members now project at least one 25-basis-point rate increase before December 2026, with six of those nine expecting two or more hikes. This represents a complete reversal from March, when the median projection implied a rate cut during the year. The median year-end federal funds rate projection jumped to 3.8%, up sharply from 3.4% in the previous forecast. The shift was driven by significantly higher inflation expectations. The median PCE inflation projection for 2026 surged to 3.6%, compared to 2.7% in March, while core PCE inflation is now expected to reach 3.3% versus the previous 2.7% forecast. This 90-basis-point upward revision in the inflation outlook in just three months reflects the Fed's growing concern about price pressures that have proven more persistent than previously anticipated. GDP growth expectations were modestly trimmed to 2.2% for 2026, down from 2.4% in March, suggesting the committee anticipates a stagflationary environment of slower growth coupled with higher inflation. The unemployment rate projection held steady at 4.3% for 2026, indicating officials do not expect significant labor market deterioration despite the higher rate environment. Inflation Risks: The Committee's Primary Concern Perhaps the most telling statistic from the June projections was that seventeen of eighteen officials judged the risks to inflation as tilted to the upside. This near-unanimous assessment of inflation risk represents a significant shift in the committee's risk assessment and helps explain the hawkish pivot in the dot plot. The Fed's concern about inflation stems from several factors. Supply shocks, particularly in energy markets due to ongoing geopolitical tensions, have driven price increases in key sectors. The committee noted that these supply-side pressures have contributed to inflation remaining above target despite the restrictive policy stance already in place. The long-run neutral rate estimate held steady at 3.1%, which means the current policy rate of 3.50%-3.75% is already somewhat restrictive, yet inflation persists. This combination of elevated inflation with restrictive policy creates a challenging dilemma for the FOMC. Further rate increases could slow economic growth more than desired, but failing to act decisively against inflation risks allowing price expectations to become unanchored. The dot plot's shift toward hikes suggests a majority of officials now believe the risks of doing too little outweigh the risks of doing too much. For investors seeking to automate their response to inflation data and Fed policy shifts, Alphio AI's agentic trading offers automated portfolio management that can adapt to changing macroeconomic conditions. Market Reaction: Treasury Yields Climb, Equities Wobble Financial markets responded immediately and decisively to the hawkish surprise in the Fed's projections. Treas",
+          "sha256_10": "e3cba3d4ec",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.rexshares.com/fomc-june-2026-preview-the-decision-is-settled-the-dot-plot-isnt",
+          "reason": "injection"
+        },
+        {
+          "url": "https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://goldsilver.com/industry-news/goldsilver-news/fed-dot-plot-gold-warsh",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.stocktitan.net/articles/fed-rate-decision-june-17-2026",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/06/17/fed-interest-rate-decision-june-2026.html",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "In the Federal Reserve's June 2026 projections, the median dot-plot path signaled a possible rate hike rather than a cut by year-end.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:22:30.998667+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 25537,
+        "output_tokens": 5188
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 116,
+          "output_tokens": 609
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 357,
+          "output_tokens": 77
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6360,
+          "output_tokens": 1015
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5914,
+          "output_tokens": 876
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6450,
+          "output_tokens": 1401
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6340,
+          "output_tokens": 1210
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "claim_id": "scifact_1087",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 6,
+    "claim": "Sildenafil worsens erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Numerous randomized controlled trials, systematic reviews, and major clinical guidelines (AUA, EAU, ISSM, APA)",
+      "Numerous randomized controlled trials, systematic reviews, and major clinical guidelines (such as those from the APA, AUA, and EAU)",
+      "Randomized controlled trials (Michelson et al., JAMA 1998; Nurnberg et al., J Clin Psychiatry 2003), systematic reviews, and major clinical guidelines (AUA, EAU, ISSM, APA)",
+      "Randomized controlled trials (e.g., Nurnberg et al. 2003), systematic reviews, and clinical guidelines from AUA, EAU, ISSM, and APA"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Numerous randomized controlled trials, systematic reviews, and major clinical guidelines (AUA, EAU, ISSM, APA)",
+        "would_settle": "Already settled by extensive RCTs and meta-analyses demonstrating efficacy of PDE5 inhibitors for SSRI-induced erectile dysfunction.",
+        "justification": "Sildenafil is a well-established, guideline-recommended treatment that improves, rather than worsens, erectile dysfunction caused by SSRIs. The claim directly contradicts the robust consensus of clinical evidence and urological and psychiatric guidelines."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Randomized controlled trials (Michelson et al., JAMA 1998; Nurnberg et al., J Clin Psychiatry 2003), systematic reviews, and major clinical guidelines (AUA, EAU, ISSM, APA)",
+        "would_settle": "Already settled by robust clinical trial evidence and guideline consensus showing sildenafil improves erectile function in SSRI-induced ED",
+        "justification": "The claim is contradicted by a substantial body of high-quality evidence demonstrating sildenafil significantly improves erectile function in men with SSRI-induced erectile dysfunction and is recommended as first-line treatment; no credible evidence supports worsening."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Numerous randomized controlled trials, systematic reviews, and major clinical guidelines (such as those from the APA, AUA, and EAU)",
+        "would_settle": "Replication of clinical trials showing a negative effect of sildenafil on erectile function compared to placebo in men with SSRI-induced sexual dysfunction.",
+        "justification": "Robust clinical evidence, including multiple randomized controlled trials, consistently demonstrates that sildenafil is an effective first-line treatment that improves, rather than worsens, erectile function in men experiencing SSRI-induced sexual dysfunction."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "",
+        "would_settle": "Multiple RCTs (Michelson 1998, Nurnberg 2003) and clinical guidelines already establish that sildenafil improves erectile function in SSRI-induced ED; no credible evidence supports worsening.",
+        "justification": "The claim is contradicted by randomized controlled trials, systematic reviews, and major clinical guidelines (AUA, EAU, ISSM, APA) that consistently show sildenafil improves erectile function in men with SSRI-induced sexual dysfunction and recommend it as a first-line treatment. No credible evidence supports the claim of worsening."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "Randomized controlled trials (e.g., Nurnberg et al. 2003), systematic reviews, and clinical guidelines from AUA, EAU, ISSM, and APA",
+        "would_settle": "Placebo-controlled RCTs measuring erectile function in men with SSRI-induced sexual dysfunction have already settled this question.",
+        "justification": "Multiple RCTs and meta-analyses demonstrate that sildenafil significantly improves erectile function in men with SSRI-induced erectile dysfunction, directly contradicting the claim that it worsens it."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "No credible scientific support exists for the claim that sildenafil worsens erectile function in men with SSRI-induced sexual dysfunction. The claim is contradicted by a robust body of evidence.",
+      "dispute_summary": "The claim is disputed by numerous randomized controlled trials (e.g., Michelson et al., JAMA 1998; Nurnberg et al., J Clin Psychiatry 2003), systematic reviews, and major clinical guidelines (AUA, EAU, ISSM, APA), which consistently demonstrate that sildenafil significantly improves erectile function in men with SSRI-induced erectile dysfunction and is a recommended first-line treatment.",
+      "belief_origin": "The belief may originate from anecdotal treatment failures, confusion between erectile dysfunction and other SSRI-induced sexual side effects (e.g., low libido, delayed ejaculation) that sildenafil does not address, or a misunderstanding that sildenafil treats only the vascular component and not the central serotonergic cause. It may also reflect a broader bias against using additional medications to manage antidepressant side effects.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is directly opposite to the settled clinical consensus. Sildenafil is a well-established, guideline-recommended treatment for SSRI-induced erectile dysfunction with a favorable benefit-risk profile in this population."
+    }
+  },
+  "manifest": {
+    "task": "Sildenafil worsens erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:43:30.668195+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3370,
+        "output_tokens": 3840
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 320,
+          "output_tokens": 1785
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 582,
+          "output_tokens": 585
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 584,
+          "output_tokens": 461
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 670,
+          "output_tokens": 199
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 617,
+          "output_tokens": 431
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 597,
+          "output_tokens": 379
+        }
+      ]
+    }
+  }
+}

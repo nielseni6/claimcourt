@@ -1,0 +1,257 @@
+{
+  "claim_id": "scifact_1084",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 7,
+    "claim": "Side effects associated with antidepressants increases risk of stroke.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Epidemiologists and clinicians citing confounding by indication and self-controlled case series (SCCS) studies",
+      "Epidemiologists and clinicians citing confounding by indication; self-controlled case series analyses indicating risk originates from depression rather than medication",
+      "Epidemiologists and clinicians pointing to confounding by indication (depression itself as the risk factor)",
+      "Epidemiologists and clinicians who argue the association is due to confounding by indication; self-controlled case series studies showing stroke risk elevation prior to antidepressant initiation",
+      "Epidemiologists and clinicians who argue the association is primarily driven by confounding by indication (depression itself being an independent stroke risk factor); self-controlled case series studies showing elevated stroke risk in periods immediately preceding antidepressant initiation, suggesting underlying illness rather than medication drives the risk"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Epidemiologists and clinicians citing confounding by indication and self-controlled case series (SCCS) studies",
+        "would_settle": "Mendelian randomization studies or advanced causal inference models that can definitively isolate the pharmacological effects of the drugs from the independent stroke risks of the underlying depressive illness",
+        "justification": "While observational data consistently show an association and there is biological plausibility for a specific increase in hemorrhagic stroke, experts actively debate whether the broad increased risk of stroke is a direct causal side effect of the medications or primarily an artifact of confounding by indication."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Epidemiologists and clinicians who argue the association is due to confounding by indication; self-controlled case series studies showing stroke risk elevation prior to antidepressant initiation",
+        "would_settle": "Large-scale randomized controlled trials, Mendelian randomization studies, or further self-controlled case series with careful adjustment for depression severity and timing",
+        "justification": "The claim asserts a causal increase in stroke risk from antidepressant side effects, but credible experts dispute causality, attributing observed associations to confounding by the underlying depressive illness; methodologically rigorous within-person studies suggest the risk precedes medication use."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Epidemiologists and clinicians pointing to confounding by indication (depression itself as the risk factor)",
+        "would_settle": "Large-scale randomized controlled trials tracking stroke incidence, or definitive self-controlled case series that successfully isolate the drug's pharmacological effects from the acute phase of depression.",
+        "justification": "While observational studies show a statistical correlation between antidepressant use and stroke risk, it is heavily debated whether this link is causal or merely a reflection of depression itself being a major risk factor for cardiovascular events."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 82.0,
+        "disputed_by": "Epidemiologists and clinicians who argue the association is primarily driven by confounding by indication (depression itself being an independent stroke risk factor); self-controlled case series studies showing elevated stroke risk in periods immediately preceding antidepressant initiation, suggesting underlying illness rather than medication drives the risk",
+        "would_settle": "A large, long-duration randomized controlled trial of antidepressants versus active comparator in depressed patients with comprehensive outcome adjudication, or Mendelian randomization studies using genetic instruments for antidepressant exposure, or target trial emulation with rigorous adjustment for time-varying depression severity and lifestyle confounders",
+        "justification": "While observational studies consistently show a statistical association between antidepressant use and stroke risk, and a plausible biological mechanism exists for hemorrhagic stroke via platelet inhibition, the causal interpretation is genuinely disputed. Methodologically stronger designs (self-controlled case series) suggest confounding by indication substantially explains the association, and depression itself is an established stroke risk factor. Whether the observed association reflects a true pharmacological side effect versus residual confounding remains an active debate without a definitive resolution."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Epidemiologists and clinicians citing confounding by indication; self-controlled case series analyses indicating risk originates from depression rather than medication",
+        "would_settle": "A large, long-term randomized controlled trial comparing antidepressant users to a control group with equivalent depression severity but no antidepressant use — though ethically and practically difficult.",
+        "justification": "Observational studies find a statistical association, but credible experts dispute causality due to confounding by indication. Self-controlled studies often show elevated stroke risk before antidepressant initiation, implicating the underlying depression rather than the drug itself."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Numerous large-scale observational studies and meta-analyses have identified a statistically significant association between antidepressant use (particularly Selective Serotonin Reuptake Inhibitors, or SSRIs, and Tricyclic Antidepressants, or TCAs) and an increased risk of both ischemic and hemorrhagic stroke. The biological plausibility for hemorrhagic stroke is supported by the fact that SSRIs inhibit serotonin reuptake in platelets, which can impair platelet aggregation and increase bleeding tendencies.",
+      "dispute_summary": "Many epidemiologists and clinicians dispute that this association is causal, arguing it is primarily a result of 'confounding by indication.' Depression itself is a well-established independent risk factor for stroke, linked to systemic inflammation, hypertension, poor lifestyle factors, and medication non-adherence. Methodologically rigorous studies, such as self-controlled case series (SCCS) that compare individuals to themselves during periods of use versus non-use, often find that the risk of stroke is elevated just prior to starting antidepressants or during acute depressive phases, suggesting the underlying illness rather than the medication drives the risk.",
+      "belief_origin": "The belief stems from consistent statistical correlations found in observational cohort and case-control studies over the past two decades, which often report a 20% to 50% relative risk increase in stroke among antidepressant users. Because these studies are widely cited and the biological mechanism regarding platelet inhibition is real, the correlation is frequently reported in medical literature and patient warnings as a direct causal side effect, glossing over the complex challenge of separating the drug's effects from the effects of severe depression.",
+      "dispute_credibility": 65.0,
+      "note": "The statistical association between antidepressant use and stroke is well-documented, but whether the relationship is causal remains a highly debated, live epidemiological controversy due to the confounding effects of the underlying depressive disorder."
+    }
+  },
+  "manifest": {
+    "task": "Side effects associated with antidepressants increases risk of stroke.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:55:18.913502+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3794,
+        "output_tokens": 4589
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 291,
+          "output_tokens": 1486
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 663,
+          "output_tokens": 455
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 680,
+          "output_tokens": 587
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 765,
+          "output_tokens": 668
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 692,
+          "output_tokens": 470
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 703,
+          "output_tokens": 923
+        }
+      ]
+    }
+  }
+}

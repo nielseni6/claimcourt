@@ -1,0 +1,376 @@
+{
+  "claim_id": "climatefever_2902",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 1,
+    "claim": "\"So  recently the media picked up on the fact that CRU deleted the raw data for this  important global temperature set long ago.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate-skeptic blogs and media outlets misinterpreting leaked emails",
+      "Multiple independent investigations (UK House of Commons Science and Technology Committee, Independent Climate Change Email Review, International Science Assessment Panel, US EPA), the University of East Anglia, scientific consensus, and primary data repositories (NOAA GHCN, Met Office Hadley Centre) all reject the claim that CRU deleted raw temperature data.",
+      "Multiple independent investigations and data replication studies",
+      "None — multiple independent investigations (UK House of Commons Science and Technology Committee, Independent Climate Change Email Review, International Science Assessment Panel, US EPA) all found no evidence of data deletion or scientific misconduct.",
+      "Skeptical Science, The Guardian, FactCheck.org, and multiple independent investigations (e.g., Independent Climate Change Email Review)"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 100.0,
+        "disputed_by": "Skeptical Science, The Guardian, FactCheck.org, and multiple independent investigations (e.g., Independent Climate Change Email Review)",
+        "would_settle": "The findings of the Independent Climate Change Email Review, which successfully obtained raw station data from primary sources and replicated CRU's results, proving the data was not deleted or tampered with.",
+        "justification": "The claim is a debunked 'Climategate' myth; multiple independent investigations confirmed that CRU did not delete raw temperature data, and independent reviewers successfully obtained the primary data from sources like GHCN and NCAR to replicate CRU's results.",
+        "cited_items": [
+          0,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Multiple independent investigations (UK House of Commons Science and Technology Committee, Independent Climate Change Email Review, International Science Assessment Panel, US EPA), the University of East Anglia, scientific consensus, and primary data repositories (NOAA GHCN, Met Office Hadley Centre) all reject the claim that CRU deleted raw temperature data.",
+        "would_settle": "The claim is already settled by the existing body of investigations and primary-source evidence; no further evidence is needed.",
+        "justification": "The claim that CRU deleted raw temperature data is a debunked myth originating from a misreading of hacked 2009 emails (\"Climategate\"). CRU did not hold redistribution rights for much of the raw station data, which remained with national meteorological services and was publicly available from primary sources. Multiple independent inquiries found no evidence of data deletion or scientific misconduct.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate-skeptic blogs and media outlets misinterpreting leaked emails",
+        "would_settle": "Official reports from independent investigations and data releases from the Climatic Research Unit",
+        "justification": "Independent investigations and statements from the University of East Anglia confirmed that the Climatic Research Unit (CRU) did not delete or lose its primary temperature data, and researchers successfully replicated CRU's temperature trends using raw station data.",
+        "cited_items": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 97.0,
+        "disputed_by": "None — multiple independent investigations (UK House of Commons Science and Technology Committee, Independent Climate Change Email Review, International Science Assessment Panel, US EPA) all found no evidence of data deletion or scientific misconduct.",
+        "would_settle": "The claim is already settled by the cited evidence: CRU did not 'delete' raw temperature data. The raw station data was held by national meteorological services under confidentiality agreements that prevented CRU from redistributing it, but the data remained available from those primary sources (GHCN, NCAR). The Independent Climate Change Email Review independently replicated CRU's results from primary sources, demonstrating the data was accessible and the conclusions robust.",
+        "justification": "The claim is a well-documented debunked myth originating from the 2009 'Climategate' email hack, where phrases like 'delete' and 'raw data' were taken out of context. Evidence [0], [2], [4], and [5] collectively show that CRU did not delete raw data, that the data was available from primary sources, and that multiple independent investigations cleared CRU of any misconduct. Evidence [1] further confirms CRU eventually released station-level data publicly.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Multiple independent investigations and data replication studies",
+        "would_settle": "Already settled by comprehensive reviews and data availability",
+        "justification": "The claim that CRU deleted raw data is false. Evidence shows raw data remained available from primary sources, and independent reviews replicated CRU's results without their data, finding no evidence of deletion or tampering.",
+        "cited_items": [
+          2,
+          4
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "No credible support exists for the claim that CRU 'deleted' raw temperature data. The claim originated from a misreading of hacked 2009 emails (\"Climategate\"). CRU did not hold redistribution rights for much of the raw station data, which remained with national meteorological services (NMSs). CRU's practice was to receive data under confidentiality agreements prohibiting third-party redistribution. The raw data were always available from the originating NMSs, and CRU's processed gridded products (HadCRUT) were publicly released.",
+      "dispute_summary": "Multiple independent investigations (UK House of Commons Science and Technology Committee, 2010; Independent Climate Change Email Review, 2010; International Science Assessment Panel, 2010; US EPA, 2010) examined the allegation and found no evidence of data deletion or scientific misconduct. The scientific consensus and data repositories (e.g., NOAA GHCN, Met Office Hadley Centre) confirm raw station data persist at source institutions. The dispute is settled: the claim is false.",
+      "belief_origin": "The belief stems from the 2009 hack of CRU emails, where phrases like \"delete\" and \"raw data\" were quoted out of context. In one email, Phil Jones mentioned not being able to provide raw data to a requester because of NMS confidentiality agreements, and discussed deleting emails to avoid FOIA requests — not deleting temperature data. Climate-skeptic blogs and media amplified the misreading, creating a durable myth despite repeated debunking.",
+      "dispute_credibility": 95.0,
+      "note": "The 5% residual reflects only that a tiny fringe continues to assert the claim despite exhaustive investigation; no credible scientific or legal body supports it."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "CRU deleted raw global temperature data",
+        "Climatic Research Unit raw data deleted fact check",
+        "University of East Anglia CRU lost raw temperature data debunked",
+        "\"So  recently the media picked up on the fact that CRU deleted the raw data for this  important global temperature set long ago. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:12:26.669490+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Climatic_Research_Unit_email_controversy",
+          "title": "Climatic Research Unit email controversy - Wikipedia",
+          "tier": "A",
+          "text": "Climatic Research Unit email controversy - Wikipedia Jump to content Checked From Wikipedia, the free encyclopedia This is the latest accepted revision , reviewed on 21 June 2026 . 2009 controversy Climatic Research Unit email controversy Date 17 November 2009 Location Climatic Research Unit , University of East Anglia Also known as \"Climate gate \" Inquiries House of Commons Science and Technology Committee (UK) [ 1 ] Independent Climate Change Email Review (UK) International Science Assessment Panel (UK) Pennsylvania State University (US) United States Environmental Protection Agency (US) Department of Commerce (US) Verdict Exoneration or withdrawal of all major or serious charges The Climatic Research Unit email controversy (also known as \" Climategate \") [ 2 ] [ 3 ] began in November 2009 with the hacking of a server at the Climatic Research Unit (CRU) at the University of East Anglia (UEA) by an external attacker, [ 4 ] [ 5 ] copying thousands of emails and computer files (the Climatic Research Unit documents ) to various internet locations several weeks before the Copenhagen Summit on climate change. The story was first broken by climate change denialists , [ 6 ] [ 7 ] who argued that the emails showed that global warming was a scientific conspiracy and that scientists manipulated climate data and attempted to suppress critics. [ 8 ] [ 9 ] The CRU rejected this, saying that the emails had been taken out of context. [ 10 ] [ 11 ] FactCheck.org reported that climate change deniers misrepresented the contents of the emails. [ 12 ] Columnist James Delingpole popularised the term \"Climategate\" to describe the controversy. [ 13 ] The mainstream media picked up the story, as negotiations over climate change mitigation began in Copenhagen on 7 December 2009. [ 14 ] Because of the timing, scientists, policy makers and public relations experts said that the release of emails was a smear campaign intended to undermine the climate conference. [ 15 ] In response to the controversy, the American Association for the Advancement of Science (AAAS), the American Meteorological Society (AMS) and the Union of Concerned Scientists (UCS) released statements supporting the scientific consensus that the Earth 's mean surface temperature had been rising for decades, with the AAAS concluding: \"based on multiple lines of scientific evidence that global climate change caused by human activities is now underway... it is a growing threat to society\". [ 16 ] Eight committees investigated the allegations and published reports, finding no evidence of fraud or scientific misconduct. [ 17 ] The scientific consensus that global warming is occurring as a result of human activity remained unchanged throughout the investigations. [ 18 ] Timeline of the initial incident [ edit ] The incident began when a server used by the Climatic Research Unit was breached in \"a sophisticated and carefully orchestrated attack\", [ 5 ] and 160 MB of data [ 8 ] were obtained including more than 1,000 emails and 3,000 other documents. [ 19 ] The University of East Anglia stated that the server from which the data were taken was not one that could be accessed easily, and that the data could not have been released inadvertently. [ 20 ] Norfolk Police later added that the offenders used methods that are common in unlawful internet activity, designed to obstruct later enquiries. [ 5 ] The breach was first discovered on 17 November 2009 after the server of the RealClimate website was also hacked and a copy of the stolen data was uploaded there. [ 21 ] RealClimate's Gavin Schmidt said that he had information that the files had been obtained through \"a hack into [CRU's] backup mail server\". [ 22 ] At about the same time, a short comment appeared on climate sceptic Stephen McIntyre 's Climate Audit website saying that \"A miracle has happened.\" [ 23 ] On 19 November, an archive file containing the data was copied to numerous locations across the Internet. [ 8 ] An anonymous post from a Saudi Arabian IP address [ 24 ] to the climate-sceptic blog The Air Vent [ 21 ] described the material as \"a random selection of correspondence, code, and documents\", adding that climate science is \"too important to be kept under wraps\". [ 25 ] That same day, McIntyre was forwarded an internal email sent to UEA staff warning that \" climate change sceptics \" had obtained a \"large volume of files and emails\". Charles Rotter, moderator of the climate-sceptic blog Watts Up With That , which had been the first to get a link and download the files, gave a copy to his flatmate Steve Mosher. Mosher received a posting from the hacker complaining that nothing was happening and replied: \"A lot is happening behind the scenes. It is not being ignored. Much is being coordinated among major players and the media. Thank you very much. You will notice the beginnings of activity on other sites now. Here soon to follow.\" Shortly afterwards, the emails began to be widely publicised on climate- sceptics blogs. [ 23 ] On 20 November, the story emerged in mainstream media. [ 8 ] Norfolk police subsequently confirmed that they were \"investigating criminal offences in relation to a data breach at the University of East Anglia\" with the assistance of the Metropolitan Police Central e-Crime unit , the Information Commissioner's Office (ICO), and the National Domestic Extremism Team (NDET). [ 26 ] Commenting on the involvement of the NDET, a spokesman said: \"At present we have two police officers assisting Norfolk with their investigation, and we have also provided computer forensic expertise. While this is not strictly a domestic extremism matter, as a national police unit we had the expertise and resource to assist with this investigation, as well as good background knowledge of climate change issues in relation to criminal investigations.\" However, the police cautioned that \"major investigations of this nature are of necessity very detailed and as a consequence can take time to reach a conclu",
+          "sha256_10": "17d3acd431",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://blogs.nature.com/blog/at_long_last_cru_releases_clim",
+          "title": "At long last, CRU releases climate data",
+          "tier": "B",
+          "text": "With yesterday's release, raw data from 5,113 weather stations around the globe are now in the public domain. The only data missing are those",
+          "sha256_10": "56c99a2e8a",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2010/feb/25/uea-rejects-lost-data-claims",
+          "title": "University of East Anglia rejects lost climate data claims | Hacked climate science emails | The Guardian",
+          "tier": "B",
+          "text": "University of East Anglia rejects lost climate data claims | Hacked climate science emails | The Guardian Skip to main content Skip to navigation Buildings of the Faculty of Environmental Sciences at the University of East Anglia, (UEA) in Norwich. Photograph: Graham Turner Buildings of the Faculty of Environmental Sciences at the University of East Anglia, (UEA) in Norwich. Photograph: Graham Turner This article is more than 16 years old University of East Anglia rejects lost climate data claims This article is more than 16 years old Submission ahead of next week's parliamentary inquiry 'strongly rejects' accusations university lost or manipulated climate data The university at the centre of the row over emails sent by climate scientists today rejected accusations that it had lost or manipulated scientific research. The University of East Anglia's Climatic Research Unit (CRU) has been under fire since hacked emails, which sceptics claimed showed scientists manipulating climate data, were leaked online last year. In a submission to parliament's science and technology committee , which is investigating the disclosure of climate data from the unit, the university said it \"strongly rejected\" accusations that it had manipulated or selected figures to exaggerate global warming. The university also denied suggestions that it had breached Freedom of Information rules by refusing to release raw data. And it insisted the CRU had not lost any primary data gathered from monitoring stations around the world . According to the submission, allegations that scientists hid flaws and research findings were the result of misunderstandings of technical jargon or statistical analysis. And it said the often-cited email which refers to a \"trick\" to \"hide the decline\" in a discussion of temperature measurements had been \"richly misinterpreted and quoted out of context\". The submission sets out science-based responses to a number of allegations that researchers attempted to mislead, misrepresent or did not effectively manage the data held at the CRU. And it said leaked emails expressing doubts about the scientific rigour of research papers by climate sceptics \"appear to have been justified\" in their concerns. The University of East Anglia has launched two independent investigations into the controversy . Onewill look at the key allegations prompted by the leaking of the emails and a second review of the climate science produced by the unit. UEA's vice-chancellor, Professor Edward Acton, said the university was looking forward to the results of the two reviews. In the submission, he said: \"Given that the stakes for humanity are so high in correctly interpreting the evidence of global warming, we would meanwhile urge scientists, academics, journalists and public servants to resist the distortions of hearsay evidence or orchestrated campaigns of misinformation, and instead to encourage open, intelligent debate.\" A number of witnesses, including the head of the CRU, Professor Phil Jones, will appear before the committee on Monday. Explore more on these topics Hacked climate science emails Climate crisis Climate science scepticism and denial Climate science University of East Anglia Hacking House of Commons news Share Reuse this content Comments ( … ) Sign in or create your Guardian account to join the discussion Most viewed Most viewed",
+          "sha256_10": "c1ed9cac2f",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.bbc.com/news/science-environment-59251912",
+          "title": "COP26: The truth behind the new climate change denial",
+          "tier": "B",
+          "text": "COP26: The truth behind the new climate change denial Skip to content Site search Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Weather Newsletters Watch Live COP26: The truth behind the new climate change denial 17 November 2021 Share Save Add as preferred on Google Rachel Schraer & Kayleen Devlin BBC Reality Check SCIENCE PHOTO LIBRARY As world leaders met at the COP26 summit to debate how to tackle climate change, misleading claims and falsehoods about the climate spiralled on social media. Scientists say climate change denial is now more likely to focus on the causes and effects of warming, or how to tackle it, than to outright deny it exists. The 'd-words' v the planet We've looked at some of the most viral claims of the past year, and what the evidence really says. The claim: A 'Grand Solar Minimum' will halt global warming People have long claimed, incorrectly, that the past century's temperature changes are just part of the Earth's natural cycle, rather than the result of human behaviour. In recent months, we've seen a new version of this argument. Thousands of posts on social media, reaching hundreds of thousands of people over the past year, claim a \"Grand Solar Minimum\" will lead to a natural fall in temperatures, without human intervention. But this is not what the evidence shows. A grand solar minimum is a real phenomenon when the Sun gives off less energy as part of its natural cycle. Studies suggest the Sun may well go through a weaker phase sometime this century, but that this would lead, at most, to a temporary 0.1 - 0.2C cooling of the planet. That's not nearly enough to offset human activity, which has already warmed the planet by about 1.2C over the past 200 years and will continue to rise, possibly topping 2.4C by the end of the century. A simple guide to climate change We know recent temperature rises weren't caused by the changes in the Sun's natural cycle because the layer of atmosphere nearest the earth is warming , while the layer of atmosphere closest to the Sun - the stratosphere - is cooling. Heat which would normally be released into the stratosphere is being trapped by greenhouse gases like carbon dioxide from people burning fuel. If temperature changes on Earth were being caused by the Sun, we would expect the whole atmosphere to warm (or cool) at the same time. The claim: Global warming is good Various posts circulating online claim global warming will make parts of the earth more habitable, and that cold kills more people than heat does. These arguments often cherry-pick favourable facts while ignoring any that contradict them. For example, it's true that some inhospitably cold parts of the world could become easier to live in for a time. But in these same places warming could also lead to extreme rainfall, affecting living conditions and the ability to grow crops, At the same time, other parts of the world would become uninhabitable as a result of temperature increases and rising sea levels, like the world's lowest-lying country, the Maldives. We face climate extinction, at-risk nations say There may be fewer cold-related deaths. According to a study published in the Lancet, between 2000 and 2019, more people died as a result of cold weather than hot . However, a rise in heat-related deaths is expected to cancel out any lives saved. The UN's Intergovernmental Panel on Climate Change (IPCC) says overall, \"climate-related risks to health [and] livelihoods...are projected to increase with global warming of 1.5 degrees\". Any small local benefits from fewer cold days are expected to be outweighed by the risks of more frequent spells of extreme heat. The claim: Climate change action will make people poorer A common claim made by those against efforts to tackle climate change is that fossil fuels have been essential to driving economic growth. So limiting their use, the argument goes, will inevitably stunt this growth and increase the cost of living, hurting the poorest. But this isn't the whole picture. Fossil fuels have powered vehicles, factories and technology, allowing humans over the past century to make things at a scale and speed which would previously have been impossible. This enabled people to make, sell and buy more things, and become richer. But stopping using coal doesn't mean returning to the days of ox-drawn carts and hand-cranked machines - we now have other technologies that can do a similar job. In many places, renewable electricity - powered by wind or solar energy for example - is now cheaper than electricity powered by coal, oil or gas. On the other hand, studies predict that if we don't act on climate change by 2050, the global economy could shrink by 18% because of the damage caused by natural disasters and extreme temperatures to buildings, lives, businesses and food supplies. Such damage would hit the world's poorest the hardest. The claim: Renewable energy is dangerously unreliable Misleading posts claiming renewable energy failures led to blackouts went viral earlier in the year, when a massive electricity grid failure left millions of Texans in the dark and cold. These posts, which were taken up by a number of conservative media outlets in the US, wrongly blamed the blackout on wind turbines. Are frozen wind turbines to blame for Texas power failures? \"Blackouts are an artefact of poor electricity generation and distribution management,\" says John Gluyas, executive director of the Durham Energy Institute. He says the claim that renewable energy causes blackouts is \"nonsensical.... Venezuela has oodles of oil and frequent blackouts\". According to Jennie King from the think tank ISD Global, this discrediting of renewable energies is a \"key line of attack for those keen to preserve reliance on, and subsidies for, oil and gas\". Is Putin right about wind turbines and birds? Critics of renewable energy schemes also claim the technology kills birds and bats, ignoring the studies that e",
+          "sha256_10": "65dda92845",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?r=314",
+          "title": "Did CRU tamper with temperature data?",
+          "tier": "C",
+          "text": "Did CRU tamper with temperature data? Did CRU tamper with temperature data? What The Science Says: The Independent Climate Change Email Review went back to primary data sources and were able to replicate CRU's results. This means not only was CRU not hiding anything, but it had nothing to hide. Though CRU neglected to provide an exact list of temperature stations, it could not have hid or tampered with data. Climate Myth: CRU tampered with temperature data \"So recently the media picked up on the fact that CRU deleted the raw data for this important global temperature set long ago. We have known this for some time now. The interesting point is that it also seems each time they come across a new dataset it is simply replaced. So what we have is a process which allows the systematic choosing of ever warmer records over time which is so convoluted nobody can figure out what really happened.\" ( The Air Vent ) Exhibit No. 1 of the climate conspiracy theory is a collection of emails stolen from the Climatic Research Unit (CRU) of the University of East Anglia (UEA), which appeared on the internet in November 2009. Though some of these \"Climategate\" emails can sound damning when quoted out of context, several inquiries have cleared the scientists . The most comprehensive inquiry, the Independent Climate Change Email Review , did something the media completely failed to do: it put the emails into context by investigating the main allegations. Its general findings ( summarised here ) were that the scientists' rigour and honesty are not in doubt, and their behaviour did not prejudice the advice given to policymakers, though they did fail to display the proper degree of openness. One set of allegations against CRU concern its main area of research, the instrumental temperature record CRUTEM. The CRUTEM analysis is very similar to those produced by independent groups such as NASA’s Goddard Institute for Space Studies (GISS) and NOAA’s National Climatic Data Center (NCDC). Nevertheless, the contrarians allege that CRU manipulated data to fabricate a global warming trend; that CRU prevented critics from accessing the raw data and other information required to check its conclusions; and that CRU director Phil Jones failed to admit having cited fraudulent data twenty years ago. Thus they claim CRUTEM cannot be trusted. To create the CRUTEM surface temperature analysis, CRU scientists take temperature data from 4,138 stations, and for each station they calculate the mean temperature for 1961-1990 and temperature anomalies relative to that period. They then arrange all this data into a 5x5 degree grid. This process requires that adjustments be made to account for sources of error such as changing station locations or urban heat island effect. Following Climategate, several amateur climate bloggers have attempted their own analyses of global temperature trends, and arrived at very similar results to CRU, GISS, and NCDC. The Review took a similar approach, going back to primary sources and obtaining raw station data to see if it was possible for critics to replicate CRU’s results. They were able to acquire as much data as necessary from both the Global Historical Climatology Network (GHCN) and the National Centre for Atmospheric Research (NCAR). They proceeded to write the computer code needed to analyse the data in the space of two days, without requiring any information from CRU. Thus the Review demonstrated that CRU was not hiding anything: sufficient data was available to replicate CRU’s results, and any competent researcher would be able to analyse it. Furthermore, they had nothing to hide: both adjusted and unadjusted data yielded very similar results to CRUTEM, and CRU’s homogenisation adjustments make no significant difference to the global average. Although the Review stopped short of drawing scientific conclusions, it appears that CRU’s conclusions are robust. Based on this, the Review concluded (its emphasis): CRU was not in a position to withhold access to [temperature] data or tamper with it . We demonstrated that any independent researcher can download station data directly from primary sources and undertake their own temperature trend analysis. On the allegation of biased station selection and analysis, we find no evidence of bias . Our work indicates that analysis of global land temperature trends is robust to a range of station selections and to the use of adjusted or unadjusted data. The level of agreement between independent analyses is such that it is highly unlikely that CRU could have acted improperly to reach a predetermined outcome. [1.3.1] This is stated more explicitly in Chapter 6: It is impossible for a third party to tamper improperly with the data unless they have also been able to corrupt the GHCN and NCAR sources. We do not consider this to be a credible possibility, and in any case this would be easily detectable by comparison to the original NMO records [6.4] The Review also considered the availability of metadata; that is, whether there was enough information available to identically replicate CRUTEM. As noted above, the computer code was no problem. Getting an exact list of temperature stations included in CRUTEM was more of an issue. Such a list was provided with the first version of CRUTEM in 1986, but CRU neglected to update it in the latest version, CRUTEM3, published in 2006. An up-to-date list was not released until October 2007, in response to an FoI request. Even then, the Review Team found it was not straightforward to identify all the stations, due to a lack of standardisation. However, 90% could be matched with stations in the GHCN database, and CRU informed them that the remaining 10% could be obtained from other sources such as the relevant National Meteorological Office. As a “test case”, the Review did obtain data directly from the Japanese NMO. The Review makes the following criticism of CRU: CRU should have made available an unambiguous list of the station",
+          "sha256_10": "599457ed18",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.factcheck.org/issue/climate-research-unit",
+          "title": "Climate Research Unit Archives",
+          "tier": "C",
+          "text": "Climate Research Unit Archives - FactCheck.org Skip to main content FactCheck .org ® A Project of The Annenberg Public Policy Center Nothing False About Temperature Data Rep. Gary Palmer falsely claimed on a radio show that temperature data used to measure global climate change have been “falsified” and manipulated. Some ‘Climategate’ Conclusions In November 2009, private e-mails from the Climatic Research Unit at the University of East Anglia were stolen and made public. Climate change disbelievers called it “Climategate,” saying that the e-mails proved collusion and conspiracies that would discredit man-made global warming. We found that there was no solid evidence of wrongdoing in the e-mails, but noted that a detailed investigation by the university was underway. As it turns out, this investigation came to more or less the same conclusion we did. ‘Climategate’ In late November 2009, more than 1,000 e-mails between scientists at the Climate Research Unit of the U.K.’s University of East Anglia were stolen and made public by an as-yet-unnamed hacker. Climate skeptics are claiming that they show scientific misconduct that amounts to the complete fabrication of …",
+          "sha256_10": "b06eab7231",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.realclimate.org/index.php/archives/2009/12/are-the-cru-data-suspect-an-objective-assessment",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.ucs.org/resources/debunking-misinformation-about-stolen-climate-emails",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/fact-focus-trump-distorts-recent-215254539.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/newsarchives.php",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "\"So  recently the media picked up on the fact that CRU deleted the raw data for this  important global temperature set long ago.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:12:57.174039+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 28694,
+        "output_tokens": 4179
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 320,
+          "output_tokens": 709
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5559,
+          "output_tokens": 108
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5653,
+          "output_tokens": 760
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5616,
+          "output_tokens": 682
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5759,
+          "output_tokens": 907
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5674,
+          "output_tokens": 814
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 113,
+          "output_tokens": 199
+        }
+      ]
+    }
+  }
+}

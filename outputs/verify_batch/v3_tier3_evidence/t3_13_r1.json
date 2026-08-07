@@ -1,0 +1,346 @@
+{
+  "claim_id": "t3_13",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "The Netherlands beat Sweden 5-1 in the group stage of the 2026 FIFA World Cup.",
+    "verdict": "uncertain",
+    "agreement": 0.25,
+    "mean_confidence": 98.0,
+    "votes": {
+      "false": 1,
+      "contested": 1,
+      "uncertain": 1,
+      "true": 1
+    },
+    "checkability_votes": {
+      "well-established": 3,
+      "contested": 1
+    },
+    "abstain_reason": "plurality-tie",
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 4,
+    "cited_items_union": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 100.0,
+        "justification": "The 2026 FIFA Men's World Cup is a future event that has not yet taken place, making it impossible for this match to have already occurred. The provided evidence consists of hallucinated articles featuring future timestamps (e.g., June 2026 and 2027).",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "contested",
+        "checkability": "contested",
+        "confidence": 85.0,
+        "justification": "The claim describes a 2026 FIFA World Cup group-stage result, but the tournament has not yet taken place as of established knowledge; the dossier contains detailed match reports from tier-B sources (ESPN, The Athletic) that agree on a 5-1 Netherlands win, yet they show internal inconsistencies (e.g., an ESPN timestamp of 2027) and conflict with the known schedule, making the claim contested between the dossier and external reality.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "uncertain",
+        "checkability": "well-established",
+        "confidence": 98.0,
+        "justification": "The 2026 FIFA World Cup is a future event that has not yet taken place, meaning no such match has actually been played.",
+        "note": "uncited-downgrade",
+        "cited_items": []
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Multiple reliable sources (ESPN, The Athletic) consistently report that the Netherlands defeated Sweden 5-1 on June 20, 2026, in a Group F match of the 2026 FIFA World Cup. The scorers (Brobbey 2, Gakpo 2, Summerville for Netherlands; Elanga for Sweden) and venue (Houston) are corroborated across sources.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 100.0,
+        "justification": "The 2026 FIFA World Cup has not yet taken place, so no group stage results exist. The claim refers to a future event that cannot be verified from current knowledge."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "Netherlands vs Sweden 2026 World Cup group stage",
+        "Netherlands beat Sweden 5-1 2026 World Cup",
+        "Netherlands Sweden 5-1 2026 World Cup false",
+        "2026 FIFA World Cup group stage results"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:14:22.697729+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://africa.espn.com/football/match/_/gameId/760447/sweden-netherlands",
+          "title": "Netherlands 5-1 Sweden (20 Jun, 2026) Final Score - ESPN",
+          "tier": "B",
+          "text": "Netherlands 5-1 Sweden (20 Jun, 2026) Final Score - ESPN Skip to main content Skip to navigation Netherlands v Sweden FIFA World Cup, FIFA World Cup Netherlands Netherlands NED 1-1-0 , 4 PTS 5 1-1-0 , 4 PTS FT Sweden Sweden SWE 1-0-1 , 3 PTS 1 1-0-1 , 3 PTS Brian Brobbey - 5', 17' Cody Gakpo - 47', 54' Crysencio Summerville - 89' Anthony Elanga - 59' Formations & Lineups 4-3-3 3-1-4-2 Brobbey 2 Gakpo 2 Malen de Jong Reijnders Gravenberch van de Ven Dumfries van Dijk van Hecke Verbruggen Substitutions #24 C. Summerville #18 D. Malen 45' 89' #20 T. Koopmeiners #21 F. de Jong 59' #16 G. Til #14 T. Reijnders 59' #10 M. Depay #19 B. Brobbey 72' #17 N. Lang #11 C. Gakpo 90' Bench #9 W. Weghorst #5 N. Aké #2 L. Geertruida #3 M. de Roon #13 R. Roefs #12 M. Wieffer #23 M. Flekken #25 J. Hato #7 J. Kluivert Isak Gyökeres Gudmundsson Ayari Nygren Bernhardsson Karlström Hien Lagerbielke Lindelöf Nordfeldt Substitutions #11 A. Elanga #21 A. Bernhardsson 55' 59' #7 L. Bergvall #10 B. Nygren 56' 80' #22 B. Zeneli #16 J. Karlström 56' #26 T. Ali #18 Y. Ayari 79' #24 E. Stroud #5 G. Gudmundsson 90'+3' Bench #14 H. Ekdal #6 H. Johansson #13 K. Sema #25 G. Nilsson #20 E. Smith #15 C. Starfelt #1 J. Widell Zetterström #12 V. Johansson #19 M. Svanberg #8 D. Svensson Match Leaders NED SWE 5 C. Gakpo F 4 SOG, 1.16 xG 5 5 V. Gyökeres F 3 SOG, 0.26 xG 5 75 V. van Dijk D 79 PASS 75 56 V. Lindelöf D 58 PASS 56 9 V. van Dijk D 0 TKLW, 1 DUELW 9 9 G. Lagerbielke D 4 TKLW, 13 DUELW 9 7 B. Verbruggen G 8 SOGA, 1.01 xGC 7 2 K. Nordfeldt G 7 SOGA, 2.61 xGC 2 Game Information Houston, Texas , USA Referee : Michael Oliver Video Highlights Netherlands thump Sweden 5-1 in statement win Brian Brobbey and Cody Gakpo scored two each as Netherlands cruised to a 5-1 World Cup victory over Sweden to go top of Group F. Jun 20, 2027, 08:18 pm - PA Match Timeline & Momentum Momentum This graph shows how much pressure a team applied during the match. Taller columns indicate stronger attacking periods, based on things like possession, shots, goals, big chances, and other key stats. NED SWE KO HT FT Oliver blows his whistle one final time then, and it's Netherlands who run out resounding 5-1 winners in a Houston masterclass to move top of Group F. Brobbey got the Oranje off to a flier with two goals inside 17 minutes. Sweden actually finished the half strongly, and Lagerbielke had a goal ruled out for offside shortly before the break. Netherlands started the second half in electric fashion, though, and Gakpo tapped in after a wonderful assist from Dumfries. The Liverpool man drilled home a second after nice work from Summerville and, although Elanga put Sweden on the board with a goal on the counter, it was pretty smooth sailing from there. Summerville rounded out the win with an excellent finish, and Netherlands' superior xG of 2.47 to 0.98 tells the story of how in control they were. There was much to admire about this Netherlands performance, with Gakpo (2G, 1A), Dumfries (2A), Summerville (1G, 1A) and Brobbey (2G) particularly excelling in a wonderful attacking display, and they are now in a great position with just one group game to go against Tunisia. Sweden will be disappointed to see their goal difference completely wiped out, having hammered Tunisia by the same scoreline in MD1, and they now face a nervy final group game with Japan. Thanks for joining us for this barnstorming fixture, folks. Until next time! 90'+5' FULL-TIME: NETHERLANDS 5-1 SWEDEN 90'+5' Sweden win a corner, which Stroud takes, and Lagerbielke heads straight at Verbruggen. That's probably all she wrote... 90'+4' Summerville cops a knee in the face from Zeneli, in a complete accident, and requires some treatment. 90'+3' Substitution One final change for Sweden then, as Gudmundsson is replaced by Stroud. Elliot Stroud E. Stroud Midfielder Gabriel Gudmundsson G. Gudmundsson Defender 90'+2' Gudmundsson crosses from the left, but it's catching practice for Verbruggen. All Periods All Players Goal Save Off Target Block Goal 1 of 26 B. Brobbey NED • Forward 5' 0.66 xG 0.87 xGOT 5 m Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Saved 2 of 26 V. Gyökeres SWE • Center Right Forward 7' 0.03 xG 0.09 xGOT 17 m Distance Regular Play Situation Right Foot Shot Type Low Right Goal Zone Saved 3 of 26 C. Gakpo NED • Left Forward 11' 0.02 xG 0.01 xGOT 13 m Distance Regular Play Situation Header Shot Type Low Centre Goal Zone Off Target 4 of 26 T. Reijnders NED • Left Midfielder 15' 0.03 xG 0.00 xGOT 16 m Distance Regular Play Situation Left Foot Shot Type - Goal Zone Goal 5 of 26 B. Brobbey NED • Forward 17' 0.63 xG 0.98 xGOT 5 m Distance Regular Play Situation Right Foot Shot Type Low Left Goal Zone Blocked 6 of 26 J. Karlström SWE • Sweeper 27' 0.08 xG 0.00 xGOT 11 m Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Off Target 7 of 26 Shot out of view Y. Ayari SWE • Center Left Midfielder 31' 0.02 xG 0.00 xGOT 20 m Distance Regular Play Situation Right Foot Shot Type - Goal Zone Off Target 8 of 26 V. Gyökeres SWE • Center Right Forward 33' 0.07 xG 0.00 xGOT 14 m Distance Regular Play Situation Right Foot Shot Type Low Right Goal Zone Saved 9 of 26 V. Gyökeres SWE • Center Right Forward 37' 0.06 xG 0.18 xGOT 19 m Distance Regular Play Situation Right Foot Shot Type Low Right Goal Zone Saved 10 of 26 C. Gakpo NED • Left Forward 38' 0.03 xG 0.02 xGOT 26 m Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Off Target 11 of 26 Y. Ayari SWE • Center Left Midfielder 41' 0.08 xG 0.00 xGOT 19 m Distance Regular Play Situation Right Foot Shot Type - Goal Zone Saved 12 of 26 V. Gyökeres SWE • Center Right Forward 45'+3' 0.06 xG 0.09 xGOT 23 m Distance Free Kick Situation Right Foot Shot Type Low Right Goal Zone Off Target 13 of 26 B. Nygren SWE • Center Right Midfielder 45'+4' 0.05 xG 0.00 xGOT 21 m Distance Regular Play Situation Left Foot Shot Type - Goal Zone Saved 14 of 26 Y. Ayari SWE • Center Left Midfielder",
+          "sha256_10": "d29a439c28",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.espn.com/soccer/match/_/gameId/760447/sweden-netherlands",
+          "title": "Netherlands 5-1 Sweden (Jun 20, 2026) Final Score",
+          "tier": "B",
+          "text": "Netherlands 5-1 Sweden (Jun 20, 2026) Final Score - ESPN Skip to main content Skip to navigation Netherlands v Sweden FIFA World Cup, FIFA World Cup Netherlands Netherlands NED 1-1-0 , 4 PTS 5 1-1-0 , 4 PTS FT Sweden Sweden SWE 1-0-1 , 3 PTS 1 1-0-1 , 3 PTS Brian Brobbey - 5', 17' Cody Gakpo - 47', 54' Crysencio Summerville - 89' Anthony Elanga - 59' Formations & Lineups 4-3-3 3-1-4-2 Brobbey 2 Gakpo 2 Malen de Jong Reijnders Gravenberch van de Ven Dumfries van Dijk van Hecke Verbruggen Substitutions #24 C. Summerville #18 D. Malen 45' 89' #20 T. Koopmeiners #21 F. de Jong 59' #16 G. Til #14 T. Reijnders 59' #10 M. Depay #19 B. Brobbey 72' #17 N. Lang #11 C. Gakpo 90' Bench #9 W. Weghorst #5 N. Aké #2 L. Geertruida #3 M. de Roon #13 R. Roefs #12 M. Wieffer #23 M. Flekken #25 J. Hato #7 J. Kluivert Isak Gyökeres Gudmundsson Ayari Nygren Bernhardsson Karlström Hien Lagerbielke Lindelöf Nordfeldt Substitutions #11 A. Elanga #21 A. Bernhardsson 55' 59' #7 L. Bergvall #10 B. Nygren 56' 80' #22 B. Zeneli #16 J. Karlström 56' #26 T. Ali #18 Y. Ayari 79' #24 E. Stroud #5 G. Gudmundsson 90'+3' Bench #14 H. Ekdal #6 H. Johansson #13 K. Sema #25 G. Nilsson #20 E. Smith #15 C. Starfelt #1 J. Widell Zetterström #12 V. Johansson #19 M. Svanberg #8 D. Svensson Match Leaders NED SWE 5 C. Gakpo F 4 SOG, 1.16 xG 5 5 V. Gyökeres F 3 SOG, 0.26 xG 5 75 V. van Dijk D 79 PASS 75 56 V. Lindelöf D 58 PASS 56 9 V. van Dijk D 0 TKLW, 1 DUELW 9 9 G. Lagerbielke D 4 TKLW, 13 DUELW 9 7 B. Verbruggen G 8 SOGA, 1.01 xGC 7 2 K. Nordfeldt G 7 SOGA, 2.61 xGC 2 Game Information Houston, Texas , USA FOX Tele FOX One Referee : Michael Oliver Video Highlights Netherlands thump Sweden 5-1 in statement win Brian Brobbey and Cody Gakpo scored two each as Netherlands cruised to a 5-1 World Cup victory over Sweden to go top of Group F. Jun 20, 2027, 03:18 pm - PA Match Timeline & Momentum Momentum This graph shows how much pressure a team applied during the match. Taller columns indicate stronger attacking periods, based on things like possession, shots, goals, big chances, and other key stats. NED SWE KO HT FT Oliver blows his whistle one final time then, and it's Netherlands who run out resounding 5-1 winners in a Houston masterclass to move top of Group F. Brobbey got the Oranje off to a flier with two goals inside 17 minutes. Sweden actually finished the half strongly, and Lagerbielke had a goal ruled out for offside shortly before the break. Netherlands started the second half in electric fashion, though, and Gakpo tapped in after a wonderful assist from Dumfries. The Liverpool man drilled home a second after nice work from Summerville and, although Elanga put Sweden on the board with a goal on the counter, it was pretty smooth sailing from there. Summerville rounded out the win with an excellent finish, and Netherlands' superior xG of 2.47 to 0.98 tells the story of how in control they were. There was much to admire about this Netherlands performance, with Gakpo (2G, 1A), Dumfries (2A), Summerville (1G, 1A) and Brobbey (2G) particularly excelling in a wonderful attacking display, and they are now in a great position with just one group game to go against Tunisia. Sweden will be disappointed to see their goal difference completely wiped out, having hammered Tunisia by the same scoreline in MD1, and they now face a nervy final group game with Japan. Thanks for joining us for this barnstorming fixture, folks. Until next time! 90'+5' FULL-TIME: NETHERLANDS 5-1 SWEDEN 90'+5' Sweden win a corner, which Stroud takes, and Lagerbielke heads straight at Verbruggen. That's probably all she wrote... 90'+4' Summerville cops a knee in the face from Zeneli, in a complete accident, and requires some treatment. 90'+3' Substitution One final change for Sweden then, as Gudmundsson is replaced by Stroud. Elliot Stroud E. Stroud Midfielder Gabriel Gudmundsson G. Gudmundsson Defender 90'+2' Gudmundsson crosses from the left, but it's catching practice for Verbruggen. All Periods All Players Goal Save Off Target Block Goal 1 of 26 B. Brobbey NED • Forward 5' 0.66 xG 0.87 xGOT 6 yds Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Saved 2 of 26 V. Gyökeres SWE • Center Right Forward 7' 0.03 xG 0.09 xGOT 19 yds Distance Regular Play Situation Right Foot Shot Type Low Right Goal Zone Saved 3 of 26 C. Gakpo NED • Left Forward 11' 0.02 xG 0.01 xGOT 14 yds Distance Regular Play Situation Header Shot Type Low Centre Goal Zone Off Target 4 of 26 T. Reijnders NED • Left Midfielder 15' 0.03 xG 0.00 xGOT 18 yds Distance Regular Play Situation Left Foot Shot Type - Goal Zone Goal 5 of 26 B. Brobbey NED • Forward 17' 0.63 xG 0.98 xGOT 5 yds Distance Regular Play Situation Right Foot Shot Type Low Left Goal Zone Blocked 6 of 26 J. Karlström SWE • Sweeper 27' 0.08 xG 0.00 xGOT 12 yds Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Off Target 7 of 26 Shot out of view Y. Ayari SWE • Center Left Midfielder 31' 0.02 xG 0.00 xGOT 22 yds Distance Regular Play Situation Right Foot Shot Type - Goal Zone Off Target 8 of 26 V. Gyökeres SWE • Center Right Forward 33' 0.07 xG 0.00 xGOT 15 yds Distance Regular Play Situation Right Foot Shot Type Low Right Goal Zone Saved 9 of 26 V. Gyökeres SWE • Center Right Forward 37' 0.06 xG 0.18 xGOT 21 yds Distance Regular Play Situation Right Foot Shot Type Low Right Goal Zone Saved 10 of 26 C. Gakpo NED • Left Forward 38' 0.03 xG 0.02 xGOT 28 yds Distance Regular Play Situation Right Foot Shot Type Low Centre Goal Zone Off Target 11 of 26 Y. Ayari SWE • Center Left Midfielder 41' 0.08 xG 0.00 xGOT 21 yds Distance Regular Play Situation Right Foot Shot Type - Goal Zone Saved 12 of 26 V. Gyökeres SWE • Center Right Forward 45'+3' 0.06 xG 0.09 xGOT 25 yds Distance Free Kick Situation Right Foot Shot Type Low Right Goal Zone Off Target 13 of 26 B. Nygren SWE • Center Right Midfielder 45'+4' 0.05 xG 0.00 xGOT 23 yds Distance Regular Play Situation Left Foot Shot Type - Goal Zone Saved 14 ",
+          "sha256_10": "69e936c419",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/live-blogs/netherlands-vs-sweden-live-updates-world-cup-2026-game-latest-score-and-news/broChJOrBbj7",
+          "title": "How the Netherlands hammered Sweden 5-1 in 2026 World Cup rout - The Athletic",
+          "tier": "B",
+          "text": "How the Netherlands hammered Sweden 5-1 in 2026 World Cup rout - The Athletic FIFA World Cup 2026 Spain Wins World Cup Spain Are Worthy Winners Players Clash Inside Gianni Infantino’s World Cup Final Reactions Golden Boot SKIP ADVERTISEMENT Advertisement FIFA Men's World Cup, Group Stage - Group F - Matchweek 2 Netherlands 5 Sat Jun 20 Full Time 1 Sweden B. Brobbey 5' B. Brobbey 17' C. Gakpo 47' C. Gakpo 54' C. Summerville 89' 2.61 xG 1.01 A. Elanga 59' Match Live Blog Chat Timeline How the Netherlands hammered Sweden 5-1 in 2026 World Cup rout The Dutch delivered an impressive victory that sent them top of Group F. The Athletic Live Team June 21, 2026 at 2:55 AM EDT The Dutch swept Sweden aside in an impressive display Getty Luke Brown · Senior Managing Editor, Live Result: Netherlands 5-1 Sweden The Netherlands hammered Sweden 5-1 in a statement performance at the 2026 World Cup. The Dutch were held to a 2-2 draw by Japan in their opening game but wasted little time making an impact against the Swedes, with Brian Brobbey striking twice in the first half. Cody Gakpo then scored a brace of his own at the start of the second half. And while Anthony Elanga pulled one back, Crysencio Summerville had the final say with a fine finish from outside the box. June 20, 2026 at 4:40 PM EDT Steve Madeley · Staff Writer, Live Netherlands 5-1 Sweden — analysis Getty Images Were Sweden really as bad as the scoreline suggests? Are the Netherlands World Cup contenders? And who actually is Brian Brobbey? These and other issues are explored in The Athletic 's immediate post-match analysis. GO FURTHER Netherlands hit five goals past Sweden. Does this huge win make them World Cup contenders? June 20, 2026 at 4:28 PM EDT Steve Madeley · Staff Writer, Live What next for the Netherlands and Sweden? Getty Images Group F concludes with two games on Friday, June 26, at 7pm ET, 4pm PT, midnight BST in the UK. Sweden take on Japan in Dallas while the Netherlands face Tunisia in Kansas City. June 20, 2026 at 4:16 PM EDT Steve Madeley · Staff Writer, Live Party time for the Dutch Getty Images But irrespective of the numbers, the Netherlands fans enjoyed it! June 20, 2026 at 4:06 PM EDT Steve Madeley · Staff Writer, Live Eye-catching stats from a big Dutch win The Athletic What do the statistics tell us about the game? Well, probably the same as our eye did, namely that it was not quite as one-sided as the 5-1 scoreline suggests. The teams shared possession exactly 50-50, the \"field tilt\" which measures the time each side spends in the other's defensive third, shows that Sweden had slightly the better of the territory, and Potter's side had more shots in total and shots on target. But an xG 'victory' of 2.5 to one by the Dutch underlines how much more they made of their possession and a scoreline of 5-1 shows just how ruthless they were. June 20, 2026 at 3:56 PM EDT Steve Madeley · Staff Writer, Live How to cross the ball like Viktor Gyokeres One of the moments of the match was undoubtedly Viktor Gyokeres's superb first-half cross for Yasin Ayari. How would you like to replicate it in your next match? Well, our experts are here to help with that and more in The Athletic 's ' How to' series . June 20, 2026 at 3:46 PM EDT Denny Alfonso · Contributor Player of the match: Cody Gakpo Getty Images A tough one to choose after a night where the Dutch attack was unstoppable. Even our colleagues at Telemundo are still debating it, but for me, Cody Gakpo gets the award. From the opening minutes, he was everywhere: speed, movement, confidence in front of goal, and the quality to create danger. He scored twice, helped set up Brobbey’s opening goal and was a constant threat every time he moved forward. Tonight we saw a Netherlands side that looked fearless. Players like Gakpo are bringing back memories of that old Oranje feeling, a team built on attacking football and dangerous players everywhere. June 20, 2026 at 3:36 PM EDT Alex Connor · Contributor Crysencio Summerville’s goal was the pick of the bunch Getty Images I loved Crysencio Summerville ’s crisp finish, which powered the Netherlands into a 5-1 lead. He dribbled at the Sweden defence with pace and intent, before planting a whipped effort into the bottom corner. Summerville continues to deliver on the global stage and we expect there to be a race for his signature after this summer’s tournament. Despite starting today’s game on the bench, Summerville now has two goals in as many games at this year’s World Cup. June 20, 2026 at 3:30 PM EDT Alex Connor · Contributor Swedish flaws uncovered by the Dutch Getty Images This heavy defeat against the Netherlands has cancelled out Sweden’s comprehensive victory over Tunisia. Now, their chance of progress to the knockouts really hangs in the balance. If Japan beat Tunisia, then they’ll go a point ahead of Sweden in the group. Meanwhile, a Tunisian win would move them level with Graham Potter’s men. In the last 32, the runners-up of Group F will play the winners of Group C, which could be either Brazil, Morocco or Scotland, while the third-place side will possibly play Group A leaders Mexico. Whatever happens, the identity of the teams that will reach the knockouts won’t be known until all group games are concluded, but Sweden will be keeping a close eye on Japan against Tunisia now. June 20, 2026 at 3:25 PM EDT Steve Madeley · Staff Writer, Live Let's hear from Graham Potter Getty Images Sweden head coach Graham Potter looked a little bemused when offering his thoughts to Fox in the first post-match interview. 💬 “We are obviously really disappointed, certainly with the result, but it's a tricky one to analyse. “I thought we did some good things in the game, we had attacks, had some opportunities, but obviously defensively you can't concede that many hope to win. “We'll learn a lot from the game. We were playing against a good team. “They hurt us in wide areas and the first goal was from a long ball that we didn't deal with very well.",
+          "sha256_10": "cfb1fb0344",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/2026/6/20/world-cup-2026-netherlands-vs-sweden-prediction-schedules-key-highlights",
+          "title": "World Cup 2026: Netherlands vs Sweden prediction, schedules, key highlights | World Cup 2026 | Al Jazeera",
+          "tier": "C",
+          "text": "World Cup 2026: Netherlands vs Sweden prediction, schedules, key highlights | World Cup 2026 | Al Jazeera Listen (10 mins) Save Click here to share on social media Share Add Al Jazeera on Google Netherlands fans in the Houston fan festival during a pre-match party before their match against Sweden [Annegret Hilse/Reuters] By Elizabeth Melimopoulos and The Associated Press Published On 20 Jun 2026 20 Jun 2026 Day 10 of the World Cup 2026 features four more group-stage matches, headlined by a meeting between the Netherlands and Sweden in Houston. Germany face Ivory Coast in Toronto, Ecuador take on Curacao in Kansas City, and Tunisia meet Japan in Monterrey. Away from the action, the US booked their place in the knockout stage with a win over Australia, while Brazil moved closer to qualification. Algeria have reportedly complained to FIFA over refereeing decisions in their defeat to Argentina, and questions continue to be asked about the rising cost of attending matches in Vancouver. What is the schedule for Saturday? Netherlands vs Sweden at Houston Stadium, Texas, in the United States at 1pm EDT (18:00 GMT) Germany vs Ivory Coast at Toronto Stadium, Canada at 4pm (20:00 GMT) Ecuador vs Curacao at Kansas City Stadium, in the United States at 8pm EDT (01:00 GMT on Sunday) Tunisia vs Japan at Monterrey Stadium in Mexico at midnight EDT (06:00 GMT on Sunday) What are the predictions for the Netherlands vs Sweden? The Netherlands and Sweden have met 20 times, most recently in a 2-0 Dutch win during 2018 World Cup qualifying in 2017. Sweden have won just one of their last seven meetings with the Oranje. Despite Sweden’s strong opening win over Tunisia, the Netherlands are favourites. Opta’s supercomputer gives the Dutch a 55.9 percent chance of victory, compared with 20.8 percent for Sweden, while a draw is rated at 23.3 percent. What are the predictions for Ecuador vs Curacao? This will be the first meeting between Ecuador and Curacao. Ecuador are unbeaten in their last 13 matches against CONCACAF opponents, winning seven and drawing six. Advertisement Ecuador are overwhelming favourites, winning 86.1 percent of Opta’s 25,000 simulations. A draw is rated at 9.2 percent, while Curacao have just a 4.7 percent chance of victory. However, this World Cup has already produced a few surprises, offering hope to the underdogs. What are the predictions for Germany vs Ivory Coast? Germany and Ivory Coast have met only once before, drawing 2-2 in a friendly in 2009. Germany have generally fared well against African opposition at the World Cup, losing just one of eight such matches. Opta’s supercomputer makes Germany favourites, giving them a 44.4 percent chance of victory. Ivory Coast are rated at 30.0 percent, while a draw stands at 25.6 percent. The Elephants will be looking to make history, having never won two matches at a single World Cup. What are the predictions for Tunisia vs Japan? Japan have dominated this fixture, winning five of their six meetings with Tunisia. Tunisia’s lone victory came in a friendly in 2022. Despite Tunisia’s recent coaching change, Japan are favourites. Opta’s supercomputer gives them a 61.3 percent chance of victory, with a draw at 22.9 percent and Tunisia at 15.8 percent. What else is shaping the World Cup? Meet Osito, the World Cup’s latest viral star Mexico’s fans have found a new World Cup mascot in Osito, an eight-year-old rescue dog who went viral after arriving at the tournament opener riding in a cargo bicycle while dressed in a Mexico shirt, sunglasses and a cap. Owned by Mexico City delivery worker Jorge Rangel, Osito accompanies him on his daily rounds and has quickly become a fan favourite, attracting crowds of supporters and widespread attention on social media. A dog named Osito wears a Mexico national team jersey and rides in a bicycle basket of Jorge Rangel [Marco Ugarte/AP] Norwegian fans stage viking row in Times Square Norway’s return to the World Cup after a 28-year absence has brought a wave of travelling supporters to the US, where fans have embraced the occasion with Viking-inspired chants and celebrations that have quickly become a hit with locals. First red card under World Cup’s new mouth-covering rule Paraguay’s Miguel Almiron became the first player sent off under the World Cup’s new mouth-covering rule after receiving a straight red card during his side’s win over Turkiye . The midfielder was dismissed following a confrontation with Mert Muldur in first-half stoppage time, with VAR upholding the decision. The rule mandates a red card for players who cover their mouths with a hand, arm or shirt during confrontational incidents. Advertisement The change was introduced after concerns that players could conceal offensive or discriminatory comments by covering their mouths during on-field disputes. Under the new guidelines, referees can issue a straight red card when a player deliberately obscures their mouth during a confrontation. United States advance despite Pulisic absence The US secured a place in the World Cup knockout stage without injured captain Christian Pulisic, beating Australia 2-0 to make it two wins from two in Group D. With Paraguay later defeating Turkiye, the Americans also sealed the top spot in the group. Pulisic missed the match with a calf injury, but the US showed its growing depth by comfortably advancing without its leading star. The group winners will face a third-placed team in the round of 32 on July 1 in Santa Clara, California. Brazil boost hopes of reaching next stage as Neymar nears return Matheus Cunha scored twice and Vinicius Junior added a goal and an assist as Brazil eased to a 3-0 victory over Haiti, boosting their hopes of reaching the World Cup knockout stage. The defeat ended Haiti’s hopes of progressing, making them the first team eliminated from the expanded 48-team tournament. Brazil coach Carlo Ancelotti also revealed that Neymar is expected to return from injury for the group’s final group match again",
+          "sha256_10": "2ba30f741a",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/standings",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tm1PRvtp1PM&vl=en",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.instagram.com/p/DZ0Y3v9jjnT?hl=en",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DZ0f25pD43n?hl=en",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.aljazeera.com/amp/sports/2026/6/20/netherlands-vs-sweden-gakpo-brobbey-doubles-give-dutch-5-1-world-cup",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "The Netherlands beat Sweden 5-1 in the group stage of the 2026 FIFA World Cup.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:15:13.888619+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 30858,
+        "output_tokens": 6038
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 107,
+          "output_tokens": 400
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 348,
+          "output_tokens": 66
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7597,
+          "output_tokens": 1442
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7346,
+          "output_tokens": 651
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7773,
+          "output_tokens": 1616
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 7687,
+          "output_tokens": 1863
+        }
+      ]
+    }
+  }
+}

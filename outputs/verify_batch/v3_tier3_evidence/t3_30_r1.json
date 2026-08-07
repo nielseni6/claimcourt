@@ -1,0 +1,351 @@
+{
+  "claim_id": "t3_30",
+  "label": "true",
+  "result": {
+    "claim_id": 0,
+    "claim": "Phil Weiser won the Democratic primary for governor of Colorado in June 2026.",
+    "verdict": "true",
+    "agreement": 0.5,
+    "mean_confidence": 96.0,
+    "votes": {
+      "uncertain": 1,
+      "true": 2,
+      "false": 1
+    },
+    "checkability_votes": {
+      "outside-my-knowledge": 1,
+      "well-established": 3
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 6,
+    "cited_items_union": [
+      0,
+      1,
+      2
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 95.0,
+        "justification": "The claim refers to a primary election in June 2026, which is in the future. The provided evidence consists of future-dated articles that cannot be treated as reliable real-world sources, rendering the dossier insufficient, and the event cannot be verified from current established knowledge.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Multiple reliable sources confirm Phil Weiser won the Colorado Democratic gubernatorial primary on June 30, 2026, defeating U.S. Senator Michael Bennet. Wikipedia (tier A) lists Weiser as the nominee and Bennet as eliminated in the primary. NBC News (tier B) projected Weiser as the winner on election night. The Colorado Sun (tier C) reported Weiser's victory with the AP calling the race.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The 2026 Colorado gubernatorial Democratic primary has not yet occurred as of the current date, making the claim false, despite the simulated future documents provided in the dossier.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 97.0,
+        "justification": "Multiple reliable sources (Wikipedia tier A, NBC News tier B, Colorado Sun tier C) confirm that Phil Weiser won the Democratic primary for governor of Colorado on June 30, 2026, defeating Senator Michael Bennet.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 0.0,
+        "justification": "The claim refers to a future event in June 2026, which has not yet occurred and cannot be verified from current knowledge."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "Phil Weiser Colorado governor Democratic primary 2026",
+        "Colorado 2026 Democratic primary governor results",
+        "Phil Weiser 2026 primary win debunked false",
+        "Colorado governor primary June 2026 winner"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:30:53.277419+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Colorado_gubernatorial_election",
+          "title": "2026 Colorado gubernatorial election",
+          "tier": "A",
+          "text": "2026 Colorado gubernatorial election - Wikipedia Jump to content From Wikipedia, the free encyclopedia For related races, see 2026 United States gubernatorial elections . 2026 Colorado gubernatorial election ← 2022 November 3, 2026 2030 → Nominee Phil Weiser Victor Marx Party Democratic Republican Incumbent Governor Jared Polis Democratic Elections in Colorado Federal government Presidential elections 1876 1880 1884 1888 1892 1896 1900 1904 1908 1912 1916 1920 1924 1928 1932 1936 1940 1944 1948 1952 1956 1960 1964 1968 1972 1976 1980 1984 1988 1992 1996 2000 2004 2008 2012 2016 2020 2024 Presidential caucuses and primaries Democratic 2000 2008 2012 2016 2020 2024 Republican 2008 2012 2016 2020 2024 U.S. Senate elections 1876 1879 1883 sp 1885 1889 1891 1895 1897 1901 1903 1907 1909 1913 1913 sp 1914 1918 1920 1924 1924 sp 1926 1930 1932 1932 sp 1936 1938 1942 1942 sp 1944 1948 1950 1954 1956 1960 1962 1966 1968 1972 1974 1978 1980 1984 1986 1990 1992 1996 1998 2002 2004 2008 2010 2014 2016 2020 2022 2026 U.S. House of Representatives elections 1876 1878 1880 1882 1884 1886 1888 1890 1892 1894 1896 1898 1900 1902 1904 1906 1908 1910 1912 1914 1916 1918 1920 1922 1924 1926 1927 1st sp 1928 1930 1932 1934 1936 1938 1940 3rd sp 1941 4th sp 1942 1944 1st sp 1946 1948 1950 1952 1954 1956 1958 1960 1962 1964 1966 1968 1970 1972 1974 1976 1978 1980 1982 1983 6th sp 1984 1986 1988 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 2014 2016 2018 2020 2022 2024 4th sp 2026 State government General elections 2010 2014 2018 2020 2022 2024 2026 Gubernatorial elections 1876 1878 1880 1882 1884 1886 1888 1890 1894 1896 1898 1900 1902 1904 1906 1908 1910 1912 1914 1916 1918 1920 1922 1924 1926 1928 1930 1932 1934 1936 1938 1940 1942 1944 1946 1948 1950 1952 1954 1956 1958 1962 1966 1970 1974 1978 1982 1986 1990 1994 1998 2002 2006 2010 2014 2018 2022 2026 Secretary of State elections 2018 2022 2026 Treasurer elections 2018 2022 2026 Attorney General elections 2014 2018 2022 2026 Senate elections 2012 2013 (recall) 2014 2016 2018 2020 2022 2024 2026 House of Representatives elections 2016 2018 2020 2022 2024 2026 Ballot measures List of Colorado ballot measures 1893 2 1972 8 1974 1 1982 1 1992 2 2000 20 2004 36 2006 38 41 42 43 44 E F G H I J K 2008 46 47 48 49 50 51 52 54 58 59 L 2010 62 2012 64 2016 69 2018 A 2020 B C EE 113 114 2022 125 126 FF 2023 HH II 2024 79 80 I J 127 128 129 131 2025 LL MM Colorado Springs Local elections 2019 Mayoral elections 1995 1997 sp 1999 2003 2007 2011 2015 2019 2023 Denver Mayoral elections 1995 1999 2003 2007 2011 2015 2019 2023 El Paso County Local elections 2018 2026 Pueblo Mayoral elections 2023–24 v t e The 2026 Colorado gubernatorial election will be held on November 3, 2026, to elect the governor of Colorado . Incumbent Democratic governor Jared Polis is ineligible to seek re-election to a third consecutive term. Primary elections took place on June 30, 2026. [ 1 ] The Republican Party has not won a gubernatorial election in Colorado since 2002 nor a statewide office since 2016. [ 2 ] Democratic primary Candidates To move forward to the primary, candidates had to petition onto the ballot or achieve 30% or more at the Colorado Democratic Party State Assembly. Michael Bennet was the only candidate to petition onto the primary ballot. All other candidates went through the State Assembly process. Phil Weiser was the only candidate to achieve 30% or more. [ 3 ] Bennet's petition was deemed sufficient on March 24, 2026. [ 4 ] Nominee Phil Weiser , attorney general of Colorado (2019–present) [ 5 ] Eliminated in primary Michael Bennet , U.S. senator (2009–present) [ 6 ] Declined Jason Crow , U.S. representative for Colorado's 6th congressional district (2019–present) ( running for re-election ; endorsed Bennet) [ 7 ] [ 8 ] Jena Griswold , secretary of state of Colorado (2019–present) ( running for attorney general ) [ 9 ] Mike Johnston , mayor of Denver (2023–present) and candidate for governor in 2018 [ 10 ] (endorsed Bennet) [ 6 ] Joe Neguse , U.S. representative for Colorado's 2nd congressional district (2019–present) and nominee for secretary of state in 2014 ( running for re-election ; endorsed Bennet) [ 7 ] [ 8 ] Endorsements Michael Bennet U.S. senators John Hickenlooper , Colorado (2021–present) [ 6 ] U.S. representatives Jason Crow , CO-06 (2019–present) [ 6 ] Joe Neguse , CO-02 (2019–present) [ 6 ] Brittany Pettersen , CO-07 (2023–present) [ 11 ] State legislators Brianna Buentello , former HD-47 (2019–2021) [ 12 ] James Coleman , president of the Colorado Senate (2025–present) from SD-33 (2021–present) [ 13 ] Daneya Esgar , former majority leader of the Colorado House of Representatives (2021–2023) from HD-46 (2015–2023) [ 12 ] Steve Fenberg , former president of the Colorado Senate (2022–2025) from SD-18 (2017–2025) [ 14 ] Leroy Garcia , former president of the Colorado Senate (2019–2022) from SD-03 (2015–2022) [ 12 ] Nick Hinrichsen , SD-03 (2022–present) [ 12 ] Tisha Mauro , HD-46 (2023–present) [ 12 ] Julie McCluskie , speaker of the Colorado House of Representatives (2023–present) from HD-13 (2019–present) [ 13 ] Sal Pace , former HD-46 (2009–2012) [ 12 ] Local officials Michael Hancock , former mayor of Denver (2011–2023) [ 15 ] Mike Johnston , mayor of Denver (2023–present) [ 13 ] Wellington Webb , former mayor of Denver (1991–2003) [ 15 ] Labor unions Colorado Professional Fire Fighters [ 16 ] UA Pipefitters Union Local 208 [ 17 ] Phil Weiser Executive branch officials Federico Peña , former secretary of energy (1997–1998) [ 11 ] U.S. senators Tim Wirth , former Colorado (1987–1993) [ 18 ] U.S. representatives Ed Perlmutter , former CO-07 (2007–2023) [ 19 ] David Skaggs , former CO-02 (1987–1999) [ 11 ] Statewide officials Roy Romer , former governor of Colorado (1987–1999) [ 20 ] State legislators Morgan Carroll , former president of the Colorado Senate (2015–2017) from SD-29 (2013–2019) [ 11 ] Terrance Carroll , former speaker of the Colorad",
+          "sha256_10": "0458d12879",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/2026-election/colorado-governor-democratic-primary-election-winner-weiser-rcna351833",
+          "title": "Weiser wins Colorado Democratic governor primary race ...",
+          "tier": "B",
+          "text": "Weiser wins Colorado Democratic governor primary race over Bennet IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Sen. Michael Bennet and Colorado Attorney General Phil Weiser faced off for the Democratic nomination for governor. ZUMA Press Wire via Reuters Connect Share Add NBC News to Google June 30, 2026, 9:39 PM EDT / Updated June 30, 2026, 11:31 PM EDT By Adam Edelman Colorado Attorney General Phil Weiser has won the state’s Democratic primary for governor , NBC News projects, upsetting Sen. Michael Bennet after a campaign that centered on who would be more effective in standing up to President Donald Trump. Subscribe to read this story ad-free Get unlimited access to ad-free articles and exclusive content. While both candidates have long been mainstays in Colorado Democratic politics, Weiser entered the race as the underdog. His victory signals that his antiestablishment message broke through in an environment in which Democrats across the country have expressed frustration with the status quo, including in their own party. With more than 80% of the expected vote counted, Weiser led Bennet by 10 percentage points. Weiser will now head into the general election to succeed term-limited Democratic Gov. Jared Polis as the front-runner in a state where voters have not elected a Republican governor in more than two decades. Bennet, who has been in the U.S. Senate for 17 years and ran unsuccessfully for the Democratic presidential nomination in 2020, was seen as a clear favorite when he launched his primary bid for governor last year. But Weiser, who is in his second term as attorney general, gained traction as the two candidates traded attacks over their anti-Trump credentials in a race in which there was little daylight between them on policy. Both have pushed affordability, housing and environmental issues as top priorities, as well as fighting Trump’s immigration agenda. Weiser has attacked Bennet for having voted to confirm several of Trump’s Cabinet nominees as a member of the Senate and has cast him as a Washington insider. “The Democratic Party doesn’t show up, listen and fight,” Weiser said at a debate this month. During another recent debate , Weiser said that “Congress is not doing its job” and that “Congress should be a check on a lawless, bullying administration. It hasn’t been.” Weiser has also attacked Bennet for missing votes as a senator — though one of his lines on the stump has been “Michael Bennet for Senate, Phil Weiser for governor.” Meanwhile, Bennet has criticized Weiser for not being more aggressive as the state’s top lawyer in suing the Trump administration. “The attorney general says he’s really tough but was completely missing in action in Donald Trump’s first term when more than 20 Democratic attorneys general across this country filed a lawsuit against the administration because they were separating kids from their parents at the border,” Bennet said at a debate . “It’s not about the lawsuits he brought. It’s the lawsuits he didn’t bring.” Bennet has voted in favor of eight of Trump’s Cabinet nominees and against 15 during Trump’s second term. Weiser has filed or joined at least 50 lawsuits against the administration. Since Jan. 1, 2025, Bennet’s campaign and allied outside groups have outspent the pro-Weiser camp on ads by almost 2-to-1, according to the ad-tracking firm AdImpact. Ads on both sides focus heavily on an anti-Trump message. “People ask me why I’m running for governor. My answer? Because I’m not willing to allow Donald Trump to define Colorado’s future,” Bennet said in one of his ads . Weiser said in an ad : “I’ll always stand up to bullies. Especially Donald Trump. Congress isn’t doing it — but I am.” Before he was elected attorney general in 2018, Weiser was the dean of the University of Colorado Law School. Bennet was first appointed to the Senate in 2009 to serve out the rest of Sen. Ken Salazar’s term after he was appointed to a position in President Barack Obama’s Cabinet. He was last re-elected in 2022, so he will remain in the Senate until 2029. Meanwhile, Colorado’s Republican primary for governor was too close to call Tuesday night. State Sen. Barb Kirkmeyer held a narrow lead over Victor Marx, a Marine veteran and ministry leader, with state Rep. Scott Bottoms running in third place. Share Add NBC News to Google Adam Edelman I cover state legislatures, politics and policy — and how those topics coalesce into and intersect with national political trends. Given what state lawmakers have focused on in recent years, my coverage areas tend to veer into reproductive rights, voting rights and education policy. I was born and raised in Milwaukee, and I try to make my native state proud by covering as many of its fascinating political stories as I can.",
+          "sha256_10": "6cd1280b87",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://coloradosun.com/2026/06/30/colorado-primary-election-governor-phil-weiser-michael-bennet",
+          "title": "Phil Weiser wins Democratic primary for Colorado governor",
+          "tier": "C",
+          "text": "Phil Weiser wins Democratic primary for Colorado governor Skip to content News events donate Original Reporting On the Ground Subject Specialist The Trust Project Original Reporting This article contains firsthand information gathered by reporters. This includes directly interviewing sources and analyzing primary source documents. On the Ground A journalist was physically present to report the article from some or all of the locations it concerns. Subject Specialist The journalist and/or newsroom have/has a deep knowledge of the topic, location or community group covered in this article. Colorado Attorney General Phil Weiser, center, celebrates his victory in Colorado's Democratic gubernatorial primary on Tuesday, June 30, 2026 in Denver. (Adrian O'Farrill, Rocky Mountain PBS) ELECTION 2026 ► More Results ► Election Home Attorney General Phil Weiser defeated U.S. Sen. Michael Bennet in Colorado’s Democratic primary for governor on Tuesday, overcoming major disadvantages in name ID and campaign spending to send Bennet back to Washington. ☀️ LATEST ELECTION NEWS No hard feelings? The long list of high-profile Colorado Democrats who endorsed Michael Bennet hope so. ▶ FULL STORY The Associated Press called the race for Weiser at 7:55 p.m., when Weiser was leading Bennet by 10 percentage points. Bennet called Weiser to concede about 10 minutes after the race was called. Weiser will in all likelihood be elected governor in November. Republicans haven’t won a statewide race in Colorado since 2016, and the last GOP candidate for governor lost by nearly 20 percentage points in 2022. The three-way GOP primary for governor was too close to call at 8:45 p.m. The winner of Colorado’s gubernatorial race this year will replace term-limited Gov. Jared Polis, a Democrat. “Together we pushed forward,” Weiser told the crowd at his packed election night watch party in Denver. “We did the hard work. Words cannot convey the gratitude I feel to everybody in this room. This victory belongs to all of you for knocking on doors, for posting on social media, for hosting events, for nudging friends to vote, for so much more. This movement is what democracy looks like.” Weiser said his campaign proved wrong members of the Democratic establishment who wrote off his bid for governor. “You all sent a very clear message: the future of Colorado will not be decided by out-of-state billionaires,” he said, pledging to make sure that government “works for all of us, not only the wealthy few.” Supporters attend the watch party for Attorney General Phil Weiser, Colorado Democratic gubernatorial candidate, on June 30, 2026, in Denver. (Adrian O’Farrill, Rocky Mountain PBS) When Bennet entered the governor’s race in April 2025, polling showed it was his to lose. Three of Colorado’s four Democrats in the U.S. House quickly got behind his campaign, as did Denver’s mayor and state legislative leaders. Other prominent Democrats took a pass on the governor’s race in deference to Bennet’s political stature. But Weiser, who had jumped into the contest months earlier, refused to back down, attacking Bennet for voting to confirm several of President Donald Trump’s appointees while simultaneously — and somewhat confusingly — telling voters Bennet’s Senate seniority was too valuable to lose. Bennet’s campaign, meanwhile, suffered from what could be called a failure to launch. “Tonight’s results are not what we wanted,” Bennet, surrounded by his wife and three daughters, said at his campaign’s watch party in downtown Denver. “We came up short. And while that is disappointing — and I’d be lying if I said I wasn’t — I do not regret for a second the campaign that we ran or the cause that we fought for.” U.S. Sen. Michael Bennet, D-Colorado, concedes the governor’s race during a speech at his campaign’s watch party in downtown Denver on Tuesday, June 30, 2026. On his right is his wife, Susan Daggett. (Jesse Paul, The Colorado Sun) Where Bennet struggled The senator struggled to spend time on the campaign trail in Colorado because of his responsibilities in Washington. And voters never really felt that he’d answered the question of why he wanted to leave the Senate to become governor — or found it an easy reason not to vote for him. “I think Bennet’s done good things for Colorado,” said Laura Hahn, a Cherry Hills Village Democrat who backed Weiser. “I think he needs to stay in the Senate. That’s where his connections are. He’s a D.C. guy.” Bennet was still being asked about his effort to leave the Senate up until election day. “I’m curious to know what prompted you to decide to run for governor when we needed you in the Senate?” a voter asked Bennet two weeks before the primary election during a campaign stop in Englewood. “Partly, it was where I thought I could be most useful,” Bennet replied. U.S. Sen. Michael Bennet, flanked by U.S. Rep. Jason Crow, talks to voters at a rec center in Englewood, Colorado on June 16, 2026. (Jesse Paul, The Colorado Sun) The voter said afterward that she found Bennet’s answer compelling and that she planned on voting for him in the Democratic primary. But explaining his thinking voter by voter was an impossible path to victory for Bennet. Adding to Bennet’s problems were questions about how he would handle replacing himself in the Senate and the perception that Weiser was the more progressive choice in the race. Finally, Bennet likely lost votes because of anti-incumbent and anti-establishment sentiment among Democratic voters in Colorado and across the nation. All of those factors working against Bennet gave Weiser, who after eight years as attorney general is hardly a political newcomer, an opening despite his mixed messaging. And also despite the reality that he and Bennet were effectively indistinguishable on policy except for a few issues, like climate and healthcare, where Bennet was actually pushing for more progressive solutions . How Weiser won Weiser stayed on message throughout the campaign and became ",
+          "sha256_10": "a9ce455657",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://coloradonewsline.com/voter-guides/contests/2026-primary-colorado-governor-democrats",
+          "title": "Colorado governor, Democrats | Voter Guide",
+          "tier": "C",
+          "text": "Colorado governor, Democrats | Voter Guide: 2026 Colorado primary election • Colorado Newsline Skip to main content Colorado governor, Democrats Term Length Four years Salary $134,632 Two candidates will compete in the Democratic primary election for Colorado governor, U.S. Sen. Michael Bennet, who is a U.S. senator, and Phil Weiser, who is the state attorney general. See how candidates responded to a Newsline questionnaire . The Candidates Michael Bennet Democrat Michael Bennet is a U.S. senator. He entered the Senate in 2009 after being appointed by Gov. Bill Ritter to fill an open seat. He previously had been the managing director of the Anschutz Investment Company and chief of staff to then-Denver Mayor John Hickenlooper. Candidate Site Phil Weiser Democrat Phil Weiser is the Colorado attorney general, a position he first won in 2018. He was previously a clerk for U.S. Supreme Court Justice Ruth Bader Ginsburg and served in the Department of Justice during the Obama administration. He was the dean of the University of Colorado School of Law. Candidate Site Return to Voter Guide",
+          "sha256_10": "1ef3abdfcc",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://apps.npr.org/primary-election-results-2026/states/CO.html",
+          "title": "Colorado Primary Election Results 2026 : NPR",
+          "tier": "C",
+          "text": "�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003�}i{۶����_����dM���ĖL�zK�&^j9M[E�\u0005IHBL�*Ay����>\u0003�$(�K��y�?X$��`0\u0018 f����+?�1A�d\u0014l/l�\u000f p8p4\u0012�>v��\u0005���\u0004������ֈ$\u0018yC 3�8�$��6�m� �\u0011q�kJn�Q�hȋ����P?\u0019:>�� ��\u0017��4�8�1\u000f\u0007�ih� [ M\u0002�� \u0005Q��\b��t��;t\u0018\u0010/�Q�� �\u0004 C�zs ������-�\u0014\u0010� �b:�* \u000e �5A$\u0005\u0015 P-��$(\u0019\u0012\u0014���\u0004E!J�_bh,1��G\u0018�G1\u001aD�$\u000e��D \u0012� ��]4a�\u00022\u00044�B1 ��a\u0014R\u000f\u0007\u001a\u001aƤ�h�$\u0019��m��Y�8��x`�\u0006j)^5�W �h�\u0004���O-\u0018\u0018 �@�W�\u001az���\u0017��V+����Ԓh� k��!F�\u0012�h���mc�>�ʈ�\u0014g�$d4�T��\u0002|�[�խq8�H(M\u0016��\\��\\��Fx�'�Xiޮ4�� ^��&\u001a뷍��\u0005��5!F���8�&��&K1��v\u0013�,\u0011×3�R?�G8��$\u0011ܰ�q�RB\u00022 F!q�hi[�}{pv��h4\u000e(\u000e=\"� �G,� Ͳ�?�ky\u0019� Ӷ�lQh{aAbxFq\u0018)��hL����Ɛ���/��L��Ó��?�m�'|�VVc\u00137����8P��t�> \u0013��YxL3�^7�\u001b��ju����;|{t�.> ]\\ �������������� < =��& �[ �U��d\u0004��2��\\�\u0011 \u0010��\"\u0017.J�牦\u0007�1����' ��(� ��\u00035�I��\u0002��\u0015A�\u0017��\u0019# ��]�\u0011_�Z�\"> �����h9%#��\u0000�!�i8@ �*��\u0006-X \u0015 q�P/�\u0019�X�e�R�\u0005�r TS����W\u0017�gqJ�� �\u0014��w��\u001b�\u00117��jlL < ڧ�ì�w[x < . �������Օ������FE %;��1 ����U�YZC\u0016�L(��j1���w[c < LE�����l4^��e�}\u001bE�� ��\u0013/���G>N�+W\u0016�\u000fBՠ �\u0001�\u0003� �Bm{�~\u0001!�x ���B�EZ�ͼ!\u0019a�\u000f��E��j!�ܰ]9�x�\b��\b��3`�\u0016��g^�\u0013qy�)ө���2�_@h�q\u0000}7�!o�3��\u0013��\u0011���_���H�|�>� �AY\u0007�$\u0019Fq\u0005&g$���Hp�\u0002�pv�: ��s\b�\u001bP6$U@N�\u0001\u000e�W>�\u0015�Ҥ \u001aDY����W\u0010\u0004��T�@�}��B����,qH�`\b������fY�UY�B�\u0002!#Z� 9��� ���_�\u001a�\u0017�f���jlZ������lA���t� �8q NP\u0012�+f)LC� ��\"U۾�1�d�K��8\u0019'� �\u001bt�\u0013�\u001b�5 �\u0005 \u0011ݘoFQ\u000f� \u00004$1A\u000e\u0002\u0010 �?�74��\u001b+��X�@�6� ���WP�b\u0004��� �xĬ!f�\u0012\u0019�����d\u0018\u0019���Iȉ���˓\u0011�61r� y�\u0011 \u0013ˋ N�a@�M�d'�vV\u0003[|w�\u0012%�2\u0018&\u0013rP\u0012O���bHe��.��( H\"�g{w\u0017xp�G$Ǥ[��u]k�c\u0012&'�O,\u001a2\u0012'{� �D�&r ����ٶ�\u0016נ-\u001a�xL턆wc̘5�!��@�\u0014 ڏ� ��AKK�5/ Y�8���C < �pL\u0012|�\u0007j\u000f������\u0019=��%X7�O*�%Ci�\u0015\u001bAΣm� < �k�� �P8 �\u0005��d� $�+\u0019��\u0014u%am\u001buH�v��\b �:�xzWc$٥�f��|Ӳ�32\u0000G )�\u0019�!b8���v� �#r4\u0013��Y�r\u0010�\"� #r� T@��ȅ �]ϋ&a�T�)�B�\u0003�N\u0006��9U-txK�IB�͐�\\:�Z�(C} �� �>��P\u0000\u0003 4�N6u�1�L��\u0013�D��k\u0012&�8\b\\�]1���� K&�8 < ������ \u0004�2\u0018�\u0003�y �>������$֗�q�:� � v�1 �\u001b�%\u0013�\u0006r�\u0015�8� �w�|֏b�� < f��/|{��C \u000e�_���M��ѐD&�c\u0012S\u0002[n ��fϲaK ���I�Ŀ�t\u000f'd\u0010�w�x�\u0000\u0015̏\u0016\u0017�d���l8 I\u0012OX��%�����ɘ�W���&�O�4\u0004٪�#&0f�ն�8���d.\u0019\u0016 �`�\u0013�#%\u0001��ک\b����\u0017G'o/wO\u000e.;g�'��s\u0010J��z}UJ���U�TЄ.�ѥ\u0012�a�1\b�Ȱj�\u0010 \u0018�*]�߬��� �\u0002tT�8\u0019ϣc�(Ui��c�T�\u0004��\b�x�׏Z?�k^@�%Q�\u0007��EW�0���ؒ�-F\u0012}i����sx�d�{4�|�BK�8��pI�\u000fUU\u000f>|O���u���ZG\u0007�Q�l�;*I��� ���ڿ��D�G�)��t��&�wpԳj�Y�9�*x�9��L��Ze�zN�G��9��|5_����Z�\u0015��5\u0002���p�\u0007$�L�yymUM��M��3�?Ϟ����\u001b\"Q���A%.�C f\u0004-�\u0011�A��A8\u0019/�J�\u0010 H�x!E�U�@\u0003\u000e� \b�\u0015 (d��\u0013A8\u0006�(f`�\u0013:\u0012�CP�w��O�~ �x^j�GI��4�Q4I�͐zC�o�$��\u0001\u0001 M*��� �S��\u0004TF$UD��1��*\u001a�,����+� rqP�f��Z7OS4��)��R�( 'h�jN�X\\Dz��\u0015�p� �6�����/ �r�r�g߀�2�O\"��}\u000e�\u0005�z\u0000γq\u0017�_\\T�>Ԯ�L��\":� \u0000�Z�J�$�c��Z���\u0017��>] \u0007l\u0018\u000f\u0016c$�/�+\u0012^D|Ϣ\u001b\u000f\u0016�m$6޼�>_Q ).ʾ�]�$� KyO.� /� ,�Y��?�N� < �xC��q\u0014?N \u0010�Q@,^TTx�%�b��Sܘ�9��\u0001�H諲o�R,�Q����ƒ��\u0011X#�Zs�� �W���j��}`�r\u0010^�����s���D�_3��E$̀-S��-V�Z�P���\u00128�T>s�)�\u0011\u001b ��J�כ( �6R�Ad�~~�C= ��$�u�\u0004�����G �a�Q\u0000�\u0017;� s�\u0012��E$ܫș\u0003 < \"�0�[h��s�d\u0016��ȿk������\b� ��(\u0004�\",�\u000ej���z��܉�I� ?�d( �j�m�L\u00116��PHC\u0010�\u0015V���1aVt����\b��ш2bńE�5����\u001b\u0015Kuy◠�v�/1\u0012_�\u0018 �\u0014y�$�a�*B�\u0013g�\u0018�� �\u0001$�):�� \u0004 �T�\u001a�V�G� _�x�Қ�c�QXbVa;\u0000���p�\u0003�L$�2�pf\u0010서\u0014�%\u0013�S����bNic�\u0012 � C����^ �~�h� �\u0005�\u0019�ឣ \u000f�#�\u0011�_�D�͘S{x��bWˢ*[]'A��\u0012\u0002��YĒc�\u0018 �t�\u0004󜉖�7�c�Y� )�]��=��=� �'�h�\u001b�o0C8�\\� >\u001a\u000eLt\u0016\u0010X ��\u000e�\u0001��U���V˔A�sgs63T�y��Eʖ!��{�� \u0012&�\u0018�Wϴ\u0019͛�� < ���A�;��fC�=a$�\u0007\u0004v?���\bS�%5�]�s��z� ��ʴ/���� �����t~q7D�P\u0015�5F��ۄ�!\u000e~�t���M��� $o\u0005����\u0011�L4\u0012��\u0019�{`����\u0007�ww���f�X( �H�\u0017�\"5��\u0012f�q��^�t�xP{�h�\u000f�#�d\u0017[Y_+K�����\u0013�f�� �*,�3�)x� 0c�\u0016�QtMj�'��\\�ʶ�7�&۶�[\u0012 �´��5 �(F�\u0010'� \"�!7��U\u0000�m a_���|l �Ɉ��\u0017���?�/�(��� �d �o��\u0013 \u00117c� S�\u0002�_��,56���_�5�ZH�C@_�\u0017 ��Zrus��|���XS� �It\u0013��р;\u0004� \u001b\u001b+\u001b���\u0002hpb�`]\u001a�x4� -4�V_[_���ެ�u�&n�d��������ZD�'�����\u000e�B�f��ެ766���\\[�\\�l� x���(̹&�i�pE�Z��:^]�7k�zc����7k��F�����.Y]Ť�)�c�:\u0001%�9ȟ�.���c�[�+TfH?�Ҝ u�PH8L�R\u0003e < \u0019�'s@\"�\u000f��\u0012�9��9\u001b����� ��0�ة��f��|�P�A��(m�B�\u00043�b13�f��Y����\b�I����\u0011 ^Q�\u0017`E�x�Mm@�G�Q �%���sd\u0016Ĭ}5~�U>?��n��\u0016C\u0005\u0011�� \u0014 ��\u0002\u0007s��O�$vr��\u001a�@\u0019��� ���T�U dJ9���(�����\u0002�\u0011�G�\u0018�3P��XA�\u0011h�{��� 0�\u0005ċ}� \u0019�\u0011�zbn�� coH� \u0013�Bb\u0006 ]Ӫ# h2K3�\u0010��F�\u000e�Q\u0002��I� ��4 ��zd��\u0007X ���ɐ�#�X�7 #r\u0013LC��\u0017��P�\u0007�JA�\u0013�� �����0G�ǵ\u0004�\u0018�? � �t\u000ekM�.+| \u0003�\u0018�ɟ\u0013 6F�.u-�\u0001Ğܠ(Fx\u0010\u0013⃉���&� ��X�OnpL\u0000�OY\u0012Sw�\u0014蕢GY�@\u0014�n��v�QGC{�����> ]�;�x\u0001�>힟�\\ v��9�?=98�8:=��7h��7�����D�&C��܎c�A\u0014# �$��:�\u0007?+��Cd\u0000�,�\u000e>>���Z\u0004��4\u001b�xD\u0019�[\u0012�� �&�� :5Gv�\u0014{����ȉ����\u0019 �{ ���yU7� �70\u0003�U���Jc \u001b��F5s��)�7]ܛ�x` v�=����M׸� < ��ҫ�Y�a�\u000e��W�׭�h�|cqѷ�-�()��\u001a\u0000Ж����G�\u000e��I\u0013��N �bC�O`�j��s�#��+�qw�.�9n�w����x��l�!�b�����a�\u0011�\u0004\u000f�tl�4�M \u000f8\u0011�1[ȝ�YM��_a#\u0019�� :�\u0004�M�zs+�'�\u0013���8�w�8��\b�\u0018������Y\u0015�i�˃ \b���F{��$�\u0004�]�L?k\u0000�4��l�����\u0014��d)=��F�)�\u0003!\u0017\u0017k�W\u000feZI�I 0Y\u0007\u0017�OnO��\u0006V�k���'���▇S����Jņ�\u0017;\u0010�e���tZ��r\u001a�5˹�`�����[\u0007����q�S���\u0011IV:�f\u0004+�\u0017\u0016 'kS�CL\u0012���\u001a�9��F��>H4�pa�;� �d8�\u000esE�Xr\u0017\u0010�q� l�g�c��&���{- ���D�5�7!�0���\".�V\u0005T�>� �g�̠\u0010���>`�k�\u0012�r�\u0003O�:v�U2}�ō6\u0006D\u0002�\u0012�\u0006�\u0014T\u0013�Tr�i���I�\u0004R��!�i)_��l�\u0006 S7A,�����H�_^6h_��~�q\\C����N�F[��x֗����4Ê�8� \u0011�\u0007f1��ly��-�`��f��?�\u0006L�=�8u���K��m��lx]�{� \u00109��^D�)�\u0003���\u0014}I�'P��\u001aV\u0012 =�`k�+}|�xQ�ְ\u001bM���@�u(��\\*�L\u0019' �w��\b�����\u0014W��hI��I3�c\u0012�ČbC\u0002�\u000e\b�l�3�p���(\u0004\u0005�Q��?���Ř�\\n���S�GSk Msb܊�d�\u00029���\u0012����}����rgd��y�b�#?p�v?Cފ`���K�=��2�Z��E�\u0015�\b�d\u0007JN��\b�� ���UD��r�a �/�����W��8\u001aW���p�@s���YI\u0004\u0001\u0016\u0017�� \u0006\u0002!��ƬM B�o��FB1�*}\u001bL�z��X�5�Z���J�\u0019�13��t�p%_m�\u0005�J\u0011�w� 䝾I������\u0001;��O]����\u0017G7��Ga?��;����c�u�F+�\u000e1�D�7Q�t&c���)�)\u0014����T�xO�7��7\u00198�j��1��\u0015?\u0004�$1�� < �\u0018�t��35�\u0003q�+�j\u0007��\u0004]\"ǅw7}��� �K\u0013��\u000f�~늯�C����zm��l�;��g��K\u0013�����k� ���0v~��_\u0015tS��)�\u0002]��)0�N5͔H��}x�I��\u0019�v>�wA�ag��� ˹\u0010uW��\\��se\u0012� �= w\u001b�W�s��\bO\\��Ј#�\u0002���٨\u001b���ͬT\u0013Jyj�fVj%+�\u0002�|��JVj5+������� �\u000f�\u0005A�:d\u0018;J�U^��ӳ�\u0000��W�\u000f�I eF�#o\u0012�o\u000e̡92C3�|�S:C��t��aǓc� _ < `��'���x���@ < bg(���3\u0012O>vB�t�����H�;�q;{F{Oa�\u0001��8��?i�Y\u0015i�r\u0011�)w�\\]n��b�B�+^�_Q�0 а��U�n��\u0007�V5 \u0014A����\u0000q\u0016�\u0004��N�x�X�k_C�\u0007�W�\u0010\u0016�|�P� \u000e��x �EB|)B� �U\u0019�\"i�b��W�\u0015� ����q�ȡ�\u0001&�ӵ��U\u0018݄�ə��߿'G�Cy� ��\u0019��r� �cVX���\u001a�|�% d��q��P3@� p >�6�����]�\u0005��P�iC\u0015�w?��o>[�e�6\u001b�I�]�7�Y�9\\���� MONP��������[�e���.\u0018;���E�� �O���O� �̕\\P�>;�2\u001bL�\u0011({JZ\u0005�\u0007f\u0015�74&��V�L�LO\u0019\u0001�X�^���{\u0000ze�q-���\u0006�Q5���W�Z�3({5\u0007��!�]��T�;��!\b��\u0003C����5\u0004�,{��hq� # *��\u001a��\u0000�����l5�n��ҳ�W�U9�%���\u001bf��B��t�L�2¼\u0004� �0ZءX1��J�A��}�c�N�\"J�0�\u0003\u00119� �8��� 8�{{����l�\u0007��=\u0012�wb о�i����-�I�r �Njy-�Zm��������1�.Ϣ\u001b\u0012���3 �� S\u0004���iG4&w��+\u0007��RK�u>�iu�0���XR�� ��p�A�f >�Hi` ��G[�CS�æS=�V���N;�N���\u0016�\u0005y��s����eZ*5R�����NK\u0010�w_��02��븹A�\u0006�_o{[nj\u000f�\u0006\u0018C�?8w]�ڵ��zy�]�'I��#S1�֏;�\u0018��3��(z��+ �\u0005�\u0006�3=\u0007ho�b⒴�L(���XJ����t&��]��d�e�Pʝ��\u0016:A�B\u0012b\u0010n\u0003G�X. �* ��q4\"�1������ z��8XY�ewhp�����5 �ZK�\u0004\u000e\u0018o5�e�d4p�� \u0012\u001aJ��\u0002ͳ!\u000e�h��l6-\u0017\u0015�ۈr�\\h׏\\�{t.\u0017[�=��� v\u0014B�D�D�\u0018�\u0005�{=�5>p��8jQ[\u0017�S �\u0013�(,�M��l�\u0019�p攂�7Y�YW ���sZDK2F�,�\"]��,�\u0013�q�6���2�5��02ڡSD�)���\\;�`͈�\u0019d\u0007�\u0004",
+          "sha256_10": "586b821e15",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.instagram.com/p/DaBa_ZvCatU",
+          "title": "Instagram",
+          "tier": "C",
+          "text": "Instagram Log In Sign Up",
+          "sha256_10": "72508fe132",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://ballotpedia.org/Colorado_gubernatorial_election,_2026_(June_30_Democratic_primary)",
+          "reason": "circular"
+        },
+        {
+          "url": "https://coloradosun.com/2026/06/30/colorado-republican-primary-election-result-victor-marx-barbara-kirkmeyer",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Phil Weiser won the Democratic primary for governor of Colorado in June 2026.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:31:43.685491+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 44419,
+        "output_tokens": 5709
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 103,
+          "output_tokens": 231
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 344,
+          "output_tokens": 57
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 11068,
+          "output_tokens": 1829
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 10189,
+          "output_tokens": 298
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 11593,
+          "output_tokens": 686
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 11122,
+          "output_tokens": 2608
+        }
+      ]
+    }
+  }
+}

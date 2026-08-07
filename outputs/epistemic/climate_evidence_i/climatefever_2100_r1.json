@@ -1,0 +1,378 @@
+{
+  "claim_id": "climatefever_2100",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 5,
+    "claim": "IPCC were wrong about Himalayan glaciers",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "false": 1,
+      "true": 3,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Climate skeptics who use the 2035 date error to imply the IPCC's broader assessments of glacier retreat are invalid.",
+      "Glaciologists and the IPCC dispute the broader implication that the error invalidates the overall assessment of Himalayan glacier retreat; subsequent research (AR5, AR6, ICIMOD, satellite observations) confirms rapid retreat, vindicating the core scientific concern.",
+      "No credible source disputes the factual error; the dispute is over the broader implication that the IPCC is generally wrong about glacier retreat.",
+      "None (the IPCC and scientific community openly acknowledged the error, though they emphasize that the broader trend of glacier retreat remains true)",
+      "The specific 2035 disappearance prediction was a documented error acknowledged by the IPCC itself (items 0, 1). However, the broader implication that the IPCC was wrong about Himalayan glaciers retreating is contradicted by extensive peer-reviewed evidence and subsequent IPCC assessments (AR5, AR6) confirming rapid glacier retreat (items 2, 3, 4)."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "Climate skeptics who use the 2035 date error to imply the IPCC's broader assessments of glacier retreat are invalid.",
+        "would_settle": "Clear distinction between the admitted procedural/factual error on a single date and the robust, peer-reviewed consensus on the actual rapid retreat of Himalayan glaciers.",
+        "justification": "While the IPCC admitted to a specific, poorly sourced error regarding a 2035 disappearance date, the blanket claim that they were 'wrong about Himalayan glaciers' is false; their core conclusion that the glaciers are rapidly retreating is robust and heavily supported by peer-reviewed science.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Glaciologists and the IPCC dispute the broader implication that the error invalidates the overall assessment of Himalayan glacier retreat; subsequent research (AR5, AR6, ICIMOD, satellite observations) confirms rapid retreat, vindicating the core scientific concern.",
+        "would_settle": "Already settled by the IPCC's own 2010 admission and the 2010 InterAcademy Council review confirming the procedural and factual error regarding the 2035 date.",
+        "justification": "The IPCC formally acknowledged in 2010 that its 2007 Fourth Assessment Report contained an unfounded claim that Himalayan glaciers could disappear by 2035, based on a non-peer-reviewed WWF report that misquoted a 1999 interview (which actually referenced 2350).",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "None (the IPCC and scientific community openly acknowledged the error, though they emphasize that the broader trend of glacier retreat remains true)",
+        "would_settle": "N/A",
+        "justification": "The IPCC officially admitted and expressed regret for a major error in its 2007 Fourth Assessment Report, which had incorrectly and without peer-reviewed evidence predicted that the Himalayan glaciers could disappear by 2035.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "The specific 2035 disappearance prediction was a documented error acknowledged by the IPCC itself (items 0, 1). However, the broader implication that the IPCC was wrong about Himalayan glaciers retreating is contradicted by extensive peer-reviewed evidence and subsequent IPCC assessments (AR5, AR6) confirming rapid glacier retreat (items 2, 3, 4).",
+        "would_settle": "A more precise claim — e.g., 'IPCC's 2007 AR4 contained an erroneous specific prediction that Himalayan glaciers could disappear by 2035' — would be settled as true. The broader claim that the IPCC was wrong about Himalayan glaciers (implying they are not retreating) would be settled as false.",
+        "justification": "The claim is ambiguous. The IPCC did make a specific, documented error regarding the 2035 disappearance date, which it formally acknowledged. However, the broader scientific assessment that Himalayan glaciers are retreating rapidly — the core message of the report — is well-supported by peer-reviewed research and confirmed in later IPCC reports. The conclusive framing conflates a specific procedural/factual error with the overall scientific conclusion, which is not warranted.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "No credible source disputes the factual error; the dispute is over the broader implication that the IPCC is generally wrong about glacier retreat.",
+        "would_settle": "This is already settled by the IPCC's own admission and subsequent reviews.",
+        "justification": "The IPCC itself acknowledged that the specific 2035 Himalayan glacier claim in its 2007 report was an error based on poorly substantiated estimates, making the claim that they were wrong about this specific point factually true.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "The IPCC itself acknowledged in 2010 that a specific claim in its 2007 Fourth Assessment Report (AR4) was incorrect. The report stated Himalayan glaciers could disappear by 2035. Independent reviews, including the 2010 InterAcademy Council report, confirmed this was a factual and procedural error based on a cascade of misquotations originating from a 1999 interview (which actually said 2350) that was misreported by a magazine and subsequently cited via a WWF report without proper peer review.",
+      "dispute_summary": "There is no credible dispute that the IPCC made a factual error regarding the specific '2035' date. However, glaciologists and the IPCC strongly dispute the broader implication often attached to this claim: that the IPCC's overall assessment of Himalayan glacier retreat is invalid. Subsequent assessments (AR5, AR6) and extensive peer-reviewed research (e.g., ICIMOD, satellite observations) confirm that Himalayan glaciers are indeed retreating rapidly, vindicating the core scientific concern despite the flawed 2035 projection.",
+      "belief_origin": "The belief originates from a genuine, documented error in the 2007 AR4 report. The divergence between belief and evidence occurs in how this fact is utilized. While the specific error is a settled historical fact, it is frequently leveraged in motivated messaging to cast doubt on the entirety of IPCC findings or the reality of glacier retreat. The original error itself stemmed from a typographical/temporal coincidence (2350 misquoted as 2035) compounded by inadequate editorial oversight in the AR4 Working Group II chapter.",
+      "dispute_credibility": 85.0,
+      "note": "The claim is semantically ambiguous. If interpreted strictly as 'The IPCC made an error regarding Himalayan glaciers in AR4,' it is a settled fact and any dispute is frivolous (0). If interpreted broadly as 'The IPCC's scientific conclusions about Himalayan glacier retreat are fundamentally wrong,' the claim is false, and the scientific pushback defending the consensus is the settled view (95+). The score of 85 reflects the high credibility of scientists defending the broader consensus against the skeptical extrapolation of the isolated AR4 error."
+    },
+    "dossier": {
+      "claim_id": 5,
+      "queries": [
+        "IPCC Himalayan glaciers error",
+        "IPCC 2035 Himalayan glaciers prediction",
+        "IPCC Himalayan glaciers claim fact check",
+        "IPCC were wrong about Himalayan glaciers debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:55:35.192304+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.science.org/content/article/ipcc-expresses-regret-over-glaciers-error",
+          "title": "IPCC Expresses \"Regret\" Over Glaciers Error",
+          "tier": "B",
+          "text": "A statement that the Himalayan glaciers were \"very likely\" to melt by 2035 was based on \"poorly substantiated\" estimates, IPCC said. This forecast,",
+          "sha256_10": "c7888a44dc",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.theguardian.com/environment/2010/jan/20/ipcc-himalayan-glaciers-mistake",
+          "title": "IPCC officials admit mistake over melting Himalayan glaciers",
+          "tier": "B",
+          "text": "IPCC officials admit mistake over melting Himalayan glaciers | Glaciers | The Guardian Skip to main content Skip to navigation The Himalayas. The row centres on the IPCC’s 2007 report, which said 'glaciers in the Himalayas are receding faster than in any other part of the world.' Photograph: Getty The Himalayas. The row centres on the IPCC’s 2007 report, which said 'glaciers in the Himalayas are receding faster than in any other part of the world.' Photograph: Getty This article is more than 16 years old IPCC officials admit mistake over melting Himalayan glaciers This article is more than 16 years old Senior members of the UN's climate science body admit a claim that Himalayan glaciers could melt away by 2035 was unfounded The UN's climate science body has admitted that a claim made in its 2007 report - that Himalayan glaciers could melt away by 2035 - was unfounded. The admission today followed a New Scientist article last week that revealed the source of the claim made in the 2007 report by the Intergovernmental Panel on Climate Change (IPCC) was not peer-reviewed scientific literature – but a media interview with a scientist conducted in 1999. Several senior scientists have now said the claim was unrealistic and that the large Himalayan glaciers could not melt in a few decades. In a statement (pdf) , the IPCC said the paragraph \"refers to poorly substantiated estimates of rate of recession and date for the disappearance of Himalayan glaciers. In drafting the paragraph in question, the clear and well-established standards of evidence, required by the IPCC procedures, were not applied properly.\" It added: \"The IPCC regrets the poor application of well-established IPCC procedures in this instance.\" But the statement calls for no action beyond stating a need for absolute adherence to IPCC quality control processes. \"We reaffirm our strong commitment to ensuring this level of performance,\" the statement said. The IPCC says the broader conclusion of the report is unaffected: that glaciers have melted significantly, that this will accelerate and affect the supply of water from major mountain ranges \"where more than one-sixth of the world population currently lives\". Jean-Pascal van Ypersele , vice-chair of the IPCC, added that the mistake did nothing to undermine the large body of evidence that showed the climate was warming and that human activity was largely to blame. He told BBC News : \"I don't see how one mistake in a 3,000-page report can damage the credibility of the overall report. \" The Indian environment minister, Jairam Ramesh, said earlier in the week: \"The [glaciers] are indeed receding and the rate is cause for great concern … [but the claim is] not based on an iota of scientific evidence.\" The Indian government criticised the IPCC's glaciers claim in November at the launch of its own discussion paper, written by geologist Vijay Kumar Raina , which admitted that while some glaciers in the Himalayas were retreating, it was \"nothing out of the ordinary. Nothing to suggest as some have said that they will disappear.\" At the time, the chairman of the IPCC, Rajendra Pachauri , dismissed the report as not peer-reviewed and said: \"With the greatest of respect this guy retired years ago and I find it totally baffling that he comes out and throws out everything that has been established years ago.\" Georg Kaser, an expert in tropical glaciology at the University of Innsbruck in Austria and a lead author for the IPCC, said he had warned that the 2035 prediction was clearly wrong in 2006, months before the report was published. \"This [date] is not just a little bit wrong, but far out of any order of magnitude,\" he said. \"All the responsible people are aware of this weakness in the fourth assessment. All are aware of the mistakes made,\" he said. \"If it had not been the focus of so much public opinion, we would have said 'we will do better next time'. It is clear now that working group II has to be restructured.\" The reports of the IPCC collate the work of thousands of scientists and are assessed through a process of peer-review and then approved by the 192 governments who are members of the UN Framework Convention on Climate Change. Its work is seen as the most comprehensive account of global warming. The chair of the IPCC, Rajendra Pachauri, has made no personal comment on the glacier claim: But yesterday, at an energy conference in Abu Dhabi, he responded to British newspaper articles criticising his chairmanship of the IPCC. \"They can't attack the science so they attack the chairman. But they won't sink me. I am the unsinkable Molly Brown . In fact, I will float much higher,\" he told the Guardian. The row centres on the IPCC's \"fourth assessment\" report in 2007 , which said \"glaciers in the Himalayas are receding faster than in any other part of the world and, if the present rate continues, the likelihood of them disappearing by the year 2035 and perhaps sooner is very high if the Earth keeps warming at the current rate.\" The claim appears in the full report, but not in the more widely read \"Summary for policymakers\". The claim was attributed to a report by the campaign group WWF, but in the New Scientist article, Guardian writer Fred Pearce noted that WWF had cited a 1999 interview in the magazine with Indian glaciologist Syed Hasnain as the source of the claim. Hasnain told the magazine last week that \"it is not proper for IPCC to include references from popular magazines or newspapers\". Additional reporting: Ian Wylie Explore more on these topics Glaciers Intergovernmental Panel on Climate Change (IPCC) Climate crisis India Mountains Climate science Rajendra Pachauri news Share Reuse this content More on this story More on this story Rajendra Pachauri says glaciers mistake in IPCC report was 'human failure' Climate scientist says Himalayan glacier report is 'robust and rigorous' UN climate scientists review Himalayan glaciers claim A mistake over Himalayan glaciers should not melt our",
+          "sha256_10": "1578c86a8d",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/Himalayan-Glaciers-Wrong-Date-Right-Message.html",
+          "title": "Himalayan Glaciers: Wrong Date, Right Message",
+          "tier": "C",
+          "text": "Himalayan Glaciers: Wrong Date, Right Message Look up a Term Close Panel CLAM Bake Close Clams Climate Science Glossary Term Lookup Enter a term in the search box to find its definition. Settings Use the controls in the far right panel to increase or decrease the number of terms automatically displayed (or to completely turn that feature off). Term Lookup Term: Define Settings Beginner Intermediate Advanced No Definitions Definition Life: 5 seconds 10 seconds 20 seconds 30 seconds 1 minute Until closed All IPCC definitions taken from Climate Change 2007: The Physical Science Basis. Working Group I Contribution to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change, Annex I, Glossary, pp. 941-954. Cambridge University Press. Home Arguments Software Resources Comments The Consensus Project Translations About Support Climate's changed before It's the sun It's not bad There is no consensus It's cooling Models are unreliable Temp record is unreliable Animals and plants can adapt It hasn't warmed since 1998 Antarctica is gaining ice View All Arguments... Username Password New? Register here Forgot your password? Latest Posts Skeptical Science New Research for Week #30 2026 Canada's boreal wildfires aren't just bad forest management Dangerous and historic wildfire smoke pollution event engulfs the U.S. and Canada The Strongest El Niño Ever 2026 SkS Weekly Climate Change & Global Warming News Roundup #29 Skeptical Science New Research for Week #29 2026 Home batteries could become the next must-have household appliance Fact brief - Do electric vehicles stop working in extreme heat? Deadly heat wave in France shows the future of climate risk 2026 SkS Weekly Climate Change & Global Warming News Roundup #28 Skeptical Science New Research for Week #28 2028 Six charts show how clean power was world’s largest source of new energy in 2025 Eastern U.S. broils after heat wave kills over 1,300 in Europe How climate change influences extreme weather 2026 SkS Weekly Climate Change & Global Warming News Roundup #27 Skeptical Science New Research for Week #27 2026 Climate Adam - Is Climate Change Ramping Up El Niño Risks? Fact brief - Are injuries from wind turbines common? How bad is AI for the environment? 2026 SkS Weekly Climate Change & Global Warming News Roundup #26 Skeptical Science New Research for Week #26 2026 What Americans can learn from London’s war on cars New Publication: Identifying Flawed Reasoning in Contrarian Claims about Climate Change The Merchants of Doubt are coming for Extreme Event Attribution science 2026 SkS Weekly Climate Change & Global Warming News Roundup #25 Cooking up the Climate Stripes, with Ed Hawkins Skeptical Science New Research for Week #25 2026 How ‘balcony solar’ could help fight rising utility costs Fact brief - Does solar energy need subsidies to compete with fossil fuels? Plateauing CO2 emissions have slowed atmospheric growth Archives Himalayan Glaciers: Wrong Date, Right Message Posted on 17 September 2010 by Nicholas Berini The IPCC made an error about the Himalayan glaciers. Section 10.6.2 of the Fourth Assessment Report (AR4) states, “ the likelihood of [the Himalayan Glaciers] disappearing by the year 2035 and perhaps sooner is very high if the Earth keeps warming at the current rate. ” This statement did not come from peer-reviewed literature, nor did it meet the IPCC standards of evidence. The error has raised some criticisms - both legitimate and illegitimate - about the the IPCC, the AR4, and climate science in general: Did the IPCC respond to this error quickly and diligently? The answer here is unfortunately no. According to a review by the InterAcademy Council on the IPCC processes and procedures , the IPCC took more than a month to respond to the Himalayan Glacier error, and even then did not explicitly acknowledge the error or issue a retraction. To make matters worse, it has been documented that the IPCC had responded more quickly to other supposed errors in the report (Leake, 2010; Reuters, 2010). Though the IPCC has been recognized for its scientific contributions, there is certainly room for improvement in terms of communications. Is the AR4 terribly flawed? It is important to note that this is one error in a roughly 3000 page technical document, an error percentage similar to the Encyclopedia Britannica. The 2035 claim was not included in the Technical Summary, the Summary for Policymakers, or the Synthesis Report. Does this error show the IPCC has an ‘alarmist’ bias – a tendency to exaggerate the negative impacts of climate change? In fact, there are far more documented instances of the AR4 being too conservative, rather than too alarmist, on emissions scenarios, sea level rise, and Arctic sea-ice melt . Does this in anyway undermine climate science in general? To claim this error undermines the basic conclusions of climate change is absurd. The error is part of Working Group II: Impacts, Adaptation and Vulnerability, not Working Group I: The Physical Science Basis. Anthropogenic climate change is still supported by multiple lines of independent empirical evidence , and nearly every national and international scientific body . So what does the peer-reviewed science say about the Himalayan Glaciers? Many of the Himalayan Glaciers are retreating at an accelerating rate ( Ren 2006 ) and roughly 500 million people depend on the melt water from these glaciers ( Kehrwald 2008 ). The IPCC made an unfortunate error in a very long technical document. Moreover, the response to this error was far from exemplary. Highlighting this error to undermine climate science, however, is a classic example of cherry picking – a dangerous game to play with 500 million livelihoods at stake. This post is the Basic version (written by Nicholas Berini) of the skeptic argument \" IPCC were wrong about Himalayan glaciers \". 0 0 Printable Version | Link to this page Comments Comments 1 to 23: mspelto at 22:25 PM on 17 September, 2010 Himalayan glacie",
+          "sha256_10": "a931823d04",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://yaleclimateconnections.org/2010/02/anatomy-of-ipccs-himalayan-glacier-year-2035-mess",
+          "title": "Anatomy of IPCC's Mistake on Himalayan Glaciers and Year 2035 » Yale Climate Connections",
+          "tier": "C",
+          "text": "Anatomy of IPCC's Mistake on Himalayan Glaciers and Year 2035 » Yale Climate Connections Amazing news! Your donation to Yale Climate Connections today will be matched dollar-for-dollar up to $10,000, giving your gift twice the impact. Will you chip in to support our coverage? Donate Skip to content See Editor’s Note Introducing this Feature On the heels of the Copenhagen climate talks – whose scant accomplishments reveal that climate change science may be no match for international politics – the Intergovernmental Panel on Climate Change (IPCC) finds itself in a scientific controversy of its own making. The IPCC Fourth Assessment Report’s malformed paragraph on Himalayan glacier melt has prompted intense, and warranted, criticism of the IPCC review process. This criticism has come not only from climate science skeptics or contrarians. It’s generally clear that the ungrammatical, internally contradictory two sentences – which reproduce errors found in improperly cited sources – shouldn’t have made it into the first draft of the report, much less the final. The IPCC now has recanted the paragraph in question. Though the widely quoted claims were in print for nearly three years, the IPCC’s admission does indicate that scientific errors can be publicly identified and corrected. But the errors don’t end – or begin – with the IPCC report. A careful look shows a complex set of conflations and misquotations begun by some science journalists more than a decade ago, transmitted and compounded by members of the IPCC Working Group II writing team, and hopelessly muddled by hasty, confused press coverage. As Though A Pervasive Curse Haunts Accurate Coverage Dozens of articles and analyses of this situation, whether dashed-off blog posts or New York Times coverage, exhibit a curious consistency. Not a single article or analysis appears to include all relevant issues without introducing at least one substantial error. It’s as though the original documents contained a curse which has spread to infect every commentator and reporter. The curse seems to stem from not reading sources carefully (or at all), which, ironically, was the IPCC Working Group II’s central failing, and also a major issue in the documents that were the basis of the defective paragraph. For a good, brief, but cursed summary of these events, see Canadian geographer Graham Cogley’s letter to Science . Cogley, who was an important early investigator of this issue, gets a lot right, but – the curse! – he does not mention that an Indian environmental magazine was likely the source that the IPCC copied and pasted. Having identified “the curse,” one runs the risk of falling prey to it. The authors here vow to respond quickly to correct any error in this account. Considering the sources carefully and in context clarifies some aspects of the story and complicates others. An extended investigation of this controversy leads to a more nuanced understanding of the tremendous – and frequently unacknowledged – challenges of reading and reproducing electronic information in our globalized world. Heightened awareness of these fault-lines may enhance the ability of scientists, policymakers, and journalists to communicate about climate change. This analysis also reveals that IPCC scientists and science journalists can learn from each others’ best practices. Indeed, such cross-pollination could play a vital role in strengthening both communities. The Defective Paragraph and its Foundational Errors Here is the relevant paragraph from the IPCC report: Glaciers in the Himalaya are receding faster than in any other part of the world (see Table 10.9 ) and, if the present rate continues, the likelihood of them disappearing by the year 2035 and perhaps sooner is very high if the Earth keeps warming at the current rate. Its [sic] total area will likely shrink from the present 500,000 to 100,000 km 2 by the year 2035 (WWF, 2005). Media coverage has focused largely on the lack of scientific support for these claims. But three major errors can be spotted immediately, without consulting the IPCC’s sources: 1. The first sentence predicts disappearance (a 100 percent loss) by 2035. The next sentence predicts an 80 percent loss. Nonetheless, the first prediction is made using more confident language. 2. The second sentence begins with “Its,” ungrammatical if it is referring to “glaciers” and unclear otherwise. It’s as if the two sentences were simply copied and pasted from different sources. 3. The approximate area of the Himalayan glaciers is 33,000 km 2 , so the 500,000 km 2 starting figure in the second sentence is off by a factor of 15, and the decreased area predicted in 2035 – 100,000 km 2 – is three times greater than the current Himalayan glacier area. David Saltz, an IPCC reviewer, spotted the first two errors before publication (as discussed below), but they were not corrected. The third error has been under-discussed. But where did it come from? Quick source checking reveals that the 500,000 km 2 claim does not appear in the WWF report , discussed below, which the IPCC cites. A more elaborate search reveals that the sentence originated in V.M. Kotlyakov’s paper Variations of Snow and Ice in the past and at present on a Global and Regional Scale (published in 1996 but apparently written in 1991), which states: The extrapolar glaciation of the Earth will be decaying at rapid, catastrophic rates – its total area will shrink from 500,000 to 100,000 km 2 by the year 2350 . As numerous sources have pointed out, Kotlyakov was referring to all extrapolar glaciers, and suggesting that they would decline by the year 2350, not 2035. Climate Science Watch succinctly shows how this error – indeed, how the whole IPCC paragraph – reproduced two fundamental errors introduced in “ Glaciers Beating Retreat ,” Mridula Chettri’s April 30, 1999, article for the reputable Indian environmental magazine Down to Earth . Climate Science Watch republished Chettri’s paragraph and highl",
+          "sha256_10": "1c549e1b8c",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?n=121",
+          "title": "The IPCC's 2035 prediction about Himalayan glaciers",
+          "tier": "C",
+          "text": "The IPCC's 2035 prediction about Himalayan glaciers The IPCC's 2035 prediction about Himalayan glaciers The IPCC Fourth Assessment Report contains a mistake. This is not the first inaccuracy to be found in the AR4 - there have been several papers demonstrating where IPCC predictions have underestimated the climate response to CO2 emissions . However, this time the climate response has been overestimated. Specifically, the IPCC AR4 predicted the Himalayan glaciers would disappear by 2035 which is decidedly not the case. What's the significance of this error? To determine this, let's look at how it happened and the broader context. The error occurs in Section 10.6.2: The Himalayan glaciers of the IPCC Fourth Assessment Report: \"Glaciers in the Himalaya are receding faster than in any other part of the world and, if the present rate continues, the likelihood of them disappearing by the year 2035 and perhaps sooner is very high if the Earth keeps warming at the current rate. Its total area will likely shrink from the present 500,000 to 100,000 km 2 by the year 2035 (WWF, 2005).\" The source for this information was \" An Overview of Glaciers, Glacier Retreat, and Subsequent Impacts in Nepal, India and China \", a 2005 report by the World Wildlife Fund. The WWF report was not peer reviewed. On Page 25, we find: \"In 1999, a report by the Working Group on Himalayan Glaciology (WGHG) of the International Commission for Snow and Ice (ICSI) stated: “glaciers in the Himalayas are receding faster than in any other part of the world and, if the present rate continues, the livelihood of them disappearing by the year 2035 is very high”. Direct observation of a select few snout positions out of the thousands of Himalayan glaciers indicate that they have been in a general state of decline over, at least, the past 150 years. The prediction that “glaciers in the region will vanish within 40 years as a result of global warming” and that the flow of Himalayan rivers will “eventually diminish, resulting in widespread water shortages” (New Scientist 1999; 1999, 2003) is equally disturbing.\" The WWF sourced their information from a 1999 news item in New Scientist. Again this was not peer reviewed (New Scientist is a popular science magazine). The article was based on an interview with Indian scientist Syed Hasnain, chair of the Working Group on Himalayan Glaciology, who speculated that Himalayan glaciers might disappear by 2035. This speculation was not supported by any formal research. Unfortunately, the error was not spotted in the review process. This may be because it was buried deep in the Working Group II section (which focuses on Impacts, Adaptation and Vulnerability with a regional emphasis). It was not one of the key features included in the Technical Summary, the Summary for Policymakers or the Synthesis Report. The 2035 prediction was not included in the Working Group I section (focusing on the Physical Science with more of a global emphasis) which was solidly based on peer reviewed research. The moral of the story seems clear - stick to the peer reviewed scientific literature. This is not to say peer review is infallible. But as a source for climate science, there is no higher standard than rigorous research based on empirical data, conducted by scientific experts and reviewed by other experts in the field. This leads to an important question: what does the peer reviewed science say about Himalayan glaciers? The ice mass over the Himalayas is the third-largest on earth, after the Arctic/Greenland and Antarctic regions ( Barnett 2005 ). There are approximately 15,000 glaciers in the Himalayas. Each summer, these glaciers release meltwater into the Indus, Ganges, and Brahmaputra Rivers. Approximately 500 million people depend upon water from these three rivers ( Kehrwald 2008 ). In China, 23% of the population lives in the western regions, where glacial melt is the principal water source during dry season ( Barnett 2005 ). On-site measurement of glacier terminus position and ice core records have found many glaciers on the south slope of the central Himalaya have been retreating at an accelerating rate ( Ren 2006 ). Similarly, ice cores amd accumulation stakes on the Naimona'nyi Glacier have observed it's losing mass, a surprising result due to its high altitude (it is now the highest glacier in the world losing mass) ( Kehrwald 2008 ). While on-site measurements cover only a small range of the Himalayas, broader coverage is achieved through remote sensing satellites and Geographic Information System methods. They've found that over 80% of glaciers in western China have retreated in the past 50 years, losing 4.5% of their combined areal coverage ( Ding 2006 ). This retreat is accelerating across much of the Tibetan plateau ( Yao 2007 ). The IPCC error on the 2035 prediction was unfortunate and it's important that such mistakes are avoided in future publications through more rigorous review. But the central message of the Synthesis Report, the concluding document of the IPCC AR4, is confirmed by the peer reviewed literature. The Himalayan glaciers are of vital importance to half a billion people. Most of this crucial resource is disappearing at an accelerating rate. Posted by John Cook on Thursday, 21 January, 2010 The Skeptical Science website by Skeptical Science is licensed under a Creative Commons Attribution 3.0 Unported License .",
+          "sha256_10": "41236bd3f8",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.voanews.com/a/un-report-himalayan-glaciers-will-melt-by-year-2035-was-a-mistake-82510372/111678.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/print.php?r=132",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://en.wikinews.org/wiki/IPCC_claims_about_Himalayan_glaciers_were_not_based_on_science",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.sciencenews.org/blog/science-the-public/ipccs-himalayan-glacier-mistake-not-accident",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.voanews.com/amp/un-report-himalayan-glaciers-will-melt-by-year-2035-was-a-mistake-82510372/111678.html",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "IPCC were wrong about Himalayan glaciers",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:57:17.998626+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 30939,
+        "output_tokens": 9181
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 296,
+          "output_tokens": 3463
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5857,
+          "output_tokens": 135
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6125,
+          "output_tokens": 968
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5920,
+          "output_tokens": 1038
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6414,
+          "output_tokens": 1185
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6233,
+          "output_tokens": 2117
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 94,
+          "output_tokens": 275
+        }
+      ]
+    }
+  }
+}

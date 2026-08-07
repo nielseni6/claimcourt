@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c08",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 15,
+    "claim": "Violent video games cause real-world aggression.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "A cohort of media psychologists and criminologists (e.g., Christopher Ferguson, Andrew Przybylski, APA Division 46) citing large-scale pre-registered longitudinal studies, critiques of lab-based aggression measures, and macro-level crime data.",
+      "A large cohort of media psychologists and criminologists (e.g., Christopher Ferguson, Andrew Przybylski) and APA Division 46 (Society for Media Psychology and Technology)",
+      "A large cohort of media psychologists and criminologists (e.g., Christopher Ferguson, Andrew Przybylski, APA Division 46) who cite pre-registered longitudinal studies showing null effects when confounders are controlled, critique lab aggression measures as lacking ecological validity, and note declining youth violence during rising game consumption.",
+      "Christopher Ferguson, Andrew Przybylski, APA Division 46, and numerous media psychologists and criminologists.",
+      "Christopher Ferguson, Andrew Przybylski, APA Division 46, and other media psychologists/criminologists who cite pre-registered longitudinal studies showing null effects, critique the ecological validity of lab aggression measures, and note declining youth violence trends during periods of increased violent game consumption"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Christopher Ferguson, Andrew Przybylski, APA Division 46, and numerous media psychologists and criminologists.",
+        "would_settle": "Large-scale, pre-registered longitudinal studies using ecologically valid measures of real-world physical aggression rather than lab proxies, while rigorously controlling for confounding variables like family environment and baseline trait aggression.",
+        "justification": "The scientific community remains deeply divided on this issue; while organizations like the APA assert a link to minor aggressive behaviors, many experts dispute this by pointing to null findings in rigorous longitudinal studies and the lack of ecological validity in standard lab-based aggression measures."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "A large cohort of media psychologists and criminologists (e.g., Christopher Ferguson, Andrew Przybylski, APA Division 46) who cite pre-registered longitudinal studies showing null effects when confounders are controlled, critique lab aggression measures as lacking ecological validity, and note declining youth violence during rising game consumption.",
+        "would_settle": "Consensus from large-scale, pre-registered longitudinal studies using ecologically valid aggression measures that adequately control for family environment, trait aggression, and mental health, or a formal reconciliation of the methodological divide between lab-based and real-world evidence.",
+        "justification": "Credible experts and major subfields within psychology actively disagree on the magnitude and real-world significance of the effect, with methodological disputes (lab vs. field measures, confounding control, publication bias) preventing a settled conclusion."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "A large cohort of media psychologists and criminologists (e.g., Christopher Ferguson, Andrew Przybylski) and APA Division 46 (Society for Media Psychology and Technology)",
+        "would_settle": "A broad scientific consensus based on large-scale, pre-registered longitudinal studies using ecologically valid measures of real-world aggression that consistently control for confounding variables like family environment, genetics, and pre-existing mental health.",
+        "justification": "The scientific community is deeply divided on this issue; while some researchers and the APA note small statistical links to minor aggressive behaviors, a large cohort of experts strongly disputes these findings, citing methodological flaws, publication bias, and null results in rigorous longitudinal studies."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Christopher Ferguson, Andrew Przybylski, APA Division 46, and other media psychologists/criminologists who cite pre-registered longitudinal studies showing null effects, critique the ecological validity of lab aggression measures, and note declining youth violence trends during periods of increased violent game consumption",
+        "would_settle": "Converging evidence from multiple large-scale, pre-registered, longitudinal studies with rigorous controls for confounding variables (trait aggression, family environment, mental health) measuring ecologically valid real-world aggressive behavior (not lab proxies like noise blasts), combined with consistent findings across independent research groups",
+        "justification": "The claim is genuinely contested: proponents cite meta-analyses of lab studies showing small effects and the APA's 2015 resolution, while a substantial and credible group of researchers cite pre-registered longitudinal studies showing null effects and question the ecological validity of standard aggression measures. The APA itself acknowledged insufficient evidence for links to criminal violence, and the most methodologically rigorous studies tend to show negligible effects, meaning no scientific consensus exists on causation."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "A cohort of media psychologists and criminologists (e.g., Christopher Ferguson, Andrew Przybylski, APA Division 46) citing large-scale pre-registered longitudinal studies, critiques of lab-based aggression measures, and macro-level crime data.",
+        "would_settle": "A series of large-scale, pre-registered, multi-site longitudinal studies with preregistered analysis plans, using ecologically valid measures of real-world aggression (e.g., criminal records, validated behavioral observation) and properly controlling for confounds like family environment and trait aggression, with results consistently replicated across independent labs.",
+        "justification": "The claim is actively contested between two credible camps: one (e.g., Anderson, APA) finding small links to minor aggression, and another (e.g., Ferguson, Przybylski) finding null or negligible effects on real-world aggression after controlling for confounds. The dispute map confirms a live, unresolved scientific debate with no consensus."
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "Support primarily stems from the General Aggression Model and associated meta-analyses (e.g., Anderson et al.) which find small, statistically significant links between violent game exposure and aggressive behavior. The American Psychological Association (APA) issued a 2015 resolution (reaffirmed in 2020) concluding that violent video game exposure is linked to increases in aggressive behavior and decreases in prosocial behavior, though it explicitly noted insufficient evidence to link games to criminal violence or lethal harm.",
+      "dispute_summary": "A large and growing cohort of media psychologists and criminologists (e.g., Christopher Ferguson, Andrew Przybylski, and APA Division 46) strongly dispute the claim. They cite large-scale, pre-registered longitudinal studies showing null or negligible effects on real-world aggression once confounding variables (e.g., family environment, trait aggression, mental health) are controlled. They also critique standard lab-based aggression measures (like the Taylor Competitive Reaction Time Test) as lacking ecological validity, and note macro-level data showing youth violence has generally declined or stabilized during the decades when violent video game consumption surged.",
+      "belief_origin": "The widespread belief originates from early social learning theories, high-profile moral panics following tragic school shootings (where politicians and media frequently scapegoated video games), and early, smaller-scale studies that modern critics argue suffered from publication bias, lack of pre-registration, and researcher degrees of freedom. Public discourse also frequently conflates 'minor aggression' (e.g., yelling, lab-based noise blasts) with 'criminal violence,' amplifying the perceived threat.",
+      "dispute_credibility": 75.0,
+      "note": "The core of the scientific dispute hinges on the definition of 'aggression.' While some institutional bodies maintain a consensus on a small link to minor, non-criminal aggressive behaviors, the claim that games cause 'real-world aggression' (often interpreted by the public as physical violence or crime) is heavily contested, with modern methodological standards increasingly favoring the skeptical/disputing side."
+    }
+  },
+  "manifest": {
+    "task": "Violent video games cause real-world aggression.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:49:41.676793+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3869,
+        "output_tokens": 6183
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 297,
+          "output_tokens": 2547
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 667,
+          "output_tokens": 227
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 690,
+          "output_tokens": 501
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 819,
+          "output_tokens": 618
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 700,
+          "output_tokens": 613
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 696,
+          "output_tokens": 1677
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "claim_id": "climatefever_2150",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 6,
+    "claim": "Adapting to global warming is cheaper than preventing it",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Consensus in climate economics (IPCC AR6 WGIII, Stern Review, OECD, World Bank) and multiple studies showing mitigation costs (1–3% GDP) are far lower than combined adaptation and residual damage costs (10–20%+ GDP).",
+      "Items [0], [3], [5], [6] all directly contradict the claim, and the dispute map confirms the overwhelming consensus in climate economics (IPCC AR6 WGIII, Stern Review, OECD, World Bank) holds that mitigation costs are far lower than combined adaptation and residual damage costs.",
+      "Overwhelming consensus in climate economics (IPCC, Stern Review) that mitigation costs are far lower than combined adaptation and residual damages from unmitigated warming.",
+      "Wellington Management, Environmental Defense Fund, and economic studies published in Nature"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "The consensus in climate economics and the provided evidence clearly demonstrate that preventing (mitigating) global warming is significantly cheaper than the combined costs of adapting to and suffering the damages of unmitigated warming.",
+        "cited_items": [
+          0,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Consensus in climate economics (IPCC AR6 WGIII, Stern Review, OECD, World Bank) and multiple studies showing mitigation costs (1–3% GDP) are far lower than combined adaptation and residual damage costs (10–20%+ GDP).",
+        "would_settle": "Already settled by extensive peer-reviewed literature and major assessment reports.",
+        "justification": "The evidence shows adaptation costs are projected to exceed mitigation costs several-fold (e.g., $38T vs $6T by 2050), and mitigation to limit warming to 2°C is estimated to be six times cheaper than inaction.",
+        "cited_items": [
+          0,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Wellington Management, Environmental Defense Fund, and economic studies published in Nature",
+        "would_settle": "N/A",
+        "justification": "Economic analyses and climate science consensus show that mitigating climate change (prevention) is significantly cheaper than the long-term costs of adaptation and unmitigated climate damages, which are projected to be up to six times more expensive.",
+        "cited_items": [
+          0,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Items [0], [3], [5], [6] all directly contradict the claim, and the dispute map confirms the overwhelming consensus in climate economics (IPCC AR6 WGIII, Stern Review, OECD, World Bank) holds that mitigation costs are far lower than combined adaptation and residual damage costs.",
+        "would_settle": "A peer-reviewed meta-analysis or authoritative IPCC-style assessment directly comparing global mitigation costs to global adaptation costs.",
+        "justification": "Multiple evidence items, including a Nature study (Kotz et al.) cited in [5] showing climate protection is six times cheaper than inaction, and Wellington Management's analysis in [0] projecting $38T in adaptation costs vs $6T in mitigation costs by 2050, consistently contradict the claim. The dispute map confirms this aligns with the established consensus in climate economics.",
+        "cited_items": [
+          0,
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Overwhelming consensus in climate economics (IPCC, Stern Review) that mitigation costs are far lower than combined adaptation and residual damages from unmitigated warming.",
+        "would_settle": "A direct, peer-reviewed meta-analysis comparing global adaptation-only costs to global mitigation costs under identical warming scenarios would provide definitive resolution.",
+        "justification": "The evidence dossier consistently shows that mitigation is cheaper than the combined costs of adaptation and damages from inaction. Item 5 cites a Nature study finding climate protection six times cheaper than inaction, while item 0 notes adaptation spending is projected to exceed mitigation sixfold, implying higher total costs. The dispute map confirms this is the overwhelming consensus.",
+        "cited_items": [
+          0,
+          5
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "There is no robust, consensus-level support for the claim as a global generalization. A minority of economic analyses (e.g., some integrated assessment models with high discount rates, low climate sensitivity, or limited damage functions) have suggested adaptation could be less costly than deep mitigation in specific scenarios, but these assumptions are widely contested and not representative of the broader literature.",
+      "dispute_summary": "The overwhelming consensus in climate economics (IPCC AR6 WGIII, Stern Review 2006, OECD, World Bank, and numerous peer-reviewed studies) holds that the costs of mitigation to limit warming to 1.5–2°C are far lower than the combined costs of adaptation and residual damages from unmitigated warming. Mitigation costs are estimated at 1–3% of global GDP by 2050 for 2°C pathways, while unmitigated damages could reach 10–20% of GDP or more, with adaptation costs rising nonlinearly and facing hard limits.",
+      "belief_origin": "The belief that adaptation is cheaper stems from several sources: (1) early economic models (1990s) that underestimated climate damages and overestimated mitigation costs; (2) a focus on near-term, local adaptation measures (e.g., sea walls) that appear cheaper than global energy system transformation; (3) motivated messaging by fossil fuel interests and libertarian think tanks promoting adaptation-only strategies; (4) the psychological and political appeal of deferred, localized costs over immediate, systemic change.",
+      "dispute_credibility": 95.0,
+      "note": "The claim is not supported by current scientific and economic consensus. While adaptation is necessary and cost-effective at the margins, it cannot substitute for mitigation at the global scale without incurring catastrophic damages."
+    },
+    "dossier": {
+      "claim_id": 6,
+      "queries": [
+        "cost of adapting to climate change vs preventing it",
+        "is it cheaper to adapt to global warming or prevent it",
+        "adapting to global warming cheaper than preventing it debunked",
+        "mitigation vs adaptation climate change cost effectiveness",
+        "Adapting to global warming is cheaper than preventing it debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:57:36.356699+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.wellington.com/en/insights/climate-adaptation-may-cost-trillions",
+          "title": "Climate adaptation may cost trillions | Wellington Management",
+          "tier": "C",
+          "text": "Climate adaptation may cost trillions | Wellington Management Innovation Climate Climate tech Climate Strategy Climate Strategy Equity Article Climate adaptation may cost trillions. Is your portfolio ready? Multiple authors jpLbl 6 min read 2025-12-31 Archived info Archived pieces remain available on the site. Please consider the publish date while reading these older pieces. The views expressed are those of the authors at the time of writing. Other teams may hold different views and make different investment decisions. The value of your investment may become worth more or less than at the time of original investment. While any third-party data used is considered reliable, its accuracy is not guaranteed. For professional, institutional, or accredited investors only. View More Share Share email Email link Get link print Print Print Share this page close Copy Key points Spending on climate adaptation and protection from extreme weather events is projected to exceed mitigation spending, resulting in a larger investment opportunity set. The more the world delays or underfunds mitigating the low-carbon transition, the more money will be needed for climate and extreme weather resilience. Scientific evidence of accelerating climate change, inadequate climate impact modeling, and increasing health and safety risks are pulling forward the need for adaptation investments. Companies across a range of industries are innovating on solutions that help the world build resilience to chronic and acute climate and extreme weather risks. View More Many large asset owners have begun to incorporate energy-transition risks and opportunities into their portfolio designs. Some have even developed proprietary frameworks for mitigating emissions. While this exposure may lead allocators to assume that the low-carbon transition comprises a larger investment opportunity set than climate adaptation and resilience to extreme weather events, there is compelling evidence to the contrary. In this paper, we explain why adaptation will likely cost much more than mitigation (and be even higher than current estimates), detail where spending will likely be highest, and suggest ways to invest in this growing opportunity. A recent study projects that by 2050, spending on building resilience to damaging weather extremes will exceed transition spending sixfold, with US$38 trillion needed to tackle the effects of “committed” climate damages, compared to estimated mitigation costs of US$6 trillion. 1 (Committed damages refer to the effects of climate change that are “baked in” and impossible to mitigate in the medium term because warming GHG emissions remain in the atmosphere for extended periods.) Looking at some recent figures, in 2024, US investment in renewable energy, including grid hardening, storage, and efficiency, is US$300 billion. 2 In comparison, insured losses from hurricanes Helene and Milton, just two of the 11 named storms in the 2024 Atlantic hurricane season, are estimated at between US$35 and US$55 billion. 3 Broadening the lens, the total insured cost of climate and weather disasters in the US in 2023 was US$95 billion, and 2024 is likely to exceed that. 4 Trade-off between mitigation and adaptation Empirical data aside, it is intuitive that adapting to deadly and damaging extreme weather events or climate-related shifts will be more costly than transitioning to a lower-carbon economy. Innovation associated with transition spending scales over time, becoming more productive at a lower cost. Physical damages from climate change are not more efficient over time, but rather become more costly as inflation increases the value of affected assets, including infrastructure, real estate, and personal property. 5 Our work with climate scientists at Woodwell Climate Research Center and the MIT Center for Sustainability Science and Strategy suggests that the already significant costs of adaptation will increase further if mitigation is delayed, underfunded, or ineffective. In other words, prolonged inaction to decarbonize the economy will exacerbate climate and extreme weather-driven damages, increase associated costs, and further the need for investment in adaptation and resilience. We believe this only strengthens the need, and investment case, for adaptation solutions longer term. ↓ Mitigation spend = ↑ Adaptation spend Why the world will spend more on adaptation than mitigation Scientists and economists likely underestimate the need for investment in adaptation and resilience for two primary reasons: Climate change is accelerating faster than anticipated. Current data and models are unable to accurately assess interconnectivity of climate variables. Climate change is accelerating Climate change is outpacing scientific projections. The first 12-month period to exceed an average of 1.5°C was February 2023 – January 2024. 6 This is significantly sooner than the IPCC’s recommended scenarios, which project warming to 1.5°C by 2035. 7 In our view, this acceleration means that required spending on adaptation will likely exceed expectations in climate action plans that assume net-zero emissions by 2050: The world is simply not on a path to achieve that. Current data and models underestimate the impacts Compounding the acceleration problem, existing data and models likely underestimate the scope and complexity of interactions among climate variables — from socioeconomic dynamics like climate and natural-disaster-driven migration to “tipping points” like Amazon desertification, which has never occurred and only be determined via proxy data, making it difficult to estimate with precision. These factors are material to the scale of global climate damage, yet current models and projections cannot capture them — or discount the costs to adapt to them. View More Public health and safety risks of climate change The US Centers for Disease Control and Prevention (CDC) cite a long list of health risks from temperature and precipitation e",
+          "sha256_10": "f68bf2abcd",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.eea.europa.eu/en/analysis/publications/assessing-the-costs-and-benefits-of-climate-change-adaptation",
+          "title": "Assessing the costs and benefits of climate change adaptation | Publications | European Environment Agency (EEA)",
+          "tier": "C",
+          "text": "Assessing the costs and benefits of climate change adaptation | Publications | European Environment Agency (EEA) Skip to main content Skip to navigation Skip to footer Assessing the costs and benefits of climate change adaptation Briefing Published 03 Mar 2023 Modified 12 Aug 2025 Image Dilek Durdu, Well with Nature /EEA Share Climate change is happening. To reduce its economic impact, adaptation and mitigation actions are urgently needed. Decision-makers need to understand their benefits and costs compared to not acting at all. This briefing summarises the main assessment concepts, key methods and related challenges and constraints, and provides practical examples of approaches relevant to the EU. Key messages Lack of adaptation action is costly. Despite ongoing mitigation and adaptation efforts, economic losses from weather and climate-related extremes in the EU reached over half a trillion euros between 1980 and 2021. This signals an urgent need to speed up the implementation of adaptation measures. Adaptation actions are cost-efficient when the benefit-cost ratio exceeds 1.5. Measures resulting in a lower ratio require careful consideration because of the uncertainty of their economic costs and benefits. Assessing the benefits of adaptation measures requires taking into account not only the reduced impact of natural hazards but also their contribution to overall economic development. Assessments also need to consider ancillary benefits to biodiversity, air quality, water management, greenhouse gas emission reductions, and health and well-being. Assessing the benefits and costs of adaptation at the adaptation measures programme level enables the combined effects of such measures to be systemically evaluated. This is not always possible when assessing the benefits and costs of individual actions. The quality and quantity of national-level data on yearly adaptation budgets, costs of measures in adaptation plans and resources used for adaptation have improved in recent years. However, current data do not allow for a systemic assessment of all programmes of measures affecting a given sector or area. This emphasises the need for consistent data on the economic aspects of adaptation. Current knowledge does not allow easy comparison between the costs and benefits of adaptive actions across various economic sectors. This indicates a need for methodological improvements in benefit-cost analysis. Why measure the benefits and costs of adaptation? Climatic conditions are rapidly changing. With this in mind, there is an increasing need for adaptation — yet the resources available to decision-makers are limited. This means that better understanding is needed around the costs and benefits of adaptive actions — and the costs of adaptation compared to the costs of failing to take action. Gaining this understanding is challenging. One problem is limited access to information on public budgets and adaptation expenditure at national and subnational levels (Valverde et al., 2022). Another has to do with difficulties in calculating the economic, social and environmental impacts of climate change (IPCC, 2022). The EEA uses information from reinsurance companies to estimate the economic impacts of climate change. According to these data, the total economic losses from weather- and climate-related events between 1980 and 2021 amounted to more than EUR 560 billion (based on euro values in 2021) in the 27 EU Member States (EU-27). Between only one quarter and one third of these losses were insured (EEA, 2022b). The scale of these losses means that adaptation efforts must be ramped up. Since adaptation investments are primarily publicly funded, the costs of adaptation programmes and their resulting benefits — compared to the costs of doing nothing — must be carefully considered to justify spending and channel resources most efficiently. It is also important to establish methods and gather data to better understand whether investing in adaptation helps reduce economic losses from weather and climate extremes. Defining costs of inaction and costs and benefits of adaptation action: key parameters for assessing adaptation effectiveness When assessing the economic aspects of adaptation actions, three parameters should be considered and compared in particular: the cost of inaction, the cost of adaptation and the (additional) benefits of adaptation. The cost of inaction to prevent losses and damage is the total economic cost of climate change in the absence of planned adaptation — with or without mitigation measures (see Figure 1) (Nicklin et al., 2019). Essentially, it is the ‘damages that will result from allowing climate change to continue unabated’ (Ackerman and Stanton, 2006). The estimated losses from weather- and climate-related events can act as an initial proxy for the cost of not taking action to prevent losses and damage, both for the past (EEA, 2022b) and modelled for the future (e.g. the Joint Research Centre’s Peseta IV project (2020)). The cost of adaptation is the total expenditure dedicated to adaptation. Sometimes the cost of adaptation is defined as the total investment needs, which refers to the level of investment required to implement all the measures described in a given adaptation plan (national, subnational, sectoral or other). Actual spending consists of the expenditure mobilised for adaptation measures and tracked and categorised accordingly by governments, either annually or cumulatively since the beginning of the planning period. Planned expenditure is those budgets that governments have already committed to mobilising to comply with the adaptation plan but have not yet disbursed. The benefits of adaptation are commonly assessed by calculating avoided losses, i.e. considering the avoided direct and indirect damage to infrastructure and assets and the avoided deaths and well-being losses. They can also capture the effects on the local economy and the ancillary impacts of adaptation. These in",
+          "sha256_10": "b98c46b9ce",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/RainforestUS/posts/cost-of-not-adapting-to-climate-change-would-be-at-least-five-times-higher/10158578728482355",
+          "title": "Cost of not adapting to climate change would be at least ...",
+          "tier": "C",
+          "text": "Cost of not adapting to climate... - Rainforest Foundation US",
+          "sha256_10": "d2579d33f6",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://vitalsigns.edf.org/story/fighting-climate-change-costs-far-less-doing-nothing",
+          "title": "Fighting climate change costs far less than doing nothing - Vital Signs",
+          "tier": "C",
+          "text": "Fighting climate change costs far less than doing nothing Skip to main content Search Search Vanessa Glavinskas 3 minute read Fighting climate change costs far less than doing nothing Published: June 12, 2024 Without action to slow global warming, the economic damage caused by climate change is projected to cost $38 trillion dollars a year. “That’s like buying every property in New York City nine times over,” says Juan Pablo Hoffmaister, an expert in climate finance at Environmental Defense Fund. But it doesn’t have to be this way. Scientists say we can still keep global average temperatures from climbing to catastrophic levels if we cut greenhouse gas emissions significantly by 2030. “Prevention is always cheaper than the cure,” Hoffmaister says. The Shilong Village in China saw massive flooding in June of this year. Without action to slow global warming, the economic damage caused by climate change is projected to cost the world $38 trillion dollars a year. ( Getty ) That requires considerable investment in efforts to slash pollution while ramping up renewable energy and other climate change fighting measures. And, so far, we haven’t done enough. According to experts at the United Nations, world leaders need to mobilize at least $2.4 trillion just to help the most vulnerable nations adapt to a warming world. Much more is needed to fight all the effects and pump the brakes on climate change. Here’s what to know. Why do we need so much money? Investing in forest preservation is a vital part of the effort to slow global warming. Soil samples, like the ones being taken here in a forest in northern Thailand, are key to understanding forest health. ( Getty ) Fighting climate change requires multiple things to happen, fast. For example, money is needed to fund renewable energy projects that can produce electricity without emitting carbon dioxide. It’s also needed to preserve and restore the world’s forests, which capture large amounts of carbon. In hurricane- and flood-prone areas, funding is needed for things like early warning systems that can help residents prepare and minimize damage. Where will the money come from? That’s the trillion-dollar question. Some will come from governments. Infrastructure, like building seawalls to protect coastal areas from flooding, for example, needs to be publicly funded. But it will also come from private finance, such as corporate investments in renewable energy, energy efficiency, institutional investors, venture capital and private equity funds focused on clean technology, as well as alternative sources, like carbon markets and emissions trading programs . The United Nations is also making resources accessible to developing countries, including a new \"loss and damage\" fund that provides direct, global financial support to countries and communities struggling with the effects of climate change. Funding for climate solutions can also come in the form of debt forgiveness. Belize, for example, is in talks to have its debt forgiven in exchange for funding natural climate solutions in the country. “Every country has competing priorities that put a strain on resources,” Hoffmaister says. “But we have to remind ourselves that the impacts of climate change are not limited to national borders, and increasing resilience in other countries helps all of us.” As governments fight climate change, will taxes go up? While some actions require public financing, there are ways to minimize the burden on citizens, Hoffmaister says. Fees on large financial transactions — for example, over a million dollars — can be used to raise money to fight climate change. “And many governments are encouraging private sector investment,” says Hoffmaister. For example, Barbados, an island nation that’s very vulnerable to climate disasters, is setting up a bank to finance green projects locally. What roadblocks are holding up funds? Getting countries to agree on ways to make resources available remains a problem, as some leaders want money to flow directly from wealthy countries to poorer countries, while others advocate for making resources available from new sources, like private capital. \"Also, some leaders want to keep the target amount that the world needs to a formal figure earmarked to help nations most affected by climate change,\" says Hoffmaister, who helped to negotiate the Paris Agreement. \"Others consider 'climate finance' to be all the different financial flows that could help contribute to a lower-emission planet. Right now, there’s no globally recognized definition, which is why estimates of how much money is needed vary widely.\" At the same time, there's a question as to which countries should bear primary responsibility for coming up with the money. Pakistan contributes less than 1% of the global greenhouse gases driving climate change, yet has already suffered devastating — and costly — floods linked to a warming world. ( Getty ) In 2022, catastrophic flooding in Pakistan, linked to climate change, affected 33 million people, despite the fact that Pakistan contributes less than 1% of the global greenhouse gases driving climate change. It highlighted the need for a fair approach to climate finance, recognizing that some countries have contributed more to the problem than others. “The international community faces a challenging debate,” says Hoffmaister. “But consensus and cooperation is urgently needed. Millions of people will suffer if we wait for the courts to settle it.” What happens if we don't raise this money? If we don’t invest in fighting climate change now, we will leave future generations with a climate that’s not habitable, says Hoffmaister. That's a cost far greater than any dollar amount. Why is the UN’s next climate conference, COP29, so crucial? This fall, world leaders are gathering in Azerbaijan for the annual U.N. climate conference, COP29, where many meetings will focus on how much money is needed and where it will come from. Once a figure is decided — wh",
+          "sha256_10": "ca5b0eb057",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/changemyview/comments/3v0cs1/cmv_we_cannot_stop_climate_change_we_can_only",
+          "title": "CMV: We cannot stop climate change, we can only hope to adapt to it.",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.myclimate.org/en/information/news-press/news/newsdetail/study-climate-protection-six-times-cheaper-than-inaction",
+          "title": "Study: climate protection six times cheaper than inaction",
+          "tier": "C",
+          "text": "Study: climate protection six times cheaper than inaction myclimate Information News & Press 31 May 2024 Study: climate protection six times cheaper than inaction A study recently published in the journal Nature investigated the specific effects of global warming on the economy for the first time, taking into account chain reactions and quantifying the enormous economic damage. If we take action today and meet the two-degree target, the cost of climate protection measures will be six times cheaper than doing nothing. Otherwise, we face the risks of a 60-per cent economic loss around 2050. We need to plot the course today. Phrases such as “we need to abandon the fight against global warming”, “the money would be better spent on future adaptation” and even “climate change offers more economic opportunities than risks” have become more frequent of late. A large-scale study in the journal Nature has now shown just how wrong this thinking is. Low levels in inland waters disrupting cargo traffic, heat waves impairing productivity, lower agricultural yields and disrupted supply chains – these are just some of the effects of climate change predicted to impact the global economy. And these forecasts are not off in the distant future, they are set to manifest within the next 25 years. The study concludes that we can expect the global economy to experience an average loss of income of 19 per cent, dwarfing all previous economic crises. The researchers themselves warn that the effects could be even more severe, with uncertainty meaning some climate variables could not be taken into account. For the study, the researchers examined the effect of global warming on the global economy in two scenarios – one in which we make the efforts required to meet the 2-degree target, and one in which the planet warms by 4.8 degrees by 2100. Climate justice The impact of both models is particularly hard on the people who contribute the least to the climate crisis and who have the lowest per capita income. The countries that are least responsible for climate change and have the least resources for adaptation will suffer the most. Economic climate damage in scenario 1 (climate damages RCP2.6/2-degree target) and scenario 2 (climate damages RCP8.5/4.8 degrees), compared to the costs of damage mitigation. Fig. and rights Nature The damage forecast up to 2050 is unavoidable even in the 2-degree scenario, that is, if CO2 emissions were reduced immediately. This is due to the amount of climate-damaging emissions already in the atmosphere. After 2050, however, the paths diverge dramatically. If the 2-degree target is met, economic losses will stabilise and the authors of the study even predict a slight recovery from 2100. However, without drastic measures, scenario 2 will come into effect, with a temperature increase of 4.8 degrees. This is where the damage becomes catastrophic, with an economic loss of around 60 per cent and an impact on the economy more than three times as severe. The authors of the study calculate that the cost of climate protection for a two-degree path would be six times lower than the cost of the damage. There’s a price to pay for doing nothing, which researchers estimate will be around USD 6 trillion per year. What can we do? The study shows the urgency of taking immediate action to meet the 2-degree target and limit the damage. It is now up to us to decide which emissions pathway we take. The study recommends massive preparations for the consequences of climate change and reducing greenhouse emissions as quickly as possible. myclimate advises companies on measures to help them assume responsibility, act economically and make preparations with an eye to the future. These measures include: Starting on a corporate reduction path as quickly as possible: For companies, reducing emissions in their own value chains is an absolute must. A climate strategy offers the most comprehensive approach here. Financing climate protection projects Under the principle of Beyond Value Chain Mitigation (BVCM) , measures with a long-term effect must be paired with investments in climate protection projects that take immediate effect, thus bridging the time until the reduction target is reached. Ensuring climate justice: : Financial support for climate protection projects transfers money and other forms of assistance to the regions most affected by the effects of the climate crisis, which often lack the necessary resources. Many climate protection projects help mitigate the effects of climate change on the ground. Preparing companies for climate change: By 2050, companies will be confronted with the clear effects of global warming. They can start by using existing CSRD data , for example, to prepare and take advantage of business opportunities while minimising risks. Do you need more arguments in favour of corporate climate protection? Here are 10 reasons why climate protection is worthwhile and essential for companies. Source: Study: The economic commitment of climate change , Kotz et al. More News About myclimate Get Active Consulting Education Climate Protection Projects CO₂ Calculators & Donations Information Our Mission Working at myclimate News & Press Events myclimate Partners & Success Stories FAQ Career About us Contact CO₂-Calculators Country Deutschland/Österreich Schweiz Suisse Svizzera Global English Country back Global English Svizzera Suisse Schweiz Deutschland/Österreich myclimate uses cookies to provide you with the best possible service. If you would like to continue browsing, please agree to the use of cookies. Read the data protection provisions for more information. Agreed Our Newsletter",
+          "sha256_10": "0eb9aa6040",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/737107324441723/posts/983744693111317",
+          "title": "Why not prevent climate change if it's cheaper than the cost of ...",
+          "tier": "C",
+          "text": "Christians & Atheists: Exploring The Big Question | If the cost of environmental damage will be SIX times higher than price of preventing Climate Change, why not just do that",
+          "sha256_10": "c28ccc6327",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.un.org/en/climatechange/climate-adaptation",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.quora.com/Is-it-worth-investing-in-adapting-to-climate-change-instead-of-trying-to-prevent-it",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2210670721008295",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://ecologi.com/resources/blog/climate-mitigation-vs-climate-adaptation-definitions-examples-and-key-differences",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.greencarreports.com/news/1117054_nature-study-shows-its-cheaper-to-reduce-global-warming-than-to-adapt-to-it",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skeptics.stackexchange.com/questions/17584/is-the-cost-of-preventing-climate-change-50-times-higher-than-the-cost-of-adapti",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.library.hbs.edu/working-knowledge/tackling-climate-change-will-cost-less-than-we-think",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Adapting to global warming is cheaper than preventing it",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:58:12.823171+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 29016,
+        "output_tokens": 6051
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 304,
+          "output_tokens": 1699
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5607,
+          "output_tokens": 175
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5764,
+          "output_tokens": 1262
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5670,
+          "output_tokens": 624
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5828,
+          "output_tokens": 1021
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5746,
+          "output_tokens": 989
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 97,
+          "output_tokens": 281
+        }
+      ]
+    }
+  }
+}

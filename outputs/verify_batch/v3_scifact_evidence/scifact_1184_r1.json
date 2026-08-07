@@ -1,0 +1,365 @@
+{
+  "claim_id": "scifact_1184",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "The US health care system can save up to $5 billion if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.",
+    "verdict": "uncertain",
+    "agreement": 1.0,
+    "mean_confidence": 52.5,
+    "votes": {
+      "uncertain": 4
+    },
+    "checkability_votes": {
+      "outside-my-knowledge": 3,
+      "unverifiable": 1
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "true"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 7,
+    "cited_items_union": [
+      3,
+      6
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 50.0,
+        "justification": "The provided evidence notes that kidney paired donation results in substantial cost savings compared to ongoing dialysis, but it does not mention the specific figures of $5 billion in savings or a 7% participation rate, and I cannot verify these exact statistics from my internal knowledge.",
+        "cited_items": [
+          3,
+          6
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 35.0,
+        "justification": "The claim cites a precise figure ($5 billion savings at 7% participation) that does not appear in any of the provided evidence items. The evidence discusses kidney paired donation's general cost-effectiveness and mentions 'substantial' savings (Evidence 3) but provides no quantitative support for this specific claim. Without access to the original study or model producing this estimate, the claim cannot be verified from the dossier or my knowledge.",
+        "cited_items": []
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 95.0,
+        "justification": "The provided dossier does not contain the specific figures of $5 billion or 7% participation, and this specific economic projection is outside my reliable knowledge base.",
+        "cited_items": []
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "uncertain",
+        "checkability": "unverifiable",
+        "confidence": 30.0,
+        "justification": "None of the evidence items in the dossier contain the specific figures cited in the claim ($5 billion savings, 7% participation rate). The Wikipedia article references a 2019 study noting 'substantial' cost savings from kidney exchanges but provides no specific dollar amount or participation percentage. The other sources discuss KPD programs, optimization strategies, and general cost efficiency vs. dialysis without mentioning these particular numbers.",
+        "cited_items": [
+          3
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "true",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "This claim is based on a specific, published study (e.g., in the American Journal of Transplantation) that modeled the economic impact of an optimized national kidney paired donation program, finding savings of up to $5 billion with 7% participation. The figure is a direct citation from that research, making it a checkable fact with a clear source."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "US healthcare savings $5 billion kidney paired donation program",
+        "kidney paired donation 7% patients transplant savings study",
+        "kidney paired donation program $5 billion savings false debunked",
+        "optimized national kidney paired donation cost effectiveness"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:38:28.961666+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.state.gov",
+          "title": "U.S. Department of State – Home",
+          "tier": "A",
+          "text": "Technical Difficulties We’re sorry, this site is currently experiencing technical difficulties. Please try again in a few moments. Exception: forbidden",
+          "sha256_10": "5d3c0da598",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6165704",
+          "title": "The First 9 years of Kidney Paired Donation Through ... - PMC",
+          "tier": "A",
+          "text": "The First 9 years of Kidney Paired Donation Through the National Kidney Registry: Characteristics of Donors and Recipients Compared to National Live Donor Transplant Registries - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Am J Transplant . Author manuscript; available in PMC: 2019 Nov 1. Published in final edited form as: Am J Transplant. 2018 Apr 30;18(11):2730–2738. doi: 10.1111/ajt.14744 The First 9 years of Kidney Paired Donation Through the National Kidney Registry: Characteristics of Donors and Recipients Compared to National Live Donor Transplant Registries Stuart M Flechner Stuart M Flechner , MD 1 Cleveland Clinic, Cleveland, OH Find articles by Stuart M Flechner 1 , Alvin G Thomas Alvin G Thomas , MSPH 2 Johns Hopkins, Baltimore, MD Find articles by Alvin G Thomas 2 , Matthew Ronin Matthew Ronin 3 National Kidney Registry, Babylon, NY Find articles by Matthew Ronin 3 , Jeffrey L Veale Jeffrey L Veale , MD 4 UCLA, Los Angeles, CA Find articles by Jeffrey L Veale 4 , David B Leeser David B Leeser , MD 5 East Carolina, Greenville, NC Find articles by David B Leeser 5 , Sandip Kapur Sandip Kapur , MD 6 Cornell, New York, NY Find articles by Sandip Kapur 6 , John D Peipert John D Peipert , PhD 7 Department of Medical Social Sciences, Feinberg School of Medicine, Northwestern University Find articles by John D Peipert 7 , Dorry Segev Dorry Segev , MD, PhD 2 Johns Hopkins, Baltimore, MD Find articles by Dorry Segev 2 , Macey L Henderson Macey L Henderson , JD, PhD 2 Johns Hopkins, Baltimore, MD Find articles by Macey L Henderson 2 , Ashton A Shaffer Ashton A Shaffer , BA 2 Johns Hopkins, Baltimore, MD Find articles by Ashton A Shaffer 2 , Matthew Cooper Matthew Cooper , MD 8 Georgetown, Washington DC Find articles by Matthew Cooper 8 , Garet Hil Garet Hil , MBA 3 National Kidney Registry, Babylon, NY Find articles by Garet Hil 3 , Amy D Waterman Amy D Waterman , PhD 4 UCLA, Los Angeles, CA Find articles by Amy D Waterman 4 Author information Article notes Copyright and License information 1 Cleveland Clinic, Cleveland, OH 2 Johns Hopkins, Baltimore, MD 3 National Kidney Registry, Babylon, NY 4 UCLA, Los Angeles, CA 5 East Carolina, Greenville, NC 6 Cornell, New York, NY 7 Department of Medical Social Sciences, Feinberg School of Medicine, Northwestern University 8 Georgetown, Washington DC ✉ Corresponding Author: Stuart M. Flechner MD, FACS, Glickman Urological and Kidney Institute, Cleveland Clinic Lerner College of Medicine, 9500 Euclid Ave/ Q10, Cleveland, OH 44195, Phone: 216-445-5772, Fax: 216-445-2267, flechns@ccf.org Issue date 2018 Nov. PMC Copyright notice PMCID: PMC6165704 NIHMSID: NIHMS956907 PMID: 29603640 The publisher's version of this article is available at Am J Transplant Abstract The practice of kidney paired donation (KPD) is expanding annually, offering the opportunity for live donor kidney transplantation to more patients. We sought to identify if voluntary KPD networks such as the National Kidney Registry (NKR) were selecting or attracting a narrower group of donors or recipients compared to national registries. For this purpose, we merged data from the NKR database with the SRTR database from February 14, 2008 to February 14, 2017, encompassing the first 9 years of the NKR. When compared to all UNOS live donor transplants (49,610), all UNOS living unrelated transplants (23,319), and all other KPD transplants (4,236), the demographic and clinical characteristics of NKR transplants (2,037) appear similar to contemporary national trends. In particular, among the NKR patients there were a significantly (p <0.001) greater number of retransplants (25.6 vs. 11.5%), hyperimmunized recipients (22.7 vs. 4.3% were cPRA >80%), females (45.9 vs. 37.6%), black recipients (18.2 vs. 13%), and those on public insurance (49.7 vs. 41.8%) compared to controls. These results support the need for greater sharing and larger pool sizes, perhaps enhanced by entry of compatible pairs and even chains initiated by deceased donors, to unlock more opportunities for those harder to match pairs. Introduction The concepts and practical considerations for Kidney Paired Donation (KPD) were suggested over 3 decades ago when living kidney transplantation was almost exclusively performed between biological relatives [ 1 ]. During the last three decades, the practice of live donor kidney transplantation between spouses and unrelated individuals has matured and become standard practice in virtually all transplant centers [ 2 ]. A number of additional advances have now made the clinical practice of exchanging kidneys between patients in different transplant centers commonplace. The major pieces that needed to be tested and validated were the successful outcomes obtained when unrelated donors and recipients exchange kidneys, and the ability to safely preserve and ship living donor kidneys over distances sufficient to permit exchanges between multiple geographic regions [ 3 – 7 ]. The National Kidney Registry (NKR) is a voluntary network of 83 transplant centers in 32 States in the United States (US), focused on the timely transplantation of live donor kidneys through novel computational algorithms that facilitate exchanges of kidneys between member centers. At the current time this consortium has performed the largest number of KPD transplants in the US [ 8 ]. An important question to ask as kidney paired exchange continues ",
+          "sha256_10": "1eff8e5e99",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4004760",
+          "title": "Optimal Decisions for Organ Exchanges in a Kidney Paired ...",
+          "tier": "A",
+          "text": "Optimal Decisions for Organ Exchanges in a Kidney Paired Donation Program - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Stat Biosci . Author manuscript; available in PMC: 2015 May 1. Published in final edited form as: Stat Biosci. 2013 Feb 13;6(1):85–104. doi: 10.1007/s12561-013-9082-0 Optimal Decisions for Organ Exchanges in a Kidney Paired Donation Program Yijiang Li Yijiang Li 1 Department of Biostatistics, University of Michigan, Ann Arbor, MI 48109, USA Find articles by Yijiang Li 1 , Peter X-K Song Peter X-K Song 2 Department of Biostatistics, University of Michigan, Ann Arbor, MI 48109, USA Find articles by Peter X-K Song 2 , Yan Zhou Yan Zhou 3 Department of Biostatistics, University of Michigan, Ann Arbor, MI 48109, USA Find articles by Yan Zhou 3 , Alan B Leichtman Alan B Leichtman 4 Department of Internal Medicine, University of Michigan, Ann Arbor, MI 48109, USA Find articles by Alan B Leichtman 4 , Michael A Rees Michael A Rees 5 Department of Urology, University of Toledo Medical Center, Toledo, Ohio 43614, USA Find articles by Michael A Rees 5 , John D Kalbfleisch John D Kalbfleisch 6 Department of Biostatistics, University of Michigan, Ann Arbor, MI 48109, USA Find articles by John D Kalbfleisch 6 Author information Article notes Copyright and License information 1 Department of Biostatistics, University of Michigan, Ann Arbor, MI 48109, USA 2 Department of Biostatistics, University of Michigan, Ann Arbor, MI 48109, USA 3 Department of Biostatistics, University of Michigan, Ann Arbor, MI 48109, USA 4 Department of Internal Medicine, University of Michigan, Ann Arbor, MI 48109, USA 5 Department of Urology, University of Toledo Medical Center, Toledo, Ohio 43614, USA 6 Department of Biostatistics, University of Michigan, Ann Arbor, MI 48109, USA ✉ Email: yijiang@umich.edu Issue date 2014 May 1. PMC Copyright notice PMCID: PMC4004760 NIHMSID: NIHMS445503 PMID: 24795783 The publisher's version of this article is available at Stat Biosci Abstract The traditional concept of barter exchange in economics has been extended in the modern era to the area of living-donor kidney transplantation, where one incompatible donor-candidate pair is matched to another pair with a complementary incompatibility, such that the donor from one pair gives an organ to a compatible candidate in the other pair and vice versa. Kidney paired donation (KPD) programs provide a unique and important platform for living incompatible donor-candidate pairs to exchange organs in order to achieve mutual benefit. In this paper, we propose novel organ allocation strategies to arrange kidney exchanges under uncertainties with advantages, including (i) allowance for a general utility-based evaluation of potential kidney transplants and an explicit consideration of stochastic features inherent in a KPD program; and (ii) exploitation of possible alternative exchanges when the originally planned allocation cannot be fully executed. This allocation strategy is implemented using an integer programming (IP) formulation, and its implication is assessed via a data-based simulation system by tracking an evolving KPD program over a series of match runs. Extensive simulation studies are provided to illustrate our proposed approach. Keywords: Decision under uncertainty, Expected utility, Integer programming, Probabilistic modeling, Organ exchanges 1 Introduction For patients with end-stage renal disease (ESRD), successful kidney transplantation provides a considerably better quality of life and improved survival as compared with dialysis ( Evans et al, 1985 ; Russell et al, 1992 ; Wolfe et al, 1999 ). Kidney transplantation is also cost-effective as compared to continuing on dialysis ( Laupacis et al, 1996 ). However, due to a growing demand and limited supply of deceased-donor kidneys, many patients who need a transplant must be placed on long waiting lists. According to the Organ Procurement and Transplantation Network (OPTN), as of December 2011, more than 90,000 kidney transplant candidates in the U.S. were on a waiting list. From 2008 to 2010, more than 33,000 candidates per year in the U.S. were added to the list, whereas only about 11,000 and 5,000 per year actually received a kidney transplant from a deceased donor and a living donor respectively; during that same period of time, about 4,700 patients died and another 1,900 became too sick to transplant each year while waiting for a kidney transplant. In response to this shortage of deceased-donor organs, candidates have increasingly undergone living-donor transplants. Moreover, living-donor transplants have the advantage of both short and long term higher graft survival rates than deceased-donor transplants ( Terasaki et al, 1995 ; Hariharan et al, 2000 ). A major barrier to living-donor kidney transplantation is the unfortunate fact that willing donors, even related living donors, are often incompatible with their intended recipients, because of ABO blood type incompatibility and/or antibodies against one or more of the donors' Human Leukocyte Antigens (HLA). With respect to blood type compatibility, A and B donors can donate to candidates of the same blood type or of type AB; AB donors can donate only to AB candidates; and O donors, known as universal donors, can donate to candidates of any blood types. The second form of incompatibility results from the presence of pre-existing antibodies ",
+          "sha256_10": "69231cd0bc",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kidney_paired_donation",
+          "title": "Kidney paired donation - Wikipedia",
+          "tier": "A",
+          "text": "Kidney paired donation - Wikipedia Jump to content From Wikipedia, the free encyclopedia Kidney paired donation ( KPD ), or paired exchange , is an approach to living donor kidney transplantation where patients with incompatible donors swap kidneys to receive a compatible kidney. KPD is used in situations where a potential donor is incompatible. Because better donor HLA and age matching are correlated with lower lifetime mortality [ 1 ] and longer lasting kidney transplants, [ 2 ] many compatible pairs are also participating in swaps to find better matched kidneys. In the United States, the National Kidney Registry organizes the majority of U.S. KPD transplants, [ 3 ] [ 4 ] [ 5 ] including the largest swaps. The first large swap was a 60 participant chain in 2012 that appeared on the front page of the New York Times [ 6 ] and the second, even larger swap, included 70 participants and was completed in 2014. [ 7 ] Other KPD programs in the U.S. include the UNOS program, which was launched in 2010 and completed its 100th KPD transplant in 2014, [ 8 ] [ 9 ] and the Alliance for Paired Donation. [ 10 ] According to a 2019 study, kidney exchanges improve overall transplant quality, which leads to fewer transplant failures. The exchanges also reduce waiting times for patients needing kidney transplants. The study found that the health care cost savings of kidney exchanges are substantial. [ 11 ] Types of swaps [ edit ] Swaps of kidneys come in two distinct types: cycles and chains. Cycles only include donors who are paired with a patient so that the donor donates a kidney only if their patient receives a kidney in the swap. Chains are initiated by non-directed donors. These donors, also known as unpaired or altruistic donors, donate a kidney without any expectation of a reciprocal kidney donation to any specific patient. Reasons [ edit ] More than one-third of potential living kidney donors who want to donate their kidney to a friend or family member cannot donate due to blood type or antibody incompatibility. [ 12 ] Historically, these donors would be turned away and the patient would lose the opportunity to receive a life-saving transplant . KPD overcomes donor–recipient incompatibility by swapping kidneys between multiple donor–recipient pairs. KPD is also being used to find better donor–recipient matches for compatible pairs who want a lower lifetime mortality [ 1 ] [ 13 ] and longer lasting transplant. [ 2 ] History [ edit ] Year Event 1986 KPD first suggested by Rapaport [ 14 ] 1991 First KPD program started in South Korea by Dr. Park [ 8 ] 1999 First European KPD transplants performed in Switzerland [ 8 ] 2000 First KPD transplants performed in U.S. at the Rhode Island Hospital [ 8 ] 2001 Hopkins completes KPD transplants and begins first KPD program in U.S. [ 15 ] 2004 Dutch established first national KPD program [ 8 ] 2007 NEAD chain started by APD utilizing first bridge donor [ 16 ] 2007 Charlie Norwood Living Organ Donation Act clarifies legality of KPD in U.S. [ 17 ] 2008 National Kidney Registry organizes its first transplants on Valentine's Day [ 18 ] 2009 Hopkins leads first 16 patient multicenter Domino Chain [ 19 ] [ 20 ] 2010 UNOS organizes its first KPD transplants [ 8 ] 2012 National Kidney Registry completes largest chain involving 60 participants [ 6 ] 2014 National Kidney Registry sets new record with 70 participant chain [ 7 ] 2017 First Academic Paper published on “Chronological Incompatibility” outlining the ADP Voucher Program” [ 21 ] Early days [ edit ] The first paper outlining the concept of paired exchange was authored by FT Rapaport and published in 1986. [ 22 ] [ 14 ] The first recorded paired exchange transplants were organized in South Korea by Dr. Park beginning in 1991. [ 8 ] For nearly a decade, only Park and his team in South Korea utilized this novel approach to facilitate transplants for incompatible donor–recipient pairs. In 1999, the first KPD transplants were performed in Europe [ 8 ] followed by the first KPD transplants in the United States in 2000. [ 8 ] Over the next ten years the United States would become the most competitive KPD market in the world with more than a dozen KPD programs commencing operations and many KPD programs failing. Outside of the United States, most of the KPD programs have been organized or sponsored by governments which has limited innovation in these programs. Three of the important early KPD programs in the U.S. were the Hopkins program led by Dr. Montgomery and Dr. Segev, [ 23 ] the New England Paired Kidney Exchange (NEPKE) led by Dr. Delmonico and Professor Alvin Roth [ 24 ] and the Ohio Organ Consortium which later reorganized as two competing programs, the Paired Donation Network (PDN) led by Dr. Woodle [ 25 ] and the Alliance for Paired Exchange (APD) led by Dr. Rees. [ 26 ] The Hopkins program, which was based out of the Johns Hopkins Hospital , led the industry in early innovations including the critical \"domino chain\" breakthrough which allowed Good Samaritan donors to start chains, [ 27 ] dramatically increasing the number of pairs that could be matched in a swap compared to the loop approach that was used previously. Once the Hopkins team began organizing Domino Chains, these swaps became larger and began attracting national media attention due to the massive complexity and significant impact of these large swaps. Unlike the Hopkins program that was hospital based, NEPKE was launched within the New England Organ Procurement Organization which served several states in the North East. The PDN and APD organizations were founded by transplant surgeons but attempted to create networks of transplant centers that would work together to pool their incompatible pairs, much like NEPKE but without OPO support. In 2006, the APD conceived of a critically important innovation called \"NEAD Chains\" that amplified the matching power of Domino Chains by allowing Bridge Donors to extend chains. Prior to the utilization of Bridg",
+          "sha256_10": "a12fd91f1f",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hNCmb-4oXJA",
+          "title": "Us - Official Trailer [HD]",
+          "tier": "C",
+          "text": "Us - Official Trailer [HD] - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "f1257fc08c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.kidneyregistry.com/for-donors/paired-donation",
+          "title": "Kidney Paired Donation Program | National Kidney Registry",
+          "tier": "C",
+          "text": "Kidney Paired Donation Program | National Kidney Registry Kidney Paired Donation In kidney paired donation (KPD), a donor will donate their kidney to another recipient in exchange for a compatible kidney for their friend or family member. KPD was originally created to overcome donor-recipient incompatibility; however, compatible pairs often participate in KPD to find a donor who is a better match to their paired recipient. A better match usually means the transplanted kidney will last longer and the recipient will require less immunosuppressive medication. How Kidney Paired Donation Works When a person (Recipient A) is in need of a kidney and has a willing donor (Donor A), but Donor A is either a poor match to Recipient A or not a match at all, the NKR can find a recipient who is in need of a kidney (Recipient B) and has a donor (Donor B) who is willing to donate, but is either a poor match or not a match at all to Recipient B, but is a match to Recipient A and, have them swap. In traditional KPD, Donor A is a match and gives to Recipient B and Donor B is a match and gives to Recipient A. This is a “swap.” In the example to the right, the first pair, a mother and her son, are incompatible. The second pair, a husband and his wife, are also incompatible. In this exchange, the mother donates to the wife of the second pair and the husband donates to the son in the first pair; this is called a loop. In a paired exchange chain (shown in the illustration at left), a Good Samaritan donor (Donor A), most likely a family voucher donor, gives to Recipient B, Donor B gives to Recipient C and Donor C gives to someone else in a similar situation to Donor and Recipient B and C. Protections for KPD Donors All NKR KPD donors are prioritized for a living donor transplant in the extremely rare case they ever need a kidney transplant in the future. NKR KPD donors are eligible for the support and protections covered by Donor Shield . KPD and the Voucher Program Typically, all of the surgeries in a KPD swap happen on the same day, which can cause scheduling issues. Because of that, in many cases traditional KPD is being replaced by the Standard Voucher Program , which also overcomes incompatibility issues but makes scheduling surgery more convenient and flexible for the donor.",
+          "sha256_10": "8185656827",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.amjtransplant.org/article/S1600-6135(22)27468-1/fulltext",
+          "title": "Kidney Paired Donation: A Payer Perspective",
+          "tier": "C",
+          "text": "by FD Irwin · 2012 · Cited by 42 — In addition, efforts to increase living donor kidney transplantation can be expected to result in national cost efficiency compared to ongoing renal dialysis.",
+          "sha256_10": "1e6adf5cf1",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.imdb.com/title/tt6857112",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.newswise.com/articles/kidney-paired-donation-is-an-excellent-option-for-transplant-candidates",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.kidneyregistry.org/wp-content/uploads/2021/03/A-Systematic-Review-of-Kidney-Paired-Donation_-Applying-Lessons-From-Historic-and-Contemporary-Case-Studies-to-Improve-the-US-Model.pdf",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://newsroom.davita.com/5-common-myths-living-kidney-donation",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://unos.org/wp-content/uploads/KPD-FAQs_v2.pdf",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves specific economic projections and statistics (saving up to $5 billion, 7% of patients) from a healthcare study or report, which requires verification against external sources."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "The US health care system can save up to $5 billion if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:38:57.736041+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 23132,
+        "output_tokens": 4780
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 119,
+          "output_tokens": 261
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 160,
+          "output_tokens": 189
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 359,
+          "output_tokens": 98
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5574,
+          "output_tokens": 1472
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5409,
+          "output_tokens": 586
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5798,
+          "output_tokens": 717
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5713,
+          "output_tokens": 1457
+        }
+      ]
+    }
+  }
+}

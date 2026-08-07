@@ -1,0 +1,394 @@
+{
+  "claim_id": "climatefever_2065",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "Global warming is causing snow to disappear.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "true": 3,
+      "uncertain": 1,
+      "false": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Climate skeptic organizations (e.g., Heartland Institute) and anecdotal social media posts focusing on short-term or regional snowfall events.",
+      "Credible climate scientists and observational data point to significant regional and seasonal variability; some high-latitude and high-altitude areas show stable or increased snowfall due to increased atmospheric moisture. The claim's absolute and universal framing is disputed, not the underlying warming-driven trend.",
+      "Heartland Institute (item 6) argues Northern Hemisphere snow extent is stable or increasing since the 1960s, but this is a low-tier climate-skeptic source contradicted by peer-reviewed research and IPCC consensus.",
+      "The claim is an oversimplification. While warming is causing significant snow declines in many regions, especially in spring and at lower elevations, some high-latitude and high-altitude areas are seeing stable or increased snowfall. The absolute framing of 'disappearing' is not globally accurate."
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptic organizations (e.g., Heartland Institute) and anecdotal social media posts focusing on short-term or regional snowfall events.",
+        "would_settle": "Broad scientific consensus and peer-reviewed studies (e.g., in Nature) confirming long-term, widespread declines in snowpack and snow cover driven by rising global temperatures.",
+        "justification": "Reliable scientific sources and peer-reviewed studies confirm that global warming is driving significant, long-term declines in snowpack and snow cover, validating the core premise of the claim despite some regional or seasonal variability.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Credible climate scientists and observational data point to significant regional and seasonal variability; some high-latitude and high-altitude areas show stable or increased snowfall due to increased atmospheric moisture. The claim's absolute and universal framing is disputed, not the underlying warming-driven trend.",
+        "would_settle": "A comprehensive global assessment of snow cover trends across all regions and seasons, with clear attribution to warming, would settle the universality of the claim.",
+        "justification": "While global warming drives significant snow loss in many regions (especially spring, lower elevations), the claim's absolute framing is contested by evidence of regional variability and non-linear thresholds.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "",
+        "would_settle": "",
+        "justification": "Widespread scientific consensus and observational data, including a major Nature study, confirm that global warming is driving a significant, long-term decline and shrinking of global snowpack and snowfall.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "Heartland Institute (item 6) argues Northern Hemisphere snow extent is stable or increasing since the 1960s, but this is a low-tier climate-skeptic source contradicted by peer-reviewed research and IPCC consensus.",
+        "would_settle": "A more precise claim (e.g., 'global warming is causing significant declines in Northern Hemisphere snowpack, especially in spring and at lower elevations') would be fully settled with high confidence.",
+        "justification": "Multiple reliable sources, including a peer-reviewed Nature study (Dartmouth, 2024) reported by CNN, National Geographic, and University of Minnesota research, confirm that human-caused warming is driving significant long-term declines in snowpack and snow cover across the Northern Hemisphere, particularly in spring and at lower elevations. The IPCC AR6 states this with high confidence. The claim's absolute framing ('disappearing') is a slight oversimplification—some high-latitude/high-altitude regions show stable or increased snowfall due to greater atmospheric moisture—but the underlying trend is well-established.",
+        "cited_items": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 85.0,
+        "disputed_by": "The claim is an oversimplification. While warming is causing significant snow declines in many regions, especially in spring and at lower elevations, some high-latitude and high-altitude areas are seeing stable or increased snowfall. The absolute framing of 'disappearing' is not globally accurate.",
+        "would_settle": "A global, long-term dataset showing the net change in total annual snowfall mass and snow cover extent, with clear attribution to warming, would settle the precise magnitude and universality of the trend.",
+        "justification": "The claim that global warming is causing snow to 'disappear' is an oversimplification. Evidence [0] and [1] show significant snowpack declines in many regions, but evidence [1] and the dispute map note that warmer air holds more moisture, which can lead to heavier snowstorms in some areas. The dispute map and evidence [6] highlight that the trend is not a uniform global disappearance, with some regions showing stable or increased snow. The absolute framing is therefore false.",
+        "cited_items": [
+          0,
+          1,
+          6
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Robust observational evidence shows a long-term decline in snow cover extent, snow water equivalent, and snowpack duration across many regions of the Northern Hemisphere, particularly in spring and at lower elevations. The IPCC Sixth Assessment Report (AR1) concludes with high confidence that human-induced warming has driven observed decreases in Northern Hemisphere spring snow cover. Multiple studies using satellite data (e.g., from Rutgers Global Snow Lab) and in-situ measurements confirm these trends, linking them directly to rising temperatures and a greater proportion of precipitation falling as rain rather than snow.",
+      "dispute_summary": "The dispute is not that snow is declining in many regions, but that the claim 'snow is disappearing' globally is an oversimplification. Credible climate scientists and observational data point to significant regional and seasonal variability. Some high-latitude and high-altitude areas have seen stable or even increased snowfall due to increased atmospheric moisture in a warmer world (e.g., parts of East Antarctica, high elevations in Greenland). A 2018 study in Nature (by Mankin et al.) showed that snow loss is highly non-linear and threshold-dependent, with little loss until a region warms past a certain point. The dispute centers on the absolute and universal framing of the claim, not the underlying warming-driven trend.",
+      "belief_origin": "The belief originates from a valid but simplified communication of complex climate science. High-profile media reporting and advocacy often compress the nuanced scientific finding ('a statistically significant long-term decline in spring snow cover extent and snowpack in many regions') into an absolute ('snow is disappearing'). This is reinforced by personal experiences of declining snow in populated, lower-elevation regions and iconic imagery of retreating glaciers. The divergence arises from conflating a dominant global trend with a universal, uniform phenomenon.",
+      "dispute_credibility": 45.0,
+      "note": "The dispute is credible in challenging the absolute and global framing of the claim, as regional exceptions and increased snowfall in some areas are well-documented. However, the overarching trend of warming-driven snow loss is a settled scientific fact, making the dispute a matter of precision and nuance rather than a refutation of the core phenomenon."
+    },
+    "dossier": {
+      "claim_id": 4,
+      "queries": [
+        "global warming snow disappearing",
+        "global warming snowfall trends data",
+        "global warming snow disappearing myth debunked",
+        "is snow disappearing due to climate change fact check",
+        "Global warming is causing snow to disappear. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T22:09:23.908605+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.cnn.com/2024/01/10/climate/snow-loss-northern-hemisphere-study-climate",
+          "title": "Snow is disappearing as the planet warms. A new study shows who’s losing the most | CNN",
+          "tier": "B",
+          "text": "But Wednesday’s study, published by researchers at Dartmouth College in the journal Nature, offers the big picture — climate change has caused significant drops in snow in the world’s north since the 1980s. Areas in the US Southwest and Northeast, as well as in Central and Eastern Europe, have experienced the steepest global warming-related declines of between 10% and 20% per decade. [...] ### CNN values your feedback\n\n# Snow is disappearing as the planet warms. A new study shows who’s losing the most\n\nRachel Ramirez\nA new analysis found a declining trend in snowpack across 82 out of 169 major Northern Hemisphere river basins, including the Colorado River in the US, which winds its way along the state of Utah. [...] Snow also helps prevent wildfires or can reduce their intensity. Unlike rain, which can run off quickly, snow melts slowly over time and can provide a slow and sustained release of water into the soil, making it less likely to ignite and providing less fuel for fires to spread.\n\nHP climate map image.jpg\n\nWorld is dangerously close to a global warming limit as 2023 goes down as hottest on record",
+          "sha256_10": "ca75c0cfaa",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.nationalgeographic.com/environment/article/climate-change-warming-winter-snow-weather",
+          "title": "You're not imagining it—winters are getting warmer | National Geographic",
+          "tier": "C",
+          "text": "You're not imagining it—winters are getting warmer | National Geographic As the climate warms, precipitation is more commonly falling as cold winter rain, like the drenched Manhattan street seen here. Snowstorms, however, are packing a bigger punch. Photograph by Charly Triballeau, AFP/Getty Images ENVIRONMENT You're not imagining it—winters are getting warmer Declines in snowfall will have consequences for life across the planet, from increased potential for wildfires to rising water insecurity. By Melissa Hobson Last updated February 28, 2024 Winter might conjure thoughts of sledding and snowball fights. But this might not be the case for much longer. Throughout the U.S., record high temperatures made February feel like summer and offered a glimpse of what winters might look like more in the coming decades. As the planet heats up, winter is warming faster than any other season in the U.S., and winter precipitation is more commonly falling as raindrops than snow. (Life in an icy inferno) This affects everything from the freshwater available in spring and summer to the risk of wildfires and survival of some species. Without major changes to curb climate change, the cost of adaptation will be phenomenal. ( The biomimicry innovations inspired by Earth’s colder climes) Less snowy winters Increasing temperatures—2023 was the hottest year on record —are making winters balmy. A new Nature study confirms climate change has shrunk the Northern Hemisphere’s snowpacks since the 1980s, while California’s first snow this season was only 7.5 inches: 25 percent of the historical average. “Globally, snowfall events have been decreasing because temperatures are going up,” says Liz Bentley, chief executive at the Royal Meteorological Society. A warmer world means the likelihood of snow decreases, and “you might have to go higher up a mountain to get snow than you would have done years ago,” she says. If global emissions aren’t curbed, “a large portion of the world will have snow-free winters by 2100,” says Andrew Schwartz, lead scientist at UC Berkeley’s Central Sierra Snow Laboratory . This decrease in snow could become a cause, and not just a symptom, of climate change. Darker, snow-free landscapes absorb more sunlight, further increasing warming. More extreme conditions To create snow, you need moisture and cold air, explains Schwartz. Climate change impacts both because the planet becomes hotter and has more moisture in its atmosphere. “For every degree Celsius the atmosphere warms, it can hold seven percent more water vapor,” says Schwartz. “The wet gets wetter and the dry gets drier,” creating large swings between extremes, says James Screen , climate scientist at University of Exeter . Snowstorms will become less frequent, but when they do happen “we're going to be slammed with snowfall because the air is holding more moisture,” says Schwartz. People might try to use these snow dumps as proof climate change isn't happening, says Schwartz, but “it's a symptom of the larger climate problem.” (Read more about why cold weather doesn't disprove climate change.) Effects on wildlife With precipitation falling as rain instead of snow, and then freezing, reindeer and caribou may struggle to graze on frozen ground. Species with white coats for camouflage—like snowshoe hares and snowy owls —could be at higher risk of predation, while polar bears and Ussurian tube-nosed bats may have fewer options to build their snowy dens. Not every species will be able to adapt or move to snowier climates, “so we’ll see the extinction of some animals,” says Bentley. More severe wildfires As air temperatures warm, trees release water into the atmosphere through a process called evapotranspiration . When there hasn’t been much snow, the soil can’t replace lost moisture, and forests experience more heat stress, making severe wildfires more likely. “When a fire does spark, it runs away as fast as possible and burns as much area as it can,” says Schwartz. Keeping the snowpack on the ground into early summer prevents this—Central Sierra Snow Lab’s biggest winter on record in 2022–23 was followed by a very small fire season. Reduced water security For humans, less snowfall is “problematic because [snow] supplies so much of our water,” says Schwartz . About 1.9 billion people rely on snowpacks and glaciers for drinking water. Snow on the mountains acts like a natural reservoir. As it slowly melts into streams, snow supplies water through spring and summer, whereas rain flows immediately downstream and can be wasted. Infrastructure tends to be designed around water being stored as snow each winter. “It becomes lots more difficult to manage our water when we have these wild swings from year to year,” says Schwartz. What might future winters look like? “The jury's out,” says Bentley. Researchers can make predictions, but there are many uncertainties—particularly with irreversible climate tipping points—and it’s not possible to plan for everything. Less water will impact farmers and create a rift between those relying on agriculture for their livelihoods and communities who need this water to live. There could be mass migration, too. “If the water isn't there, people have to move to where it is,” says Schwartz. It’s vital to measure and understand the effects of a reduced snowpack, says Schwartz, “to make sure we're managing every drop as accurately as possible.” “You can't just magically create snow” on a massive scale, says Screen. Adaptations such as building desalination plants, preparing water systems for more rain, or artificially creating snow for ski resorts will be costly. Ultimately, “we have to stop burning fossil fuels—gas, oil, and coal—and become much more reliant on sustainable energy, transport, food and ways of living,” says Bentley. Notes Screen, “that's obvious but not necessarily easy.” This story originally published on January 17, 2024. Legal Terms of Use Privacy Policy Your US State Privacy Rights Children's Onli",
+          "sha256_10": "c7a16bcfbd",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/OptimistsUnite/comments/1klphau/im_incredibly_worried_about_snow_disappearing_its",
+          "title": "I'm incredibly worried about snow disappearing (it's stupid ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://cse.umn.edu/cege/news/study-explores-impacts-warming-climate-global-snowfall-patterns",
+          "title": "Study explores impacts of a warming climate on global snowfall patterns | Civil, Environmental, and Geo- Engineering | College of Science and Engineering",
+          "tier": "C",
+          "text": "Study explores impacts of a warming climate on global snowfall patterns | Civil, Environmental, and Geo- Engineering | College of Science and Engineering Study explores impacts of a warming climate on global snowfall patterns NASA awarded Ardeshir Ebtehaj $2.9 million to provide the longest and the most accurate satellite record of global snowfall. Ebtehaj is an associate professor and researcher in the Department of Civil, Environmental, and Geo- Engineering (CEGE) at the University of Minnesota. Earth’s snowpack is shrinking, glaciers are losing mass, sea ice is declining, and Greenland is melting at an unprecedented rate. These global losses of ice and snowpack are exacerbated as more precipitation is likely to fall in the form of rain rather than snow. These changes in the cryosphere , the frozen portions of Earth’s system, could have important impacts on future water availability and food resources. Mountain snowmelt contributes to water supplies for almost one-sixth of the world’s population. Climate projections indicate that decreased snowmelt could expose nearly two billion people to a high risk of decreased water supply in the next century. Accurate data on snowfall is needed to understand, predict, and mitigate present and future changes in the cryosphere. One challenge is the lack of an accurate, long-term record of snowfall data. Snowfall is one of the least observed hydrologic variables, especially in remote and high-altitude areas. Ardeshir Ebtehaj, a professor and researcher in the Department of Civil, Environmental, and Geo- Engineering (CEGE) at the University of Minnesota and collaborators in the Jet Propulsion Laboratory and Goddard Space Flight Center received $2.9 million from NASA to expand our understanding of the interplay between cryosphere and snowfall in a warming world. The main goal of Ebtehaj’s project, A Multi-Decadal Satellite Snowfall Data Record (MAESTRO), is to provide the longest and the most accurate record of global snowfall using coincident observations from a constellation of microwave satellites and the Cloud Profiling Radar (CPR) on board the CloudSat satellite. The outcomes of this new project will provide new opportunities to explore outstanding scientific questions about the cryosphere. They can lead to a better understanding of how space-time trends in high-latitude snowfall affect worldwide water availability and food security; how observed spatiotemporal changes of global snowpack and glaciers can be due to changes in snowfall, especially in mountainous watersheds; and how we might shrink uncertainties in the mass balance analysis of the Greenland ice sheet and the associated sea level rise. Image source: \" View of Bunsen Peak from a frozen lake (1) \" by YellowstoneNPS is marked with Public Domain Mark 1.0 . snowfall in mountains _____ NASA videos The most detailed and worldwide view of rain and snowfall ever created https://www.youtube.com/watch?v=c2-iquZziPU&t=29s Animation of the orbit paths of the NASA partner satellites of the GPM constellation https://www.youtube.com/watch?v=tHXHUc52SAw&t=2s Related news releases Alireza Khani named to the Richard P. Braun CTS Chair in Transportation Engineering Transportation engineers help update standards for bike paths A composite view of two structural engineering students Mihai Marasteanu credits his success to good facilities and good collaborators Two outstanding assistant professors recognized for excellence Share Future students Future undergraduate students Future transfer students Future graduate students Future international students Scholarships and financial aid Beyond the classroom Diversity and Inclusion Opportunities Learn abroad Living Learning Communities Mentor programs Programs for women Research Student groups Current students Information for current students Departments and majors Departments and majors overview Departments Undergraduate majors Graduate programs Integrated Degree Programs Additional degree-granting programs Online learning Academic Advising Academic Advising overview Academic Advising FAQ Academic Advising Blog Appointments Academic support Commencement Drop-ins Four-year plans Honors advising Policies, procedures, and forms Career Services Career Services overview Resumes and cover letters Jobs, internships, and co-ops Interviews and job offers CSE Career Fair Major and career exploration Graduate school Collegiate Life Collegiate Life overview Diversity and Inclusion Opportunities Learn abroad First-Year Experience Mentor programs Programs for women Research Student groups Wellness resources Diversity & Inclusivity Alliance CSE-IT Anderson Student Innovation Labs Alumni Information for alumni Get involved Get engaged with CSE Upcoming events CSE Alumni Society Board Alumni volunteer interest form CSE Mentor Program Honors/Awards Alumni honors and awards Outstanding Achievement Alumni Service Distinguished Leadership Honorary Doctorate Degrees Nobel Laureates Resources Webinars and more for alumni CSE branded clothing International alumni resources Inventing Tomorrow magazine Update your info Give to CSE Why give to CSE? Give online now Contact us Donors Give to CSE CSE giving overview Why give to CSE? Giving priorities CSE Dean's Club Donor stories Impact of giving Ways to give Ways to give to CSE Matching gifts Give online now Contact Us Advancement Office CSE directories Corporate partners Invest in your company and the future Recruit our students Connect with researchers Partner with us K-12 initiatives Diversity initiatives Research news Support us Give to CSE Why give to CSE? CSE priorities Contact us Corporate relations Advancement CSE directories Faculty and staff Information for faculty and staff Administrative Offices Administrative offices overview Office of the Dean Faculty affairs Finance and Operations Human resources Marketing and Communications Advancement Research Graduate Programs Undergraduate programs and student services CSE Committees CSE",
+          "sha256_10": "18f6b634da",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.thecable.ng/fact-check-monthly-snowfall-data-doesnt-annul-global-warming",
+          "title": "FACT CHECK: Monthly snowfall data doesn’t annul global warming",
+          "tier": "C",
+          "text": "FACT CHECK: Monthly snowfall data doesn’t annul global warming Search Advertisement Advertisement Development Cable Fact Check FACT CHECK: Monthly snowfall data doesn’t annul global warming by Lanre Olagunju January 30, 2023 11:34 am Stay connected via Google News A Facebook post has claimed that an increase in snow cover, recorded in the northern hemisphere in November 2022, is adequate evidence to negate climate change . “Global Warming? Northern Hemisphere Snow Cover At 56-Year High,” reads the first line of the Facebook post , which goes on to conclude that in 2022, “November’s snowfall across the Northern Hemisphere was running at rates exceeding a half-a-century average”. A similar post appeared on Zero Hedge website , with the headline, “Global Warming? Northern Hemisphere Snow Cover At 56-Year High” Advertisement The blog post on Zero Hedge used graphical illustrations from the Global Snow Lab and US National Oceanographic and Atmospheric Administration ( NOAA ) , to indicate that the northern hemisphere snow reached about 41 million square kilometres in November, a 56-year high. The histogram graph cited in the blog post actually compared the monthly reading of snow cover in the northern hemisphere since 1967. The analysis covered maximum and minimum values as well as the average. However, does a one-month snow record reflect the trend for average snow extent, or is it sufficient evidence to discredit the global warming trend? Advertisement GLOBAL WARMING The National Aeronautics and Space Administration (NASA) , an independent US agency responsible for the civil space program and research, defines global warming as the long-term heating of the earth’s surface since the pre-industrial period (between 1850 and 1900) due to human activities. NASA explains that the primary human activity responsible for global warming is the burning of fossil fuel which increases heat-trapping greenhouse gas levels in the atmosphere. In a 2021 report, the United Nations Intergovernmental Panel on Climate Change ( IPCC ) said: “It is unequivocal that human influence has warmed the atmosphere, ocean and land.” This again negates the claim that seeks to trivialise global warming. Advertisement ONE MONTH’S DATA IS INSUFFICIENT TO INVALIDATE GLOBAL WARMING A 2015 article published by a group of scientists, refutes the argument that cold weather negates the reality of climate change. “Even though the planet overall is getting warmer, snow and cold weather still occur, particularly at high elevations and latitudes. But that doesn’t disprove global warming. “To understand this, it’s helpful to differentiate between weather — what’s happening outside the door right now — and climate, which is the pattern of weather measured over a period of decades,” the article reads. Advertisement This shows that linking a map or graph showing an increase or decline in temperature in a particular month is insufficient to properly analyse climate. Climate experts say that reaching a sound conclusion on climate analysis would require several years or decades of data . Advertisement David Robinson , a professor of physical geography and climatology , pointed out that later in November 2022, recent data show snow extent in the northern hemisphere had dropped below the level recorded earlier in the same month. “Mid-November snow cover extent was well above normal across northern hemisphere lands. However, as November ends, that is not the case. Advertisement “For instance, there has been major melting of the earlier snowpack across much of North America such that extent for late November has fallen below normal.” Researchers have established that weather and other variabilities in the climate are responsible for short-term deviations from time to time. A snowy or hotter month or year might not necessarily imply that climate change is not happening, or contradict a trend in global warming. Advertisement VERDICT The claim which seeks to question the reality of global warming, citing the snow cover record in the northern hemisphere in November 2022 is misleading. Climatologists say that a single month’s measurement does not disprove global warming. Trends require a broad spectrum of data and not just data from a particular month to adequately analyse climate change. This fact check was produced by TheCable with support from Code for Africa’s PesaCheck, International Fact-Checking Network, and African Fact Checking Alliance network. Climate Cable Climate change global warming Northern Hemisphere snowfall Join TheCable WhatsApp Channel Read more Fact Check FACT CHECK: Yes, Kwankwaso obtained a doctorate degree in water engineering by Lanre Olagunju January 30, 2023 12:30 pm Development Cable Rotary Foundation donates $2m to address maternal, infant mortality in Nigeria by Maryam Abdullahi January 31, 2023 1:37 pm Development Cable On the Go Elections: TikTok teams up with INEC, NOA to tackle fake news by James Ojo January 31, 2023 6:24 pm Development Cable On the Go NHRC to hold town hall meeting with guber candidates on human rights issues by Maryam Abdullahi January 31, 2023 7:27 pm Development Cable Fact Check FACT CHECK: Will climate change increase, worsen flight turbulence? by Lanre Olagunju February 2, 2023 8:31 am Development Cable On the Go Osinbajo inaugurates girls’ academy in Sokoto, says education fosters prosperous societies by Vivian Chime February 3, 2023 8:12 am error: Content is protected from copying.",
+          "sha256_10": "c81d224c81",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/1455688208068861/posts/3491030331201295",
+          "title": "What happened to global warming and snow?",
+          "tier": "C",
+          "text": "Straight Axle Mafia | All I want to know is what happened to global warming I freezing my butt off and covered in snow",
+          "sha256_10": "30e5cada55",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/HeartlandInstitute/videos/snows-future-debunking-climate-change-claims-data/1110879537576297",
+          "title": "Snow's Future: Debunking Climate Change Claims & Data",
+          "tier": "C",
+          "text": "Is snow really disappearing? Year after year, media headlines warn about the “end of snow.” But the data tells a very different story. ❄️ Northern Hemisphere records show stable — even increasing — fall and winter snow extent since the 1960s. Spring declines don’t equal “no more snow.” Get the full breakdown in our latest video. #ClimateFacts #Snowpack #HeartlandInstitute #ClimateScience | Heartland Institute",
+          "sha256_10": "f6ba0c4c5b",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://cse.umn.edu/safl/news/tracking-changes-global-snowfall-patterns-warming-world",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.unep.org/news-and-stories/story/debunking-eight-common-myths-about-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.wwf.org.uk/updates/here-are-10-myths-about-climate-change",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.un.org/en/climatechange/science/mythbusters",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.scienceunderattack.com/blog/2019/12/30/no-evidence-that-snow-is-disappearing-42",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/Does-record-snowfall-disprove-global-warming.html",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Global warming is causing snow to disappear.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T22:09:59.159379+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 25679,
+        "output_tokens": 6012
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 281,
+          "output_tokens": 452
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4960,
+          "output_tokens": 247
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5040,
+          "output_tokens": 1592
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4957,
+          "output_tokens": 1080
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5259,
+          "output_tokens": 1050
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5088,
+          "output_tokens": 1437
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 94,
+          "output_tokens": 154
+        }
+      ]
+    }
+  }
+}

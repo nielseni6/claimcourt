@@ -1,0 +1,362 @@
+{
+  "claim_id": "climatefever_2136",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 5,
+    "claim": "Renewables can't provide baseload power",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Energy research bodies, modern grid operators, and the physical reality of dispatchable renewables like hydro, geothermal, and biomass.",
+      "IRENA report (item 2) and Policy Integrity paper (item 3) explicitly argue the claim is a myth; Wikipedia (item 0) and EIA (item 1) confirm controllable renewables (hydro, geothermal, biomass) exist alongside variable ones",
+      "Modern grid operators, energy research bodies (NREL, IEA), and power systems engineers",
+      "Modern grid operators, energy research bodies (NREL, IEA), power systems engineers, and tier-A sources (Wikipedia, EIA) that identify controllable renewable sources (hydro, geothermal, biomass) capable of baseload operation.",
+      "N/A"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Energy research bodies, modern grid operators, and the physical reality of dispatchable renewables like hydro, geothermal, and biomass.",
+        "would_settle": "Clear definitions of controllable/dispatchable renewable sources and modern grid planning paradigms that move away from the traditional 'baseload' concept.",
+        "justification": "The claim is false because several renewable sources, such as dammed hydroelectricity, geothermal, and bioenergy, are inherently controllable and can provide baseload or dispatchable power. Additionally, modern grid planning increasingly views the traditional concept of 'baseload' as obsolete, focusing instead on system-level flexibility, storage, and reliability.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Modern grid operators, energy research bodies (NREL, IEA), power systems engineers, and tier-A sources (Wikipedia, EIA) that identify controllable renewable sources (hydro, geothermal, biomass) capable of baseload operation.",
+        "would_settle": "Already settled by existing reliable evidence showing renewable sources include dispatchable technologies and system-level integration with storage can meet continuous demand.",
+        "justification": "Tier-A sources explicitly classify dammed hydroelectricity, bioenergy, and geothermal as controllable renewable sources, directly contradicting the claim that renewables cannot provide baseload power. The concept of baseload as requiring a single thermal plant is outdated; system reliability is achieved through diversified portfolios and storage.",
+        "cited_items": [
+          0,
+          1
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "N/A",
+        "would_settle": "N/A",
+        "justification": "The claim is false because multiple renewable energy sources, such as geothermal, biomass, and dammed hydroelectricity, are controllable and fully capable of providing dispatchable baseload power.",
+        "cited_items": [
+          0
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "IRENA report (item 2) and Policy Integrity paper (item 3) explicitly argue the claim is a myth; Wikipedia (item 0) and EIA (item 1) confirm controllable renewables (hydro, geothermal, biomass) exist alongside variable ones",
+        "would_settle": "A clear statement that some renewables (geothermal, dammed hydro, biomass) are dispatchable and can provide baseload, and that diversified renewable portfolios with storage can meet continuous system demand",
+        "justification": "The claim is false as stated because 'renewables' is an umbrella category that includes inherently dispatchable sources (geothermal, dammed hydroelectricity, biomass) which can and do provide baseload power, as confirmed by the Wikipedia article (item 0). Furthermore, even variable renewables (wind/solar) combined with storage and grid integration can meet continuous demand at a system level, rendering the monolithic 'baseload' concept itself obsolete per modern grid planning literature (items 2, 3).",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Modern grid operators, energy research bodies (NREL, IEA), and power systems engineers",
+        "would_settle": "A peer-reviewed study demonstrating that a grid powered entirely by variable renewables plus storage cannot meet continuous minimum demand over a multi-year period, accounting for all available renewable and storage technologies.",
+        "justification": "The claim is false because it ignores dispatchable renewables like geothermal, hydro, and biomass, and because modern grid management shows that a mix of variable renewables with storage and transmission can reliably meet continuous demand. Evidence [0] explicitly lists controllable renewable sources, and the dispute map confirms the consensus that the 'baseload' concept is outdated.",
+        "cited_items": [
+          0
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "The claim relies on a strict, traditional definition of 'baseload' as a single, continuous, dispatchable power plant running 24/7 (like coal or nuclear). Under this definition, variable renewables (wind and solar) cannot individually provide baseload power due to intermittency. Supporters of the claim, often including traditional utility planners and fossil/nuclear advocates, point to the physical reality of prolonged periods of low wind and solar (dunkelflaute) and argue that without massive long-duration storage or firm backup, variable renewables alone cannot guarantee continuous minimum grid demand.",
+      "dispute_summary": "Modern grid operators, energy research bodies (NREL, IEA), and power systems engineers strongly dispute the claim on three fronts. First, not all renewables are variable; geothermal, hydroelectric, and biomass are renewable and inherently provide dispatchable baseload power. Second, at a system level, a diversified portfolio of wind and solar combined with battery storage, pumped hydro, demand response, and wide-area transmission can reliably meet continuous baseload demand. Third, experts argue the concept of 'baseload generation' is itself obsolete; modern grid planning focuses on matching variable supply with flexible demand and 'firm' capacity rather than relying on monolithic baseload plants.",
+      "belief_origin": "The belief originates from 20th-century grid architecture, where large thermal plants were required to run continuously to meet minimum demand. It is sustained by a semantic conflation between 'variable generation' (individual wind/solar plants) and 'system reliability' (the grid's ability to meet continuous demand). It is also heavily promoted in motivated messaging by fossil fuel and nuclear industry advocates who emphasize the intermittency of wind and solar to argue for the continued necessity of traditional thermal baseload plants.",
+      "dispute_credibility": 90.0,
+      "note": "The core of this dispute is largely semantic and paradigmatic. The energy sector is actively transitioning away from the 'baseload' paradigm toward a 'flexible/firm' paradigm. While achieving a 100% renewable grid with zero firm backup remains a complex engineering and economic challenge, the absolute claim that renewables cannot provide baseload power is factually incorrect due to the existence of dispatchable renewables and system-level firming capabilities."
+    },
+    "dossier": {
+      "claim_id": 5,
+      "queries": [
+        "renewables baseload power reliability",
+        "renewables cannot provide baseload power myth",
+        "fact check renewables baseload power",
+        "Renewables can't provide baseload power debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T21:16:08.732012+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Renewable_energy",
+          "title": "Renewable energy",
+          "tier": "A",
+          "text": "Renewable energy - Wikipedia Jump to content From Wikipedia, the free encyclopedia This article needs to be updated . The reason given is: Some of the sources used in this article are over 10 years old. Adoption, energy efficiency, price and storage capacity for renewable energies has changed significantly in that period of time . Please help update this article to reflect recent events or newly available information. ( April 2026 ) Energy collected from renewable resources For the journal, see Renewable Energy (journal) . Examples of renewable energy: concentrated solar power in Spain; wind energy in South Africa; the Three Gorges Dam on the Yangtze River in China; biomass energy plant in Scotland . Part of a series on Renewable energy Biofuel Biogas Biomass Carbon-neutral fuel Crosswind kite power Geothermal energy Geothermal heating Geothermal power Hydroelectricity Run-of-the-river Hydropower Micro hydro Pico hydro Small hydro Marine current power Marine energy Ocean thermal Osmotic power Solar energy Solar power Sustainable biofuel Tidal power Tidal stream generator Wave power Wind power Nuclear power proposed as renewable energy Topics by country and territory Marketing and policy trends v t e Part of a series on Sustainable energy Energy conservation Arcology Building insulation Cogeneration Compact fluorescent lamp Eco hotel Eco-cities Ecohouse Ecolabel Efficient energy use Energy audit Energy efficiency implementation Energy recovery Energy recycling Energy saving lamp Energy Star Energy storage Environmental planning Environmental technology Fossil fuel phase-out Glass in green buildings Green building and wood Green building Heat pump List of low-energy building techniques Low-energy house Microgeneration Passive house Passive solar building design Sustainable architecture Sustainable city Sustainable habitat Sustainable refurbishment Thermal energy storage Tropical green building Waste-to-energy Zero heating building Zero-energy building Renewable energy Biofuel Sustainable Biogas Biomass Carbon-neutral fuel Geothermal energy Geothermal power Geothermal heating Hydropower Hydroelectricity Micro hydro Pico hydro Run-of-the-river Small hydro Marine current power Marine energy Tidal power Tidal barrage Tidal farm Tidal stream generator Ocean thermal energy conversion Renewable energy transition Renewable heat Solar Wave Wind Community Farm Floating wind turbine Forecasting Industry Lens Outline Rights Turbine Windbelt Windpump Sustainable transport Green vehicle Electric vehicle Bicycle Solar vehicle Wind-powered vehicle Human-electric Twike Plug-in Human-powered transport Helicopter Hydrofoil Land vehicle Bicycle Cycle rickshaw Kick scooter Quadracycle Tricycle Velomobile Roller skating Skateboarding Walking Watercraft Personal transporter Rail transport Tram Rapid transit Personal rapid transit Category Renewable energy portal v t e Renewable energy (also called green energy ) is energy made from renewable natural resources that are replenished on a human timescale . The most widely used renewable energy types are solar energy , wind power , and hydropower . Bioenergy and geothermal power are also significant in some countries. Renewable energy installations can be large or small and are suited for both urban and rural areas. Renewable energy is often deployed together with further electrification . This has several benefits: electricity can move heat and vehicles efficiently and is clean at the point of consumption. [ 1 ] [ 2 ] Variable renewable energy sources are those that have a fluctuating nature, such as wind power and solar power. In contrast, controllable renewable energy sources include dammed hydroelectricity , bioenergy , or geothermal power . Renewable energy systems have rapidly become more efficient and cheaper over the past 40 years. [ 3 ] A large majority of newly installed worldwide electricity capacity is now renewable. [ 4 ] Renewable energy sources, such as solar and wind power, have seen significant cost reductions over the past decade, making them more competitive with traditional fossil fuels. [ 5 ] In some geographic localities, photovoltaic solar or onshore wind is the cheapest new-build electricity. [ 6 ] From 2011 to 2021, renewable energy grew from 20% to 28% of the global electricity supply. Power from the sun and wind accounted for most of this increase, growing from a combined 2% to 10%. Use of fossil energy shrank from 68% to 62%. [ 7 ] In 2025, renewables accounted for than 30% of global electricity generation and are projected to reach over 45% by 2030. [ 8 ] [ 9 ] Many countries already have renewables contributing more than 20% of their total energy supply, with some generating over half or even all their electricity from renewable sources. [ 10 ] [ 11 ] The main motivation to use renewable energy instead of fossil fuels is to reduce greenhouse gas emissions , which cause climate change . In general, renewable energy sources pollute much less than fossil fuels. [ 12 ] Renewables also cause much less air pollution than fossil fuels, improving public health, and are less noisy . [ 12 ] The International Energy Agency estimates that to achieve net zero emissions by 2050, 90% of global electricity will need to be generated by renewables. [ 13 ] The current pace of renewable expansion remains far from this required rate globally, [ 14 ] including in major economies with high financial capacities such as the G7 and the EU. [ 15 ] The deployment of renewable energy still faces obstacles, especially fossil fuel subsidies , [ 16 ] lobbying by incumbent power providers, [ 17 ] and local opposition to the use of land for renewable installations. [ 18 ] [ 19 ] Like all mining, the extraction of minerals required for many renewable energy technologies also results in environmental damage . [ 20 ] Some also consider nuclear power a renewable power source , although this is controversial, as nuclear energy requires mining uranium, a nonrenewable resource.",
+          "sha256_10": "55f42418c8",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.eia.gov/energyexplained/renewable-sources",
+          "title": "Renewable energy explained",
+          "tier": "A",
+          "text": "Renewable energy explained - U.S. Energy Information Administration (EIA) Renewable energy explained Basics +Menu What is energy? Units and calculators U.S. energy facts Use of energy Energy and the environment Close Also in What is energy? What is energy? Forms of energy Sources of energy Laws of energy Close Also in Units and calculators explained Units and calculators Energy conversion calculators British thermal units (Btu) Degree days Close Also in U.S. energy facts explained Consumption and production Imports and exports Data and statistics State and U.S. territory data Close Also in Use of energy explained Use of energy Energy use in industry Energy use in manufacturing Energy use for transportation Electric vehicles Energy use in homes Electricity use in homes Energy use in commercial buildings Energy intensity in commercial buildings Energy efficiency and conservation Energy indicators Close Also in Energy and the environment explained Energy and the environment Greenhouse gases Greenhouse gases and the climate Where greenhouse gases come from Outlook for future emissions Recycling and energy Nonrenewable sources Oil and petroleum products Gasoline Diesel fuel Heating oil Close Also in Oil and petroleum products explained Oil and petroleum products Data and statistics Refining crude oil The refining process Inputs and outputs Refinery rankings Where oil is produced Where oil comes from Imports and exports Offshore oil and natural gas Offshore oil and natural gas production Use of oil Prices and outlook Oil and the environment Close Also in Gasoline explained Gasoline Octane in depth Where our gasoline comes from Use of gasoline Prices and outlook Factors affecting gasoline prices Regional price differences Price fluctuations History of gasoline Gasoline and the environment Leaded Gasoline Close Also in Diesel fuel explained Diesel fuel Where our diesel comes from Use of diesel Prices and outlook Factors affecting diesel prices Diesel fuel surcharges Diesel and the environment Close Also in Heating oil explained Heating oil Where our heating oil comes from Use of heating oil Prices and outlook Factors affecting heating oil prices Hydrocarbon Gas Liquids Natural gas Coal Nuclear Close Also in Hydrocarbon gas liquids explained Hydrocarbon gas liquids Where do hydrocarbon gas liquids come from? Propane production Transporting and storing Uses of hydrocarbon gas liquids Propane consumption Imports and exports Prices Propane prices Close Also in Natural gas explained Natural gas Data and statistics Delivery and storage Natural gas pipelines Liquefied natural gas Where our natural gas comes from Imports and exports How much gas is left Use of natural gas Prices Factors affecting natural gas prices Natural gas and the environment Customer choice programs Close Also in Coal explained Coal Data and statistics Mining and transportation Where our coal comes from Imports and exports How much coal is left Use of coal Prices and outlook Coal and the environment Close Also in Nuclear explained Nuclear Data and statistics Nuclear power plants Types of reactors The nuclear fuel cycle Where our uranium comes from U.S. nuclear industry Nuclear power and the environment Renewable sources Renewable energy Hydropower Biomass Biofuels Close Also in Renewable energy explained Renewable energy Types & usages Incentives Portfolio standards Close Also in Hydropower explained Hydropower Where hydropower is generated Hydropower and the environment Tidal power Wave power Ocean thermal energy conversion Close Also in Biomass explained Biomass Wood and wood waste Waste-to-energy (MSW) In depth Landfill gas and biogas Biomass and the environment Close Also in Biofuels explained Biofuels Data and statistics Ethanol Ethanol Use Ethanol Supply Biodiesel, renewable diesel, and other biofuels Use and supply Biofuels and the environment Wind Geothermal Solar Close Also in Wind explained Wind Electricity generation from wind Where wind power is harnessed Types of wind turbines History of wind power Wind energy and the environment Close Also in Geothermal explained Geothermal Where geothermal energy is found Use of geothermal energy Geothermal power plants Geothermal heat pumps Geothermal energy and the environment Close Also in Solar explained Solar Photovoltaics and electricity Where solar is found and used Solar thermal power plants Solar thermal collectors Solar energy and the environment Secondary sources Electricity Hydrogen Close Also in Electricity explained Electricity Data and statistics The science of electricity Magnets and electricity Batteries, circuits, and transformers Measuring electricity How electricity is generated Energy storage for electricity generation Electricity in the United States Generation, capacity, and sales Top 10 Delivery to consumers Use of electricity Prices and factors affecting prices Electricity and the environment Close Also in Hydrogen explained Hydrogen Hydrogen production Use of hydrogen What is renewable energy? Renewable energy is energy from sources that are naturally replenishing but flow-limited; renewable resources are virtually inexhaustible, but they are limited by the availability of the resources. The major types of renewable energy sources are: Biomass Wood and wood waste Municipal solid waste Landfill gas and biogas Biofuels Hydropower Geothermal Wind Solar Download image What role does renewable energy play in the United States? Until the mid-1800s, wood was the source of nearly all the nation's energy needs for heating, cooking, and lighting. From the late 1800s until today, fossil fuels—coal, petroleum, and natural gas—have been the primary sources of energy. Hydropower and wood were the most used renewable energy resources until the 1990s. Since then, U.S. energy consumption from biofuels, geothermal energy, solar energy, and wind energy have increased. In 2023, renewable energy provided about 9%, or 8.2 quadrillion British thermal units (quads)—1 quadrillion is",
+          "sha256_10": "b96852aaa2",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2015/IRENA_Baseload_to_Peak_2015.pdf",
+          "title": "[PDF] From Baseload to Peak: renewables provide a reliable solution.",
+          "tier": "C",
+          "text": "%PDF-1.7 %���� 213 0 obj < > endobj xref 213 36 0000000016 00000 n 0000001943 00000 n 0000002133 00000 n 0000002169 00000 n 0000002692 00000 n 0000002729 00000 n 0000002843 00000 n 0000033054 00000 n 0000063573 00000 n 0000096787 00000 n 0000128711 00000 n 0000163168 00000 n 0000195889 00000 n 0000196208 00000 n 0000196529 00000 n 0000196856 00000 n 0000230902 00000 n 0000264070 00000 n 0000266720 00000 n 0000266836 00000 n 0000267923 00000 n 0000268247 00000 n 0000268598 00000 n 0000269923 00000 n 0000270261 00000 n 0000270632 00000 n 0000272023 00000 n 0000272354 00000 n 0000272729 00000 n 0000308732 00000 n 0000308771 00000 n 0000308846 00000 n 0000314772 00000 n 0000422726 00000 n 0000423104 00000 n 0000001016 00000 n trailer < ]/Prev 989509>> startxref 0 %%EOF 248 0 obj < >stream h�b```b``�������� ̀\u0000�@1v\u0006\u0016\u0006�\u001a-\u0006\u0001\u0006\u0016\u0015\u0006\u0006\u0001F�3�\u001b\u0012y��\u0018� ��a|�P��e;��\u0012�� \u0013\u0002�\u0018u\u000eLO\u000e\u000e��\u0014�\u001a��pI�Դ6�Y��);g���ؖ���j�U���\u001a_ 4�����б�+PN�0�`��բ��� �ț�_�CF�@D�k����JG�y�|ld����* �������U���#;�zN{�{��\u0017�m/*\u0014�\u0014 \u001b\u0016\u001a�����-Pc���1\u0016>\u0017�)[�J��V < ��#�����+\u00142^ jf������T��V^ª�Q: %Z��%*\u0014 \u0016 XlWr%7�c�\u0016Pߚ yv�\\��4�+�H���\u00130S���%� �/_ ���\bH�������'\u0002�\u0002 \u000e@��|}\u0012��p��6 \u000eO��\u0019�RV���u�y��֝�z�YS^Z����\\���\u00050ST��� vRU\u001b 3���\u0002�l����=\u0005wjL���*��^���!-\u0003\u0012MJJji\u0019 0������{EG\u0007X�-����\u0003\u0011�,.i�@9�$k(\\RP\u0010\"\u000eUƖ\u0006\u0004�0u`n:�H�b�\u0014{\u0005\\\u000f�\u0001�BJJJ.nHV1)�#�C ����@\\b\u0002\u0019��Ǳ\u0010H+\u0002q �\u0010\u0015\u0006A Yy�A���w|�Mj&8[���� x�SJ8��\u0006�\u0019�\u0006#�\u0001\u0015\u0006� \u001a ,;��z3Ln\b�������\"��[�1�������!�\u0004A �+, �| J :\u000e�\u0007\u0004/Ȭ`Tai`|����A΁�\u0000�\u0001{�X\u0002� ê��\u0006�\u0004n\u0001� l1L{8�\u0018b\u001a|\u000f�' e�h`-a���ɠ�`z@�a�\u0001�\u0003� �s��� 3�88>Pm\u0010X\u0010\u0010�P��!���\u0010�l��\u0001{ \u0003*���w/ H �� \u00037�b�\u0000 J+\"��H�y�jt=z����\u0001�3+��\u0012�\u0019���\u0006�� b�@� \u0003?�!�\u0019�R@\u001a�V�\u0003��m\u0000\u0001\u0006\u0000*�:+ endstream endobj 214 0 obj < >>>/Metadata 211 0 R/Names 215 0 R/Outlines 163 0 R/Pages 207 0 R/Type/Catalog/ViewerPreferences < >>> endobj 215 0 obj < > endobj 216 0 obj < >/ExtGState < >/Font < >/ProcSet[/PDF/Text]/Properties < >/XObject < >>>/Rotate 0/Tabs/W/Thumb 190 0 R/TrimBox[0.0 0.0 595.276 841.89]/Type/Page>> endobj 217 0 obj [/ICCBased 230 0 R] endobj 218 0 obj < > endobj 219 0 obj < >stream H��WK��� ܿS�\u0002R��\\��\u0007^�\u0000 ۫\u0019���\u0007L\u0006I����W3\u0018\u0018𢳃z$\u0015��d��>Җ�>�Q����1����m����Ǘ����~���_���}����O����- \\���NYgn����\u001a�5�ۖ7M�%u=Z�s#�#�ܾ��Wb=��V��׎�8��!�Kw+Kp�\b��ah��u3�]��grCS�K�og\u0004��C~�3� �f�����\b��P��㱙�~ʹG*{I�-\"V�SNy�9�\\8?3��X� O.X�c�Ií|��=�1 < \u0014a�h3���i�T���[D�3.ǤY6��Ƚ�\u0017�J�u|�\\�\u0006\u0006ann�#�i\u0001\u000e������f��#E\u000f\u0003|�i��X�m\\7�Y\u000eG�\u0017�؋FU�`g\u0015[�p��A��\u0012n\\=±1\u0016��csWV�=�\u001b`,/q3EĒ�3����u�\u0018w�έ� �Ss�-��-��# \u001b���;\u000e����L{�����\"by��| �z��_Oq�3۲r��\u0011�U\u0019�6ܒ\u0012F�# �C��?�Vw=��z�\u001b`���[D,+E�\u000f� < �B�R�\u001a)��z@G�U�T���o@�!\u001a��΍�\u0003{���G>7P)x���%�Ʋ�Z��\u0017�\u0005�QJQ�\u0006�ƨƸLvK��\u0007\u00184�l/�}W�����0���[D,��^������^ �Da�\u0002q�J�q�ssKJX�\u0000�Vּ�����,����\u0010��՝Ӣ6 K�./\u0007��]����R �ur��>4ww \u0007E{ \u0013�y\u0011�XM��E��\"�q\u0018���\u0010�q\u0015�S�M��{�,��V��0�|\u0011f\\�� ��67�c��\u001a�؎�\u0004�ְ�v� < �E���۶(�LR=��,\u0004\u0019׬Y�E5Jš�\u0007n\u0014H��;�������7OK�����S �\u0015�!�f���Lڀ��*% ��ΛQ$�z�c�U�o�� �\u0002&��\u0006�\u001af��%]�] -�� �cGsiXٱ��\u0016V9J/ �\u0018�\u0015����w�'��\u0006n����)\"֌��k1�dv�\b�֧\u0015��\b�%ܨx�ccL�X �z�G�=R�K�L\u0011�d�� Z\\�˙��\u0006mbO�Wehm�v&�t��\u001b~�F86�v����++�z�� ��Ia��X2�ǷZL�\u0018���K� c�&� U�\u0005�ul\u0007��5q�?r��R�H�b�S�ݽ�b��8w�lu����4)S\u0011C�w\b����(`�\u000f'YP`�\u0002y��)\u0002Vl�ɀr/�l��`4'\u0005kv eʬb\u0007 \u0011��A6�q�^��G� \u0006\u0018\u000f\u000e3EĊq��g\u0012\\_ ��\u0001e�\u00183��W�ʧa�PKG@�\b��aH��� �l�� < �\u001bʘm��L\u0011q˘�g��\u001bT� < �0]T�]T��*ܮ*LW\u0015.�K� \u0015/��s���aJ�a` ��U��B��;:L��J�']�m < �&m�\u0017U1�\bǮmt�6\u0017�y\u0015��,n��+q\u0013�L�\u0012c+\u0010YI�>�\u0002��@��\u000fgy��\u000e�R ���\u0011揫�P�і: < �a��\u0015�K�h��pK.\u0012:^�pl��:^}l��#G \u0003�;��\"bɸ����h��l��\\4���lϭ�.��|D\u00127�;�0SD,�&Q�{\u0005f+\u0003��+�� ͭ�r�\u0002���O L�\u001a��jo� ������\u001a��\u0000c\u001b/Lf U����4��N3y����&�\b��z;3����\u0011&\u0007BaP�s��]�*�9=�1$M�N�\u00188�}�a@�Z 3E�-�>�9EG�D8�Ł�aւ�9\u0016>��{��ac;|��\u000f\u000f62fy\u00067 ��f �[���\u0011��}���w\\ė/�˧��U|�U|��\u0012_!���L|� �����۽�5���;�����V�K\u0019s%�dT��!�� �/3D��!ڧ3�|�!ڒ��C]�/څ��\u001a�`�zb\u0018�Æ)���uk���&zw>��N\u001bҊ'�a��R 3EĊn/2�� 0���oE�D\u0015��!*n�nIy�\u0013�ɂ���3�cuGm �ȱ�]\u000e3E��o+�c��w�.JX#��\u0010 \u001b]�ZRa+��C+��:s;0 � \u0012�80��\u0011f��\u0015��d{�\u0005x��a�� ��\u0017�h^�pK�\u0006��\u001a��F �sGGד��i�T�\u00127SD�\u0018��W\u0002 < ��\u0001ЈFX\u0003�|vrK~�l �\u0018�\u0015����U Z�Ln@)�i��X1NC��\u001b%���5p�\u0007J��ձ2�g�Ǆ\u0006B# \u001bc�^A ����Q�@-�%�\u0014\u0011��E�T^���ʕ$�\u0013] V�����KvK~x�rgX_fh��澟9���\u0007�Z��L\u0011�bLI�Ľ\u001a\u00174:��*�`펕�\u0016#��،�\u0011���\"�+=ި]� = �� ��)\"n\u0019�yT9A?\u0014�^�c�� \u0012��(��(�gQ �\u0015��\u0013Q�o�2�R�(�W Co��|G�ː�>?\u0013e��r��-��\"��\u0014�\u0014��,���( �^��(s�(�\u001b׊�V�\u0018� %\u0015S\u000e��\b�6\b��nx��e�H5�\u001b6\b�0SD�\u0018�&?�^�GCw�Ѣ\u0017[�1\u0006 .n�i��# �N*�O������\u0003&V��\u0006�c�0SD�\u0018��V� < 3]f���^g���bx�c�1�M �7�\u0018k�i��߫� �;�ߞ���1Z\u001b�nI���\u0011���1�� Z��}��a�� a���g�ǔ[y'�Z�\u001a�\" B8\u000e� ��nfq�B�-�z/����8\u0011\u0006ӉC1Ѧj&7l8ja��X\u0011�*]��sQ: W��e� u%���͒�\u0004��\u0011�M7�mj�86�#\u0007����%n��X\u0011�INν6ׄm�ʵR{Z�+pqK�\u0016�$� \u001bcEZ\u0000�~\u0005u�տ{�\u001b��>�L\u0011�b\\��̽67��\u0018#F�\u001a\u0018���&��0Z�+\u0001��]��וcc��#\u0007����i�\b���K�O���� �� ��NinWi� H3�'�B8ɥ�P�,u��ϔ��\u0017�L�)�0�9�1�L\u0017e�\u0001T� ��¸4�9 e z�8� ��\u001b�L7�[�9�\u000f� ��-;r^��S� 8K\u0017$��O��\u0006\\r�U���~�\u0016�\u0002S2�\u0003���Y[uݨ\u0014s\u000f\u0010��l3�ӘwI+ՙ�'��X�h=+Ɖrc��eLE��jU^8��d�T���mۏ��\u0011��%����E,�\u0013��XN\u001a�H �T0\u0014U\u00171\u0013Q < �\u001a\u0005��⢏DF6��m֩� s�20��G���b�U~�=���h7 ���EC�� I�̾�d U%�l4T�|��\u000f�b�MK�y\u0017g�:b�UH]h��JJ\u0005����\u001b(�������\u0016�\u0002P53t�z8����\u0006�h a���[���� ����j�s פ���\u0016&;� n��۶+��\b��k)���%J�\u0001oŉ���Y�f,�봔 H?�HJ}q ��xٮ}��W\u0010��� < �\u0002� \u000e5��]�2.�\u0001�'�ܒ�\u0017򎅼�$�X��o�; �W�M��\u0013�\u0015�}�$_�A�FL,��=z\u0003���� z�D/?E/?B�F\\2=G�k5�\u0006�?��\u0004zu�\u000f�KRk'�5ۡ\u0017�Zu>�ޱ6����]�::��Ɏ^;=\u0000��c� ����jr�]���-x\u0007cHk\u0018�l%�mH���8��P �}H�O CZ�A��'WlHk�� �4bB�p�ߨ�\u001a+�VsM~Xq\u0011�Y ���B�Pi�J����^B��1��:�v�Ѭ�x\"ƃ��d#�J���@����G\u000f\u0005,��Y �푶 < 7쭉0�v̩\u0015kv\u0019so ���2�0��^�\u0015R�cۏ��\u0011��%����E < *� ~3)�&�, T�1]�u/�\u001aI�\u001bna�E��&!�^\u0014k � ����ŵ\u0014�o�e!L�߲��l�m�^�&��\u001b�X�h�\u0003{�#�����doy���\u00121i��3c�F�Y���ٛ'��l#����������s\u0002��s!p[\b�N\u0002���s%0���\u0012oo�\u0013��\u0011��B�(e*=$0=#�D\\����� l��\b� b��Ӽ� < �\"�\u0004F$��\bܿ\u0001���\u0013a8ÑVp�����]#�,� L�8U:�����>^.F(��8�\u0014\u0016�x��i\u0012\u0000&��\u0003Y���\u0004��S�.����\b�j\u0016&[�*�4� ۮ�B�SO� \u0007l�L�O8��aiV�\u0005�r\u0011 < \u0000Z�D��eT�\u0012O$%���e�k\u0006�&��nכ?�{r\u0005U���RX�F�%\u0015\u00145�!�.\u0010�\u0005�c��8! a��0�W\u0018�g0����`�\u0016\u0018�\u0015�=0��� �� ���� �z�q{\u0006c�8�� Ư�` h�v|� c���O^a\\\u0002���� �X\u0018,��'\u0018�\u0005����q�¸>���)ߡ�\u001a�u��Xh t+�#\u0004����X\"��;v8& �Y�Pz�\u001a2`��k$`hna�E�쒕\u0006�X�/OG������b\u0017��\\�\u0005rb��ު��e�xS�'\u0002��n`�e�J��Y�F� ��#\\� ��0�^�B�q���z�p鳕W�Y�e\\�x�M�t\u0003������Z �n�{�P��R\u0018��)g���ZV[�RVP�^�~ř�k\u0012 � �p�~�M\u0017 uD��F?] ����� j �ۈ�Ԝ>�9�c5\"Ǔ�D���WD��kj��'�x@��Fd�؁J���� �%֦���sa1m�L ��$2m�LW\"�gD��k������]\u001bj\u0017\"��\u0010�\u0017\"G\u0002wK`'��+�������U�z�G�\u0012Y;���t\u0012�� < \u000e��\u0014,F��C\u0016Kp\\?��\u0016\u0016��saq[X�N\u0016���se1_YL�X,�6�a X�\u0016\u0016Ӆ� �ۂ�sp�\u000e!P����$n�H,��\u0019\u001b\u0012\u0017L�\u0013䔪��tY�� l\u001a}Q na�\u0005��a���J����\u0015D Г'4��xT���4ɦ < ��e�x\u0019ߙ1�\u001b~��PЮ�\u0016j ����$�\u0014� �\u0013�\u0014��|Y�",
+          "sha256_10": "d7fe1f604a",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://policyintegrity.org/files/publications/The_Myth_of_Baseload_Power_in_Modern_Power_Grids.pdf",
+          "title": "The Myth of “Baseload” Power in Modern Power Grids",
+          "tier": "C",
+          "text": "%PDF-1.4 %���� 868 0 obj < > endobj xref 868 41 0000000016 00000 n 0000001984 00000 n 0000002175 00000 n 0000002210 00000 n 0000004064 00000 n 0000004703 00000 n 0000005185 00000 n 0000005299 00000 n 0000005554 00000 n 0000006195 00000 n 0000006457 00000 n 0000006916 00000 n 0000057599 00000 n 0000104006 00000 n 0000150656 00000 n 0000196945 00000 n 0000243553 00000 n 0000292294 00000 n 0000292609 00000 n 0000293027 00000 n 0000293289 00000 n 0000293732 00000 n 0000342640 00000 n 0000393068 00000 n 0000407657 00000 n 0000415891 00000 n 0000423749 00000 n 0000423941 00000 n 0000424065 00000 n 0000425189 00000 n 0000425480 00000 n 0000430630 00000 n 0000430669 00000 n 0000437727 00000 n 0000437766 00000 n 0000437844 00000 n 0000438314 00000 n 0000440376 00000 n 0000884554 00000 n 0000001785 00000 n 0000001139 00000 n trailer < < 0F73AE448A087147A7F72BB8B6CF2741>]/Prev 1382584/XRefStm 1785>> startxref 0 %%EOF 908 0 obj < >stream h�b```b``�������� \u0000\"@1v\u0006\u0016\u0006� \u0006G\u0015\u0001\u000f�\u0005�y@ �W��1p�14\u0017ش1� ��l\u0013\u001a��|IN\u0001\u00032`�\u0010 h�\u0014�S�\b80E�/bghVв\b�N%�#�\\\u0012B׼��\u0007쌚�r��^h�ۚ\u001b-J � \u001b��\u0016\u0016m� �� QZ�c�������v\u0001^�`���f�]�9NV]R�`\u0017� *etf�9�8,'t���Ĥ�N\u000eJ a���X� ��yŶ���2^��Ik�BNs[k�P\u0014rajc���>!n����KAN�X�� P0I0\u0000�l����\u0006\u0006\u000e�\u0017\\ < ::� 0PR�\u0000\u0003 WPH�\u0002�\u0002 C�p�� 2\u0017\b\u0018\u0005�;�E���!ưe� O��1���\u000e � ��`�� � �\u000e2S\u0018�\u0019d&0lb�l\u0010v`x�`�,�\u00115�;I0�@���\u0004F%\u0006C\u0005�- \u0017��\u001bv �dd萛� 򀱇I�A`�\u0006\u0017\u0003s��\u0013 | l ؾ0�z�?���s�\u0003{\u0007� \u0006�\u0005�:@��\u000e0k1H;pZ0�``m`u\u0000 �70Lagv`�`�g�=���!�ɳ�� Cy�� �� � �\u0011 � �� � ��\"�� |�@:�A�U\u000e� �\u0007�@\u0006�=��40�-/�u�3�J0At1l\u0003\b0\u0000,\u0015�� endstream endobj 907 0 obj < >/Filter/FlateDecode/Index[96 772]/Length 48/Size 868/Type/XRef/W[1 1 1]>>stream h���1\u0011\u00000 \u00031� �\\ˢ�A�\b��'M�-�j�\u0007~�� ~��/O�\u0001\u0000m� � endstream endobj 869 0 obj < >/Metadata 94 0 R/Names 870 0 R/PageLabels 90 0 R/Pages 93 0 R/StructTreeRoot 96 0 R/Type/Catalog/ViewerPreferences < >>> endobj 870 0 obj < > endobj 871 0 obj < >/PageTransformationMatrixList < >/PageUIDList < >/PageWidthList < >>>>>/Resources < >/Font < >/ProcSet[/PDF/Text/ImageC]/Properties < >/XObject < >>>/Rotate 0/StructParents 0/TrimBox[0.0 0.0 612.0 792.0]/Type/Page>> endobj 872 0 obj < > endobj 873 0 obj < > endobj 874 0 obj < > endobj 875 0 obj < > endobj 876 0 obj < >stream H�\\�͊�@\u0014\u0005�OQ��Ecb�{�\u0005 �\u001b�� &3\u000f`��\u0011&F�Y������\u0011\u0012�hy?\u000eX�v��������9�ɝ�� ��z �����ٲpm�L W�s��,O�\u000f��\u0014/��tͪ��?���4>�Ӻ� �s�\u001b�8v��=�� �]~�\u000fßx���\u0016n�rm < �\u0017}����%�|^��o��nz��5����\u0018�+��%1͵���n�X��U�t�\\���U\u0016��������]�YU���\"�RVfE~e~E.�K�-�\u0016yǼC~c~C~gN���� ��K�%r�\\ {f�,̂L���\u001b�!\u0007�L�������k�5�y��� 0\b \u0002�� 0\b \u0002�� 0\b \u0002�� 0\b \u0002�� 0\b \u0002�� �� :\u0014v(�Pء�Ca��\u000e� *:T�\u0015~�_�W�\u0015~�_�W�\u0015~�_�W�\u0015~�_�W�\u0015~�_�7�5�5�5�5�5�5�5�5�5�5�5�5�5�5�5�5�5�5εy.{3�f��Л�7Co�� �\u0019{3�\u0016�[@o��\u0000s�9� h\u000e0\u0007�\u0003́�\u0000s�9� h\u000e0\u0007�\u0003́�\u0000s����\u0012ϔ\u00053�)=3��0�_\u001a3 > endobj 878 0 obj < >stream H�\\��j�0\u0010E�� -�E�[\u0013� � < ��>h�\u000fp�Ijhd#;��}5�!� l I3�A�hSok��:zwC{�Y�z�9���kY ��[������� ��Ҍ*�ɇ�4󥶧AU��>��4��~z�#/T��:v�=맯�a���u ��vֱ^�u�'_�\u0019_� �(�-�Ο��m�s�\">o#�4�\u0013ȴC��ش�\u001a{fU�~�u��c��v�γ\u0002i�S��8U�\u0012 �~RU\u0006�\u0002��T�\u0000\u0017�s�粟\u0013��Kp)�\u0005o��`/S\u0015�_H�\u0002u �Sd�L8\u0007�M\u0012�O�\u0011o$� �H�A� ��4�i �\b��+ax\u001a�4\u001b�F\u0018�F��\u000e�\u0013��\u0011�?�?��ć�C�C�!�!���\u0010|H|\b�Fro\u0004 \u0012�R�q\">e\u000eކG��� < ��:����o�К�?�3zˏ� �Q�,�ԯ\u0000\u0003\u00003\u0016�\u001b endstream endobj 879 0 obj < >stream H��W]o\\� }�_1� н�O� \u0010�!V �H\u0000\u001bV�gW�-�������9�ٻ+�\u0011�@ �B����pH�!y����=޸o����ŏ�λo�������� $DW{t�7���\u00070/~x���O; y�-KH�Q����ֽ����\u0012|��\u001b?c��Ks���� ｻ�e�z���8��\u0015�����{�����/o�6\u001b°���+5���g_\\]y\b]�ۅ�K����\\�K\u0015wu����7\u000f\u000f �� < �˷\u000f >}}����W�?4�Cq�A-��Hnq��� m�Ymj�������O���������ݟܫ��r�=��F;�\u0011�uF��77 ���\u001b�\u0011},G\u0007�D� �\u0017���^�����K�\u0015�֔��z�8$���\u0018�\u0012� �\u0003�a�\u0002����O\u0017/G�u�(�UX&\u0015�E_� Rajp�~�OȢԑ6~�� ���>����}\u0007��*~� �v�K�\u000fXu�\u001bCY�\u0017l�K���ؖ\u0004S��/5eݔ�R38\u0019�s\u000f��\u0012ܾ%��d�E\u001a67\u0018��m \u0019­/^`S@Ft���\u0002[�\u0001 i��nM�'�\b\u0011���\u0004��0%v�Ri@�X�� ]-4�#P�hK�,� �B��P_b��\u0014�Q��i�5qSʸ\u0010\u00180-bk�U\u001b��\\\u0011؜�A \u0002��^(GY:�Bo��b.��@�UYr�� ����M��Kaa�3�+K�\u0003rC��\u0018=�QS�%��\u0018��\"���p[��R� XU�M 7Ҹ�$$\u00150#GWd)���}U3�z�n ǳ�+'ɋG����5\u00138X\u0002�6��.\u0015Z\u0013�(8�i-R �/�ښ� \u0001Є%� ��h=\u0016�\u0010�ٓ\u0004:Jt\u0019�֒��Nx>5_\u0013�r���}�L 8Ip�6)�\\���C�p\u0006�1�ɴ5�\\�}�wFo�@� ~#��\u0002Q��]v��\\��U��\u0018f����=\u0005+�\u0004�#|����_��ZM�\u0011m=��}=ھU�vg�m4&�\u0011A��1)J1u���\u0012�\u001a6� ��9b��'�\u0012}����(\u0014͋����&f*�d�T�j��\u0019{[ �n\u0019F ����k�\u0001�Ġ�΢ < ��\u0005C\u0003��g:K�c�1�����$��4�~�m�y\"V�� < �vS��H#��&��%�b^H!\u001a�\u0017Nv�I�3r,co0�VםوbD_E��5��0\u0006��5\u0007���\u0013\b*\u0001��i��.��\b�H� �!5B% Zad�\u0005��L�\u0004�%0��z\u0002�'\"�Rh\\�؍�P��\"����Ȃ&Ea��q��\u0013:+}\u0006�\\K��Z+��-Hl\u0007TAZ\u0006�Y�\u0000����)\u0004��\u0014Q\u001aQ�ٹ\u0016�Y%b\u0002֕��!�����l�{�\u0006Ӥ\u0013��wչ\u0001 \u0007�Ȫ�\"\u000fA\u0013���C�\u0005�O�\bL�AU�px \u000e� ���\u0000M\u0011� \u0007�� >v\u0007��Is%x�\u0016 \u0002N��� �\u0015� I��)���К�L��\u0010\u001b\u0010DX\u0010�^�f\u0005*m�\u00032�d�X�l`��n8�\" �9�f\u0016譑 ��� nB�)��9t�\u001aV\u001ałko�Ȧ�d0�\u0006Vߓ���d��5\u0011?��%}�b�\u001aY� V\u0003�p��\u0013lő\u0001�\u0005j(tV �9�4�Q��\u0007#�_ξ��\u0019.TÅJ\u001b (�1&p\u0014� �[ �e�\u0018�4$��a��4��\u000e1�ܱ�9ΘF]��\u0017CY�\"T!�~�`������Y�\u0000�u�X �!F��9\u0003Ű1��:M�4\u0012Xux�.�,i��\u0000V\u0010!�p�Q\u001a2�\u0006vHPY�����r\u0010h\u0016\u0010P�ͺ> � ��\u001aè\u0001��L�K܃� ����� \u0003a� ��\u0005�\u0007��\bx �\u0000-[Y5�Yƪ�.��(���B��)ƨ�(.>[�h R� Bs �d.��J��U�?|)$|�\u0016\u0012�p�/��\u0002R �! ��L�h�V��HH �\u0015(��KcS%�r6%���XA �� ��K0�xeV\u0003�\u0019�\u0006.��X�'�bKA(P�1��[��\u0002+PA��\u0017@�F�HGzN\u0007 �\u00179�\u0010�!�PG*\u0012��{�C��\u001b+�����\u0011C�l\u0018\u0002\u001b\u001b��� �\u0016���C���@�\u0006k[\u001b}�\u00189\u0004�FN����Z9$��![3�� ��ڹJ��f4�9�w�X?��!p֙C�3��Yg��\b��3��yg\u000e��� \u0012�9$�;�� \u0001�� C� C� C� �6N1gc2\u0004��d\b��I\u0007��yQP���\u0010�(�\\ő��\b+� H�#�3׻� Q\u000e!�� >�ԍ\u0011�(�8\u0010�-\u0001\bA�8�\bd �\u0006c�\u0003�\u0014��\u0013\u0006�(7\u0016 \u0010R��R�%\b 4�l�\u0015�\u0007JK�[uM\u001b����\u0018�\u0018��\u0012���_m=\u0013�W��6 L�2�B^�?�Q�s�\u0003\u0013JC �F\u000f�\u0019\u0006\u0013G \u0002FKm22��u��\u0006:��&yMqIi�^�\u0010�n��J^Oؚ�!��9\u0006�И�@���K�\u0012��\u0011�\u001b\u00077�E�A�\u000e�T� &�� \u0003ahae蔣qq@��-�� �` < 3�����\u0002\"\u0010N\u0018)řB C�3��S��f\u0002 )�� ����ͣ�g\u0018|\u00069\u001b#���3As\u0016l\u0004�\u001b*hZWT�[\u0012��` �a2�G�X�+�9���\u0003\u0000�\u0000\u0000G� \u0011\u0006cb�5MOh�����n)H�>J� ��l:����}Yb8�W\\$n\u0013TI�:Awh�� �W�g��)|�(l&0 8\u0012Z �̉\u0001O��D\u0007 ?�U�Z$F���Qt���Z�A7��Hw�k\\��~�굼�&��' �Cd���P����4k\u001b�M�}����N\u000e!\u0002-� �!:�� �QQt,\u0019 F9�رcV�\u0013�o`�B�kK\u000f��T��Hx��\u0007��Z\u0015\u0007=�g�tB#�rۀ\"��o�!?;�\u0013�/O\u0007�\u0001�`��e� �\u0017>�\u0003G[9\u0014���vC\u000f� �m-\u0000�{�d?�g ͉�\u0011;�`�\u00107������ �������1�ʜ��0\u0000�� G�� �rĘ[:�N �lŮ\u001aĝ!���I�Գ\u0018YR�k�$Kk�-�44��p�>\u0003.}���*�=��=�� �]U�K6\u0015����(@�%?#��\bS��N�o]��*W�T��7M�\u0001;6s�\u0018�[ju��Z�=� \u0012��/� ��,�}fu^����� �AH%]p��F�\b{V\u0014('ˎ0c��������\u000e�+�Q�\\�{Nt\u0011Ӊ\u0004�d��$��/ ̩PS�E ֊3\u0018կ'�=#Wz�ɎC������\u001a\u000fS+XJ�6\u0007��yZ(�g��' >4�.�\u0007pW\u0018(q�=�q�\u0010\u0019l\b�\u0002[�� < �2e�k�D}������(�n��F j� ��L���Kx���\u0019�(\u0007�� �Q}+\\�o�\u0005\"{�]WT\u0017�r� �IH�Ɲ 1E���\u0010U+G�6�o�c�Z�gaT?tѨ�' \u000f8xCi��\u0014T��α���q��g캷~���ݝye�h���U��iw��W'|T�ѴR�\u0012qL�v��R �jx�\u0019��4�77���S0]��\u0013=����XJ-_�o�F3O㟏E�\u0010=�'\u0019�8-;\u0006�Z\u0004v\u0002\b`*�\bn.+�y�w���\u0006����_D*�D\u0000�FF�)M�Y�F��\u0018\u0001�.�s�� s����R��4Ģ\u0002ѭ��QAE��|H�zגĀ� U\u001b�\u0006\u0019�Q�.M��\u001b\b�\u0003D < �\" �M�\u0012",
+          "sha256_10": "f8b615d241",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://courses.ems.psu.edu/eme807/node/667",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://climate.mit.edu/explainers/renewable-energy",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.facebook.com/groups/205494660270195/posts/973214593498194",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://climatepower.us/news/fact-sheet-the-baseload-fallacy-undercutting-wind-solar-and-batteries-while-supporting-nuclear-and-geothermal-wont-protect-the-grid-or-families-energy-b",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://energysystems.anu.edu.au/baseload-power-functionally-extinct",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.un.org/en/climatechange/what-is-renewable-energy",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.enel.com/learning-hub/renewables",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Renewables can't provide baseload power",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T21:17:26.743949+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 61788,
+        "output_tokens": 7638
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 297,
+          "output_tokens": 3188
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 11543,
+          "output_tokens": 177
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 12356,
+          "output_tokens": 1194
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 11698,
+          "output_tokens": 754
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 13269,
+          "output_tokens": 950
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 12530,
+          "output_tokens": 911
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 95,
+          "output_tokens": 464
+        }
+      ]
+    }
+  }
+}

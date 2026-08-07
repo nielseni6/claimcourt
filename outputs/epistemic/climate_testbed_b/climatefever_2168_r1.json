@@ -1,0 +1,256 @@
+{
+  "claim_id": "climatefever_2168",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 3,
+    "claim": "IPCC graph showing accelerating trends is misleading",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate change skeptics and some statisticians criticizing specific historical graph designs (such as the AR4 multi-linear trend figure)",
+      "Climate skeptic researchers and organizations (e.g., Steve McIntyre, Ross McKitrick, Heartland Institute, GWPF)",
+      "Organized climate-skeptic groups (Heartland Institute, GWPF, Friends of Science) and individual critics like McIntyre & McKitrick, but not by mainstream climate science bodies or independent datasets",
+      "The claim is disputed by the scientific consensus represented by the IPCC, NASA, NOAA, and multiple national academies of science, whose independent datasets confirm the accelerating trends.",
+      "climate-skeptic organizations (e.g., Heartland Institute, GWPF) and some critics like McIntyre & McKitrick, but not credible scientific bodies"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Climate skeptic researchers and organizations (e.g., Steve McIntyre, Ross McKitrick, Heartland Institute, GWPF)",
+        "would_settle": "Independent verification of the underlying data and statistical methods, which has already been extensively conducted by the National Academy of Sciences, Berkeley Earth, and other independent scientific bodies.",
+        "justification": "The scientific consensus, supported by multiple independent datasets and rigorous institutional reviews, confirms that IPCC graphs depicting accelerating climate trends accurately represent the underlying physical data, rendering the claim that they are misleading factually incorrect."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "climate-skeptic organizations (e.g., Heartland Institute, GWPF) and some critics like McIntyre & McKitrick, but not credible scientific bodies",
+        "would_settle": "already settled by convergence of multiple independent datasets (NASA GISS, NOAA, HadCRUT, Berkeley Earth, JRA, WGMS, satellite altimetry) and endorsements from national academies and major scientific societies",
+        "justification": "IPCC graphs showing accelerating trends in global temperature, CO2, sea-level rise, and glacier mass loss are robustly supported by multiple independent observational datasets and are endorsed by the world's leading scientific institutions; isolated errors in specific projections (e.g., Himalayan glaciers in AR4) were corrected and do not invalidate the core trend depictions."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Climate change skeptics and some statisticians criticizing specific historical graph designs (such as the AR4 multi-linear trend figure)",
+        "would_settle": "A consensus among independent statisticians and climatologists that the IPCC's visual representations of accelerating trends mathematically distort or misrepresent the underlying observational data.",
+        "justification": "While a specific figure in the 2007 AR4 report drew valid statistical criticism for using overlapping linear trends of different lengths to show acceleration, the physical reality of accelerating global warming is a settled scientific fact, and the IPCC's overall graphical representations of these trends are accurate and robustly supported by observational data."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 88.0,
+        "disputed_by": "Organized climate-skeptic groups (Heartland Institute, GWPF, Friends of Science) and individual critics like McIntyre & McKitrick, but not by mainstream climate science bodies or independent datasets",
+        "would_settle": "Comparing the specific IPCC acceleration graphs against independent observational datasets (NASA GISS, NOAA NCEI, HadCRUT, Berkeley Earth for temperature; Mauna Loa/flask networks for CO2; satellite altimetry and tide gauges for sea level; WGMS for glacier mass balance) and reviewing IPCC's documented uncertainty/confidence representations would settle whether the graphs faithfully depict the underlying trends.",
+        "justification": "The claim generalizes from a small number of specific, IPCC-acknowledged and retracted errors (Himalayan glaciers 2035, Amazon projections) and from the cleared Climategate controversy to all IPCC acceleration graphs. The underlying trends depicted are corroborated by multiple independent datasets and endorsed by every major national academy and scientific body; the 2010 InterAcademy Council review addressed procedural issues without overturning substantive findings."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "The claim is disputed by the scientific consensus represented by the IPCC, NASA, NOAA, and multiple national academies of science, whose independent datasets confirm the accelerating trends.",
+        "would_settle": "A formal retraction or correction by the IPCC of its core temperature, sea-level, or CO2 trend graphs, or a consensus statement from a major scientific body that the overall depiction of acceleration is misleading.",
+        "justification": "While specific, acknowledged errors exist in past IPCC reports (e.g., Himalayan glacier date), the core claim that the graphs showing accelerating trends are misleading is false. Multiple independent, peer-reviewed datasets consistently validate the accelerating trends in temperature, sea-level rise, and CO2 concentration."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "There are legitimate, IPCC-acknowledged errors in specific graphs. Most notably, the AR4 (2007) Summary for Policymakers included a figure projecting Himalayan glacier disappearance by ~2035 (with other dates) sourced from a non-peer-reviewed WWF report rather than primary glaciological literature; the IPCC formally retracted this in its 2010 statement. Similar sourcing problems affected projected Amazon deforestation figures. These are real, documented errors in IPCC presentation. Beyond these, critics (e.g., McIntyre & McKitrick 2003/2005) have challenged specific reconstructions like the Mann 'hockey stick,' though subsequent National Academy of Sciences (2006) and independent reanalyses (e.g., Wahl & Ammann 2007, Soon & Baliunas follow-ups) largely vindicated the original reconstructions.",
+      "dispute_summary": "The underlying trends depicted in IPCC acceleration graphs are supported by multiple independent datasets and analyses: NASA GISS, NOAA NCEI, HadCRUT, Berkeley Earth, and JRA all show consistent warming; Mauna Loa and global flask networks show accelerating CO2 rise; tide gauge and satellite altimetry show accelerating sea-level rise; glacier mass-balance studies (e.g., WGMS) confirm accelerating mass loss. The IPCC itself, national academies (NAS, Royal Society, Leopoldina), AMS, AGU, and the World Meteorological Organization all endorse the trend depictions. The 2010 InterAcademy Council review of IPCC processes addressed procedural issues but did not overturn the substantive findings. Investigations into the 'Climategate' emails (UK House of Commons Science and Technology Committee, Penn State, UEA) cleared scientists of scientific misconduct.",
+      "belief_origin": "The belief that IPCC acceleration graphs are 'misleading' has multiple origins: (1) genuine specific errors (Himalayan glaciers, Amazon projections) that were real but atypical, then generalized rhetorically to the entire report; (2) the Climategate email controversy (2009), which created a lasting impression of manipulation despite subsequent exonerations; (3) motivated messaging from organized climate-skeptic groups (e.g., Friends of Science, Heartland Institute, GWPF) who amplified specific errors into broad claims; (4) the McIntyre/McKitrick critiques, which received disproportionate media attention relative to their scientific weight; and (5) a general public unfamiliarity with how uncertainty ranges and confidence levels are represented in IPCC figures, leading to misreading of what the graphs actually claim.",
+      "dispute_credibility": 25.0,
+      "note": "The dispute has a narrow legitimate core (specific acknowledged errors in AR4 SPM figures) that has been rhetorically expanded into a broad claim about IPCC graphs generally. A careful expert reviewer would distinguish between the documented specific errors (which IPCC itself corrected) and the broader acceleration claims (which are robust across independent datasets). Credibility is low-to-moderate because the specific errors are real but unrepresentative, and the broader acceleration claims are well-supported by evidence outside the IPCC process itself."
+    }
+  },
+  "manifest": {
+    "task": "IPCC graph showing accelerating trends is misleading",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:04:25.081353+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 5046,
+        "output_tokens": 5682
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 435,
+          "output_tokens": 1450
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 866,
+          "output_tokens": 176
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 888,
+          "output_tokens": 1721
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 1012,
+          "output_tokens": 775
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 930,
+          "output_tokens": 526
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 915,
+          "output_tokens": 1034
+        }
+      ]
+    }
+  }
+}

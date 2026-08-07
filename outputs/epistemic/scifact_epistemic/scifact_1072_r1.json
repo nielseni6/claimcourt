@@ -1,0 +1,257 @@
+{
+  "claim_id": "scifact_1072",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 2,
+    "claim": "Sepsis related mortality has remained stable between 2009-2014.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 4,
+      "contested": 1
+    },
+    "truth_votes": {
+      "true": 4,
+      "uncertain": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Administrative claims data analyses (ICD-9 billing codes) and clinical quality-improvement organizations (e.g., Surviving Sepsis Campaign) which show declining mortality",
+      "Analyses of administrative claims data (ICD-9 billing codes) and some clinical quality-improvement reports showing declining sepsis mortality during 2009-2014",
+      "Analyses relying on administrative claims data (ICD-9 billing codes) and some quality-improvement reports, though these are widely recognized by epidemiologists as artifacts of diagnostic coding creep.",
+      "Proponents of administrative billing data and some clinical quality-improvement organizations"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Analyses relying on administrative claims data (ICD-9 billing codes) and some quality-improvement reports, though these are widely recognized by epidemiologists as artifacts of diagnostic coding creep.",
+        "would_settle": "Consensus on using objective clinical electronic health record (EHR) data rather than administrative billing codes to track true sepsis incidence and mortality trends, as demonstrated by the landmark 2017 Rhee et al. study.",
+        "justification": "The medical and epidemiological consensus accepts that apparent declines in sepsis mortality during this period in administrative databases were statistical illusions caused by diagnostic coding creep. Objective clinical EHR surveillance has definitively established that true sepsis-related in-hospital mortality remained stable between 2009 and 2014."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 80.0,
+        "disputed_by": "Administrative claims data analyses (ICD-9 billing codes) and clinical quality-improvement organizations (e.g., Surviving Sepsis Campaign) which show declining mortality",
+        "would_settle": "Consensus on the validity of clinical surveillance vs. administrative data methodologies, or a study reconciling both by adjusting for coding creep",
+        "justification": "There is genuine disagreement between high-quality clinical surveillance data (Rhee et al. 2017) showing stable mortality and administrative data showing declines, with the discrepancy attributed to diagnostic coding creep; experts have not reached consensus on which trend reflects true mortality."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "Proponents of administrative billing data and some clinical quality-improvement organizations",
+        "would_settle": "A consensus among major epidemiological and public health bodies (such as the CDC) validating clinical EHR surveillance over administrative data, which has largely occurred.",
+        "justification": "Epidemiological consensus, supported by the CDC, indicates that the apparent decline in sepsis mortality in administrative data was an artifact of diagnostic coding creep, and actual clinical mortality remained stable as shown by objective EHR data."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 75.0,
+        "disputed_by": "Analyses of administrative claims data (ICD-9 billing codes) and some clinical quality-improvement reports showing declining sepsis mortality during 2009-2014",
+        "would_settle": "Replication of the Rhee et al. clinical-criteria methodology across additional independent EHR datasets and health systems, combined with validation studies confirming the magnitude of coding creep in administrative data",
+        "justification": "The most methodologically rigorous evidence—Rhee et al. 2017 JAMA using objective clinical EHR criteria across 409 hospitals—shows stable sepsis mortality, and the apparent decline in administrative data is well-explained by documented diagnostic coding creep that artificially inflated case denominators with milder infections. While some residual uncertainty exists about whether small real improvements occurred, the consensus among sepsis epidemiologists is that true clinical mortality was essentially flat during this period."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "Additional large-scale studies using objective clinical criteria for sepsis, or a formal consensus statement from major public health bodies.",
+        "justification": "A landmark 2017 JAMA study by Rhee et al. using clinical EHR data from 409 US hospitals found stable sepsis-related in-hospital mortality from 2009–2014. The apparent decline in administrative claims data is an artifact of diagnostic coding creep, not a genuine improvement, and the clinical surveillance methodology is widely accepted as more accurate."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "The claim is supported by a landmark 2017 study published in JAMA by Rhee et al. (conducted by the CDC Prevention Epicenters Program), which analyzed clinical electronic health record (EHR) data from 409 US hospitals between 2009 and 2014. Using objective clinical criteria for sepsis (rather than billing codes), the researchers found that sepsis-related in-hospital mortality remained stable. This clinical surveillance methodology is widely considered by epidemiologists and public health bodies to be a more accurate reflection of true disease burden than administrative data.",
+      "dispute_summary": "The claim is disputed by analyses of administrative claims data (ICD-9 billing codes) and reports from clinical quality-improvement organizations, which show a significant decline in sepsis-related mortality during this period. Disputants argue that the widespread implementation of standardized treatment protocols, such as early goal-directed therapy and the Surviving Sepsis Campaign bundles, resulted in genuine, measurable improvements in patient survival.",
+      "belief_origin": "The divergence in evidence stems from 'diagnostic coding creep.' Between 2009 and 2014, increased clinical awareness, financial reimbursement incentives, and quality-reporting mandates led hospitals to increasingly document milder infections as 'sepsis' in billing records. This artificially inflated the denominator of sepsis cases in administrative databases, creating a statistical illusion of rising incidence and falling mortality, whereas the actual clinical severity and mortality rates remained flat.",
+      "dispute_credibility": 30.0,
+      "note": "While the dispute is maintained by some clinical advocacy groups pointing to improved care processes, the epidemiological consensus (supported by the CDC) heavily favors the clinical-surveillance data showing stable mortality, recognizing that claims-based declines are largely artifacts of coding changes."
+    }
+  },
+  "manifest": {
+    "task": "Sepsis related mortality has remained stable between 2009-2014.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:40:30.112409+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3730,
+        "output_tokens": 7376
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 301,
+          "output_tokens": 1955
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 639,
+          "output_tokens": 1031
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 668,
+          "output_tokens": 917
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 743,
+          "output_tokens": 867
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 684,
+          "output_tokens": 1110
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 695,
+          "output_tokens": 1496
+        }
+      ]
+    }
+  }
+}

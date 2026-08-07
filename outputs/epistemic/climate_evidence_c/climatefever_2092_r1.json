@@ -1,0 +1,378 @@
+{
+  "claim_id": "climatefever_2092",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 5,
+    "claim": "Polar bear numbers are increasing",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Climate-skeptic organizations (e.g., Global Warming Policy Foundation) and some contrarian researchers who cite historical recovery from 1970s hunting bans or cherry-pick stable subpopulations.",
+      "Global Warming Policy Foundation (Evidence 4)",
+      "IUCN Polar Bear Specialist Group, Polar Bears International",
+      "IUCN Polar Bear Specialist Group, Polar Bears International, and scientific consensus on climate change impacts",
+      "IUCN Red List (Vulnerable, decreasing trend), IUCN Polar Bear Specialist Group subpopulation assessments, Polar Bears International, US Fish and Wildlife Service"
+    ],
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Global Warming Policy Foundation (Evidence 4)",
+        "would_settle": "Official IUCN Red List assessments and Polar Bear Specialist Group population status tables showing stable or declining trends for most subpopulations and projecting future declines.",
+        "justification": "The scientific consensus from the IUCN and Polar Bear Specialist Group establishes that global polar bear numbers are not currently increasing, with the species listed as Vulnerable due to projected declines from sea ice loss. Assertions of increasing populations are debunked myths that conflate historical recoveries from 1970s overhunting with current trends or rely on cherry-picked data from climate-skeptic organizations.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Climate-skeptic organizations (e.g., Global Warming Policy Foundation) and some contrarian researchers who cite historical recovery from 1970s hunting bans or cherry-pick stable subpopulations.",
+        "would_settle": "A new IUCN Red List assessment or PBSG global synthesis incorporating the latest subpopulation surveys would further solidify the conclusion, but current evidence is already robust.",
+        "justification": "Authoritative bodies (IUCN Red List, PBSG, USFWS) classify polar bears as Vulnerable with a decreasing global trend due to sea-ice loss; PBSG data show most subpopulations are data-deficient, declining, or stable — none show a definitive long-term increase. The claim conflates a mid-20th-century recovery from overhunting with current trends.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "IUCN Polar Bear Specialist Group, Polar Bears International",
+        "would_settle": "A comprehensive, peer-reviewed global census of all polar bear subpopulations demonstrating a statistically significant upward trend.",
+        "justification": "According to the IUCN Polar Bear Specialist Group and other leading scientific authorities, global polar bear populations are not increasing; many subpopulations are stable, declining, or data-deficient.",
+        "cited_items": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 92.0,
+        "disputed_by": "IUCN Red List (Vulnerable, decreasing trend), IUCN Polar Bear Specialist Group subpopulation assessments, Polar Bears International, US Fish and Wildlife Service",
+        "would_settle": "A current consensus statement from IUCN PBSG or a peer-reviewed global population assessment",
+        "justification": "The scientific consensus, reflected in the IUCN PBSG subpopulation data and Polar Bears International's explicit statement, is that worldwide polar bear numbers are not currently increasing. Some subpopulations are stable or have shown short-term rebounds after the 1973 hunting ban, but several are declining and the species is classified as Vulnerable with a projected decline. The only source claiming a global increase (GWPF) is a climate-skeptic advocacy organization, not a reliable scientific authority.",
+        "cited_items": [
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "IUCN Polar Bear Specialist Group, Polar Bears International, and scientific consensus on climate change impacts",
+        "would_settle": "A comprehensive, up-to-date global population census showing a statistically significant increasing trend over the last two polar bear generations (approx. 23 years).",
+        "justification": "The claim is false as a statement about current global trends. While polar bear numbers rebounded after the 1973 hunting ban, evidence from the IUCN PBSG [1] and Polar Bears International [3] confirms that the global population is not currently increasing, with many subpopulations data deficient or declining due to sea ice loss.",
+        "cited_items": [
+          1,
+          3
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "qwen/qwen3.7-max",
+      "family": "qwen",
+      "support_summary": "No major scientific or conservation body supports the claim that the global polar bear population is currently increasing. While a few specific subpopulations have shown stability or short-term increases, and the global population historically recovered from severe overhunting between the 1970s and early 2000s, contemporary data does not support an overall increasing trend.",
+      "dispute_summary": "The IUCN Red List, the Polar Bear Specialist Group (PBSG), and the US Fish and Wildlife Service dispute the claim. The IUCN classifies polar bears as Vulnerable with a decreasing population trend, projecting a decline of more than 30% over three generations due to Arctic sea ice loss. PBSG assessments of the 19 recognized subpopulations show that several are declining, several are stable, and none are definitively classified as experiencing long-term increases.",
+      "belief_origin": "The belief stems from outdated data and motivated messaging. It largely relies on the historical recovery of polar bear numbers following the 1973 international hunting agreement, improperly conflating past population rebounds with current trends. Additionally, climate-skeptic organizations frequently cherry-pick data from specific stable subpopulations or cite outdated, higher population estimates to argue that Arctic warming is not impacting the species.",
+      "dispute_credibility": 95.0,
+      "note": "The claim is broadly considered false in a contemporary context. While historical conservation efforts successfully halted population declines from hunting, current scientific consensus focuses on the severe threat posed by habitat loss. A blanket statement that 'numbers are increasing' misrepresents the current scientific consensus and IUCN projections."
+    },
+    "dossier": {
+      "claim_id": 5,
+      "queries": [
+        "polar bear population trend",
+        "are polar bear numbers increasing",
+        "polar bear population increasing claim debunked",
+        "Polar bear numbers are increasing debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T20:46:09.852093+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://polarbearagreement.org/polar-bear-biology/population-distribution-and-trends",
+          "title": "Population, Distribution, and Trends",
+          "tier": "C",
+          "text": "Polar Bear Range States - Population, Distribution, and Trends Population, Distribution, and Trends Photo credit: Morten Ekker Polar bears occur throughout the circumpolar region but are not evenly distributed and do not constitute a single nomadic population. Rather, they occur in 19 relatively discrete subpopulations (geographic areas defined by the IUCN/SSC PBSG with the recently amended Northern Beaufort/Southern Beaufort population boundary; Figure 1). Subpopulation boundaries are defined accord­ing to the best available scientific information and Traditional Ecological Knowledge (TEK) related to the movements and genetics of polar bears, as well as management considerations. Several of these subpopulations are data deficient, meaning that there is not enough information available to determine population trends. Based on subpopulation estimates, and presumed densities in areas where numbers are unknown, as of 2015 the IUCN/SSC PBSG esti­mates that there are approximately 22,000–31,000 polar bears across the Arctic. The current range covered by these subpopulations represents a total land and marine area of approximately 23 million km2. The distribution of polar bears is influenced by the type and distribution of sea ice, as well as the distribution and abundance of prey. Typically, bears spend the majority of their time over produc­tive waters associated with the continental shelf. Polar bear subpopulation boundaries, as of July 2015 Population Trends and Status by Subpopulation Determinations of population status and trends for all 19 circumpolar subpopulations are made by the IUCN/SSC PBSG on an annual basis. The polar bear has been classified as Vulnerable on the IUCN Red List of Threatened Species since 1982. For the latest population estimates, please visit the IUCN/SSC Polar Bear Specialist Group website . In Canada, the Polar Bear Technical Committee assesses the status of the 13 Canadian subpopulations, also on an annual basis. Source: Circumpolar Action Plan Habitat Needs and Characteristics Photo credit: U.S. Fish and Wildlife Service Reproduction Photo credit: Kristin Laidre Movement and migration Photo credit: Kristin Laidre Diet Photo credit: UNEP GRID Arendal Disease, parasites, pathogens Photo credit: U.S. Fish and Wildlife Service Member state contacts Home About 1973 Agreement 2013 Ministerial Declaration Meetings 2025 Virtual (Greenland) 2023 Virtual (Canada) 2020 Norway IUCN PBSG Scientific Advisory Body Polar Bear Conservation Award Erik Born - Conservation Award Winner 2015 Scott Schliebe - Conservation Award Winner 2018 Ian Stirling - Conservation Award Winner 2020 Susi Miller - Conservation Award Winner 2023 Publication PBRS logo Polar Bear Management Knowledge Systems Involvement of Indigenous Peoples and Incorporation of TEK Inter-jurisdictional Populations National Management Canada Greenland Norway Russian Federation United States Bilateral Cooperation Inuvialuit-Inupiat Agreement Canada-United States Canada-Nunavut-Greenland United Sates-Russian Federation Circumpolar Action Plan Implementation Plans Implementation Plan, 2023-2025 Implementation Plan, 2020-2023 Implementation Plan and Reports, 2018-2020 Implementation Plan and Reports, 2015-2017 Polar Bear Biology Population, Distribution, and Trends Habitat Needs and Characteristics Reproduction Movement and Migration Diet Disease, Parasites, and Pathogens Contaminants Threats to Polar Bears Climate change Human caused mortality Minerals and energy resource exploitation and development Contaminants and pollution Shipping Tourism Disease and parasites Working Groups Communications Human-Polar Bear Conflict Polar-Bear Deterrence Programs and Training Protocols available across the Range States Polar bears injured or killed in conflict situations; Humans injured or killed by polar bears Indigenous and Traditional Ecological Knowledge (ITEK) Trade Circumpolar Action Plan Implementation Team Resources Logo Login Profile",
+          "sha256_10": "f6fe11f4b4",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.iucn-pbsg.org/population-status",
+          "title": "Population Status - Polar Bear Specialist Group",
+          "tier": "C",
+          "text": "Population Status - Polar Bear Specialist Group Search Established 1968 ✕ Main Menu Population Status Credit: Shirley Szeto The present table was last updated in 2024. The status table is updated whenever new information is available that is reviewed by the PBSG membership, but not more frequent than once per year. Click on a subpopulation below to explore the latest statistics. Long term change: ≥2 polar bear generations (≥23 yr) Short term change: ~1 polar bear generation (11.5 yr) Change in date of spring/fall sea-ice: Change in date of spring sea-ice retreat (days per decade) / change in date of fall sea-ice advance (days per decade) Change in summer sea ice area: Percent change per decade Human-Caused Removals 5-year mean potential: Bears per year Human-Caused Removals 5-year mean actual: Bears per year The 20 subpopulation boundaries are available for use in GIS software. Use the buttons below to download either as a Shapefile or a GeoPackage (EPSG: 3413). DOWNLOAD SHP DOWNLOAD GPKG Download Table Arctic Basin Subpopulation estimate and uncertainty Subpopulation estimate method Last estimate Long term change Short term change Change in date of spring/fall sea-ice Change in summer sea ice area Human-Caused Removals 5-year mean potential Human-Caused Removals 5-year mean actual Unknown N/A N/A Data deficient Data deficient -14.9 / +11.9 -7.7 N/A N/A The AB subpopulation is a geographic designation to account for polar bears occurring in the most northern areas of the circumpolar Arctic that are not clearly part of other subpopulations. The total number of bears that use the AB region, and whether these bears are residents or transients, is unknown. Baffin Bay Subpopulation estimate and uncertainty Subpopulation estimate method Last estimate Long term change Short term change Change in date of spring/fall sea-ice Change in summer sea ice area Human-Caused Removals 5-year mean potential Human-Caused Removals 5-year mean actual 2826 (95% CI = 2284–3367) Genetic capture-recapture (estimated) 2013 (Atkinson et al. 2021) Data deficient Data deficient -5.6/ +4.1 -21.5 160 (NU:80+GL:80) 144.2 (5.1%) Due to evidence that the sampling design and environmental conditions likely resulted in an underestimate of abundance in the 1990s, the estimates of abundance for the 1990s and 2010s are not directly comparable and trend cannot be determined. Satellite telemetry analyses comparing movements of adult females in 1990s to 2000s indicate reduced seasonal ranges, increased isolation, 30+ days more on land on Baffin Island in summer, reduced body condition, reduced cub recruitment with early sea-ice breakup, and increased swimming. Barents Sea Subpopulation estimate and uncertainty Subpopulation estimate method Last estimate Long term change Short term change Change in date of spring/fall sea-ice Change in summer sea ice area Human-Caused Removals 5-year mean potential Human-Caused Removals 5-year mean actual 2644 (95% CI = 1899–3592) Distance sampling (estimated) 2004 (Aars et al. 2009) Very likely increased (1973-2015) Likely stable (2004 to 2015) -13.5/ +18.7 -23.5 N/A N/A There has been no legal hunting of polar bears in Russia since 1957 and in Norway since 1973. Different sources of demographic studies suggest the population grew steadily after 1973, and at least until recently (ca. 2015; Aars et al. 2017). Recent habitat decline has led to late sea-ice formation in autumn around some important denning habitat, and in such years few females den in these areas. Den distribution may have shifted from east Svalbard to Franz Josef Land in most years. In 2015, the Norwegain portion of the subpopulation was surveyed. It was indicated that the number of local bears in Svalbard was similar to in 2004, and that more bears were on the pack ice. Possibly, bears could have shifted westward from Russian to Norwegian areas in the pack ice, thus an increase is not conclusive over the last generation. There is no evidence of large scale reduction in body condition. Chukchi Sea Subpopulation estimate and uncertainty Subpopulation estimate method Last estimate Long term change Short term change Change in date of spring/fall sea-ice Change in summer sea ice area Human-Caused Removals 5-year mean potential Human-Caused Removals 5-year mean actual 2937 (95% CI = 1552–5944) Physical capture-recapture with density extrapolation (estimated/projected) 2016 (Regehr et al. 2018a) Data Deficient Likely stable (2008 to 2016) -6.2 / +6.9 -31.5 85 (changed from 58 in July 2018) 12.4 (0.4%) in U.S. + approx. 32 (1.1%) in Russia Estimate of subpopulation trend is from Regehr et al. (2018b). Independent estimates of abundance from a 2016 aerial survey (Conn et al. 2021) are larger than, but of similar magnitude to, the estimate of 2,937 from Regehr et al. (2018a). Indices of of body condition and recruitment from springtime research have been good, although autumn observations from 2004–2010 may suggest declining cub survival. Longer ice-free periods are increasing land use. Subsistence harvest is legal and monitored in the US. Harvest remains illegal and un-monitored in Russia. Davis Strait Subpopulation estimate and uncertainty Subpopulation estimate method Last estimate Long term change Short term change Change in date of spring/fall sea-ice Change in summer sea ice area Human-Caused Removals 5-year mean potential Human-Caused Removals 5-year mean actual 2015 (95% CRI = 1603–2588) Genetic capture-recapture (estimated) 2018 (Dyck et al. 2022) Data deficient Likely decreased (2007 - 2018) -5.8/ +7.3 -21.4 QC + 76 (NU:61+NL:12+GL:3) 66.8 (3.3%) Management objective to slightly decrease the subpopulation from the Nunavut jurisdiction resulted in increases to harvest quotas and an increase in harvesting in Quebec, where reporting is not mandatory, which may have contributed to the slight decline. Most recent analysis did not detect links between survival and various ice conditions in the study period (2005-2018). Longer ice-free p",
+          "sha256_10": "73d955ba86",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1470160X24000955",
+          "title": "Identifying indicators of polar bear population status",
+          "tier": "C",
+          "text": "by KD Rode · 2024 · Cited by 6 — Of the recognized 19 polar bear subpopulations, trends are unknown for 10 and more than 10 years old for one ( not gradual, but occurred somewhat abruptly.",
+          "sha256_10": "2ad2ed674a",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://polarbearsinternational.org/news-media/articles/are-polar-bear-populations-increasing",
+          "title": "Polar Bears Are Not Increasing",
+          "tier": "C",
+          "text": "Polar Bears Are Not Increasing | Polar Bears International Articles Polar Bears Are Not Increasing Worldwide, polar bear averages are not increasing. Some are rebounding a little after unregulated hunting was banned in 1973, but that increase is likely to be reversed as the sea ice melts 4 MINS Feb 20, 2025 Photo: Daniel J. Cox / Natural Exposures Share this: Ask the Experts Q: What does the science say about polar bear numbers? Are their populations increasing or decreasing? There are 20 populations across the Arctic with 20 different stories, but the worldwide average is not increasing. Some populations have experienced steep declines while others have rebounded a little after unregulated hunting was banned in 1973, but that increase is likely to be reversed as the sea ice melts. One of the most frequent myths we hear about polar bears is that their numbers are increasing. Tales about how many polar bears there used to be (with claims as low as 5,000 in the 1960s) are undocumented, but cited over and over again. Accurate polar bear counts are relatively new “A common thread with misinformation about polar bears is omitting really crucial pieces of context for interpreting population numbers”, says Dr. John Whiteman. “In the 1950s and 60s, right after World War II, new technology really led to an explosion in hunting of polar bears. This overharvesting certainly drove numbers of polar bears down. We don't know by how much because there were not good population counts back then.” One Russian extrapolation presented in 1956 suggested a number of 5,000 to 8,000*, but that figure was never accepted by scientists. The fact is that in the 1960s we had no idea how many polar bears there were. Even now, some of our population estimates are only educated guesses, especially in Russia. Back then, the best we had over most of the polar bear's range were uneducated guesses. Polar bear science has come a long way since then. 1970s success was temporary We do know that some polar bear populations grew after harvest management systems were implemented in Canada, Alaska and Greenland, aerial sport hunting ceased in Alaska, and commercial trapping and hunting was banned across the Arctic. All of these events occurred in the late 1960s or early 1970s, and we know some populations responded as you would expect. Some populations were not being heavily hunted back then and those were probably unaffected by these actions. “At the time, this was definitely a conservation success story, but that story ended by the 80s”, says Whiteman. “When we talk about polar bear population numbers now we're no longer talking about the consequence of this improvement in regulation and the success story that happened almost 50 years ago.” Now climate change is the greatest threat Polar bear habitat is both changing (thinning) and disappearing (loss of sea ice extent) due to global warming at a rate that has never been seen before. Even the most careful on-the-ground management will ultimately fail if polar bears don't have the required habitat. Polar bears depend on the sea ice surface to efficiently catch their seal prey. A shorter duration of ice cover over their productive hunting areas means less opportunity to hunt. A reduction in sea ice has been statistically linked to reduced stature and weight in polar bears and to lower survival rates of cubs. So, it doesn't really matter that hunting is now largely under control or that we know a lot about other impacts people might have on bears. Without habitat, polar bears will disappear no matter what else we do. If a farmer has 100 cows out in a pasture, and every year he goes out and paves over some of his pasture, pretty soon he won't have enough habitat to support 100 cows. And, each time he paves over a little more land, his remaining land will hold fewer cattle. There may be some short-term enhancements of the remaining habitat that will forestall the inevitable. But, when his whole pasture is paved there will be no cows. Declining habitat now and the assurance it will decline in the future is why polar bears were listed as a threatened species. Discussions about how many bears may have lived in the past before and after hunting quotas have little bearing on the current situation. Planetary physics requires the world to warm as greenhouse gas concentrations rise, so without greenhouse gas mitigation, the ice will continue to melt. For an animal dependent on sea ice to survive, the prospects are not good. As the ice decline continues, the situation for polar bears can only worsen. * For a fascinating look at where this widely repeated myth comes from, read \" Magic Number: A sketchy 'fact' about polar bears keeps going … and going .. and going \" by Peter Dykstra, published in the Society of Environmental Journalists' SEJournal. With contributions from Geoff York and Dr. John Whiteman Share this: Keep exploring Climate Warming Floating Platforms in the Arctic Unfortunately, floating platforms aren't a practical solution for polar bears. Read more Article | 3 min | Jun 24, 2021 Frequently Asked Questions Why We Can't Move Polar Bears to Antarctica Although it sounds like an easy solution, the risks of relocating polar bears from the Arctic to Antarctica far outweigh the benefits Read more Article | 3 min | Jan 19, 2021 Climate Warming Can we geoengineer the Arctic? Should we? Explore the benefits and risks of geoengineering, specifically Solar Radiation Modification (SRM). Read more Article | 9 min | Oct 8, 2025 Join us on our journey. Become part of a community committed to protecting polar bears with our free newsletter. Subscribe Close",
+          "sha256_10": "f5023b046d",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://thegwpf.org/publications/50-years-after-hunting-ban-polar-bears-are-thriving-new-report-shows",
+          "title": "State of the Polar Bear Report 2023",
+          "tier": "C",
+          "text": "State of the Polar Bear Report 2023 - The Global Warming Policy Foundation Skip to content 50 years after hunting ban polar bears are thriving, new report shows London, 27 February: 2023 marked 50 years of international cooperation to protect polar bears across the Arctic. Those efforts have been a conservation success story: from a population estimated at about 12,000 bears in the late 1960s, numbers have almost tripled, to just over 32,000 in 2023. Despite this dramatic increase in polar bear populations, claims that their numbers are falling due to climate change still dominate most media coverage. Since 2004 we have been told that polar bear numbers in Western Hudson Bay have been steadily declining , but a new study made public in 2023 reveals that this isn’t actually true. In the State of the Polar Bear Report 2023 , published by the Global Warming Policy Foundation (GWPF) on International Polar Bear Day, zoologist Dr. Susan Crockford provides the details on this explosive news. Among other issues addressed in this year’s report, Crockford explains that population surveys of Western Hudson Bay polar bears completed in 2011, 2016, and 2021 generated lower estimates than a survey done in 2004. However, these differences in bear counts are not statistically significant from each other, which means there has been no negative trend during the last 20 years. Crockford said the consequences of this survey are enormous. “It means there has been no statistically significant trend in Western Hudson Bay polar bear numbers since at least 2004. This result absolutely guts computer model predictions of future polar bear catastrophe that assume Western Hudson Bay numbers have been steadily declining.” She also said the Western Hudson Bay survey raised questions about previously-unknown movements of hundreds of bears across subpopulation boundaries in Hudson Bay. “There is now fairly strong evidence that the subpopulation boundaries in Hudson Bay need to be adjusted and have their previous population estimates recalculated. A similar issue is acknowledged in Alaska, where for decades fairly large numbers of Southern Beaufort polar bears have moved back and forth over the current boundary between the Chukchi Sea to the west and the Northern Beaufort Sea to the east. This means that if you count Southern Beaufort bears in one area at one point in time, it may look like a population decline has taken place when it actually hasn’t.” Crockford added, “Western Hudson Bay and the Southern Beaufort are the only polar bear subpopulations which appeared to show strong support for the premise that sea ice declines blamed on human-caused global warming have reduced bear abundance. Now we know previous claims are almost certainly incorrect.” Key Findings There were no reports from the Arctic in 2023 indicating polar bears were being harmed due to lack of summer sea ice habitat, in part because Arctic sea ice in summer has not declined since 2007. Contrary to expectations, a study in Svalbard found a decrease in polar bears killed in defense of life or property over the last 40 years, despite profound declines in sea ice over the last two decades. A survey of Southern Hudson Bay polar bears in 2021 showed an astonishing 30% increase over five years, which adds another 223 bears to the global total. A concurrent survey of Western Hudson Bay polar bears in 2021 showed that numbers had not declined since 2011, which also means they have not declined since 2004. Movement of bears across boundaries with neighbouring subpopulations may account for the appearance of a decline, when none actually occurred. The IUCN Polar Bear Specialist Group has ignored a 2016 recommendation that the boundaries of three Hudson Bay subpopulations (Western HB, Southern HB, and Foxe Basin) be adjusted to account for genetic distinctiveness of bears inhabiting the Hudson Bay region; a similar boundary issue in the western Arctic between the Chukchi Sea, and the Southern and Northern Beaufort subpopulations, based on known movements of bears between regions, has been acknowledged since 2014 but has not yet been resolved. The US Fish and Wildlife Service and the IUCN Polar Bear Specialist Group, in their 2023 reports, failed to officially acknowledge the new-found South-East Greenland population as the 20th subpopulation, despite undisputed evidence this is a genetically distinct and geographically isolated group. Numbers are estimated at 234 individuals. Susan Crockford: State of the Polar Bear Report 2023 (pdf) Topics: Wildlife and the environment Climate Impacts See similar publications Contorted Science: The Flawed Logic of Extreme Event Attribution Sea-level Rise: Evidence and Engineering The UK’s Weather in 2023 Manage Cookie Consent To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions. Functional Functional Always active The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistics Statistics The technical storage or access that is used exclusively for statistical purposes. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to id",
+          "sha256_10": "1106311df4",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fhZRiPqCj_4",
+          "title": "VERIFY | It's misleading to claim that polar bears are ' ...",
+          "tier": "C",
+          "text": "VERIFY | It’s misleading to claim that polar bears are ‘thriving’ because of ‘increasing population’ - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "f00b06145b",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/climatechange/comments/ydo86a/can_someone_tell_me_why_this_polar_bear_count_is",
+          "title": "Can someone tell me why this polar bear count is wrong?",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://abcnews.com/International/polar-bear-population-thriving-despite-drastic-sea-ice/story?id=129601330",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://aap.com.au/factcheck/claims-polar-bear-population-is-growing-are-on-thin-ice",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://polarbearscience.com/2021/10/27/fact-checkers-fail-to-refute-polar-bear-number-increases-despite-extensive-expert-rhetoric",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Polar bear numbers are increasing",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T20:47:20.264359+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 29663,
+        "output_tokens": 7636
+      },
+      "by_model_role": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 294,
+          "output_tokens": 2324
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5628,
+          "output_tokens": 165
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5921,
+          "output_tokens": 1661
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5688,
+          "output_tokens": 699
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 6046,
+          "output_tokens": 1143
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5994,
+          "output_tokens": 1471
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 92,
+          "output_tokens": 173
+        }
+      ]
+    }
+  }
+}

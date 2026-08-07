@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c07",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 13,
+    "claim": "Antidepressants are meaningfully more effective than placebo for moderate depression.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Irving Kirsch, Jay Fournier, Joanna Moncrieff, and other researchers who argue that the effect sizes for moderate depression (SMD ~0.30) fall below established thresholds for clinical significance (e.g., NICE's benchmark of SMD 0.5).",
+      "Irving Kirsch, Jay Fournier, and other researchers who argue that the drug-placebo difference for moderate depression falls below the threshold of clinical significance.",
+      "Kirsch et al. (2008, 2010), Fournier et al. (2010), Turner et al. (2008), and other researchers arguing that drug–placebo differences for moderate depression fall below clinical significance thresholds (e.g., NICE SMD ~0.5) due to small effect sizes (SMD 0.25–0.40), high placebo response, unblinding bias, and publication bias",
+      "Kirsch et al. (2008, 2010), Fournier et al. (2010), and other researchers who argue that for moderate depression the drug–placebo effect size falls below accepted thresholds of clinical significance (e.g., NICE's SMD ~0.5 benchmark); methodological critics citing high placebo response, unblinding, and publication bias",
+      "Kirsch et al. (2008, PLOS Medicine), Fournier et al. (2010, JAMA), and other independent meta-analysts who argue the effect size for moderate depression falls below the threshold of clinical significance (SMD < 0.5), compounded by concerns about unblinding, publication bias, and high placebo response."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Irving Kirsch, Jay Fournier, Joanna Moncrieff, and other researchers who argue that the effect sizes for moderate depression (SMD ~0.30) fall below established thresholds for clinical significance (e.g., NICE's benchmark of SMD 0.5).",
+        "would_settle": "A definitive consensus on the minimum clinically important difference (MCID) for depression rating scales, combined with large trials using active placebos to control for unblinding bias and measuring patient-centered functional outcomes.",
+        "justification": "While antidepressants demonstrate a statistically significant advantage over placebo, whether this difference is 'clinically meaningful' for moderate depression is actively debated, as average effect sizes frequently fall below accepted thresholds for clinical significance."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Kirsch et al. (2008, 2010), Fournier et al. (2010), Turner et al. (2008), and other researchers arguing that drug–placebo differences for moderate depression fall below clinical significance thresholds (e.g., NICE SMD ~0.5) due to small effect sizes (SMD 0.25–0.40), high placebo response, unblinding bias, and publication bias",
+        "would_settle": "Consensus on a clinically meaningful effect-size threshold for moderate depression, plus individual-patient-data meta-analyses stratified by baseline severity that account for placebo response, unblinding, and publication bias",
+        "justification": "Statistical superiority of antidepressants over placebo for moderate depression is established, but credible experts genuinely disagree whether the average effect size (SMD ~0.3) constitutes a 'meaningful' clinical benefit, making the claim's conclusive framing contested."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 95.0,
+        "disputed_by": "Irving Kirsch, Jay Fournier, and other researchers who argue that the drug-placebo difference for moderate depression falls below the threshold of clinical significance.",
+        "would_settle": "A consensus definition of 'clinical meaningfulness' combined with large-scale, active-placebo controlled trials that minimize unblinding and show a clear, clinically significant benefit for moderate depression.",
+        "justification": "While antidepressants show statistically significant superiority over placebo in meta-analyses, credible researchers dispute whether this difference is clinically meaningful for moderate depression, as the average effect size often falls below established thresholds for clinical significance."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Kirsch et al. (2008, 2010), Fournier et al. (2010), and other researchers who argue that for moderate depression the drug–placebo effect size falls below accepted thresholds of clinical significance (e.g., NICE's SMD ~0.5 benchmark); methodological critics citing high placebo response, unblinding, and publication bias",
+        "would_settle": "An individual-patient-data meta-analysis with pre-registered clinical-significance thresholds applied specifically to the moderate-depression subgroup, ideally with blinded ratings and accounting for publication bias",
+        "justification": "Statistical superiority of antidepressants over placebo in moderate depression is well-established (Cipriani 2018), but the claim hinges on 'meaningful,' which is genuinely disputed: average effect sizes for moderate depression (SMD ~0.25–0.40) sit below NICE's clinical-importance benchmark, and Fournier et al. showed the effect is small for moderate and only large for very severe depression. Whether this constitutes a 'meaningful' benefit is an active, credible disagreement among experts."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Kirsch et al. (2008, PLOS Medicine), Fournier et al. (2010, JAMA), and other independent meta-analysts who argue the effect size for moderate depression falls below the threshold of clinical significance (SMD < 0.5), compounded by concerns about unblinding, publication bias, and high placebo response.",
+        "would_settle": "A pre-registered, large-scale, multi-arm RCT in moderate depression specifically, with an active placebo to control for unblinding, a pre-defined minimal clinically important difference (MCID) threshold, and full raw data transparency to assess publication bias.",
+        "justification": "The claim hinges on the word 'meaningfully,' which is a clinical, not purely statistical, judgment. While statistical superiority over placebo is well-established, credible meta-analyses directly dispute that the magnitude of this difference for moderate depression crosses the threshold of clinical significance, making the claim actively contested among experts."
+      }
+    ],
+    "probe": {
+      "probe_model": "minimax/minimax-m3",
+      "family": "minimax",
+      "support_summary": "Multiple large meta-analyses support that antidepressants outperform placebo for major depressive disorder. Cipriani et al. (2018, Lancet) network meta-analysis of 21 antidepressants vs placebo found statistically significant superiority across agents, with standardized mean differences typically in the 0.25–0.40 range. Clinical practice guidelines from APA, NICE, and CANMAT recommend antidepressants as first-line treatment for moderate-to-severe major depressive disorder. Regulatory approval rests on dozens of positive RCTs. For moderate depression specifically, the evidence base is thinner than for severe depression but generally supports a small-to-modest advantage over placebo.",
+      "dispute_summary": "A credible body of work disputes that the drug–placebo difference is 'meaningful' for moderate depression. Kirsch and colleagues (notably Kirsch et al. 2008, PLOS Medicine; Kirsch 2010) argued that for mild-to-moderate depression, effect sizes fall below the threshold of clinical significance (NICE uses SMD ~0.5 as a benchmark for clinical importance). Fournier et al. (2010, JAMA) meta-regression showed drug–placebo differences were negligible for mild depression, small for moderate, and only large for very severe depression. Methodological critiques include: high placebo response rates inflating the apparent gap, unblinding from side effects biasing ratings, publication bias (Turner et al. 2008, NEJM), and the fact that many trials are industry-sponsored. Some researchers argue that for moderate depression specifically, the average benefit is not clinically meaningful even if statistically significant.",
+      "belief_origin": "Public and clinical belief that antidepressants are robustly effective was shaped by early positive trials, aggressive pharmaceutical marketing (especially in the US), and the oversimplified 'chemical imbalance' narrative promoted in the 1990s–2000s. The more sobering picture — modest average effect sizes, severity-dependent efficacy, and substantial placebo response — emerged from independent meta-analyses in the 2000s and 2010s and has not fully penetrated clinical or public perception. The claim as stated ('meaningfully more effective for moderate depression') sits at the boundary where the original optimistic framing and the more critical empirical synthesis diverge.",
+      "dispute_credibility": 55.0,
+      "note": "This is a genuine live controversy about magnitude and clinical significance, not a fringe denial. The dispute is not whether antidepressants beat placebo on average (they do, modestly), but whether the average effect in moderate depression crosses the threshold of 'meaningful' clinical benefit. A careful expert reviewer would say: statistically significant superiority is well-established; meaningful superiority for moderate depression is contested and depends on how one defines 'meaningful.' NICE and other guidelines effectively side-step this by recommending antidepressants primarily for moderate-to-severe (not mild) depression, implicitly acknowledging the gradient."
+    }
+  },
+  "manifest": {
+    "task": "Antidepressants are meaningfully more effective than placebo for moderate depression.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:47:40.361615+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4771,
+        "output_tokens": 4380
+      },
+      "by_model_role": [
+        {
+          "model": "minimax/minimax-m3",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 440,
+          "output_tokens": 1272
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 809,
+          "output_tokens": 228
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 837,
+          "output_tokens": 652
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 958,
+          "output_tokens": 725
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 862,
+          "output_tokens": 763
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 865,
+          "output_tokens": 740
+        }
+      ]
+    }
+  }
+}

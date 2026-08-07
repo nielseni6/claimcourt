@@ -1,0 +1,259 @@
+{
+  "claim_id": "scifact_1115",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 4,
+    "claim": "Surgical treatment is not superior to non-surgical in treating adults with displaced fractures of the proximal humerus.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 1,
+      "contested": 4
+    },
+    "truth_votes": {
+      "true": 1,
+      "uncertain": 4
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Orthopedic traumatologists and surgeon-scientists who argue ProFHER diluted treatment effects by including stable/minimally displaced fractures and underutilized modern techniques (locked plating, reverse shoulder arthroplasty); supported by registry data and subgroup analyses suggesting benefit for specific fracture patterns (e.g., varus-displaced 3-part fractures) and younger, higher-demand patients.",
+      "Orthopedic traumatologists and surgeon-scientists who argue that major trials (e.g., ProFHER) diluted treatment effects by including minimally displaced/stable fractures, older low-demand patients, and underutilized modern locked plating and reverse shoulder arthroplasty; they cite registry data, younger cohorts, and specific fracture subtypes (e.g., varus-displaced 3-part fractures) where surgery may yield better function, lower complications, or higher union rates.",
+      "Orthopedic traumatologists and surgeon-scientists who argue that trials like ProFHER included many minimally displaced fractures and older patients, and that modern surgical techniques (locked plating, reverse shoulder arthroplasty) may yield better outcomes for specific fracture subtypes.",
+      "Orthopedic traumatologists who argue that major trials diluted effects by including low-demand patients and that specific subgroups (e.g., younger adults, specific 3- or 4-part fracture patterns) still benefit from surgery.",
+      "Orthopedic traumatologists, surgeon-scientists, and clinical registries focusing on younger patients or specific complex fracture subtypes."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 90.0,
+        "disputed_by": "Orthopedic traumatologists who argue that major trials diluted effects by including low-demand patients and that specific subgroups (e.g., younger adults, specific 3- or 4-part fracture patterns) still benefit from surgery.",
+        "would_settle": "Adequately powered randomized controlled trials specifically isolating the disputed subgroups (such as younger adults with complex 3- or 4-part displaced fractures) using modern surgical techniques.",
+        "justification": "Large pragmatic trials (e.g., ProFHER) and subsequent Cochrane reviews have conclusively shown no overall superiority of surgery for the general adult population with these fractures, leading to consensus guidelines (like AAOS) favoring non-operative care. Although surgeons continue to debate specific subgroups and biomechanical intuitions, the broad population-level claim is factually resolved."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Orthopedic traumatologists and surgeon-scientists who argue that major trials (e.g., ProFHER) diluted treatment effects by including minimally displaced/stable fractures, older low-demand patients, and underutilized modern locked plating and reverse shoulder arthroplasty; they cite registry data, younger cohorts, and specific fracture subtypes (e.g., varus-displaced 3-part fractures) where surgery may yield better function, lower complications, or higher union rates.",
+        "would_settle": "Large, pragmatic RCTs or well-designed prospective registries that stratify by fracture pattern (e.g., Neer classification), patient age, functional demand, bone quality, and modern surgical techniques (locked plating, reverse shoulder arthroplasty), with adequate power for subgroup analyses and long-term patient-reported outcomes.",
+        "justification": "While high-level evidence (ProFHER trial, meta-analyses, AAOS guidelines) shows no overall difference for typical displaced proximal humerus fractures in adults, credible experts actively dispute the generalizability of these findings to high-risk fracture patterns, younger patients, and modern surgical techniques, making the broad claim contested rather than settled."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Orthopedic traumatologists, surgeon-scientists, and clinical registries focusing on younger patients or specific complex fracture subtypes.",
+        "would_settle": "Multi-center randomized controlled trials stratified by patient age, activity level, and specific fracture subtypes (e.g., severe varus-displaced 3-part or 4-part fractures) comparing modern surgical techniques like reverse shoulder arthroplasty to non-operative care.",
+        "justification": "While the landmark ProFHER trial and AAOS guidelines show no overall superiority of surgery for the average patient, the medical community remains deeply divided. Critics argue these trials aggregate heterogeneous patient groups, masking the benefits of surgery for younger, active patients or specific complex fracture patterns."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 70.0,
+        "disputed_by": "Orthopedic traumatologists and surgeon-scientists who argue ProFHER diluted treatment effects by including stable/minimally displaced fractures and underutilized modern techniques (locked plating, reverse shoulder arthroplasty); supported by registry data and subgroup analyses suggesting benefit for specific fracture patterns (e.g., varus-displaced 3-part fractures) and younger, higher-demand patients.",
+        "would_settle": "A large, adequately powered RCT using contemporary surgical techniques (locked plating, reverse shoulder arthroplasty) with rigorous fracture classification (e.g., Neer/ Hertel subclassification), stratified by patient age and functional demand, with long-term patient-reported outcomes; or an individual patient data meta-analysis identifying which specific fracture subtypes and patient profiles benefit from surgery.",
+        "justification": "While the ProFHER trial and meta-analyses support the claim for the broad population of adults with displaced proximal humerus fractures, there is genuine, ongoing expert disagreement about whether specific fracture subtypes and patient subgroups benefit from modern surgical techniques. The dispute is credible (not fringe), involves methodologically substantive critiques of existing trials, and is reflected in continued research and registry analyses, making this an active area of clinical equipoise rather than a settled question."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Orthopedic traumatologists and surgeon-scientists who argue that trials like ProFHER included many minimally displaced fractures and older patients, and that modern surgical techniques (locked plating, reverse shoulder arthroplasty) may yield better outcomes for specific fracture subtypes.",
+        "would_settle": "A large randomized controlled trial focusing on truly displaced, high-risk proximal humerus fractures in younger, active adults, comparing modern surgical techniques (e.g., locked plating, reverse shoulder arthroplasty) to non-surgical treatment, with long-term functional outcomes and patient-reported measures.",
+        "justification": "While large pragmatic trials and meta-analyses show no significant difference overall, credible experts dispute this based on concerns about trial generalizability and the potential superiority of surgery for specific fracture patterns, making the claim actively contested."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "The strongest support comes from the large pragmatic ProFHER trial (JAMA 2015) and multiple meta-analyses, which found no clinically or statistically significant differences in patient-reported outcomes (Oxford Shoulder Score, EQ-5D) between surgical and non-surgical treatment for displaced proximal humerus fractures in adults. These findings underpin moderate-strength guidelines from the AAOS (2020) stating the evidence does not support a difference in outcomes for most fracture patterns.",
+      "dispute_summary": "The dispute is led by orthopedic traumatologists and surgeon-scientists who argue that trials like ProFHER diluted treatment effects by including many minimally displaced or stable fractures, older patients with low functional demands, and that modern locked plating and reverse shoulder arthroplasty were underutilized. They cite registries, younger cohorts, and specific fracture subtypes (e.g., varus-displaced 3-part fractures) where surgery may yield better function, lower complication rates, or higher union rates than non-operative care.",
+      "belief_origin": "The persistent belief in surgical superiority—despite equivocal trial data—stems from intuitive biomechanical reasoning that restoring anatomy leads to better function, early positive case series before pragmatic trials, medicolegal concerns, industry influence, and the challenge of distinguishing truly displaced high-risk patterns from those that heal well non-operatively. The lag between new implant introduction and definitive trial evidence also perpetuates equipoise.",
+      "dispute_credibility": 55.0,
+      "note": "The evidence landscape remains a genuine live controversy. Dispute credibility is moderately high (55) because criticisms about trial generalizability are scientifically valid, though not definitive. The claim is not settled fact; shared decision-making based on fracture pattern, patient age, and functional demands is the current standard."
+    }
+  },
+  "manifest": {
+    "task": "Surgical treatment is not superior to non-surgical in treating adults with displaced fractures of the proximal humerus.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T01:03:55.061328+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3723,
+        "output_tokens": 5874
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 295,
+          "output_tokens": 1108
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 649,
+          "output_tokens": 749
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 665,
+          "output_tokens": 836
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 744,
+          "output_tokens": 980
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 680,
+          "output_tokens": 750
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 690,
+          "output_tokens": 1451
+        }
+      ]
+    }
+  }
+}

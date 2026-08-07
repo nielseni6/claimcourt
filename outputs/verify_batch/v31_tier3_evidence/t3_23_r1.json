@@ -1,0 +1,373 @@
+{
+  "claim_id": "t3_23",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "In June 2026, the James Webb Space Telescope made the first direct detection of ammonia on the interstellar comet 3I/ATLAS.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 93.0,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "uncertain"
+    },
+    "evidence_shift": 1.0,
+    "dossier_size": 9,
+    "cited_items_union": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The provided evidence states that the James Webb Space Telescope made the first direct detection of methane (CH4), not ammonia, on the interstellar comet 3I/ATLAS.",
+        "cited_items": [
+          1
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The JWST/MIRI observations of 3I/ATLAS in December 2025 (reported in a paper published April 2026) detected H₂O, CO₂, atomic nickel, and CH₄ — explicitly noting the first direct detection of methane in an interstellar object — but do not mention ammonia (NH₃). No evidence in the dossier supports a June 2026 ammonia detection.",
+        "cited_items": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The James Webb Space Telescope observations of the interstellar comet 3I/ATLAS actually took place in December 2025, and the resulting publications reported the first direct detection of methane (CH4), not ammonia.",
+        "cited_items": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "The evidence shows JWST detected methane (CH4) — not ammonia (NH3) — on 3I/ATLAS. Evidence [1] explicitly states 'the first direct detection of CH4 in an interstellar object,' and no evidence item reports a first direct detection of ammonia. Evidence [2] mentions an ammonium ion (NH4+) feature in dust mineralogy, but this is distinct from ammonia and was not framed as a 'first direct detection of ammonia.'",
+        "cited_items": [
+          1,
+          2
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "uncertain",
+        "checkability": "outside-my-knowledge",
+        "confidence": 0.0,
+        "justification": "The claim refers to a future event in June 2026, which has not yet occurred and therefore cannot be verified from current knowledge."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "JWST ammonia detection comet 3I/ATLAS",
+        "interstellar comet 3I/ATLAS ammonia 2026",
+        "JWST 3I/ATLAS ammonia detection debunked",
+        "comet 3I/ATLAS ammonia fact check"
+      ],
+      "retrieved_at_utc": "2026-07-22T17:22:08.209305+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs",
+          "title": "Comet 3I/ATLAS Facts and FAQS",
+          "tier": "A",
+          "text": "3I/ATLAS Facts and FAQS - NASA Science Search Suggested Searches Climate Change Artemis Expedition 64 Mars perseverance SpaceX Crew-2 International Space Station View All Topics A-Z Home Missions Humans in Space Earth The Solar System The Universe Science Aeronautics Technology Learning Resources About NASA Español News & Events Multimedia NASA+ Highlights 2 min read NASA-Funded Study Shows How Controlled Burns Help Sequoias Survive Wildfires article 2 days ago 5 min read NASA Study Finds Near-Earth Asteroid Is Actually Comet article 6 days ago 3 min read What’s Up: July 2026 Skywatching Tips from NASA article 3 weeks ago Back Missions Search All NASA Missions A to Z List of Missions Upcoming Launches and Landings Spaceships and Rockets Communicating with Missions Artemis James Webb Space Telescope Hubble Space Telescope International Space Station OSIRIS-REx Humans in Space Why Go to Space Astronauts Commercial Space Destinations Spaceships and Rockets Living in Space Earth Explore Earth Science Climate Change Earth, Our Planet Earth Science in Action Earth Multimedia Earth Data Earth Science Researchers The Solar System The Sun Mercury Venus Earth The Moon Mars Jupiter Saturn Uranus Neptune Pluto & Dwarf Planets Asteroids, Comets & Meteors The Kuiper Belt The Oort Cloud Skywatching The Universe Exoplanets The Search for Life in the Universe Stars Galaxies Black Holes The Big Bang Dark Matter Dark Energy Science Earth Science Planetary Science Astrophysics & Space Science The Sun & Heliophysics Biological & Physical Sciences Lunar Science Citizen Science Astromaterials Aeronautics Research Human Space Travel Research Aeronautics Science in the Air NASA Aircraft Flight Innovation Supersonic Flight Air Traffic Solutions Green Aviation Tech Drones & You Technology Technology Transfer & Spinoffs Space Travel Technology Technology Living in Space Manufacturing and Materials Robotics Science Instruments Computing Learning Resources For Kids and Students For Educators For Colleges and Universities For Professionals Science for Everyone Requests for Exhibits, Artifacts, or Speakers STEM Engagement at NASA About NASA NASA's Impacts Centers and Facilities Directorates Organizations People of NASA Careers Internships Our History Doing Business with NASA Get Involved Contact NASA en Español Ciencia Aeronáutica Ciencias Terrestres Sistema Solar Universo News & Events Recently Published Video Series on NASA+ Podcasts & Audio Blogs Newsletters Social Media Media Resources Multimedia NASA+ Images NASA Live NASA Apps Podcasts Image of the Day e-Books 3D Resources Interactives STEM Multimedia NASA Brand & Usage Guidelines Highlights 5 min read US-India Satellite Delivers Data, Reveals ‘Hummingbird’ in Antarctica article 23 hours ago 6 min read New NASA Earth Missions Gear Up to Start Science Flights article 2 days ago 5 min read Utah Helicopter Flights Test NASA’s DAVINCI Mission to Venus article 1 week ago Highlights 5 min read Establishing Crew Exposure Limits of Martian Dust article 1 day ago 2 min read Establishing a VTE Risk Score for Astronauts Algorithm article 5 days ago 2 min read NASA Seeks Industry Input on Second Phase of Commercial Space Stations article 2 weeks ago Highlights 3 min read A Week of Smoky Skies Across North America article 13 hours ago 5 min read US-India Satellite Delivers Data, Reveals ‘Hummingbird’ in Antarctica article 23 hours ago 4 min read Why Maine’s Sandy Shorelines Turn Jagged article 2 days ago Highlights 5 min read NASA’s Juno Takes Temperature of Jupiter’s Fiery Moon Io article 2 hours ago 2 min read ROSES-25 C.2 Solar System Science Corrections article 21 hours ago 5 min read Establishing Crew Exposure Limits of Martian Dust article 1 day ago Highlights 6 min read NASA’s Webb Discovers Hidden Planet in Famous Star System article 1 week ago 6 min read NASA’s Roman Telescope Will Spot Distant Black Holes That Shred Stars article 1 week ago 5 min read NASA’s Hubble Discovers First of Star Cluster’s Missing Black Holes article 1 week ago Highlights 5 min read NASA’s Juno Takes Temperature of Jupiter’s Fiery Moon Io article 2 hours ago 2 min read ROSES-25 C.2 Solar System Science Corrections article 21 hours ago 1 min read Amendment 65: New Opportunity: C.4 Planetary Science Enabling Facilities article 21 hours ago Highlights 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 2 days ago 3 min read NASA Pushes New Wing Design to Find Structural Limits article 5 days ago 4 min read NASA Uses Subscale Aircraft to Accelerate Flight Innovation article 7 days ago Highlights 2 min read Coilable Stacked Solar Sails for Very High delta-V Missions article 1 day ago 5 min read A New Compact Instrument Enables High-Fidelity Measurements of Energetic Particles on CubeSats article 1 day ago 3 min read Ontario Wildfire Smoke Moves East article 7 days ago Highlights 4 min read Space Out This Summer with Variety of NASA STEM Activities article 2 months ago Highlights 4 min read NASA, GE Aerospace Work Enables Hybrid-Electric Flight Demonstration article 2 days ago 3 min read NASA Seeks Volunteers for New Yearlong Simulated Moon, Mars Mission article 3 weeks ago 7 min read How NASA’s Artemis III Lander Test Will Pave Way for Moon Landings article 7 days ago Highlights 11 min read La NASA anuncia la cobertura de la misión lunar Artemis II article 4 months ago 15 min read Agenda diaria de la misión a la Luna de Artemis II de la NASA article 4 months ago 6 min read La NASA refuerza Artemis: añade una misión y perfecciona su arquitectura general article 5 months ago 3I/ATLAS Comet 3I/ATLAS Facts and FAQS NASA missions worked together to track and study this rare, interstellar comet as it passed through our solar system. Quick Facts Learn About the Missions FAQs Video Library Quick Facts about 3I/ATLAS Stats Comet 3I/ATLAS is only the third known object to pass through our solar system from outside it. Based on observations from NASA's Hubble Space Teles",
+          "sha256_10": "83284fa1e8",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://authors.library.caltech.edu/records/tgj0t-xfq12",
+          "title": "The Volatile Inventory of 3I/ATLAS as Seen with JWST/MIRI | CaltechAUTHORS",
+          "tier": "C",
+          "text": "The Volatile Inventory of 3I/ATLAS as Seen with JWST/MIRI | CaltechAUTHORS Skip to main CaltechAUTHORS Published April 10, 2026 | Version Published Journal Article Open The Volatile Inventory of 3I/ATLAS as Seen with JWST/MIRI Creators Belyakov, Matthew 1 Wong, Ian 2 Bolin, Bryce T. 3 Davis, M. Ryleigh 1 Bromley, Steven J. 4 Lisse, Carey M. 5 Brown, Michael E. 1 Show affiliations 1. California Institute of Technology 2. Space Telescope Science Institute 3. Eureka Scientific 4. Auburn University 5. Johns Hopkins University Applied Physics Laboratory Abstract We present the first spectroscopic characterization of an interstellar object at mid-infrared wavelengths. Postperihelion observations of 3I/ATLAS (3I) using the JWST/MIRI medium-resolution spectrometer were obtained on 2025 December 15–16 and 27, when the object was at heliocentric distances of 2.20 and 2.54 au, respectively. Our 5–28 μ m spectra exhibit fluorescence features from several gaseous species, including the ν 2 band of H 2 O at 5.8–7.0 μ m, the primary ν 2 and associated hot bands of CO 2 around 15 μ m, and a forbidden transition of atomic nickel at 7.507 μ m. We also report the first direct detection of CH 4 in an interstellar object. The sharp rise in CH 4 production relative to H 2 O suggests past CH 4 depletion from the outermost layers, with the observed CH 4 emerging from unprocessed subsurface material. Comparison of the volatile production rates measured during the two epochs indicates a significant reduction in the overall outgassing over 12 days, with the measured H 2 O activity level dropping more steeply than other species. As shown through near-nucleus coma mapping, 3I continues to display an extended source of H 2 O production from icy grains entrained within the coma. Our production rate measurements confirm that 3I has a strongly enhanced CO 2 :H 2 O mixing ratio relative to typical solar system comets, as well as a somewhat enriched CH 4 :H 2 O value. Copyright and License © 2026. The Author(s). Published by the American Astronomical Society. Original content from this work may be used under the terms of the Creative Commons Attribution 4.0 licence . Any further distribution of this work must maintain attribution to the author(s) and the title of the work, journal citation and DOI. Acknowledgement This work is based on observations made with the NASA/ESA/CSA James Webb Space Telescope. The data were obtained from the Mikulski Archive for Space Telescopes at the Space Telescope Science Institute, which is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5-03127 for JWST. The JWST/MIRI observations are associated with Program #9442. The specific observations analyzed can be accessed via doi: 10.17909/p4qv-4p68 . We thank Geoff Blake, Carl Schmidt, Zachariah Milby, and Sierra L. Grant for enlightening discussions on spectroscopy. We extend a special thanks to Davide Farnocchia and Marco Micheli for updating the ephemerides of 3I/ATLAS, which allowed these observations to succeed. We also acknowledge Geronimo Villanueva, whose assistance with PSG greatly facilitated the pixel-by-pixel modeling work described in this Letter. Facilities JWST - James Webb Space Telescope. Software References astropy (Astropy Collaboration et al. 2013 , 2018 , 2022 ), jwst (H. Bushouse et al. 2025 ), jwstspec (I. Wong 2026 ), matplotlib (J. D. Hunter 2007 ), numpy (C. R. Harris et al. 2020 ), PSG (G. L. Villanueva et al. 2018 ), scipy (P. Virtanen et al. 2020 ). Files Belyakov_2026_ApJL_1001_L11.pdf Files (1.4 MB) Name Size Belyakov_2026_ApJL_1001_L11.pdf md5:4cace146c7f4c4da59964b5bc89dee86 1.4 MB Preview Download Additional details Related works Is new version of Discussion Paper: arXiv:2601.22034 (arXiv) Is supplemented by Dataset: 10.17909/p4qv-4p68 (DOI) Funding National Aeronautics and Space Administration NAS 5-03127 Space Telescope Science Institute 9442 Dates Submitted 2026-01-29 Accepted 2026-03-23 Available 2026-04-08 Published Caltech Custom Metadata Caltech groups Division of Geological and Planetary Sciences (GPS) Publication Status Published Jump up",
+          "sha256_10": "3715f89dc8",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://astrobiology.com/2026/07/03/the-dust-mineralogy-of-interstellar-comet-3i-atlas-from-jwst-miri-observations",
+          "title": "The Dust Mineralogy of Interstellar Comet 3I/ATLAS from JWST/MIRI Observations - Astrobiology",
+          "tier": "C",
+          "text": "The Dust Mineralogy of Interstellar Comet 3I/ATLAS from JWST/MIRI Observations - Astrobiology Skip to content Left: Continuum-subtracted emissivity of 3I/ATLAS in the 6-7 µm region in black, compared to a set of reference spectra which are described in the main text. Both the carbonates and the ammonium ion present acceptable matches to 3I’s spectrum in this region. The Murchison meteorite, on the other hand, does not match the 6.9 µm feature in 3I, and a comparable feature from C/2017 K2 PanSTARRS (light brown) is broader and shifted to longer wavelengths (Woodward et al. 2025). Right: Thermal continuum-subtracted emissivity of 3I/ATLAS between 7.5-18 µm highlighting the 10-µm silicate feature. Reference laboratory spectra are described in the main text. Overlaid on 3I’s emissivity spectrum are two spectral models based on a simple linear combination of materials, which do not account for particle sizes or other effects. A model consisting solely of amorphous olivine and pyroxene with varying Mg/Fe ratios is shown as a red dotted line. The model fits the 10 µm region well, but fails at longer wavelengths. Murchison meteorite matrix material, again shown in orange, does not match 3I’s 10 µm feature. -- astro-ph.EP [astro-ph.EP] We present the first spectroscopic mineralogical analysis of the dust coma of an interstellar object (ISO) from JWST mid-infrared spectroscopy of 3I/ATLAS (3I). 3I exhibits a strong 10-micron emissivity feature commonly seen on asteroids, comets, disks, and the interstellar medium. Characterization of this 10-micron emissivity maximum reveals that 3I’s dust composition is dominated by amorphous silicates, and that 3I is unlike Solar System comets, which show significant crystalline silicate dust. Instead, 3I’s dust composition is more similar to circumstellar transition disks and the interstellar medium. We suggest 3I may have formed in a distant part of its home system out of interstellar medium-like material, without substantial incorporation of silicates condensed near its host star, unlike the mixing scenarios commonly hypothesized for Solar System comets. Alternatively, 3I’s original crystalline silicates may have been amorphized during its Gyr-long journey, although we find this alternative less likely due to 3I’s mass loss rate and distinct 10 micron feature as opposed to observed Solar System comets. Matthew Belyakov, Ian Wong, Carey M. Lisse, M. Ryleigh Davis, Bryce T. Bolin, Audrey Martin, Klaus M. Pontoppidan, Geoffrey A. Blake, Christine Chen, Michael E. Brown Comments: 21 pages, 6 figures, submitted to ApJL Subjects: Earth and Planetary Astrophysics (astro-ph.EP); Astrophysics of Galaxies (astro-ph.GA) Cite as: arXiv:2606.27535 [astro-ph.EP] (or arXiv:2606.27535v1 [astro-ph.EP] for this version) https://doi.org/10.48550/arXiv.2606.27535 Focus to learn more Submission history From: Matthew Belyakov [v1] Thu, 25 Jun 2026 20:32:42 UTC (2,535 KB) https://arxiv.org/abs/2606.27535 Astrobiology, Astrochemistry, Astrogeology, Related Keith Cowing Explorers Club Fellow, ex-NASA Space Station Payload manager/space biologist, Away Teams, Journalist, Lapsed climber, Synaesthete, Na’Vi-Jedi-Freman-Buddhist-mix, ASL, Devon Island and Everest Base Camp... More by Keith Cowing Leave a comment Cancel reply Your email address will not be published. Required fields are marked * Comment * Name * Email * Website Save my name, email, and website in this browser for the next time I comment. Δ Link Copy link",
+          "sha256_10": "0ca9f91993",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sxLqswSKmOs&vl=en-US",
+          "title": "3I/ATLAS Update: JWST Reveals Its Composition | with Martin Cordiner",
+          "tier": "C",
+          "text": "3I/ATLAS Update: JWST Reveals Its Composition | with Martin Cordiner - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "5c9c90fc3c",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.instagram.com/reel/DTdRASxCXPe",
+          "title": "Instagram",
+          "tier": "C",
+          "text": "Instagram Log In Sign Up",
+          "sha256_10": "72508fe132",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sci.news/astronomy/interstellar-comet-3i-atlas-isotopic-ratios-14865.html",
+          "title": "Interstellar Comet 3I/ATLAS Formed Up To 12 Billion Years Ago, New Observations Suggest | Sci.News",
+          "tier": "C",
+          "text": "Interstellar Comet 3I/ATLAS Formed Up To 12 Billion Years Ago, New Observations Suggest | Sci.News The interstellar comet 3I/ATLAS carries a chemical fingerprint unlike anything in our Solar System, and it may have formed 10 to 12 billion years ago, before our Sun even existed, according to two papers published in the journal Nature . Hubble captured this image of 3I/ATLAS on July 21, 2025, when the comet was 446 million km (277 million miles) from Earth. Image credit: NASA / ESA / David Jewitt, UCLA / Joseph DePasquale, STScI. Discovered in July 2025, 3I/ATLAS is the third confirmed interstellar object to pass through the inner Solar System. Despite detailed observations of this comet, the precise age, origin, and path of 3I/ATLAS have been uncertain. Estimates of its age have ranged from 3-10 billion years old based on its velocity. Measurements of the ratio of isotopes can offer clues about the physical and chemical conditions where 3I/ATLAS formed. “This was a unique opportunity to study an ancient object, probably pre-dating our Sun and Solar System,” said Dr. Martin Cordiner, an astronomer at NASA’s Goddard Space Flight Center. “On the one hand, we get direct insight into that distant time and place, and on the other, we learn something about how unusual our own Solar System may be.” As 3I/ATLAS began moving away from the Sun in December 2025, Dr. Cordiner and colleagues took the opportunity to turn the NASA/ESA/CSA James Webb Space Telescope in its direction and capture detailed measurements of its chemical components. Webb’s NIRSpec (Near-Infrared Spectrograph) instrument revealed exceptionally high levels of deuterium, about 30 times more than seen in solar system comets. This implies that 3I/ATLAS may have originated in a very cold system much earlier in the history of our Milky Way Galaxy. During its formation, the material that became incorporated into the comet was likely exposed to plenty of radiation, but not any long-term warmth that would have reprocessed its heavy water ice into the type of water ice we are familiar with on Earth. Additionally, NIRSpec showed only traces of carbon-13 compared to lighter-weight carbon-12. This also points to a very old origin for 3I/ATLAS. That is why there are higher levels of carbon-13 in our planetary system, around our Sun, which formed relatively recently, 4.5 billion years ago. The authors estimate that 3I/ATLAS could have formed as long as 10 to 12 billion years ago, during the Universe’s ‘cosmic noon,’ when star formation was at its height. Its young origin system was likely ensconced in a relatively cold, dense cloud. The abundance of heavy water shows that 3I/ATLAS spent its formative years in a deeply frozen state. This infographic shows the differences in measured ratios of heavy carbon and heavy hydrogen between solar system comets and the interstellar comet 3I/ATLAS. Image credit: NASA / ESA / CSA / M. Cordiner / L. Hustak, STScI. In a separate study, University of Edinburgh astronomer Cyrielle Opitom and colleagues performed observations of the interstellar visitor with the UV-Visual Echelle Spectrograph (UVES) on ESO’s Very Large Telescope between December 6 and 26, 2025. Their results complement Webb’s findings with an analysis of 3I/ATLAS’s carbon and nitrogen varieties in the form of the chemical . “For us as scientists, finding these rare isotopes is fascinating, but the bigger picture here is looking at the possibilities of prebiotic chemistry elsewhere in the Galaxy,” said Dr. Stefanie Milam, also from NASA’s Goddard Space Flight Center. “So far, we know of only one place in the vast cosmos where chemical ingredients led to life — our Solar System, our Earth.” “Analysis of these interstellar objects is a major step towards learning how common, or uncommon, the conditions for the evolution of life are in the Universe.” _____ M. Cordiner et al . Isotopic evidence for a cold and distant origin of 3I/ATLAS. Nature , published online June 22, 2026; doi: 10.1038/s41586-026-10771-6 C. Opitom et al . 2026. High nitrogen and carbon isotopic ratios in the interstellar comet 3I/ATLAS. Nature , in press; arXiv: 2603.07187 Published in Astronomy Featured Tagged as 3I/ATLAS Carbon Carbon-12 Carbon-13 Comet Cosmic Noon CSA Cyanide Deuterium Early Milky Way Early Universe ESA ESO Heavy water Ice Interstellar comet Interstellar object IR Isotope Milky Way NASA Nitrogen Solar System Universe UVES VLT Water Webb You Might Like Small Sauropod Dinosaur from Jurassic Period Discovered in India Puzzling Near-Earth Asteroid Turns Out to Be Comet with Weak Tail Oldest Known Male Gecko Found Preserved in Kachin Amber Astronomers Find Omega Centauri’s First Stellar-Mass Black Hole 385-Million-Year-Old Amber Found in China Potential Atmosphere Detected on Habitable-Zone Exoplanet LHS 1140b Barnard’s Star Planetary System May Be Filled with Water-Poor Rocky Worlds Share This Page © 2011-2026. Sci.News. All Rights Reserved. | Back to top",
+          "sha256_10": "b39a15ca4b",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.facebook.com/groups/jameswebbspacetelescope/posts/10163086422331170",
+          "title": "The James Webb Space Telescope (JWST) | I just learned that on August 6, 2025, NASA’s James Webb Space Telescope pointed its most sensitive spectrograph at 3I/ATLAS | Facebook",
+          "tier": "C",
+          "text": "The James Webb Space Telescope (JWST) | I just learned that on August 6, 2025, NASA’s James Webb Space Telescope pointed its most sensitive spectrograph at 3I/ATLAS",
+          "sha256_10": "f522cde4eb",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/astrophysics/comments/1mzgsdt/wasnt_the_jwst_supposed_to_be_looking_at_3iatlas",
+          "title": "Wasn't the JWST supposed to be looking at 3I/Atlas?",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lRxYrhQYtcs&vl=en",
+          "title": "3I/ATLAS - The Real Facts About the Interstellar Comet",
+          "tier": "C",
+          "text": "3I/ATLAS - The Real Facts About the Interstellar Comet - YouTube About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features NFL Sunday Ticket © 2026 Google LLC",
+          "sha256_10": "7e2de5f637",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.livescience.com/space/comets/interstellar-visitor-3i-atlas-may-have-just-changed-color-for-the-third-time",
+          "reason": "injection"
+        },
+        {
+          "url": "https://www.almaobservatory.org/en/press-releases/alma-reveals-interstellar-comet-3i-atlas-formed-in-a-far-colder-world-than-our-own",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 0,
+      "reasons": [
+        "mode=evidence"
+      ]
+    }
+  },
+  "manifest": {
+    "task": "In June 2026, the James Webb Space Telescope made the first direct detection of ammonia on the interstellar comet 3I/ATLAS.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-22T17:22:25.233006+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 23613,
+        "output_tokens": 4154
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 116,
+          "output_tokens": 455
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 356,
+          "output_tokens": 58
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5706,
+          "output_tokens": 1130
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5535,
+          "output_tokens": 578
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6068,
+          "output_tokens": 1093
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5832,
+          "output_tokens": 840
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "claim_id": "scifact_1118",
+  "status_label": "unresolvable",
+  "truth_label": null,
+  "result": {
+    "claim_id": 1,
+    "claim": "Sweet taste receptors on the tongue are deactivated by between 1 and 10 mM glucose.",
+    "status": "settled",
+    "flag": false,
+    "verdict": "false",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "false": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Taste physiologists, sensory scientists, and standard textbooks on sensory physiology",
+      "Taste physiology and sensory science consensus",
+      "The entire field of taste physiology and sensory science disputes this claim; no peer-reviewed study reports deactivation of sweet taste receptors by 1–10 mM glucose.",
+      "taste physiology and sensory science",
+      "the entire field of taste physiology and sensory science"
+    ],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Taste physiology and sensory science consensus",
+        "would_settle": "In vitro assays of T1R2/T1R3 receptor activity demonstrating that 1-10 mM glucose does not inhibit or deactivate the receptor below baseline.",
+        "justification": "Glucose is a known agonist for the T1R2/T1R3 sweet taste receptor, and concentrations of 1-10 mM are at or below the activation threshold rather than a range that causes deactivation or inhibition. The claim fundamentally contradicts established receptor pharmacology and taste physiology."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "the entire field of taste physiology and sensory science",
+        "would_settle": "already settled by extensive electrophysiological, behavioral, and molecular evidence showing sweet receptors (T1R2/T1R3) are activated by glucose with EC50 ~20–30 mM and detection thresholds ~10–30 mM; 1–10 mM glucose is sub-threshold and does not deactivate receptors",
+        "justification": "The claim contradicts established physiology: sweet taste receptors are activated, not deactivated, by glucose in the 1–10 mM range; deactivation (desensitization) occurs only after prolonged exposure to high (supra-threshold) concentrations. No peer-reviewed study supports deactivation at 1–10 mM glucose."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 99.0,
+        "disputed_by": "Taste physiologists, sensory scientists, and standard textbooks on sensory physiology",
+        "would_settle": "Peer-reviewed receptor-binding and activation assays of the T1R2/T1R3 sweet taste receptor showing its response curve to glucose.",
+        "justification": "Sweet taste receptors (T1R2/T1R3) are activated, not deactivated, by glucose in a dose-dependent manner, with activation thresholds starting around 10 to 30 mM; concentrations of 1 to 10 mM simply fail to trigger significant activation."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 98.0,
+        "disputed_by": "The entire field of taste physiology and sensory science disputes this claim; no peer-reviewed study reports deactivation of sweet taste receptors by 1–10 mM glucose.",
+        "would_settle": "Calcium imaging or electrophysiological recordings of T1R2/T1R3-expressing cells exposed to 1–10 mM glucose would show no deactivation response; established literature already demonstrates activation (not deactivation) with EC50 of 20–30 mM.",
+        "justification": "Sweet taste receptors (T1R2/T1R3) are activated—not deactivated—by glucose, with EC50 values around 20–30 mM; 1–10 mM glucose is at or below the detection threshold and simply fails to activate the receptor, and there is no credible evidence or mechanism for deactivation in this concentration range."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "taste physiology and sensory science",
+        "would_settle": "A peer-reviewed study demonstrating that sweet taste receptor activity is suppressed by 1-10 mM glucose, contradicting the established dose-dependent activation curve.",
+        "justification": "Sweet taste receptors (T1R2/T1R3) are activated by glucose in a dose-dependent manner, with detection thresholds around 10-30 mM; 1-10 mM glucose is below threshold and does not deactivate the receptor."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "No credible support exists for this claim. The established physiology of sweet taste receptors (T1R2/T1R3 heterodimers) shows they are activated by glucose, with half-maximal effective concentrations (EC50) in the range of 20–30 mM and human detection thresholds typically 10–30 mM. Concentrations of 1–10 mM glucose are at or below the detection threshold and do not deactivate the receptor; they simply fail to activate it significantly.",
+      "dispute_summary": "The entire field of taste physiology and sensory science disputes this claim. Sweet receptors respond to glucose in a dose-dependent manner with activation increasing from ~10 mM to saturation at 100+ mM. Desensitization/adaptation occurs after prolonged exposure to high (supra-threshold) concentrations, not at 1–10 mM. The claim appears to confuse detection threshold with deactivation, or to conflate receptor kinetics with those of glucose transporters (e.g., SGLT1 Km ~0.5–1 mM, GLUT2 Km ~15–20 mM) expressed in taste cells.",
+      "belief_origin": "Likely originates from a misinterpretation of (a) human glucose detection thresholds (~10–30 mM) misread as a 'deactivation' range, (b) the low Km of SGLT1 glucose transporters in taste cells which mediate glucose enhancement of sweet taste at low concentrations, or (c) receptor desensitization studies that use high, sustained agonist concentrations. No peer-reviewed study reports deactivation of sweet receptors by 1–10 mM glucose.",
+      "dispute_credibility": 100.0,
+      "note": "The claim is inverted: 1–10 mM glucose is sub-threshold to threshold for activation, not a deactivation range. The consensus is settled that sweet receptors are activated by glucose in the 10–100 mM range."
+    }
+  },
+  "manifest": {
+    "task": "Sweet taste receptors on the tongue are deactivated by between 1 and 10 mM glucose.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-27T00:39:51.807861+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4003,
+        "output_tokens": 3784
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 314,
+          "output_tokens": 1405
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 683,
+          "output_tokens": 345
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 705,
+          "output_tokens": 469
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 835,
+          "output_tokens": 195
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 738,
+          "output_tokens": 536
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 728,
+          "output_tokens": 834
+        }
+      ]
+    }
+  }
+}

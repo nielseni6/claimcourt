@@ -1,0 +1,259 @@
+{
+  "claim_id": "climatefever_2041",
+  "status_label": null,
+  "truth_label": null,
+  "result": {
+    "claim_id": 2,
+    "claim": "There are fundamental faults in the statistical and scientific analyses used to justify the need for early and comprehensive mitigatory action by governments.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 2,
+      "contested": 3
+    },
+    "truth_votes": {
+      "false": 2,
+      "uncertain": 3
+    },
+    "status_agreement": 0.6,
+    "disputed_by": [
+      "Climate skeptics, anti-lockdown advocates, and a minority of heterodox statisticians and economists",
+      "Mainstream scientific and economic consensus (IPCC, major epidemiological bodies) disputes the claim's implication that modeling limitations invalidate the need for early action.",
+      "Mainstream scientific consensus (IPCC, major scientific academies, epidemiological bodies)",
+      "The IPCC, major national scientific academies, mainstream climate economists, and retrospective epidemiological analyses (e.g., COVID-19 NPIs reviews) dispute that modeling limitations constitute 'fundamental faults' invalidating the case for early mitigation; they argue the underlying physical and epidemiological science is robust and that models are scenario-planning tools subject to the preparedness paradox.",
+      "The mainstream scientific consensus, including the Intergovernmental Panel on Climate Change (IPCC), major national academies of science, and leading epidemiological bodies."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Climate skeptics, anti-lockdown advocates, and a minority of heterodox statisticians and economists",
+        "would_settle": "Retrospective empirical validation and comprehensive peer review by major scientific academies, which have already confirmed the foundational soundness of the core physical and epidemiological models despite acknowledged uncertainties",
+        "justification": "The mainstream scientific consensus holds that while predictive models have inherent uncertainties and limitations, they do not contain 'fundamental faults' that invalidate the core evidence justifying early mitigatory action. The claim represents a socially disputed skeptic narrative rather than an active, unresolved scientific controversy."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "Mainstream scientific consensus (IPCC, major scientific academies, epidemiological bodies)",
+        "would_settle": "The claim is already settled by the weight of expert consensus; further evidence would be retrospective validation of policy outcomes (e.g., climate mitigation outcomes, pandemic mortality analyses) which already largely exist.",
+        "justification": "While predictive models in climate economics and epidemiology have acknowledged limitations and uncertainties, the mainstream scientific consensus holds these do not constitute 'fundamental faults' invalidating the case for early mitigatory action; risk-management frameworks and retrospective analyses support the justification for early action."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "The mainstream scientific consensus, including the Intergovernmental Panel on Climate Change (IPCC), major national academies of science, and leading epidemiological bodies.",
+        "would_settle": "A universally accepted, objective definition of 'fundamental fault' versus 'inherent modeling uncertainty,' combined with a comprehensive, independent audit of the predictive models used in climate and pandemic policy.",
+        "justification": "Whether the acknowledged limitations and uncertainties in predictive climate and epidemiological models constitute 'fundamental faults' is a subject of intense debate. Mainstream experts view these as standard, transparent uncertainties that do not invalidate the urgent need for precautionary action, while critics argue they represent systemic flaws that undermine policy justifications."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 62.0,
+        "disputed_by": "The IPCC, major national scientific academies, mainstream climate economists, and retrospective epidemiological analyses (e.g., COVID-19 NPIs reviews) dispute that modeling limitations constitute 'fundamental faults' invalidating the case for early mitigation; they argue the underlying physical and epidemiological science is robust and that models are scenario-planning tools subject to the preparedness paradox.",
+        "would_settle": "A rigorous cross-domain meta-analysis comparing model projections to realized outcomes across climate and pandemic mitigation, paired with structured expert elicitation on whether identified modeling limitations are 'fundamental' (invalidating) versus 'incremental' (improvable), would settle whether the strong version of this claim holds.",
+        "justification": "The claim conflates acknowledged modeling limitations (real but contested in scope and severity) with a sweeping assertion that these are 'fundamental faults' invalidating the policy case. While specific critiques of IAMs (discount rates, RCP8.5 reliance) and early COVID models (Imperial College coding issues, behavioral assumptions) are documented, mainstream scientific bodies maintain these are improvable limitations within robust underlying science, not fundamental invalidations—making the strong framing genuinely contested rather than settled."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Mainstream scientific and economic consensus (IPCC, major epidemiological bodies) disputes the claim's implication that modeling limitations invalidate the need for early action.",
+        "would_settle": "A formal meta-analysis or consensus statement from a neutral, authoritative body (e.g., a National Academy of Sciences panel) specifically evaluating whether the identified statistical and scientific faults fundamentally undermine the justification for early mitigatory action across climate and pandemic domains.",
+        "justification": "The claim is framed as settled fact, but the dispute map shows credible experts on both sides: critics point to real modeling limitations, while mainstream bodies argue these do not invalidate the precautionary need for early action. This is an active, high-stakes debate, not a resolved question."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Critics of government mitigation policies—primarily in the realms of climate change and pandemic response—point to real limitations in predictive modeling to support this claim. In climate economics, critics (including some economists) argue that Integrated Assessment Models (IAMs) rely on highly sensitive, subjective parameters (such as social discount rates and speculative damage functions) and that policy frameworks have historically over-relied on extreme, high-emission scenarios (like RCP8.5) as baseline projections. In epidemiology, critics of early COVID-19 interventions point to early predictive models (such as those from Imperial College London) that relied on unverified assumptions, failed to dynamically account for voluntary behavioral changes, and contained coding limitations, which critics argue led to overstated mortality projections that pressured governments into costly lockdowns.",
+      "dispute_summary": "The mainstream scientific and economic consensus strongly disputes the assertion that these modeling limitations invalidate the need for early action. Regarding climate change, the Intergovernmental Panel on Climate Change (IPCC) and major scientific academies argue that the physical science of greenhouse gas warming is robustly established, and risk-management frameworks (such as the precautionary principle) dictate that early mitigation is necessary to avoid catastrophic, irreversible tipping points. Regarding public health, retrospective analyses by major epidemiological bodies show that early non-pharmaceutical interventions saved millions of lives. Experts emphasize that predictive models are designed as scenario-planning tools rather than absolute forecasts, and are inherently subject to the 'preparedness paradox'—where successful intervention prevents the predicted worst-case outcome, making the original model appear falsely alarmist.",
+      "belief_origin": "The divergence between public skepticism and scientific consensus stems from the inherent nature of modeling complex, non-linear systems (like global climate or infectious disease transmission), which requires simplifying assumptions and carries unavoidable uncertainty. This uncertainty is often conflated with 'faultiness' in public discourse. The belief is further amplified by the 'preparedness paradox,' cognitive biases against long-term risk planning, and motivated political or economic messaging from groups opposed to government regulation, taxation, or lockdowns.",
+      "dispute_credibility": 85.0,
+      "note": "The dispute credibility is rated highly because the mainstream scientific consensus across both epidemiology and climate science strongly defends the directional accuracy and necessity of these models for risk management, even while acknowledging that individual models have specific technical limitations that are continuously refined through peer review."
+    }
+  },
+  "manifest": {
+    "task": "There are fundamental faults in the statistical and scientific analyses used to justify the need for early and comprehensive mitigatory action by governments.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T00:09:36.079676+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 4431,
+        "output_tokens": 6593
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 306,
+          "output_tokens": 2144
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 781,
+          "output_tokens": 184
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 787,
+          "output_tokens": 1066
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 927,
+          "output_tokens": 835
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 818,
+          "output_tokens": 856
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 812,
+          "output_tokens": 1508
+        }
+      ]
+    }
+  }
+}

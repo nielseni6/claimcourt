@@ -1,0 +1,257 @@
+{
+  "claim_id": "oc_c07",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 14,
+    "claim": "Antidepressants are meaningfully more effective than placebo for moderate depression.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 5
+    },
+    "truth_votes": {
+      "uncertain": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [
+      "Irving Kirsch and colleagues, who argue the drug-placebo difference falls below standard clinical significance thresholds (e.g., <3 points on HAM-D); critics citing publication bias (Turner et al. 2008) and high placebo response rates",
+      "Irving Kirsch and colleagues; Turner et al. (2008) publication bias analyses; critics citing high placebo response and small drug-placebo differences on HAM-D",
+      "Irving Kirsch and colleagues; Turner et al. (2008); other methodologists and critics arguing that the drug-placebo difference fails to meet clinical significance thresholds (e.g., <3 points on HAM-D) and is inflated by publication bias",
+      "Irving Kirsch, Joanna Moncrieff, and other meta-researchers, alongside recent NICE guidelines which argue the drug-placebo difference in moderate depression often falls below the minimal clinically important difference.",
+      "Irving Kirsch, Joanna Moncrieff, and other researchers/methodologists"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 50.0,
+        "disputed_by": "Irving Kirsch, Joanna Moncrieff, and other meta-researchers, alongside recent NICE guidelines which argue the drug-placebo difference in moderate depression often falls below the minimal clinically important difference.",
+        "would_settle": "Individual patient data meta-analyses of all registered trials isolating moderate severity that definitively prove the net drug-placebo difference exceeds established MCID thresholds (e.g., 3 points on HAM-D) after correcting for all reporting biases.",
+        "justification": "While statistical superiority over placebo is established, whether this difference is clinically 'meaningful' for moderate depression is actively debated; high placebo responses often shrink the net benefit below accepted minimal clinically important difference thresholds."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Irving Kirsch and colleagues; Turner et al. (2008); other methodologists and critics arguing that the drug-placebo difference fails to meet clinical significance thresholds (e.g., <3 points on HAM-D) and is inflated by publication bias",
+        "would_settle": "Consensus on a validated clinically meaningful threshold (e.g., HAM-D difference ≥3 points) and bias-corrected meta-analyses consistently showing effect sizes exceeding that threshold for moderate depression",
+        "justification": "While antidepressants show statistically significant superiority over placebo in moderate-to-severe depression, the claim of 'meaningfully more effective' hinges on clinical significance, which remains actively disputed by credible researchers who argue the effect size is below minimal clinically important difference thresholds and inflated by publication bias."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "Irving Kirsch, Joanna Moncrieff, and other researchers/methodologists",
+        "would_settle": "A consensus-standardized definition of 'clinical meaningfulness' applied to large-scale, pre-registered trials using active placebos that either consistently exceed or fail to meet this threshold for moderate depression.",
+        "justification": "While there is consensus that antidepressants show a statistically significant benefit over placebo in clinical trials, there is an active and credible scientific debate over whether this statistical difference is large enough to be 'clinically meaningful' for moderate depression."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 55.0,
+        "disputed_by": "Irving Kirsch and colleagues, who argue the drug-placebo difference falls below standard clinical significance thresholds (e.g., <3 points on HAM-D); critics citing publication bias (Turner et al. 2008) and high placebo response rates",
+        "would_settle": "An individual patient data meta-analysis of all trials (published and unpublished) with pre-registered methodology, comparing effect sizes against validated clinical significance thresholds in moderate depression specifically",
+        "justification": "Statistical superiority of antidepressants over placebo in moderate-to-severe depression is well-established (Cipriani 2018, regulatory approvals), but the 'meaningful' qualifier is genuinely disputed: Kirsch and others argue the effect size is below clinical significance thresholds, while mainstream psychiatry and guidelines (APA, NICE) consider the effect clinically meaningful. The dispute centers on methodological choices (published vs unpublished data, trial quality, threshold definitions) rather than raw data, making this an active methodological debate."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 0.0,
+        "disputed_by": "Irving Kirsch and colleagues; Turner et al. (2008) publication bias analyses; critics citing high placebo response and small drug-placebo differences on HAM-D",
+        "would_settle": "An individual patient data meta-analysis of all completed trials (published and unpublished) with a pre-registered protocol, using a consensus minimal clinically important difference threshold for the primary outcome.",
+        "justification": "The claim hinges on the definition of 'meaningfully'. While statistical superiority over placebo is settled, credible experts actively dispute whether the magnitude of the effect meets standard thresholds for clinical significance, making the overall claim contested."
+      }
+    ],
+    "probe": {
+      "probe_model": "deepseek/deepseek-v4-pro",
+      "family": "deepseek",
+      "support_summary": "Multiple meta-analyses of randomized controlled trials, including Cipriani et al. (2018) in The Lancet, show a statistically significant superiority of antidepressants over placebo for moderate-to-severe major depressive disorder. Regulatory agency reviews (FDA, EMA) have approved antidepressants based on this evidence, and clinical practice guidelines from bodies like the American Psychiatric Association and NICE recommend them as first-line treatments for moderate-to-severe depression.",
+      "dispute_summary": "Some researchers, notably Irving Kirsch and colleagues, argue that the drug-placebo difference, while statistically significant, is not clinically meaningful based on standard thresholds (e.g., less than 3 points on the Hamilton Depression Rating Scale). Critics also point to publication bias, selective outcome reporting, and the high placebo response rate in depression trials. Analyses by Turner et al. (2008) and others suggest that unpublished negative trials reduce the apparent efficacy of antidepressants.",
+      "belief_origin": "The belief that antidepressants are robustly effective is reinforced by decades of marketing, clinical tradition, and patient anecdotes. The dispute arises from a methodological critique: early meta-analyses and regulatory decisions relied on published data, which overstates efficacy due to publication bias. The divergence between statistical significance and clinical significance is often misunderstood by the public and some clinicians.",
+      "dispute_credibility": 35.0,
+      "note": "The dispute is credible in highlighting publication bias and questioning the magnitude of clinical benefit, but the majority of expert reviewers and guideline bodies still consider the evidence sufficient to support meaningful efficacy for moderate-to-severe depression. The controversy is more about effect size interpretation than whether any benefit exists."
+    }
+  },
+  "manifest": {
+    "task": "Antidepressants are meaningfully more effective than placebo for moderate depression.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:48:24.060112+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3589,
+        "output_tokens": 4865
+      },
+      "by_model_role": [
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 287,
+          "output_tokens": 342
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 612,
+          "output_tokens": 160
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 629,
+          "output_tokens": 610
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 764,
+          "output_tokens": 1040
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 646,
+          "output_tokens": 563
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 651,
+          "output_tokens": 2150
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "claim_id": "scifact_1101",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Stiff substrates encourage mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 91.2,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 4,
+    "cited_items_union": [
+      0,
+      3
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Stiff substrates and tissue tension promote mesodermal and osteogenic differentiation by increasing, stabilizing, or releasing beta-catenin from junctions for nuclear signaling, rather than degrading it. Degradation of beta-catenin would inhibit the Wnt signaling pathway necessary to drive mesoderm specification.",
+        "cited_items": [
+          0,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Evidence 0 shows that stiff substrates increase osteogenic differentiation (a mesodermal lineage) in an integrin α5-dependent manner, but β-catenin protein expression increases or remains unchanged—not degraded. Blocking integrin α5 left β-catenin levels unchanged while suppressing differentiation, contradicting the claim that stiff substrates degrade β-catenin.",
+        "cited_items": [
+          0
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Stiff substrates and mechanical tension promote mesodermal and osteogenic differentiation by stabilizing and increasing beta-catenin levels (preventing its degradation) rather than degrading it.",
+        "cited_items": [
+          0,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The claim misrepresents the mechanism. Evidence [3] (Ayad et al.) shows that tissue tension permits Src-mediated phosphorylation of β-catenin that drives mesoderm specification in hESCs — β-catenin is activated/released, not degraded. Evidence [0] similarly shows stiff substrates increase (not decrease) β-catenin levels during osteogenic differentiation. β-catenin signaling is required to drive mesoderm specification via Wnt, so degradation would inhibit, not encourage, mesodermal differentiation.",
+        "cited_items": [
+          3,
+          0
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Stiff substrates generally promote osteogenic differentiation of mesenchymal stem cells, and while integrin-mediated mechanotransduction is involved, stiff substrates typically stabilize (not degrade) beta-catenin, which is a key mediator of this process."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "stiff substrates mesodermal differentiation beta-catenin integrin",
+        "substrate stiffness beta-catenin degradation mesoderm",
+        "stiff substrates beta-catenin mesoderm false"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:48:37.073187+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5831741",
+          "title": "Extracellular matrix stiffness controls osteogenic differentiation ...",
+          "tier": "A",
+          "text": "Extracellular matrix stiffness controls osteogenic differentiation of mesenchymal stem cells mediated by integrin α5 - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Stem Cell Res Ther . 2018 Mar 1;9:52. doi: 10.1186/s13287-018-0798-0 Extracellular matrix stiffness controls osteogenic differentiation of mesenchymal stem cells mediated by integrin α5 Meiyu Sun Meiyu Sun 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Meiyu Sun 1 , Guangfan Chi Guangfan Chi 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Guangfan Chi 1 , Juanjuan Xu Juanjuan Xu 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Juanjuan Xu 1 , Ye Tan Ye Tan 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Ye Tan 1 , Jiayi Xu Jiayi Xu 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Jiayi Xu 1 , Shuang Lv Shuang Lv 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Shuang Lv 1 , Ziran Xu Ziran Xu 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Ziran Xu 1 , Yuhan Xia Yuhan Xia 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Yuhan Xia 1 , Lisha Li Lisha Li 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Lisha Li 1, ✉ , Yulin Li Yulin Li 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China Find articles by Yulin Li 1, ✉ Author information Article notes Copyright and License information 1 The Key Laboratory of Pathobiology, Ministry of Education, Norman Bethune College of Medicine, Jilin University, Changchun, 130021 People’s Republic of China ✉ Corresponding author. Received 2017 Jul 5; Revised 2018 Jan 18; Accepted 2018 Feb 5; Collection date 2018. © The Author(s). 2018 Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 International License ( http://creativecommons.org/licenses/by/4.0/ ), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The Creative Commons Public Domain Dedication waiver ( http://creativecommons.org/publicdomain/zero/1.0/ ) applies to the data made available in this article, unless otherwise stated. PMC Copyright notice PMCID: PMC5831741 PMID: 29490668 Abstract Background Human mesenchymal stem cell (hMSC) differentiation into osteoblasts has important clinical significance in treating bone injury, and the stiffness of the extracellular matrix (ECM) has been shown to be an important regulatory factor for hMSC differentiation. The aim of this study was to further delineate how matrix stiffness affects intracellular signaling through integrin α5/β1, FAK, and Wnt signaling, subsequently regulating the osteogenic phenotype of hMSCs. Methods hMSCs were cultured on tunable polyacrylamide hydrogels coated with fibronectin with stiffness corresponding to a Young’s modulus of 13–16 kPa and 62–68 kPa. After hMSCs were cultured on gels for 1 week, gene expression of alpha -1 type I collagen , BGLAP , and RUNX2 were evaluated by real-time PCR. After hMSCs were cultured on gels for 24 h, signaling molecules relating to integrin α5 (FAK, ERK, p-ERK, Akt, p-Akt, GSK-3β, p-GSK-3β, and β-catenin) were evaluated by western blot analysis. Results Osteogenic differentiation was increased on 62–68 kPa ECM, as evidenced by alpha-1 type I collagen , BGLAP , and RUNX2 gene expression, calcium deposition, and ALP staining. In the process of differentiation, gene and protein expression of integrin α5/β1 increased, together with protein expression of the downstream signaling molecules FAK, p-ERK, p-Akt, GSK-3β, p-GSK-3β, and β-catenin, indicating that these molecules can affect the osteogenic differentiation of hMSCs. An antibody blocking integrin α5 suppressed the stiffness-induced expression of all osteoblast markers examined. In particular, alpha-1 type I collagen , RUNX2 , and BGLAP were significantly downregulated, indicating that integrin α5 regulates hMSC osteogenic differentiation. Downstream expression of FAK, ERK, p-ERK, and β-catenin protein was unchanged, whereas Akt, p-Akt, GSK-3β, and p-GSK-3β were upregulated. Moreover, expression of Akt and p-Akt was upregulated with anti-inte",
+          "sha256_10": "715371a971",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12395929",
+          "title": "Integrin signaling pathways in mesenchymal stem cells - PMC",
+          "tier": "A",
+          "text": "Integrin signaling pathways in mesenchymal stem cells - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Stem Cell Res Ther . 2025 Aug 29;16:472. doi: 10.1186/s13287-025-04608-8 Integrin signaling pathways in mesenchymal stem cells Dafina Najwa Mohd Arizam Dafina Najwa Mohd Arizam 1 School of Dental Sciences, Universiti Sains Malaysia, Health Campus, 16150 Kubang Kerian, Kelantan Malaysia Find articles by Dafina Najwa Mohd Arizam 1 , Fazlina Nordin Fazlina Nordin 2 Faculty of Medicine, Universiti Kebangsaan Malaysia, 5600 Cheras, Kuala Lumpur, Malaysia Find articles by Fazlina Nordin 2 , Azlina Ahmad Azlina Ahmad 1 School of Dental Sciences, Universiti Sains Malaysia, Health Campus, 16150 Kubang Kerian, Kelantan Malaysia Find articles by Azlina Ahmad 1 , Khairul Bariah Ahmad Amin Noordin Khairul Bariah Ahmad Amin Noordin 1 School of Dental Sciences, Universiti Sains Malaysia, Health Campus, 16150 Kubang Kerian, Kelantan Malaysia Find articles by Khairul Bariah Ahmad Amin Noordin 1, ✉ Author information Article notes Copyright and License information 1 School of Dental Sciences, Universiti Sains Malaysia, Health Campus, 16150 Kubang Kerian, Kelantan Malaysia 2 Faculty of Medicine, Universiti Kebangsaan Malaysia, 5600 Cheras, Kuala Lumpur, Malaysia ✉ Corresponding author. Received 2025 Apr 4; Accepted 2025 Aug 19; Collection date 2025. © The Author(s) 2025 Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/ . PMC Copyright notice PMCID: PMC12395929 PMID: 40877985 Abstract This review provides an overview of the integrin signaling pathways and their roles in mesenchymal stem cell differentiation into adipocytes, chondrocytes, and osteoblasts. In these three differentiated cells, the cell extracellular matrix plays an important role in regulating the integrin signaling pathway, as the presence of growth factors and other molecules in the extracellular matrix will affect the cell differentiation. The focus of this review is to elucidate the role of the integrin signaling pathway in adipogenesis, chondrogenesis, and osteogenesis, highlighting its diverse contributions to tissue homeostasis and repair. By synthesizing current knowledge, this paper aims to inspire further research into the therapeutic potential of targeting integrin pathways in stem cell-based tissue engineering. Keywords: Integrin signalling pathway, Mesenchymal stem cells (MSCs), Extracellular matrix (ECM), Cell-ECM interactions, Cell signalling, Cell differentiation Background of study Mesenchymal stem cells (MSCs) are multipotent stem cells with the ability to differentiate into various types of cells, and this characteristic highlight the importance of MSCs for stem cell tissue engineering. Therefore, to integrate the underlying concepts of MSCs function in the studies, the key factor of their interaction with the extracellular matrix (ECM) should be observed. This interaction of cell-ECM is mediated by integrin , a transmembrane receptor that regulates cell adhesion, migration, and signaling, all of which are essential for tissue development and regeneration. Extensive research has investigated the roles of the integrin signaling pathway in MSCs, behavior, with particular focus on its relevance to tissue engineering and therapeutic applications. The findings highlighted the role of integrins in mechanotransduction and differentiation, adhesion complexes, and the activation of integrin pathways. Therefore, various complex interactions are involved in the pathways, with several kinases and molecules that influence the cellular responses. By understanding the interactions within the integrin signaling pathway, MSC applications can be better optimized for use in stem cell-based tissue engineering. This review provides a comprehensive overview of integrin signaling pathways in MSCs, summarizing key mechanisms and molecular interactions involved in these pathways. By synthesizing current knowledge, the paper aims to offer clear insights into the role of integrin signaling in regulating MSCs’ differentiation and its significance in stem cell-based tissue engineering. Introduction Cell surface receptors play a key role in the adhesion of cells to the extracellular matrix (ECM). Among them, integrins are important transmembrane receptors made up of two subunits: one α and one β glycoprotein. These αβ heterodimers are non-covalently linked and mediate both cell-to-cell and cell-to-matrix interactions [ 24 ]. ",
+          "sha256_10": "d725915fcc",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10525202",
+          "title": "Substrate Stiffness Modulates TGF-β Activation and ECM ...",
+          "tier": "A",
+          "text": "Substrate Stiffness Modulates TGF-β Activation and ECM-Associated Gene Expression in Fibroblasts - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Bioengineering (Basel) . 2023 Aug 23;10(9):998. doi: 10.3390/bioengineering10090998 Substrate Stiffness Modulates TGF-β Activation and ECM-Associated Gene Expression in Fibroblasts Brijesh Kumar Verma Brijesh Kumar Verma 1 Centre for Biosystems Science and Engineering, Indian Institute of Science, Bengaluru 560012, India Conceptualization, Methodology, Formal analysis, Investigation, Writing – original draft Find articles by Brijesh Kumar Verma 1 , Aritra Chatterjee Aritra Chatterjee 1 Centre for Biosystems Science and Engineering, Indian Institute of Science, Bengaluru 560012, India Methodology, Formal analysis, Investigation, Writing – review & editing Find articles by Aritra Chatterjee 1 , Paturu Kondaiah Paturu Kondaiah 2 Department of Developmental Biology and Genetics, Indian Institute of Science, Bengaluru 560012, India Conceptualization, Methodology, Writing – review & editing, Supervision Find articles by Paturu Kondaiah 2, * , Namrata Gundiah Namrata Gundiah 3 Department of Mechanical Engineering, Indian Institute of Science, Bengaluru 560012, India Conceptualization, Methodology, Resources, Data curation, Writing – review & editing, Supervision, Project administration, Funding acquisition Find articles by Namrata Gundiah 3, * Editors: Liang Luo , Aarti Sharma Author information Article notes Copyright and License information 1 Centre for Biosystems Science and Engineering, Indian Institute of Science, Bengaluru 560012, India 2 Department of Developmental Biology and Genetics, Indian Institute of Science, Bengaluru 560012, India 3 Department of Mechanical Engineering, Indian Institute of Science, Bengaluru 560012, India * Correspondence: paturu@iisc.ac.in or kondaiah1954@gmail.com (P.K.); namrata@iisc.ac.in or ngundiah@gmail.com (N.G.); Tel.: +91-80-2293-2860 (N.G.) Roles Brijesh Kumar Verma : Conceptualization, Methodology, Formal analysis, Investigation, Writing – original draft Aritra Chatterjee : Methodology, Formal analysis, Investigation, Writing – review & editing Paturu Kondaiah : Conceptualization, Methodology, Writing – review & editing, Supervision Namrata Gundiah : Conceptualization, Methodology, Resources, Data curation, Writing – review & editing, Supervision, Project administration, Funding acquisition Liang Luo : Academic Editor Aarti Sharma : Academic Editor Received 2023 Mar 4; Revised 2023 Jun 19; Accepted 2023 Jul 6; Collection date 2023 Sep. © 2023 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( https://creativecommons.org/licenses/by/4.0/ ). PMC Copyright notice PMCID: PMC10525202 PMID: 37760100 Abstract Transforming growth factor-β (TGF-β) is a multifunctional cytokine that regulates the expression of ECM-associated genes during early injury. Tissue fibrosis development is driven by synergistic cues between the evolving biochemical and mechanical milieu. Few studies have addressed the role of substrate stiffness on TGF-β activity and extracellular matrix (ECM)-associated genes. We used a commercial formulation of polydimethylsiloxane (PDMS) to fabricate substrates of 40 kPa, 300 kPa, and 1.5 MPa stiffness, and cultured the HMF3S fibroblasts on substrates. We quantified TGF-β protein secreted by HMF3S cells on different substrates using a TGF-β responsive promoter reporter assay. We also tested for variations in gene expression levels on the substrates using RT-PCR and Western blotting and determined the MMP-2 and MMP-9 activities with gelatin zymography. The results showed that TGF-β protein activation was significantly compromised at lower stiffnesses. The expression of integrin α5 decreased on lower stiffness substrates and correlated with inefficient TGF-β protein activation. Collagen I, collagen III, and MMP-2 expression levels were lower on softer substrates; there was little MMP-9 activity on all substrates. Cell and nuclear morphologies were more rounded on compliant substrates, correlating with increased tubulin expression. Proliferations were higher on stiffer substrates, whereas cells on softer substrates showed cell cycle arrest. These results demonstrated critical feedback mechanisms between substrate stiffness and ECM regulation by fibroblasts, relevant in fibrosis. Keywords: polydimethylsiloxane; cell–matrix interactions; collagen; MMP; TGF-β, substrate stiffness 1. Introduction Tissue fibrosis is a result of chronic inflammation, initiated due to the immune response and accompanied with the recruitment of growth factors, proteolytic enzymes, cytokines, and angiogenic factors secreted by transformed fibroblasts that progressively remodel the affected extracellular matrix (ECM) [ 1 , 2 ]. Fibrosis occurs when the synthesis of de novo collagen by fibroblasts exceeds the rate at which the matrix gets degraded by metalloproteinases (MMPs) and is a primary reason underlying the dysfunction of tissues, for example, the myocardium after infarction and aneurysm growth [ 1 , 3 ]. Differential ECM protein expressions, cross-linking, and protease activities result in dramatic changes to tissue stiffness during fibrosis. These occur due to variations in the biophysical milieu that alter the physical",
+          "sha256_10": "3f36700de6",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10370032",
+          "title": "Tissue tension permits β-catenin phosphorylation to drive mesoderm ...",
+          "tier": "A",
+          "text": "Tissue tension permits β-catenin phosphorylation to drive mesoderm specification in human embryonic stem cells - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice This is a preprint. It has not yet been peer reviewed by a journal. The National Library of Medicine is running a pilot to include preprints that result from research funded by NIH in PMC and PubMed. bioRxiv [Preprint]. 2023 Jul 15:2023.07.14.549074. [Version 1] doi: 10.1101/2023.07.14.549074 Tissue tension permits β-catenin phosphorylation to drive mesoderm specification in human embryonic stem cells Nadia ME Ayad Nadia ME Ayad 1 Graduate Program in Bioengineering, University of California, San Francisco and University of California Berkeley, San Francisco, CA 94143, USA; Center for Bioengineering and Tissue Regeneration, Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA 2 Center for Bioengineering and Tissue Regeneration, Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA. Find articles by Nadia ME Ayad 1, 2 , Johnathon N Lakins Johnathon N Lakins 2 Center for Bioengineering and Tissue Regeneration, Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA. Find articles by Johnathon N Lakins 2 , Ajinkya Ghagre Ajinkya Ghagre 3 Department of Bioengineering, McGill University, Montreal, QC H3A 0E9, Canada Find articles by Ajinkya Ghagre 3 , Allen J Ehrlicher Allen J Ehrlicher 4 Department of Bioengineering, Department of Anatomy and Cell Biology, Department of Biomedical Engineering, Department of Mechanical Engineering, Centre for Structural Biology, Rosalind and Morris Goodman Cancer Institute, McGill University, Montreal, QC H3A 1A3, Canada Find articles by Allen J Ehrlicher 4 , Valerie M Weaver Valerie M Weaver 2 Center for Bioengineering and Tissue Regeneration, Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA. 5 Center for Bioengineering and Tissue Regeneration, Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA; Eli and Edythe Broad Center of Regeneration Medicine and Stem Cell Research, University of California, San Francisco, San Francisco, CA 94143, USA; UCSF Comprehensive Cancer Center, Helen Diller Family Cancer Research Center, University of California, San Francisco, San Francisco, CA 94143, USA; Department of Bioengineering and Therapeutic Sciences, Department of Radiation Oncology, University of California, San Francisco, San Francisco, CA 94143, USA. Find articles by Valerie M Weaver 2, 5, * Author information Copyright and License information 1 Graduate Program in Bioengineering, University of California, San Francisco and University of California Berkeley, San Francisco, CA 94143, USA; Center for Bioengineering and Tissue Regeneration, Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA 2 Center for Bioengineering and Tissue Regeneration, Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA. 3 Department of Bioengineering, McGill University, Montreal, QC H3A 0E9, Canada 4 Department of Bioengineering, Department of Anatomy and Cell Biology, Department of Biomedical Engineering, Department of Mechanical Engineering, Centre for Structural Biology, Rosalind and Morris Goodman Cancer Institute, McGill University, Montreal, QC H3A 1A3, Canada 5 Center for Bioengineering and Tissue Regeneration, Department of Surgery, University of California, San Francisco, San Francisco, CA 94143, USA; Eli and Edythe Broad Center of Regeneration Medicine and Stem Cell Research, University of California, San Francisco, San Francisco, CA 94143, USA; UCSF Comprehensive Cancer Center, Helen Diller Family Cancer Research Center, University of California, San Francisco, San Francisco, CA 94143, USA; Department of Bioengineering and Therapeutic Sciences, Department of Radiation Oncology, University of California, San Francisco, San Francisco, CA 94143, USA. Author contributions Conceptualization, N.M.E.A, J.N.L and V.M.W; Methodology, N.M.E.A and J.N.L.; Investigation, N.M.E.A.; Writing – Original Draft, N.M.E.A..; Writing –Review & Editing, N.M.E.A., J.N.L., V.M.W..; Funding Acquisition, N.M.E.A., V.M.W.; Resources, N.M.E.A., J.N.L., A.G., A.J.E., V.M.W.; Supervision, J.N.L, V.M.W. * Electronic correspondence: valerie.weaver@ucsf.edu This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License , which allows reusers to copy and distribute the material in any medium or format in unadapted form only, for noncommercial purposes only, and only so long as attribution is given to the creator. PMC Copyright notice PMCID: PMC10370032 PMID: 37503095 Updated version available: A peer-reviewed version of this article, \" Tissue tension permits β-catenin phosphorylation to drive mesoderm specification in human embryonic stem cells. \", has been published in Dev Cell . The complete version history of this preprint is available at bioRxiv . Summary The role of morphogenetic forces in cell fate specification is an area of intense interest. Our prior studies suggested that the development of high cell-cell tension in human embryonic stem cells (hESC) colonies permits the Src-mediated phosphorylation of junctional β-catenin that accelerates its rele",
+          "sha256_10": "425ae48af9",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5182202",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.researchgate.net/figure/YAP-b-catenin-signaling-as-a-function-of-substrate-stiffness-along-mesoderm-induction_fig2_317351915",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1534580726002388",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves a highly specific molecular biology mechanism regarding stem cell differentiation and mechanobiology, which requires verification against scientific literature and cannot be assumed as stable general knowledge."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Stiff substrates encourage mesodermal differentiation by degrading beta-catenin in an integrin-dependent manner.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:49:15.893380+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 25194,
+        "output_tokens": 5973
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 109,
+          "output_tokens": 474
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 149,
+          "output_tokens": 367
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 347,
+          "output_tokens": 73
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6125,
+          "output_tokens": 1308
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 5875,
+          "output_tokens": 872
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6245,
+          "output_tokens": 1065
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6344,
+          "output_tokens": 1814
+        }
+      ]
+    }
+  }
+}

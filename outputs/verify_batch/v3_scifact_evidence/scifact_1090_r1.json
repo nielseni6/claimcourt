@@ -1,0 +1,353 @@
+{
+  "claim_id": "scifact_1090",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Smc5/6 engagment halts the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 93.0,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 4,
+    "cited_items_union": [
+      0,
+      2
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "The provided evidence demonstrates that ATP-dependent physical remodeling of the Smc5/6 complex promotes, rather than halts, the activation of the Mms21 SUMO E3 ligase and subsequent sumoylation during DNA repair.",
+        "cited_items": [
+          0
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "Evidence 0 demonstrates that ATP binding to Smc5 promotes and is required for Mms21 SUMO ligase activity, stating 'Mms21-dependent sumoylation requires binding of ATP to Smc5' and 'the ATP-binding activity of the Smc5/6 complex is coordinated with its SUMO ligase... to promote sumoylation.' The claim that Smc5/6 engagement halts Mms21 activation by ATP-dependent remodeling directly contradicts these findings.",
+        "cited_items": [
+          0
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "According to the evidence, the SUMO ligase activity of Mms21 depends on and is promoted by its docking to an active Smc5/6 complex and ATP-dependent physical remodeling, rather than being halted by it.",
+        "cited_items": [
+          0
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 92.0,
+        "justification": "The evidence directly contradicts the claim. Evidence [0] (Bermúdez-López et al., 2015, PLoS Biology) demonstrates that ATP-dependent remodeling of the Smc5/6 complex PROMOTES/ACTIVATES Mms21 SUMO ligase activity, not halts it: 'Mms21-dependent sumoylation requires binding of ATP to Smc5' and 'the ATP-binding activity of the Smc5/6 complex is coordinated with its SUMO ligase... to promote sumoylation.' Evidence [2] further shows that DNA binding (not Smc5/6 engagement) stimulates Nse2/Mms21 activity. The claim reverses the actual relationship.",
+        "cited_items": [
+          0,
+          2
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "The claim reverses the established mechanism; it is the ATP-dependent remodeling of the Smc5/6 complex that activates the SUMO E3 ligase Mms21, not halts it. Engagement of the complex is a prerequisite for, not an inhibitor of, Mms21 activation."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "Smc5/6 Mms21 ATP-dependent remodeling activation",
+        "Smc5/6 engagement halts Mms21 activation",
+        "Smc5/6 Mms21 activation false",
+        "Mms21 SUMO E3 ligase regulation mechanism"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:54:57.100842+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4357442",
+          "title": "ATPase-Dependent Control of the Mms21 SUMO Ligase ...",
+          "tier": "A",
+          "text": "ATPase-Dependent Control of the Mms21 SUMO Ligase during DNA Repair - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice PLoS Biol . 2015 Mar 12;13(3):e1002089. doi: 10.1371/journal.pbio.1002089 ATPase-Dependent Control of the Mms21 SUMO Ligase during DNA Repair Marcelino Bermúdez-López Marcelino Bermúdez-López 1 IRBLLEIDA, Dept. Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Marcelino Bermúdez-López 1, # , Irene Pociño-Merino Irene Pociño-Merino 1 IRBLLEIDA, Dept. Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Irene Pociño-Merino 1, # , Humberto Sánchez Humberto Sánchez 2 Department of Genetics and Radiation Oncology, Erasmus Medical Center, Rotterdam, The Netherlands Find articles by Humberto Sánchez 2 , Andrés Bueno Andrés Bueno 1 IRBLLEIDA, Dept. Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Andrés Bueno 1 , Clàudia Guasch Clàudia Guasch 1 IRBLLEIDA, Dept. Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Clàudia Guasch 1 , Seba Almedawar Seba Almedawar 1 IRBLLEIDA, Dept. Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Seba Almedawar 1 , Sergi Bru-Virgili Sergi Bru-Virgili 3 Institut de Biotecnologia i Biomedicina, Dept. de Bioquímica i Biologia Molecular, Universitat Autònoma de Barcelona, Bellaterra, Spain Find articles by Sergi Bru-Virgili 3 , Eloi Garí Eloi Garí 1 IRBLLEIDA, Dept. Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Eloi Garí 1 , Claire Wyman Claire Wyman 2 Department of Genetics and Radiation Oncology, Erasmus Medical Center, Rotterdam, The Netherlands Find articles by Claire Wyman 2 , David Reverter David Reverter 3 Institut de Biotecnologia i Biomedicina, Dept. de Bioquímica i Biologia Molecular, Universitat Autònoma de Barcelona, Bellaterra, Spain Find articles by David Reverter 3 , Neus Colomina Neus Colomina 1 IRBLLEIDA, Dept. Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Neus Colomina 1 , Jordi Torres-Rosell Jordi Torres-Rosell 1 IRBLLEIDA, Dept. Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Jordi Torres-Rosell 1, * Editor: Stefan Jentsch 4 Author information Article notes Copyright and License information 1 IRBLLEIDA, Dept. Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain 2 Department of Genetics and Radiation Oncology, Erasmus Medical Center, Rotterdam, The Netherlands 3 Institut de Biotecnologia i Biomedicina, Dept. de Bioquímica i Biologia Molecular, Universitat Autònoma de Barcelona, Bellaterra, Spain 4 Max Planck Institute of Biochemistry, GERMANY The authors have declared that no competing interests exist. Conceived and designed the experiments: JTR NC DR. Performed the experiments: MBL IPM HS AB CG SA SBV DR NC JTR. Analyzed the data: MBL IPM HS AB EG CW DR NC JTR. Wrote the paper: JTR. ✉ * E-mail: jordi.torres@cmb.udl.cat # Contributed equally. Roles Stefan Jentsch : Academic Editor Received 2014 Jul 28; Accepted 2015 Jan 26; Collection date 2015 Mar. © 2015 Bermúdez-López et al This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are properly credited. PMC Copyright notice PMCID: PMC4357442 PMID: 25764370 Abstract Modification of proteins by SUMO is essential for the maintenance of genome integrity. During DNA replication, the Mms21-branch of the SUMO pathway counteracts recombination intermediates at damaged replication forks, thus facilitating sister chromatid disjunction. The Mms21 SUMO ligase docks to the arm region of the Smc5 protein in the Smc5/6 complex; together, they cooperate during recombinational DNA repair. Yet how the activity of the SUMO ligase is controlled remains unknown. Here we show that the SUMO ligase and the chromosome disjunction functions of Mms21 depend on its docking to an intact and active Smc5/6 complex, indicating that the Smc5/6-Mms21 complex operates as a large SUMO ligase in vivo. In spite of the physical distance separating the E3 and the nucleotide-binding domains in Smc5/6, Mms21-dependent sumoylation requires binding of ATP to Smc5, a step that is part of the ligase mechanism that assists Ubc9 function. The communication is enabled by the presence of a conserved disruption in the coiled coil domain of Smc5, pointing to potential conformational changes for SUMO ligase activation. In accordance, scanning force microscopy of the Smc5-Mms21 heterodimer shows that the molecule is physically remodeled in an ATP-dependent manner. Our results demonstrate that the ATP-binding activity of the Smc5/6 complex is coordinated with its SUMO ligase, through the coiled coil domain of Smc5 and the physical remodeling of the molecule, to promote sumoylation and chromosome disjunction during DNA repair. Conserved conformational joints in the Mms21-Smc5/6 complex allow coordination between its ATPase and E3 SUMO ligase activities, integrating its structural and signaling roles during DNA repair to allow correct chromosome separation. Author Summary The modification of target proteins by conjugation to SUMO—a small protein that acts as a regulatory tag—is essential for maintaining the integrity of genomes in mo",
+          "sha256_10": "697cf5a383",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24385936",
+          "title": "Smc5/6-Mms21 prevents and eliminates inappropriate ...",
+          "tier": "A",
+          "text": "Smc5/6-Mms21 prevents and eliminates inappropriate recombination intermediates in meiosis - PubMed Clipboard, Search History, and several other advanced features are temporarily unavailable. Skip to main page content The .gov means it’s official. Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. The site is secure. The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. Access keys NCBI Homepage MyNCBI Homepage Main Content Main Navigation Search: Search Advanced Clipboard User Guide Save Email Send to Clipboard My Bibliography Collections Citation manager Display options Display options Format Abstract PubMed PMID Save citation to file Format: Summary (text) PubMed PMID Abstract (text) CSV Create file Cancel Email citation Email address has not been verified. Go to My NCBI account settings to confirm your email and then refresh this page. To: Subject: Body: Format: Summary Summary (text) Abstract Abstract (text) MeSH and other data Send email Cancel Add to Collections Create a new collection Add to an existing collection Name your collection: Name must be less than 100 characters Choose a collection: Unable to load your collection due to an error Please try again Add Cancel Add to My Bibliography My Bibliography Unable to load your delegates due to an error Please try again Add Cancel Your saved search Name of saved search: Search terms: Test search terms Would you like email updates of new search results? Saved Search Alert Radio Buttons Yes No Email: ( change ) Frequency: Monthly Weekly Daily Which day? The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday Which day? Sunday Monday Tuesday Wednesday Thursday Friday Saturday Report format: Summary Summary (text) Abstract Abstract (text) PubMed Send at most: 1 item 5 items 10 items 20 items 50 items 100 items 200 items Send even when there aren't any new results Optional text in email: Save Cancel Create a file for external citation management software Create file Cancel Your RSS Feed Name of RSS Feed: Number of items displayed: 5 10 15 20 50 100 Create RSS Cancel RSS Link Copy Full text links Cite Display options Display options Format Abstract PubMed PMID Abstract Repairing broken chromosomes via joint molecule (JM) intermediates is hazardous and therefore strictly controlled in most organisms. Also in budding yeast meiosis, where production of enough crossovers via JMs is imperative, only a subset of DNA breaks are repaired via JMs, closely regulated by the ZMM pathway. The other breaks are repaired to non-crossovers, avoiding JM formation, through pathways that require the BLM/Sgs1 helicase. \"Rogue\" JMs that escape the ZMM pathway and BLM/Sgs1 are eliminated before metaphase by resolvases like Mus81-Mms4 to prevent chromosome nondisjunction. Here, we report the requirement of Smc5/6-Mms21 for antagonizing rogue JMs via two mechanisms; destabilizing early intermediates and resolving JMs. Elimination of the Mms21 SUMO E3-ligase domain leads to transient JM accumulation, depending on Mus81-Mms4 for resolution. Absence of Smc6 leads to persistent rogue JMs accumulation, preventing chromatin separation. We propose that the Smc5/6-Mms21 complex antagonizes toxic JMs by coordinating helicases and resolvases at D-Loops and HJs, respectively. PubMed Disclaimer Conflict of interest statement The authors have declared that no competing interests exist. Figures Figure 1. Smc6, but not Mms21 SUMO… Figure 1. Smc6, but not Mms21 SUMO ligase activity is required for chromosome segregation after… Figure 1. Smc6, but not Mms21 SUMO ligase activity is required for chromosome segregation after meiotic recombination. (A) Schematic representation of the Smc5/6-Mms21 subunits. (B) Schematic of the temperature shift experiments. To avoid mitosis and premeiotic S-phase a temperature shift from 23.5 to 33°C was carried out in increments upon induction of meiosis (see experimental procedures) reaching 33°C by 2.5 hours in SPM when cells are past bulk DNA replication. This scheme eliminates Smc6 at the point when the earliest DSBs become detectable and interference with mitosis and pre-meiotic S-phase is little. (C) DNA staining with DAPI after spore formation. The right micrograph shows the presence of 4 nuclei and mitochondrial DNA in a wild type tetrad. The left micrograph shows the nuclear DNA outside the four spores, pressed against the ascus wall, while only the mitochondrial DNA had segregated into the spores. Left table: Percent of asci with 0,1,2,3,4 spores containing nuclear DNA (n = 200 tetrads). (D) Spindle staining by anti-tubulin. The upper panel shows examples of spindle morphologies post anaphase I in wild type. The lower panel shows aberrant spindles of the smc6-56 mutant, consistent with physical impediment of DNA separation. (E) Meiotic nuclear divisions are blocked in smc6-56 mutants at 33°C. Left panel: wild type (33°C), middle: mms21-11 (30°C), right: smc6-56 (33°C). Empty black circles: cells containing one DAPI stained nucleus (1n), filled red circles: cells with 2 nuclei (2n), filled green circles: cells with 4 nuclei (4n). (F) Meiotic progression is normal in smc6-56 (33°C): Meiotic progression was followed by spindle morphology by tubulin labeling in an in situ staining procedure. Monopolar and bi-polar spindles were plotted separately against hours in SPM. n = 200 cells per experiment, continuous lines: monopolar spindles, dotted lines: bipolar spindles. Green: Wild type (30°C), black: mms21-11 (30°C), red: smc6-56 (33°C), blue: mnd1Δ smc6-56 (33°C). (G) spo11Δ suppresses the chromatin separation defect of smc6-56 . Cells containing at least 2 separated nuclei plotted against the time in sporulation. Grey filled circles: smc6-56 SPO11 , blue filled circle",
+          "sha256_10": "11df993817",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6003635",
+          "title": "DNA activates the Nse2/Mms21 SUMO E3 ligase in the Smc5 ...",
+          "tier": "A",
+          "text": "DNA activates the Nse2/Mms21 SUMO E3 ligase in the Smc5/6 complex - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice EMBO J . 2018 May 16;37(12):e98306. doi: 10.15252/embj.201798306 DNA activates the Nse2/Mms21 SUMO E3 ligase in the Smc5/6 complex Nathalia Varejão Nathalia Varejão 1 Institut de Biotecnologia i de Biomedicina (IBB), Department of de Bioquímica i Biologia Molecular, Universitat Autònoma de Barcelona, Bellaterra, Spain Find articles by Nathalia Varejão 1 , Eva Ibars Eva Ibars 2 Institut de Recerca Biomèdica de Lleida (IRBLLEIDA), Department of Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Eva Ibars 2 , Jara Lascorz Jara Lascorz 1 Institut de Biotecnologia i de Biomedicina (IBB), Department of de Bioquímica i Biologia Molecular, Universitat Autònoma de Barcelona, Bellaterra, Spain Find articles by Jara Lascorz 1 , Neus Colomina Neus Colomina 2 Institut de Recerca Biomèdica de Lleida (IRBLLEIDA), Department of Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Neus Colomina 2 , Jordi Torres‐Rosell Jordi Torres‐Rosell 2 Institut de Recerca Biomèdica de Lleida (IRBLLEIDA), Department of Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain Find articles by Jordi Torres‐Rosell 2, ✉ , David Reverter David Reverter 1 Institut de Biotecnologia i de Biomedicina (IBB), Department of de Bioquímica i Biologia Molecular, Universitat Autònoma de Barcelona, Bellaterra, Spain Find articles by David Reverter 1, ✉ Author information Article notes Copyright and License information 1 Institut de Biotecnologia i de Biomedicina (IBB), Department of de Bioquímica i Biologia Molecular, Universitat Autònoma de Barcelona, Bellaterra, Spain 2 Institut de Recerca Biomèdica de Lleida (IRBLLEIDA), Department of Ciències Mèdiques Bàsiques, Universitat de Lleida, Lleida, Spain * Corresponding author. Tel: +34 973 702438; E‐mail: jordi.torres@cmb.udl.cat , Corresponding author. Tel: +34 935 868955; E‐mail: david.reverter@uab.cat ✉ Corresponding author. Received 2017 Sep 26; Revised 2018 Apr 11; Accepted 2018 Apr 20; Issue date 2018 Jun 15. © 2018 The Authors PMC Copyright notice PMCID: PMC6003635 PMID: 29769404 Abstract Modification of chromosomal proteins by conjugation to SUMO is a key step to cope with DNA damage and to maintain the integrity of the genome. The recruitment of SUMO E3 ligases to chromatin may represent one layer of control on protein sumoylation. However, we currently do not understand how cells upregulate the activity of E3 ligases on chromatin. Here we show that the Nse2 SUMO E3 in the Smc5/6 complex, a critical player during recombinational DNA repair, is directly stimulated by binding to DNA. Activation of sumoylation requires the electrostatic interaction between DNA and a positively charged patch in the ARM domain of Smc5, which acts as a DNA sensor that subsequently promotes a stimulatory activation of the E3 activity in Nse2. Specific disruption of the interaction between the ARM of Smc5 and DNA sensitizes cells to DNA damage, indicating that this mechanism contributes to DNA repair. These results reveal a mechanism to enhance a SUMO E3 ligase activity by direct DNA binding and to restrict sumoylation in the vicinity of those Smc5/6‐Nse2 molecules engaged on DNA. Keywords: DNA repair, E3 ligase activity, Nse2, Smc5/6 complex, SUMOylation Subject Categories: DNA Replication, Repair & Recombination; Post-translational Modifications, Proteolysis & Proteomics; Structural Biology Introduction Genome integrity is under constant surveillance. External insults, the metabolism of the cell, and most chromosome transactions can damage the genome, resulting in deleterious mutations or cell death. Cells have therefore developed DNA repair and DNA damage tolerance mechanisms, which often require post‐translational modifications to recruit and activate repair factors. Post‐translational modification by conjugation to the small ubiquitin‐like modifier SUMO actively participates in maintaining the integrity of the genome: SUMO plays pivotal roles during chromosome replication and segregation and in virtually all DNA repair mechanisms (Bergink & Jentsch, 2009 ). In fact, the extensive sumoylation of many DNA repair and replication factors constitutes an integral part of the DNA damage response (Cremona et al , 2012 ). SUMOylation involves the formation of an isopeptide bond between the ε‐amino group of a lysine residue and the C‐terminus of the SUMO protein. This reaction requires the participation of an E1 activating enzyme (Uba2/Aos1) that passes the SUMO proteins to an E2 conjugating enzyme (Ubc9). Once charged with SUMO, Ubc9 transfers SUMO to the target protein. This can occur directly, by recognition of a SUMO consensus motif (Bernier‐Villamor et al , 2002 ; Yunus & Lima, 2006 ), but most often requires the participation of an E3 SUMO ligase enzyme. Budding yeast codes for three mitotic SUMO E3 ligases, including two members of the PIAS family (Siz1 and Siz2) and the Siz/PIAS‐related Nse2 protein (Johnson & Gupta, 2001 ; Zhao & Blobel, 2005 ). Since the E1 and E2 enzymes in the SUMO pathway lack known DNA binding domains, modification of chromosome‐bound proteins seems to rely on recruitment of SUMO E3 ligases to chromatin (Ulrich, 2014 ). This can occur by direct binding of the E3 ligase to DNA, by interaction of the E3 with chromosome‐assoc",
+          "sha256_10": "1b4b301f08",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1190242",
+          "title": "Human MMS21/NSE2 Is a SUMO Ligase Required for DNA ...",
+          "tier": "A",
+          "text": "Human MMS21/NSE2 Is a SUMO Ligase Required for DNA Repair - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice Mol Cell Biol . 2005 Aug;25(16):7021–7032. doi: 10.1128/MCB.25.16.7021-7032.2005 Human MMS21/NSE2 Is a SUMO Ligase Required for DNA Repair † Patrick Ryan Potts Patrick Ryan Potts 1 Department of Pharmacology, The University of Texas Southwestern Medical Center, 6001 Forest Park Rd., Dallas, Texas 75390 Find articles by Patrick Ryan Potts 1 , Hongtao Yu Hongtao Yu 1 Department of Pharmacology, The University of Texas Southwestern Medical Center, 6001 Forest Park Rd., Dallas, Texas 75390 Find articles by Hongtao Yu 1, * Author information Article notes Copyright and License information 1 Department of Pharmacology, The University of Texas Southwestern Medical Center, 6001 Forest Park Rd., Dallas, Texas 75390 * Corresponding author. Mailing address: Department of Pharmacology, The University of Texas Southwestern Medical Center, 6001 Forest Park Rd., Dallas, TX 75390-9041. Phone: (214) 645-6161. Fax: (214) 645-6156. E-mail: hongtao.yu@utsouthwestern.edu . Received 2005 Feb 25; Revised 2005 Mar 18; Accepted 2005 May 24. Copyright © 2005, American Society for Microbiology PMC Copyright notice PMCID: PMC1190242 PMID: 16055714 Abstract DNA repair is required for the genomic stability and well-being of an organism. In yeasts, a multisubunit complex consisting of SMC5, SMC6, MMS21/NSE2, and other non-SMC proteins is required for DNA repair through homologous recombination. The yeast MMS21 protein is a SUMO ligase. Here we show that the human homolog of MMS21 is also a SUMO ligase. hMMS21 stimulates sumoylation of hSMC6 and the DNA repair protein TRAX. Depletion of hMMS21 by RNA interference (RNAi) sensitizes HeLa cells toward DNA damage-induced apoptosis. Ectopic expression of wild-type hMMS21, but not its ligase-inactive mutant, rescues this hypersensitivity of hMMS21-RNAi cells. ATM/ATR are hyperactivated in hMMS21-RNAi cells upon DNA damage. Consistently, hMMS21-RNAi cells show an increased number of phospho-CHK2 foci. Finally, we show that hMMS21-RNAi cells show a decreased capacity to repair DNA lesions as measured by the comet assay. Our findings suggest that the human SMC5/6 complex and the SUMO ligase activity of hMMS21 are required for the prevention of DNA damage-induced apoptosis by facilitating DNA repair in human cells. Accurate replication and segregation of a cell's genome to its daughter cells are essential for the survival of an organism ( 3 , 33 , 40 ). To maintain genomic stability, cells must also be able to cope with DNA damage that occurs both intentionally and unintentionally, including double-strand breaks (DSBs), single-strand breaks, and other types of lesions ( 20 , 51 ). In addition to being caused by exogenous factors, certain types of DNA damage, such as DSBs, are also crucial intermediates during meiotic homologous recombination (HR), V(D)J recombination, and immunoglobulin class switch recombination in immune cells ( 21 , 49 ). To prevent DNA damage from compromising the genetic integrity of an organism, cells employ surveillance mechanisms to sense damaged DNA and to elicit coordinated cellular responses, such as DNA repair, cell cycle arrest, and apoptosis ( 20 , 41 , 51 ). Mutations of genes involved in DNA damage response pathways can lead to cancer, immune deficiencies, and other human diseases ( 20 , 21 , 51 ). Two related protein kinases, ATM and ATR, are key proximal signal transducers of the DNA damage response ( 20 , 41 , 51 ). They phosphorylate distinct, yet overlapping, sets of downstream substrates, including CHK1, CHK2, p53, BRCA1, and NBS1 ( 20 , 41 , 51 ). CHK1 and CHK2 are effector kinases and in turn phosphorylate the CDC25 family of phosphatases and p53, leading to cell cycle arrest or apoptosis ( 20 , 41 , 51 ). Upon DNA damage, many proteins involved in DNA damage sensing and repair are enriched in nuclear foci, which are thought to represent active cellular centers for DNA repair ( 2 , 25 , 26 , 49 ). The structural maintenance of chromosomes (SMC) family of proteins is essential for chromosomal architecture and organization ( 11 , 14 , 36 ). There are six known eukaryotic SMC proteins, SMC1 to -6, which form three types of heterodimers ( 14 ). The SMC1/3 heterodimer is a part of the cohesin complex that maintains sister chromatid cohesion ( 11 , 14 , 23 , 36 ). SMC2/4 are components of the condensin complex that mediates chromosome condensation during mitosis ( 14 , 44 ). A third SMC complex, containing SMC5/6, is mainly involved in the cellular response to DNA damage ( 7 , 11 , 14 , 24 , 34 ). Most studies of the SMC5/6 complex have been conducted in fission and budding yeasts. The yeast SMC5/6 complex contains several non-SMC elements (NSE), including NSE1, MMS21/NSE2 (hereafter referred to as MMS21 for simplicity), NSE3, and NSE4 ( 8 , 17 , 29 , 32 , 35 , 42 , 50 ). SMC5, SMC6, NSE1, and MMS21 are all essential genes in yeasts ( 7 , 8 , 24 , 29 , 34 , 35 , 39 ). Cells harboring hypomorphic alleles of these genes show an increased sensitivity to a broad spectrum of DNA damage agents, including ionizing radiation, UV, and methyl methanesulfonate (MMS) ( 7 , 8 , 17 , 24 , 29 , 34 , 35 , 38 , 39 ). Genetic analysis has shown that SMC5/6, NSE1, and MMS21 function together with RAD51 in the repair of DNA DSBs through HR in yeasts ( 13 , 29 , 31 , 34 , 35 ). Recentl",
+          "sha256_10": "519e315a23",
+          "truncated": true,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3890350",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5059808",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.1002089",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.researchgate.net/figure/Model-of-how-Smc5-6-Mms21-may-antagonize-inappropriate-JMs-in-meiotic-recombination-A_fig3_259567193",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.researchgate.net/publication/325188344_DNA_activates_the_Nse2Mms21_SUMO_E3_ligase_in_the_Smc56_complex",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://tdl-ir.tdl.org/items/6235d6d7-69e7-4137-ba0b-3de8fb33b0d2",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/141028v1.full-text",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.652170/full",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "The claim involves highly specific, long-tail molecular biology mechanisms and interactions (Smc5/6 complex and SUMO E3 ligase Mms21) that likely refer to recent scientific research findings, requiring verification against scientific literature."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Smc5/6 engagment halts the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:55:22.490796+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 27842,
+        "output_tokens": 4271
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 113,
+          "output_tokens": 299
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 156,
+          "output_tokens": 393
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 354,
+          "output_tokens": 86
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6772,
+          "output_tokens": 1021
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6548,
+          "output_tokens": 638
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6926,
+          "output_tokens": 994
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 6973,
+          "output_tokens": 840
+        }
+      ]
+    }
+  }
+}

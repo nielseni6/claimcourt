@@ -1,0 +1,373 @@
+{
+  "claim_id": "climatefever_2069",
+  "status_label": "settled",
+  "truth_label": "true",
+  "result": {
+    "claim_id": 1,
+    "claim": "Rising atmospheric CO2 concentrations are causing ocean acidification, which is catastrophically harming marine life.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "contested": 4,
+      "settled": 1
+    },
+    "truth_votes": {
+      "uncertain": 4,
+      "true": 1
+    },
+    "status_agreement": 0.8,
+    "disputed_by": [
+      "Credible scientists (IPCC contributors, ecological resilience researchers) dispute the 'catastrophically' framing, noting highly variable species responses, potential for transgenerational plasticity and evolutionary adaptation, limited field evidence for population-level collapses attributable to acidification alone (vs. warming, pollution, overfishing), and that IPCC AR6 projects 'high risk' for coral reefs (largely from heat stress) but more moderate cumulative risks for other ecosystems by 2100.",
+      "Credible scientists and ecological researchers who note variable species responses, potential for adaptation, and a lack of current field evidence for system-wide population collapses solely due to acidification.",
+      "Ecologists and marine biologists studying evolutionary adaptation and ecological resilience",
+      "The 'catastrophically' qualifier is not supported by the highest-tier evidence. EPA (tier A) explicitly hedges: 'we do not yet know exactly how ecosystems will be impacted.' BBC/BIOACID (tier B) reports that responses are highly variable — some species (barnacles) are unaffected, some algae may benefit, and only ~half of tested species reacted negatively. No major scientific body (IPCC, NOAA, Royal Society) characterizes acidification alone as causing near-term, system-wide catastrophic collapse; 'high risk' is projected primarily for warm-water coral reefs, largely from combined heat stress.",
+      "The word 'catastrophically' is contested by some scientists who argue species responses are variable, adaptation may occur, and field evidence for population-level collapses from acidification alone is limited."
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "evidence",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Credible scientists and ecological researchers who note variable species responses, potential for adaptation, and a lack of current field evidence for system-wide population collapses solely due to acidification.",
+        "would_settle": "Long-term field studies demonstrating unambiguous, system-wide marine population collapses directly attributable to acidification, or a definitive scientific consensus adopting 'catastrophic' to describe present impacts.",
+        "justification": "While reliable evidence confirms that rising CO2 causes ocean acidification and harms certain marine organisms, the assertion that it is currently 'catastrophically' harming marine life is contested. Credible sources highlight variable species responses, frame catastrophic consequences as potential future risks rather than present realities, and emphasize uncertainty regarding exact ecosystem-wide impacts.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 65.0,
+        "disputed_by": "Credible scientists (IPCC contributors, ecological resilience researchers) dispute the 'catastrophically' framing, noting highly variable species responses, potential for transgenerational plasticity and evolutionary adaptation, limited field evidence for population-level collapses attributable to acidification alone (vs. warming, pollution, overfishing), and that IPCC AR6 projects 'high risk' for coral reefs (largely from heat stress) but more moderate cumulative risks for other ecosystems by 2100.",
+        "would_settle": "Long-term, ecosystem-level field studies that isolate acidification effects from co-occurring stressors (warming, deoxygenation, pollution), combined with multi-generational experiments quantifying adaptive capacity across diverse taxa, would clarify whether harm reaches 'catastrophic' magnitude.",
+        "justification": "The causal link between rising CO2 and ocean acidification is settled, and evidence confirms harm to many calcifiers and early life stages. However, the claim's 'catastrophically' modifier is disputed: credible sources emphasize variable species responses, potential buffering via adaptation, and lack of consensus on near-term, system-wide collapse attributable solely to acidification.",
+        "cited_items": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 85.0,
+        "disputed_by": "Ecologists and marine biologists studying evolutionary adaptation and ecological resilience",
+        "would_settle": "Long-term, in-situ ecosystem studies that isolate the impacts of acidification from other stressors (such as warming and overfishing) and quantify the rate of evolutionary adaptation in affected species.",
+        "justification": "While it is settled that rising CO2 causes ocean acidification which harms various marine organisms, describing the current impact as 'catastrophically harming' marine life as a whole is contested due to highly variable species responses, potential evolutionary adaptation, and limited field evidence of acidification-only ecosystem collapses.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 72.0,
+        "disputed_by": "The 'catastrophically' qualifier is not supported by the highest-tier evidence. EPA (tier A) explicitly hedges: 'we do not yet know exactly how ecosystems will be impacted.' BBC/BIOACID (tier B) reports that responses are highly variable — some species (barnacles) are unaffected, some algae may benefit, and only ~half of tested species reacted negatively. No major scientific body (IPCC, NOAA, Royal Society) characterizes acidification alone as causing near-term, system-wide catastrophic collapse; 'high risk' is projected primarily for warm-water coral reefs, largely from combined heat stress.",
+        "would_settle": "Removing 'catastrophically' (e.g., 'harming marine life') would make this settled true based on items [0], [1], [3]. Establishing 'catastrophic' harm would require evidence of widespread, population-level collapses attributable to acidification alone (independent of warming, overfishing, pollution) — which the dossier does not provide.",
+        "justification": "The first clause — that rising CO2 causes ocean acidification — is settled science confirmed by all sources. However, the 'catastrophically harming marine life' framing overstates the evidence: the EPA (tier A) uses conditional/hedged language, the BIOACID synthesis (tier B) documents substantial variability and some beneficial responses, and the strongest 'catastrophic' language comes from lower-tier advocacy sources [2]. The claim therefore combines a settled true component with a contested magnitude claim.",
+        "cited_items": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 85.0,
+        "disputed_by": "The word 'catastrophically' is contested by some scientists who argue species responses are variable, adaptation may occur, and field evidence for population-level collapses from acidification alone is limited.",
+        "would_settle": "Long-term, large-scale field studies demonstrating population collapses or ecosystem regime shifts directly attributable to ocean acidification, isolated from other stressors like warming and overfishing.",
+        "justification": "The chemical mechanism and harm to calcifying organisms are unequivocally supported by reliable sources (EPA, BBC/BIOACID study). While the term 'catastrophically' is debated regarding magnitude and timeline, the core claim that rising CO2 causes acidification which harms marine life is settled as true by the evidence.",
+        "cited_items": [
+          0,
+          1
+        ]
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The chemical mechanism is unequivocal: atmospheric CO2 dissolves in seawater, forming carbonic acid and lowering pH (≈0.1 units since pre-industrial, a ~30% increase in H+ concentration). This is confirmed by decades of direct measurements (e.g., Hawaii Ocean Time-series, Bermuda Atlantic Time-series) and is stated as 'virtually certain' by IPCC AR6. Hundreds of laboratory experiments and mesocosm studies demonstrate reduced calcification, impaired development, and behavioral changes in many calcifiers (corals, mollusks, echinoderms, some plankton) and some fish at projected end-century pH levels. Major bodies (IPCC, IOC-UNESCO, NOAA, Royal Society) conclude acidification poses serious risks to marine ecosystems, especially warm-water coral reefs and polar pteropod populations.",
+      "dispute_summary": "The dispute centers on the word 'catastrophically.' Credible scientists (e.g., some contributors to IPCC WGII, researchers in ecological resilience) argue that: (1) species responses are highly variable — some calcifiers maintain calcification under elevated CO2, some seagrasses and non-calcifying algae benefit; (2) transgenerational plasticity and evolutionary adaptation may buffer impacts; (3) field evidence for population-level collapses directly attributable to acidification alone (vs. warming, pollution, overfishing) remains limited; (4) 'catastrophic' implies near-term, system-wide collapse, which is not the consensus projection — IPCC AR6 projects 'high risk' for coral reefs at 1.5°C warming (largely from heat stress) but more moderate, cumulative risks for many other ecosystems by 2100. No credible body disputes that acidification is occurring and harming some marine life; the dispute is over the magnitude, timeline, and universality of 'catastrophic' harm.",
+      "belief_origin": "The 'catastrophic' framing likely stems from: (a) early high-impact papers (e.g., Orr et al. 2005, Nature) showing aragonite undersaturation in Southern Ocean by 2050, extrapolated to ecosystem collapse; (b) advocacy communications that compressed 'high risk to coral reefs' into 'oceans dying'; (c) temporal coincidence of acidification with visible coral bleaching (driven primarily by heat), conflating drivers; (d) media preference for vivid terminology over probabilistic risk language.",
+      "dispute_credibility": 35.0,
+      "note": "The core claim (CO2 → acidification → harm) is settled science. The modifier 'catastrophically' moves the claim from 'well-supported' to 'contested interpretation of severity.' A careful expert reviewer would rate the basic phenomenon as ~95% certain, but the 'catastrophic' characterization as a genuine live controversy (hence ~35 credibility for the dispute against that specific word)."
+    },
+    "dossier": {
+      "claim_id": 1,
+      "queries": [
+        "ocean acidification CO2 marine life impact",
+        "ocean acidification catastrophic harm marine life fact check",
+        "ocean acidification marine life debunked",
+        "Rising atmospheric CO2 concentrations are causing ocean acidification, which is catastrophically harming marine life. debate conflicting evidence"
+      ],
+      "retrieved_at_utc": "2026-07-25T15:12:17.697548+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://www.epa.gov/ocean-acidification/effects-ocean-and-coastal-acidification-marine-life",
+          "title": "Effects of Ocean and Coastal Acidification on Marine Life | US EPA",
+          "tier": "A",
+          "text": "Effects of Ocean and Coastal Acidification on Marine Life | US EPA Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Effects of Ocean and Coastal Acidification on Marine Life The minerals that animals build their shells out of are calcium carbonate compounds. Changing concentrations of carbon dioxide in the atmosphere is altering ocean chemistry and affecting marine life. The acidity of the ocean has increased about 25% since before the 1700s, greater than any other time within the last 2 million years. Given the rate at which ocean chemistry is changing, marine plants and animals may not have time to adapt or migrate as they did in the past. Because of acidification, marine life face a two-fold challenge: decreased carbonate availability and increased acidity. Laboratory studies suggest changing ocean chemistry will 1) harm life forms that rely on carbonate-based shells and skeletons, 2) harm organisms sensitive to acidity and 3) harm organisms higher up the food chain that feed on these sensitive organisms. However, we do not yet know exactly how ecosystems will be impacted. Vulnerable Ocean Life Clams Oysters Scallops Mussels Corals Starfish Sea urchins Sea butterflies (pteropods) Shell-forming algae and amoebas Building Shells and Skeletons: Calcifying Organisms Many ocean plants and animals build shells and skeletons out of two chemicals that exist in seawater, calcium calcium 2+ and carbonate carbonate 2- . Organisms combine calcium and carbonate to form hard shells and skeletons out of the mineral calcium carbonate calcium carbonate 3 . The plants and animals that use calcium carbonate for structure and protection are called calcifying organisms calcifying organisms 3 . Increased acidity slows the growth of calcium carbonate structures, and under severe conditions, can dissolve structures faster than they form. The Struggle to Stay Healthy Under Increased Acidity Just like humans, marine organisms require optimal conditions inside their bodies to stay healthy. If the acidity of seawater is beyond the optimum range for that organism, its body must use more energy to maintain healthy body fluid chemistry. Organisms can often compensate when faced with increased acidity, but this comes at the expense of using energy to grow critical body parts like muscle or shell. For example, scientists have found that mussels, sea urchins, and crabs start to dissolve their protective shells to counter elevated acidity in their body fluids. So even if an organism can adjust to survive increasing acidity its overall health can be impaired. Under increasing acidity animals like this sea urchin must spend more energy to build and maintain shells, which could impair overall health. Effects on Larvae Many marine fish and invertebrates have complex life cycles. They spend their early lives as larvae larvae A distinct, immature life stage of animals prior to metamorphosis into the adult life stage while they develop and disperse to distant areas via ocean currents. Larvae are very small, which makes them especially vulnerable to increased acidity. For example, sea urchin and oyster larvae will not develop properly when acidity is increased. In another example, fish larvae lose their ability to smell and avoid predators. The vulnerability of larvae means that while organisms may be able to reproduce, their offspring may not reach adulthood. Ocean Acidification Contact Us About Ocean and Coastal Acidification Contact Us About Ocean and Coastal Acidification to ask a question, provide feedback, or report a problem. Last updated on April 21, 2026",
+          "sha256_10": "0646bdcac8",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.bbc.com/news/science-environment-41653511",
+          "title": "More acidic oceans 'will affect all sea life'",
+          "tier": "B",
+          "text": "More acidic oceans 'will affect all sea life' Skip to content Site search Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Weather Newsletters Watch Live More acidic oceans 'will affect all sea life' 22 October 2017 Share Save Add as preferred on Google Roger Harrabin BBC environment analyst JAGO-TEAM/GEOMAR Cold water corals should be more resilient All sea life will be affected because carbon dioxide emissions from modern society are making the oceans more acidic, a major new report will say. The eight-year study from more than 250 scientists finds that infant sea creatures will be especially harmed. This means the number of baby cod growing to adulthood could fall to a quarter or even a 12th of today's numbers , the researchers suggest. The assessment comes from the BIOACID project , which is led from Germany. A brochure summarising the main outcomes will be presented to climate negotiators at their annual meeting, which this year is taking place in Bonn in November. The Biological Impacts of Ocean Acidification report authors say some creatures may benefit directly from the chemical changes - but even these could still be adversely affected indirectly by shifts in the whole food web. What is more, the research shows that changes through acidification will be made worse by climate change, pollution, coastal development, over-fishing and agricultural fertilisers. Ocean acidification is happening because as CO2 from fossil fuels dissolves in seawater, it produces carbonic acid and this lowers the pH of the water. Maike Nicolai/GEOMAR Mesocosms (\"giant test tubes\") allow scientists to study acidification effects on real-world organisms Since the beginning of the Industrial Revolution, the average pH of global ocean surface waters have fallen from pH 8.2 to 8.1. This represents an increase in acidity of about 26%. The study's lead author is Prof Ulf Riebesell from the GEOMAR Helmholtz Centre for Ocean Research in Kiel. He is a world authority on the topic and has typically communicated cautiously about the effects of acidification. He told BBC News: \"Acidification affects marine life across all groups, although to different degrees. \"Warm-water corals are generally more sensitive than cold-water corals. Clams and snails are more sensitive than crustaceans. \"And we found that early life stages are generally more affected than adult organisms. \"But even if an organism isn't directly harmed by acidification it may be affected indirectly through changes in its habitat or changes in the food web. \"At the end of the day, these changes will affect the many services the ocean provides to us.\" On the agenda Since 2009, scientists working under the BIOACID programme have studied how marine creatures are affected by acidification during different life stages; how these reactions reverberate through the marine food web; and whether the challenges can be mitigated by evolutionary adaptation. Some research was done in the lab but other studies were conducted in the North Sea, the Baltic, the Arctic, and Papua New Guinea. A synthesis of more than 350 publications on the effects of ocean acidification - which will be given to climate delegates at next month's summit - reveals that almost half of the marine animal species tested reacted negatively to already moderate increases in seawater CO2 concentrations. Early life stages were affected in Atlantic cod, blue mussels, starfish, sea urchins and sea butterflies. But an experiment with barnacles showed they were not sensitive to acidification. And some plants - like algae which use carbon for photosynthesis - may even benefit. MAREK MIS/SPL Organisms that use calcium carbonate to build their bodies will likely struggle Dr Carol Turley, an ocean acidification expert from Plymouth Marine Labs in the UK described the BIOACID research as enormously important. She told BBC News: \"It's contributed enormous insights into the impacts that acidification can have on a wide range of marine organisms from microbes to fish. \"It's also explored how in combination with ocean warming and other stressors it might play out at the ecosystem level and affect human society. \"On the lead-up to the UN climate change negotiations in Bonn this November it is clear that the ocean and its ecosystems should not be ignored.\" The conference is being held in Germany but it is being chaired by Fiji, which wants delegates to give due prominence to the effects of CO2 on the ocean. Follow Roger on Twitter @rharrabin",
+          "sha256_10": "19185cc714",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://news-oceanacidification-icc.org/2024/02/07/ocean-acidification-and-its-consequences-3",
+          "title": "Ocean acidification and its consequences - Ocean Acidification",
+          "tier": "C",
+          "text": "Ocean acidification and its consequences - Ocean Acidification Ocean Acidification a news stream provided by the Ocean Acidification International Coordination Center (OA-ICC) Home About Us Our Methods Resources Advanced Search Resources Library Bibliographic databases Events « The deep-sea ecosystem engineer Geodia barretti (Porifera, Demospongiae) maintains basic physiological functions under simulated future ocean pH and temperature conditions Career opportunity: Supervisory Physical Scientist, Ocean Acidification Program (OAP), NOAA, USA » Ocean acidification and its consequences Published 7 February 2024 Media coverage Closed Ocean acidification is being brought on by the atmosphere’s increasing carbon dioxide content. That is a process that poses a major threat to marine life and the entire oceanic ecosystem. Beyond that, it poses a significant danger to the health of our planet, Earth. Understanding Ocean Acidification As previously noted, ocean acidification is a natural phenomenon that results from CO2 absorption into the ocean. This happens when the CO2 combines with seawater. As a result, carbonic acid is produced. The pH of the ocean automatically decreases when carbonic acid levels rise. When the carbonic acid increases there is an automatic decline in the ocean’s pH level. What’s even more concerning is that since the rise of the Industrial Revolution, our oceans have absorbed roughly 30% of the CO2 released into the atmosphere. This absorbsion led to a profound shift, with the ocean’s acidity levels rising by a frightening 26%. Impact on Marine Life Many marine species are at danger of not surviving due to the severe effects of rising ocean acidity. Specifically those reliant on calcium carbonate to form their shells and skeletons. This encompasses corals, mollusks, and specific types of plankton. The highly acidic environment limits the availability of essential carbonate ions. Those are vital for these organisms to create and maintain their calcium carbonate structures. This could result in weakened shells, stunted growth, and even mortality. Known as the “rainforests of the sea,” coral reefs are particularly vulnerable. They serve as homes and shelter for countless marine species. Their decline due to acidification, in addition to other stressors like warmer waters and pollution, could potentially have catastrophic consequences. Disruption of the Food Web The impacts of ocean acidification ripple up the food chain. The basis of the marine food chain is made up of plankton. Acidification affects plankton. This, in turn, affects the species that feed on them, like important fish species. This disrupts marine ecosystems. It also threatens the livelihoods of fishing-dependent communities. Most palpably, it affects the health of people who rely on seafood as a primary protein source. Socioeconomic Implications The repercussions of ocean acidification extend beyond environmental concerns. Economies that depend on marine resources, such as fisheries and tourism, are at risk. A decline in fish populations and the degradation of coral reefs can lead to reduced catches. It can also result in a decrease in tourism. This impacts both local and global economies. Cultural and Social Implications There are also important cultural and social ramifications. Deep cultural linkages exist between many indigenous and coastal cultures and the water and its inhabitants. Cultural customs and behaviours may be significantly impacted by the extinction of marine species and their habitats. Novel approaches to addressing these issues are being investigated. Researchers and scientists are looking into ways to directly slow down acidification. By introducing buffering materials to specific regions of the water, they are doing this. Conservation activities are the subject of policy initiatives. They increase the resilience of marine ecosystems. International cooperation is essential. Developing effective strategies to solve this global challenge requires international cooperation. Ocean acidification remedies can be funded and implemented in part by public-private partnerships. Addressing the Challenge The fight against ocean acidification needs to be multifaceted. The first step in lowering the rate of acidification is reducing CO2 emissions. Making the switch to renewable energy sources is part of this. It also entails implementing sustainable practices across a range of industries and enhancing energy efficiency. Local and regional initiatives like reducing water pollution and managing fisheries responsibly can help lessen some of the consequences of acidification in addition to international efforts to cut emissions. Seagrass beds and mangroves are examples of marine ecosystems that can absorb CO2 and should be preserved and restored. This is also very important. The Way Forward Understanding the effects of ocean acidification depends heavily on research and observation. They are essential in addressing these effects as well. Researchers are looking at how various ecosystems and animals react to acidification. This aids in creating plans to lessen its impact. Public awareness and education are important. More people understand the issue’s significance. Public support for policies and actions to reduce emissions is growing. Support for policies and actions to protect oceans is also growing. All things considered, ocean acidification is a silent disaster that occurs in our oceans while we live. Its effects are extensive, impacting human societies, marine life, and world economies. Preserving the health and welfare of our planet is the reason for addressing this issue. It also has to do with protecting the health and welfare of next generations. Just as players strategize in a game of play online blackjack with live dealer for real money, we must address the challenge of ocean acidification strategically. We require local management, worldwide action, and ongoing monitoring and study. We bear respon",
+          "sha256_10": "a9e9a57f71",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.ucs.org/resources/co2-and-ocean-acidification",
+          "title": "CO2 and Ocean Acidification | Union of Concerned Scientists",
+          "tier": "C",
+          "text": "CO2 and Ocean Acidification | Union of Concerned Scientists Skip to main content Close × Reports & Multimedia / Explainer CO2 and Ocean Acidification: Causes, Impacts, Solutions Published Jan 30, 2019 Updated Feb 6, 2019 NOAA Environmental Visualization Laboratory Table of Contents Carbon pollution is changing the ocean’s chemistry, slowing its ability to uptake CO 2 , making it more acidic, and harming shellfish and other marine life we depend on. The ocean has absorbed about 29 percent of global CO 2 emissions since the end of the preindustrial era. In the last decade (from 2008-2017), we’ve dumped into the atmosphere about 40 gigatons of emissions of heat-trapping gases each year from the burning of fossil fuels and land-use change—or the equivalent to 252 million blue whales. What is ocean acidification? Podcast Stressed-Out Fish and Ocean Acidification Dr. Sarah Cooley explains how changes in ocean chemistry are having a ripple effect on sea life and our economy. What is ocean acidification? When carbon dioxide enters the ocean, it dissolves in saltwater. First, it forms carbonic acid. Then, this carbonic acid breaks apart – or “dissociates” – producing bicarbonate ions and hydrogen ions. Ocean acidification results from an increased concentration of hydrogen ions and a reduction in carbonate ions due to the absorption of increased amounts of CO 2 . Clams, mussels, crabs, corals, and other sea life rely on carbonate ions to grow their shells and thrive. Acidity is a measure (in units of pH) of the concentration of hydrogen ions in a solution, in this case, ocean water. For millions of years, the exchange of CO 2 between the surface of the ocean and the atmosphere remained constant. In the past 150 years, humans have greatly increased the amount of CO 2 in the atmosphere by burning fossil fuels and changing land-use practices. As a result, the ocean has absorbed about 29 percent of this additional carbon. This added CO 2 has had significant effects on the ocean. Surface waters are now 30 percent more acidic than they were at the start of the industrial era. Ocean acidification is now happening at a faster rate than at any point in the last 66 million years , and possibly in the last 300 million years . And projections show that by the end of this century, ocean surface waters could be CO2 concentrations drive rising temperatures and acidification CO 2 concentrations drive rising temperatures and acidification The rising concentration of carbon dioxide in the atmosphere is driving up ocean surface temperatures and causing ocean acidification. Although warming and acidification are different phenomena, they interact to the detriment of marine ecosystems. These changes to the ocean aren’t occurring at the same rates everywhere: there are significant differences across gradients of temperature, latitude, and depth. The rate at which water absorbs CO 2 decreases as water temperature increases. This means that polar regions like Alaska, where ocean water is relatively cold, can take up more CO 2 than the warmer tropics. As a result, polar surface waters are generally acidifying faster than those in other latitudes, and on average, warmer regions of the ocean are releasing CO 2 into the atmosphere instead of absorbing it. The regional differences in ocean acidification can also be partially explained by the effects of ocean circulation patterns. Due to prevailing wind patterns and other natural phenomena, the ocean upwells nutrient-rich and more acidic or corrosive deep waters. Under natural conditions, an infusion of nutrient-rich, cool, and corrosive deep waters into the upper layers is beneficial to coastal ecosystems. But in regions with acidifying waters, an infusion of cooler deep waters (which also tend to be more acidic ) amplifies the effects of existing acidification. In other regions, usually the tropics, rising temperatures in surface waters is slowing down the exchange of carbon between deep waters and surface waters. Here wind plays a key role: it mixes upper and deeper waters and carries the CO 2 -saturated waters to deeper areas of the ocean. With rising surface temperatures, it’s harder for winds to mix these layers, which become increasingly stratified, meaning that they sit on top of one another. Consequently, in locations with warmer waters, upper layers are becoming more saturated with CO 2 and unable to absorb more, and lower layers have less oxygen (known as deoxygenation). Ocean acidification affects marine life Ocean acidification affects marine life Coastal and marine ecosystems are under tremendous stress from climate change. Ocean acidification, paired up with other climate impacts like warming waters, deoxygenation, melting ice, and coastal erosion, pose real threats to the survival of many marine species. Ocean acidification is particularly detrimental to species that build their skeletons and shells from calcium carbonate (like clams, mussels, crabs, phytoplankton, and corals), and that constitute the bottom of the food chain. Acidification reduces the availability of carbonate ions in ocean water, which provide the building blocks these organisms need to make their shells and skeletons, significantly reducing the chances for their offspring to survive. In the presence of other climate stressors, ocean acidification makes it harder for species to bounce back. Take the problem of coral bleaching , for example. Corals maintain a mutualistic relationship with photosynthetic algae living in their tissue: corals provide shelter for the algae and each provide the other with nutrients necessary for their survival. But when water temperatures get too high, corals expel these algae, leaving them more vulnerable to disease and less able to maintain and build their skeletal structure. Ocean acidification hinders the ability of corals to recover from these bleaching events because it reduces the amount of calcium carbonate available that corals need to grow back to health",
+          "sha256_10": "8b8b2a12fd",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://ocean.si.edu/ocean-life/invertebrates/ocean-acidification",
+          "title": "Ocean Acidification - Smithsonian Ocean Portal",
+          "tier": "C",
+          "text": "Similarly, a small change in the pH of seawater can have harmful effects on marine life, impacting chemical communication, reproduction, and growth.",
+          "sha256_10": "2a541c34cf",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://ui.adsabs.harvard.edu/abs/2019QGeo...38c..59O/abstract",
+          "reason": "circular"
+        },
+        {
+          "url": "https://www.ioc.unesco.org/en/articles/ocean-acidification-threat-marine-life",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://skepticalscience.com/Ocean_acidification_Winners_and_losers.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://news.illinois.edu/regardless-of-global-warming-rising-co2-levels-threaten-marine-life",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://www.eurekalert.org/news-releases/565153",
+          "reason": "dossier-budget"
+        }
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Rising atmospheric CO2 concentrations are causing ocean acidification, which is catastrophically harming marine life.",
+    "verification_mode": "epistemic-evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-25T15:13:19.914403+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 25818,
+        "output_tokens": 7765
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 315,
+          "output_tokens": 1112
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5003,
+          "output_tokens": 184
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 4999,
+          "output_tokens": 1179
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5043,
+          "output_tokens": 1095
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5217,
+          "output_tokens": 1241
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic-evidence",
+          "calls": 1,
+          "input_tokens": 5134,
+          "output_tokens": 2479
+        },
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 107,
+          "output_tokens": 475
+        }
+      ]
+    }
+  }
+}

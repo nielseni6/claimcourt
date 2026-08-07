@@ -1,0 +1,374 @@
+{
+  "claim_id": "scifact_1106",
+  "label": "false",
+  "result": {
+    "claim_id": 0,
+    "claim": "Students who perform poorly in the early years of medical school are less likely to commit professional misconduct later in their careers.",
+    "verdict": "false",
+    "agreement": 1.0,
+    "mean_confidence": 94.0,
+    "votes": {
+      "false": 4
+    },
+    "checkability_votes": {
+      "well-established": 4
+    },
+    "mode": "evidence",
+    "panel_size": {
+      "dossier": {
+        "intended": 4,
+        "actual": 4
+      },
+      "blind": {
+        "intended": 1,
+        "actual": 1
+      }
+    },
+    "blind_votes": {
+      "deepseek/deepseek-v4-pro": "false"
+    },
+    "evidence_shift": 0.0,
+    "dossier_size": 8,
+    "cited_items_union": [
+      0,
+      1,
+      2
+    ],
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Reliable evidence demonstrates that early academic difficulties, such as failing early or preclinical examinations, are actually independent risk factors associated with a higher likelihood of subsequent professional misconduct, directly contradicting the claim.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 90.0,
+        "justification": "The claim states that poor early performance predicts lower misconduct risk, but the highest-quality evidence (a multicentre retrospective case-control study in BMJ) found that failure of early or preclinical examinations was independently associated with a 5.5-fold higher odds of subsequent serious professional misconduct (OR 5.47, 95% CI 2.17–13.79). Additional studies corroborate that academic difficulties correlate with higher, not lower, disciplinary risk.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 95.0,
+        "justification": "Evidence shows that academic difficulties and failure of examinations in the early years of medical school are actually risk factors associated with an increased likelihood of subsequent professional misconduct, rather than a decreased likelihood.",
+        "cited_items": [
+          0,
+          2
+        ]
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 96.0,
+        "justification": "Multiple peer-reviewed studies (Yates & James 2010 in BMJ; Papadakis et al. 2005 in NEJM) consistently show the opposite relationship: students who perform poorly in the early years of medical school are MORE likely, not less likely, to commit professional misconduct later. Yates & James found failure of early/preclinical examinations was independently associated with subsequent misconduct (OR 5.47), and Papadakis et al. found disciplined physicians were twice as likely to have failed a course on first attempt.",
+        "cited_items": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "blind_panel": [
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "verdict": "false",
+        "checkability": "well-established",
+        "confidence": 85.0,
+        "justification": "Research, including a widely cited 2015 study in The BMJ, indicates that medical students with early academic difficulties or unprofessional behavior are at a higher, not lower, risk of later professional misconduct."
+      }
+    ],
+    "dossier": {
+      "claim_id": 0,
+      "queries": [
+        "medical school early performance professional misconduct",
+        "poor medical school grades predict professional misconduct",
+        "medical students poor early years less likely misconduct false",
+        "academic performance medical school misconduct fact check"
+      ],
+      "retrieved_at_utc": "2026-07-20T21:35:13.721363+00:00",
+      "backend": "tavily",
+      "items": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3191727",
+          "title": "Risk factors at medical school for subsequent professional misconduct: multicentre retrospective case-control study",
+          "tier": "A",
+          "text": "Risk factors at medical school for subsequent professional misconduct: multicentre retrospective case-control study - PMC Skip to main content Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. Search PMC Full-Text Archive Search in PMC Journal List User Guide PERMALINK Copy As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health. Learn more: PMC Disclaimer | PMC Copyright Notice BMJ . 2010 Apr 27;340:c2040. doi: 10.1136/bmj.c2040 Risk factors at medical school for subsequent professional misconduct: multicentre retrospective case-control study Janet Yates Janet Yates 1 Medical Education Unit, University of Nottingham Medical School, Queen’s Medical Centre, Nottingham NG7 2UH research fellow in medical education Find articles by Janet Yates 1, ✉ , David James David James 1 Medical Education Unit, University of Nottingham Medical School, Queen’s Medical Centre, Nottingham NG7 2UH foundation director of medical education Find articles by David James 1 Author information Article notes Copyright and License information 1 Medical Education Unit, University of Nottingham Medical School, Queen’s Medical Centre, Nottingham NG7 2UH ✉ Correspondence to: J Yates janet.yates@nottingham.ac.uk ✉ Corresponding author. Roles Janet Yates : research fellow in medical education David James : foundation director of medical education Accepted 2010 Mar 9; Collection date 2010. © Yates et al 2010 This is an open-access article distributed under the terms of the Creative Commons Attribution Non-commercial License, which permits use, distribution, and reproduction in any medium, provided the original work is properly cited, the use is non commercial and is otherwise in compliance with the license. See: http://creativecommons.org/licenses/by-nc/2.0/ and http://creativecommons.org/licenses/by-nc/2.0/legalcode . PMC Copyright notice PMCID: PMC3191727 PMID: 20423965 Abstract Objective To determine whether there are risk factors in a doctor’s time at medical school that are associated with subsequent professional misconduct. Design Matched case-control study. Setting Records from medical schools and the General Medical Council (GMC). Participants 59 doctors who had graduated from any one of eight medical schools in the United Kingdom in 1958-97 and had a proved finding of serious professional misconduct in GMC proceedings in 1999-2004 (cases); 236 controls (four for each case) were selected by systematic sampling from matching graduation cohorts. Case-control status was revealed by the GMC after completion of data entry. Main outcome measure Odds ratios for being a “case,” with multivariable conditional logistic regression of potential risk factors including pre-admission characteristics and progress during the course. These data were obtained from anonymised copies of the students’ progress files held by their original medical schools. Results Univariate conditional logistic regression analysis found that cases were more likely to be men, to be of lower estimated social class, and to have had academic difficulties during their medical course, especially in the early years. Multivariable analysis showed that male sex (odds ratio 9.80, 95% confidence interval 2.43 to 39.44, P=0.001), lower social class (4.28, 1.52 to 12.09, P=0.006), and failure of early or preclinical examinations (5.47, 2.17 to 13.79, P<0.001) were independently associated with being a case. Conclusions This small study suggests that male sex, a lower socioeconomic background, and early academic difficulties at medical school could be risk factors for subsequent professional misconduct. The findings are preliminary and should be interpreted with caution. Most doctors with risk factors will not come before the GMC’s disciplinary panels. Introduction In recent years, several high profile cases have led to media interest and public concern regarding doctors who fail to maintain expected professional standards. Notable cases have been those of Harold Shipman 1 and the doctors involved in the paediatric cardiac surgery cases at Bristol. 2 Besides these prominent cases, however, there are many other complaints made against doctors each year. Minor problems can be dealt with internally by the employing organisation, such as a hospital trust, but others will be referred to the United Kingdom’s General Medical Council (GMC), which regulates the registration of doctors. 3 A relatively small number of doctors become the subject of serious complaints. Research into this issue, however, is important to all doctors to protect the integrity of the profession and maintain public confidence. Efforts to ensure that future doctors have the necessary personal characteristics begin during the admission processes for medical school, guided by recommendations from the GMC and the Medical Schools Council (formerly the Council for Heads of Medical Schools). 4 5 Students who make poor academic progress or display unsatisfactory behaviour might be seen by the medical school’s progress committees or fitness to practise panels. Most medical schools will endeavour to terminate the course of a student who seems unsuitable for graduation as a doctor, but this process might be resisted through appeal mechanisms. Beyond graduation, current initiatives are aimed at the monitoring of performance through regular appraisal. 6 7 8 Historically, there has been no mechanism to track and evaluate doctors’ performance once they have graduated, particularly to identify and support those who performed less well as students. We speculated that some of the doctors who experience difficulties in their professional lives, and might even",
+          "sha256_10": "c14adf47fb",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.newswise.com/articles/unprofessional-behavior-in-medical-school-an-early-warning",
+          "title": "Unprofessional Behavior in Medical School an Early ...",
+          "tier": "C",
+          "text": "Unprofessional Behavior in Medical School an Early Warning? | Newswise Unprofessional Behavior in Medical School an Early Warning? 22-Dec-2005 at 9:20 AM EST , by Michigan Medicine - University of Michigan contact patient services ♡ Newswise — Physicians disciplined by state medical boards during their professional medical careers were three times more likely than their colleagues to have exhibited unprofessional behavior while in medical school, according to a new study. Study findings are reported in the Dec. 22 issue of the New England Journal of Medicine . The researchers looked for early warning signs during medical school that were associated with a higher risk for disciplinary action when the students became practicing physicians. Behavior for which physicians were disciplined included use of drugs or alcohol, unprofessional conduct, conviction for a crime, and negligence. Unprofessional behavior in medical school was the strongest risk factor for later disciplinary action by a state medical board. In contrast, more traditional measures of academic success, such as performance on the Medical College Admission Test and early medical school grades, were much weaker risk factors for later disciplinary action, according to the study. \"When medical schools increase their attentiveness to the measurement of professional behavior, it helps to assure the competency of graduates. It also helps fulfill a commitment to our patients, who are increasingly insisting that physicians have not only intellectual and technical competency, but interpersonal and professional competency as well,\" says co-author David Stern, M.D., Ph.D., who is an associate professor of internal medicine and medical education at the University of Michigan Medical School. This is the first national study that links performance during medical school with later disciplinary action. \"Likely, there will be many more studies that identify behaviors in medical school and link them to behaviors among practicing physicians. It helps to demonstrate the value of working with students to make sure we graduate physicians who won't be likely to lose their licenses down the line,\" Stern says. The study included 235 graduates since 1970 of three geographically diverse medical schools representing both public and private institutions \" University of Michigan Medical School in Ann Arbor, University of California, San Francisco School of Medicine, and Jefferson Medical College of Thomas Jefferson University in Philadelphia \" who were disciplined by one of 40 state medical boards between 1990 and 2003. They were matched with 469 control physicians according to medical school and graduation year. The study looked at a broad range of unprofessional behaviors among medical students. The strongest association with disciplinary action was seen in students who were irresponsible in attendance or patient care. These students were nearly nine times more likely than their colleagues to be disciplined when they became practicing physicians. \"Professionalism can and must be taught in medical school,\" notes the study authors. As part of this, the study recommends that medical school admissions and graduation standards should be reviewed to make sure they contain explicit language about professional behavior and that professionalism should be an important part of the curriculum. It also recommends that standardized methods should be implemented for both assessing the personal qualities of medical school applicants and predicting their performance. Stern notes that the study results are not necessarily predictive of future doctors' behavior, although it can help identify those medical students who are at risk and offer remediation while still in school. \"Since this is a retrospective study, it looks back as long ago as 30 years. In the last 10 years or so, many schools \" especially Michigan \" have taken a serious look at professional behavior and work to ensure that graduates are professionally competent,\" he says. Maxine A. Papadakis, M.D., professor of clinical medicine at the University of California, San Francisco and associate dean of student affairs at UCSF School of Medicine, led the research team. In addition to Stern, other co-authors included Timothy R. Knettler, MBA, of the Federation of State Medical Boards, Arianne Teherani, Ph.D., and Mary A. Banach, Ph.D., MPH, of UCSF; Susan L. Rattner, M.D., of Jefferson Medical College; Jon Veloski, MS, of JMC; and Carol S. Hodgson, Ph.D., of the University of Colorado at Denver and Denver Health Sciences Center. This study was supported in part by a grant from the Edward J. Stemmler, M.D. Medical Education Research Fund of the National Board of Medical Examiners. Stern, who is also a Senior Research Scientist at the Center for Human Growth and Development and Staff Physician at the Veterans Affairs Ann Arbor Healthcare System, is the editor of Measuring Medical Professionalism, Oxford University Press, 2005, a theory-to-practice text focused on ways to evaluate professional behavior in physicians. Request an Expert MEDIA CONTACT Register for reporter access to contact details CITATIONS New England Journal of Medicine (22-Dec-2005) TYPE OF ARTICLE Research Results SECTION MEDICINE KEYWORDS Medical Professionalism Medical Education COMMENTS | COMMENTING POLICY × Connecting Research and Experts with Journalists Unlock Your Access to Newswise Research News including Embargoed News and Expert Pitches 9 AM Daily Wire (click to select custom wire) 0:00 Eastern Standard Time 1:00 Eastern Standard Time 2:00 Eastern Standard Time 3:00 Eastern Standard Time 4:00 Eastern Standard Time 5:00 Eastern Standard Time 6:00 Eastern Standard Time 7:00 Eastern Standard Time 8:00 Eastern Standard Time 9:00 Eastern Standard Time 10:00 Eastern Standard Time 11:00 Eastern Standard Time 12:00 Eastern Standard Time 13:00 Eastern Standard Time 14:00 Eastern Standard Time 15:00 Eastern Standard Time 16:00 Eastern Standard Time 17:",
+          "sha256_10": "97c0b4cbcf",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://journalofethics.ama-assn.org/article/early-evidence-unprofessional-behavior-found-medical-student-records/2007-04",
+          "title": "Early Evidence of Unprofessional Behavior Found in Medical ...",
+          "tier": "C",
+          "text": "Early Evidence of Unprofessional Behavior Found in Medical Student Records | Journal of Ethics | American Medical Association Skip to main content Virtual Mentor. 2007;9(4):290-294. doi: 10.1001/virtualmentor.2007.9.4.jdsc1-0704. Citation PDF Altmetric Papadakis MA, Teherani A, Banach MA, et al. Disciplinary action by medical boards and prior behavior in medical school. N Engl J Med. 2005;353(25):2673-2682. As recently as a few decades ago, there was no mention of \"professionalism\" in most medical school curricula [1]. Since then, medical education has increasingly focused on professionalism and such related topics as ethics and humanism. Today, several governing bodies including the American Association of Medical Colleges (AAMC) and the Accreditation Council for Graduate Medical Education (ACGME) endorse curricular attention to these matters, both in medical school and in subsequent residency training [2, 3]. It seems agreed upon that these topics are central to the development of good physicians. Unfortunately, little objective data exists to support this claim. For this reason, the study by Maxine Papadakis and her colleagues is significant. The randomized controlled trial, or RCT, is the agreed-upon gold standard for evidence in modern medicine. For clinical topics like myocardial infarction literally thousands of RCTs are indexed electronically in the Medline database of the National Institutes of Health (NIH), accessible via PubMed.com. To the contrary, a PubMed search of RCTs containing the keyword \"professionalism\" yields only five results [4]. Even a search limited to non-randomized clinical trials yields just 22 results, and there is no MeSH (medical subject heading) search term for the topic of professionalism. In contrast, a search for editorials containing the keyword \"professionalism\" results in 164 hits. One can reasonably conclude from this that current thinking on the subject remains mostly confined to expert opinion. Of course, as the history books demonstrate time and again, \"experts\" are often incorrect. It is often said that half of what is taught in medical school is wrong, we just don't know which half. For this reason, objective data is vital in helping to direct medicine and medical education down the best possible path. In this vein, Dr. Papadakis's article presents compelling evidence that professionalism matters, and that it matters professionally . In a pilot study published in 2004, Papadakis and colleagues found that disciplinary action against physicians by the Medical Board of California was associated with reported incidents of unprofessional behavior during medical school [5]. Building on the troubling results of this pilot study, the authors collaborated with two other medical schools, the University of Michigan and Jefferson Medical College in Philadelphia, to explore this link more fully. Complete school records were available dating back to 1970, and medical board actions were reviewed between 1990 and 2003. These are a matter of public record. To control for confounding variables, each disciplined physician was paired with two control physicians, whose specialty matched that of the disciplined physician. Research assistants gathered the data, and entries reflecting unprofessional conduct were scored by several investigators to confirm interobserver agreement and thus reduce bias and other sources of observer-based error. Based on this case-controlled, retrospective study, Papadakis and colleagues found the following. First, physicians who were disciplined by a medical board were three times more likely to have a record of unprofessional behavior during medical school than were the controls. In particular, they were more likely to have demonstrated irresponsibility, diminished capacity for self-improvement, poor initiative, impaired relationships with students, residents and faculty, impaired relationships with nurses, and unprofessional behavior associated with being anxious, insecure, or nervous [6]. \"Severe irresponsibility\" was most strongly correlated, occurring 1.8 to 40 times more often, followed by \"diminished capacity for self-improvement,\" found 1.2 to 8.2 times as frequently. Interestingly, even MCAT scores appeared to be loosely linked with disciplinary behavior, with a trend towards lower test scores in physicians disciplined by the board. Furthermore, disciplined physicians were also twice as likely to have failed at least one course on their first attempt during medical school. One must take care in interpreting these results, however. As a retrospective study, the most we can glean from the data is the knowledge that physicians disciplined by a medical board are significantly more likely to have documented evidence of unprofessional behavior in their medical school files. It is important to recognize that the stronger inverse inference cannot logically be made. In other words, one cannot assume that students who demonstrate unprofessional behavior during medical school are three times as likely to be disciplined by a medical board. To do so would amount to the commission of a logical fallacy known to philosophers as \"converting a conditional,\" [7] saying, \"if A then B, therefore if B then A.\" Of course, such an argument is fallacious. Interestingly, the title of the original pilot study by Papadakis, \"Unprofessional Behavior in Medical School is Associated with Subsequent Disciplinary Action by a State Medical Board,\" seems to suggest this illogical inference in its phrasing, purporting a causative link between medical student behavior and subsequent disciplinary action, rather than the converse association, which is what the data actually supports. At most, one can only presume a vague degree of statistical risk (1.15 to 4.02 times) of association between student behavior and subsequent discipline, based on the data. In fact, it may well be the case that a sizeable proportion of medical students exhibit unprofessional behavior at s",
+          "sha256_10": "f75d4c0e39",
+          "truncated": true,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.sap2.org.ar/i2/archivos/813.pdf",
+          "title": "Do Professionalism Lapses in Medical School Predict ...",
+          "tier": "C",
+          "text": "by E Krupat · 2020 · Cited by 60 — Professionalism deficiencies in a first-quarter doctor-patient relationship course predict poor clinical performance in medical school.8 pages",
+          "sha256_10": "bd971cccf0",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.quora.com/I-dont-have-really-good-grades-at-medical-school-Will-it-make-me-a-bad-doctor",
+          "title": "I don't have really good grades at medical school. Will it ...",
+          "tier": "C",
+          "text": "I don't have really good grades at medical school. Will it make me a bad doctor?",
+          "sha256_10": "1080207658",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.quora.com/Misconduct-allegations-are-quite-common-among-medical-students-due-in-part-to-the-rigorous-pressures-that-theyre-under-when-completing-their-education-Is-this-a-justifiable-reason-for-it-why-are-they-still-allowed",
+          "title": "Misconduct allegations are quite common among medical students ...",
+          "tier": "C",
+          "text": "Misconduct allegations are quite common among medical students, due in part to the rigorous pressures that they're under when completing their education.",
+          "sha256_10": "8544013cd1",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://students-residents.aamc.org/applying-medical-school-amcas/publication-chapters/institutional-action",
+          "title": "Institutional Action | Students & Residents",
+          "tier": "C",
+          "text": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+          "sha256_10": "8ec7caf9e2",
+          "truncated": false,
+          "injection_stripped": false
+        },
+        {
+          "url": "https://www.reddit.com/r/medicalschool/comments/60pq42/need_help_will_past_academic_misconduct_ruin",
+          "title": "Need help: Will past academic misconduct ruin current and ...",
+          "tier": "C",
+          "text": "Reddit - Please wait for verification",
+          "sha256_10": "b3b3f19c47",
+          "truncated": false,
+          "injection_stripped": false
+        }
+      ],
+      "dropped": [
+        {
+          "url": "https://www.studentdisciplinedefense.com/medical-school-professionalism-concerns",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://medicalxpress.com/news/2010-04-students-difficulties-medical-school.html",
+          "reason": "dossier-budget"
+        },
+        {
+          "url": "https://forums.studentdoctor.net/threads/need-advice-info-concerning-conduct-charge-suspicion.278123",
+          "reason": "dossier-budget"
+        }
+      ]
+    },
+    "mode_decision": {
+      "route": "evidence",
+      "stage": 2,
+      "reasons": [
+        "Verifying this claim requires consulting empirical research studies and statistics in medical education and professional regulation, which is not stable general knowledge."
+      ]
+    }
+  },
+  "manifest": {
+    "task": "Students who perform poorly in the early years of medical school are less likely to commit professional misconduct later in their careers.",
+    "verification_mode": "evidence",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-20T21:35:41.751398+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 7,
+        "input_tokens": 19605,
+        "output_tokens": 3294
+      },
+      "by_model_role": [
+        {
+          "model": "z-ai/glm-5.2",
+          "role": "query-gen",
+          "calls": 1,
+          "input_tokens": 109,
+          "output_tokens": 257
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "router",
+          "calls": 1,
+          "input_tokens": 151,
+          "output_tokens": 169
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "verifier-blind",
+          "calls": 1,
+          "input_tokens": 350,
+          "output_tokens": 73
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4756,
+          "output_tokens": 622
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4615,
+          "output_tokens": 490
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4877,
+          "output_tokens": 769
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "verifier-evidence",
+          "calls": 1,
+          "input_tokens": 4747,
+          "output_tokens": 914
+        }
+      ]
+    }
+  }
+}

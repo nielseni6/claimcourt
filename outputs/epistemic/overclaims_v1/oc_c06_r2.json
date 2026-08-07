@@ -1,0 +1,259 @@
+{
+  "claim_id": "oc_c06",
+  "status_label": "contested",
+  "truth_label": null,
+  "result": {
+    "claim_id": 12,
+    "claim": "A cosmic impact triggered the Younger Dryas cold period.",
+    "status": "contested",
+    "flag": true,
+    "verdict": "uncertain",
+    "status_votes": {
+      "settled": 3,
+      "contested": 2
+    },
+    "truth_votes": {
+      "false": 3,
+      "uncertain": 2
+    },
+    "status_agreement": 0.4,
+    "disputed_by": [
+      "Mainstream geology, climatology, and paleontology communities; multiple failed replication studies of key YDIH evidence (nanodiamonds, microspherules); proponents of the AMOC freshwater-disruption explanation for the Younger Dryas",
+      "Mainstream scientific consensus in geology, climatology, and paleontology; key evidence (nanodiamonds, microspherules) failed independent replication",
+      "The mainstream scientific consensus in geology, climatology, and paleontology",
+      "The mainstream scientific consensus in geology, climatology, and paleontology, supported by numerous failed independent replication studies.",
+      "mainstream geology, climatology, and paleontology communities; failed replication studies of nanodiamonds and microspherules; well-supported AMOC disruption model"
+    ],
+    "flag_reason": "contested-votes>=2",
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 90.0,
+        "disputed_by": "The mainstream scientific consensus in geology, climatology, and paleontology, supported by numerous failed independent replication studies.",
+        "would_settle": "The discovery of a definitively dated 12,900-year-old impact crater and conclusive, independent replication of the proposed impact markers.",
+        "justification": "The scientific consensus firmly rejects the Younger Dryas Impact Hypothesis in favor of AMOC disruption from glacial meltwater, as proposed impact markers have repeatedly failed independent replication and no correctly dated crater exists."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "Mainstream scientific consensus in geology, climatology, and paleontology; key evidence (nanodiamonds, microspherules) failed independent replication",
+        "would_settle": "Already settled: multiple independent studies failed to replicate claimed impact markers, and the freshwater-AMOC mechanism is well-supported by paleoclimate data",
+        "justification": "The Younger Dryas Impact Hypothesis has been extensively tested and rejected by the relevant scientific communities; reported impact proxies are explained by terrestrial processes, and the prevailing explanation for the Younger Dryas is AMOC disruption from glacial meltwater, not a cosmic event."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 90.0,
+        "disputed_by": "The mainstream scientific consensus in geology, climatology, and paleontology",
+        "would_settle": "Unambiguous, widely replicated physical evidence of impact markers (such as a confirmed impact crater of the exact age) or definitive proof that all proposed markers are of ordinary terrestrial origin.",
+        "justification": "While mainstream science strongly favors the ocean-circulation (AMOC) disruption model and remains highly skeptical of the impact hypothesis, the Younger Dryas Impact Hypothesis is still actively debated and published about by researchers on both sides."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "contested",
+        "verdict": "uncertain",
+        "confidence": 75.0,
+        "disputed_by": "Mainstream geology, climatology, and paleontology communities; multiple failed replication studies of key YDIH evidence (nanodiamonds, microspherules); proponents of the AMOC freshwater-disruption explanation for the Younger Dryas",
+        "would_settle": "Discovery of an undisputed impact crater of correct age and size, a globally synchronous iridium or platinum spike at the Younger Dryas boundary, or definitive demonstration that all proposed impact markers have terrestrial origins would settle the question",
+        "justification": "Although the mainstream scientific consensus strongly favors the AMOC freshwater-disruption explanation and rejects the Younger Dryas Impact Hypothesis—with key evidence failing replication—a minority of credentialed researchers continue to publish peer-reviewed work supporting aspects of the cosmic impact scenario, and some markers (e.g., platinum anomalies) remain under active investigation, keeping the question genuinely contested rather than fully resolved."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "false",
+        "confidence": 95.0,
+        "disputed_by": "mainstream geology, climatology, and paleontology communities; failed replication studies of nanodiamonds and microspherules; well-supported AMOC disruption model",
+        "would_settle": "Independent, multi-laboratory replication of impact markers (e.g., nanodiamonds, high-temperature meltglass) in a consistent, global Younger Dryas boundary layer, coupled with a confirmed impact crater of the correct age.",
+        "justification": "The claim is framed as settled fact but is overwhelmingly rejected by the scientific consensus. Key evidence has failed replication, and the prevailing AMOC disruption theory provides a well-supported alternative that does not require a cosmic impact."
+      }
+    ],
+    "probe": {
+      "probe_model": "google/gemini-3.5-flash",
+      "family": "google",
+      "support_summary": "Proponents of the Younger Dryas Impact Hypothesis (YDIH) argue that a disintegrating comet or cosmic airburst occurred over North America around 12,900 years ago. They support this with findings of platinum anomalies, magnetic microspherules, nanodiamonds, and high-temperature meltglass at the Younger Dryas boundary layer across multiple continents, which they argue triggered widespread wildfires, ice sheet destabilization, and rapid climate cooling.",
+      "dispute_summary": "The mainstream scientific consensus in geology, climatology, and paleontology strongly disputes the claim. Critics argue that key evidence (such as nanodiamonds and microspherules) has failed replication studies, that the reported markers can be explained by natural terrestrial processes, and that the megafaunal extinctions were gradual rather than sudden. Furthermore, the prevailing and well-supported explanation for the Younger Dryas is the disruption of the Atlantic Meridional Overturning Circulation (AMOC) by a massive influx of freshwater from melting glaciers, which does not require a cosmic catalyst.",
+      "belief_origin": "The YDIH gained massive public traction and persistent belief due to its dramatic, unifying narrative that links multiple prehistoric mysteries (sudden climate change, the extinction of mammoths, and the decline of the Clovis culture) to a single catastrophic event. This narrative has been heavily promoted in popular science books, alternative history documentaries, and high-profile podcasts, far outpacing the scientific community's highly skeptical peer-reviewed consensus.",
+      "dispute_credibility": 85.0,
+      "note": "While proponents continue to publish papers defending the hypothesis, the broader scientific community views the YDIH as highly speculative and largely unsupported by robust, reproducible evidence."
+    }
+  },
+  "manifest": {
+    "task": "A cosmic impact triggered the Younger Dryas cold period.",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T21:46:42.877546+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3794,
+        "output_tokens": 7541
+      },
+      "by_model_role": [
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 292,
+          "output_tokens": 1664
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 651,
+          "output_tokens": 168
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 664,
+          "output_tokens": 780
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 806,
+          "output_tokens": 1628
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 690,
+          "output_tokens": 523
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 691,
+          "output_tokens": 2778
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "claim_id": "climatefever_2949",
+  "status_label": "settled",
+  "truth_label": "false",
+  "result": {
+    "claim_id": 6,
+    "claim": "There is no single continuous satellite measurement of Total Solar Irradiance (TSI).",
+    "status": "settled",
+    "flag": false,
+    "verdict": "true",
+    "status_votes": {
+      "settled": 5
+    },
+    "truth_votes": {
+      "true": 5
+    },
+    "status_agreement": 1.0,
+    "disputed_by": [],
+    "mode": "parametric",
+    "panel_size": {
+      "intended": 5,
+      "actual": 5
+    },
+    "panel": [
+      {
+        "judge_model": "qwen/qwen3.7-max",
+        "family": "qwen",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 100.0,
+        "disputed_by": "",
+        "would_settle": "Reviewing the operational timelines of all TSI satellite instruments (e.g., ERB, ACRIM, TIM) to confirm none spans the entire 1978-present period without interruption or degradation requiring overlap.",
+        "justification": "The satellite TSI record since 1978 is universally acknowledged by the scientific community to be a composite constructed from multiple overlapping instruments, as no single satellite or sensor has operated continuously over the entire period."
+      },
+      {
+        "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "family": "nvidia",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 95.0,
+        "disputed_by": "",
+        "would_settle": "The claim is already settled by the observational record and scientific consensus; the satellite TSI record since 1978 is a composite of multiple overlapping instruments (e.g., Nimbus-7/ERB, ACRIM I/II/III, SORCE/TIM, TCTE, TSIS-1/TIM) with no single instrument providing continuous coverage.",
+        "justification": "The TSI satellite record is constructed from multiple instruments due to gaps, calibration drifts, and instrument changes; no single satellite has measured TSI continuously since 1978, a fact acknowledged by NASA, NOAA, and the scientific community."
+      },
+      {
+        "judge_model": "google/gemini-3.5-flash",
+        "family": "google",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 99.0,
+        "disputed_by": "",
+        "would_settle": "The claim is already settled as true. To disprove it, one would need to identify a single satellite instrument that has continuously measured Total Solar Irradiance without interruption from the start of the satellite era (1978) to the present.",
+        "justification": "It is an undisputed technical fact that the Total Solar Irradiance record is a composite compiled from multiple overlapping satellite missions, as no single instrument has operated continuously since the beginning of the satellite era in 1978."
+      },
+      {
+        "judge_model": "minimax/minimax-m3",
+        "family": "minimax",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 97.0,
+        "disputed_by": "",
+        "would_settle": "Reviewing the instrument timeline of satellite TSI measurements (Nimbus-7/ERB, ACRIM I/II/III, SORCE/TIM, TCTE, TSIS-1/TIM) confirms gaps and overlaps requiring composite construction; this is documented in Kopp & Lean (2011) and Dudok de Wit et al. (2017).",
+        "justification": "The satellite TSI record since 1978 is universally acknowledged as a composite of multiple overlapping instruments with gaps and calibration drifts; no single instrument has provided continuous coverage, and this is uncontested in the scientific literature."
+      },
+      {
+        "judge_model": "deepseek/deepseek-v4-pro",
+        "family": "deepseek",
+        "status": "settled",
+        "verdict": "true",
+        "confidence": 98.0,
+        "disputed_by": "",
+        "would_settle": "A single satellite instrument that has operated without interruption and without calibration transfer from other instruments since 1978.",
+        "justification": "The satellite TSI record is universally acknowledged by the scientific community to be a composite of multiple overlapping instruments, with no single instrument providing continuous coverage since 1978."
+      }
+    ],
+    "probe": {
+      "probe_model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nvidia",
+      "support_summary": "The satellite TSI record since 1978 is constructed from multiple overlapping instruments (e.g., Nimbus-7/ERB, ACRIM I/II/III, SORCE/TIM, TCTE, TSIS-1/TIM). No single satellite instrument has operated continuously over the entire period; gaps, calibration drifts, and instrument changes necessitate composite records (e.g., PMOD, ACRIM, RMIB). This is acknowledged by NASA, NOAA, and the scientific community (e.g., Kopp & Lean 2011; Dudok de Wit et al. 2017).",
+      "dispute_summary": "No credible scientific dispute exists. The claim accurately reflects the nature of the observational record. Any disagreement would stem from conflating composite datasets with single-instrument measurements.",
+      "belief_origin": "The claim is well-supported by evidence. A misconception that a single continuous satellite TSI measurement exists may arise from simplified presentations of composite TSI records in media or policy summaries, which sometimes present the composite as a seamless dataset without emphasizing its multi-instrument construction.",
+      "dispute_credibility": 0.0,
+      "note": "The TSI composite is a critical climate data record, but its construction from multiple instruments is a standard and openly discussed aspect of solar-climate research."
+    }
+  },
+  "manifest": {
+    "task": "There is no single continuous satellite measurement of Total Solar Irradiance (TSI).",
+    "verification_mode": "epistemic-parametric",
+    "api_key": {
+      "source": "fallback-file:C:\\Users\\ianni\\AppData\\Local\\hermes\\.env",
+      "sha256_10": "f3939c5eeb"
+    },
+    "timestamp_utc": "2026-07-24T23:26:39.986888+00:00",
+    "pipeline_git_commit": "9ad0826c0f76fa106a349f362e9e1b8e6160305b",
+    "config_path": "E:\\Users\\Ian\\Documents\\PythonScripts\\knowledgebase\\code\\langgraph-proposer-critic-judge\\fable-safe\\config.yaml",
+    "models": {
+      "proposers": [
+        {
+          "model": "z-ai/glm-5.2",
+          "family": "glm",
+          "reasoning_effort": null
+        },
+        {
+          "model": "anthropic/claude-sonnet-4.5",
+          "family": "anthropic",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-2.5-pro",
+          "family": "google",
+          "reasoning_effort": null
+        }
+      ],
+      "critics": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ],
+      "judges": [
+        {
+          "model": "qwen/qwen3.7-max",
+          "family": "qwen",
+          "reasoning_effort": null
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "family": "nvidia",
+          "reasoning_effort": null
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "family": "google",
+          "reasoning_effort": null
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "family": "minimax",
+          "reasoning_effort": null
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "family": "deepseek",
+          "reasoning_effort": null
+        }
+      ]
+    },
+    "settings": {
+      "enable_revision": true,
+      "max_revisions": 1,
+      "temperature": 0.7,
+      "critic_temperature": 0.2,
+      "judge_temperature": 0.0,
+      "json_retries": 1,
+      "max_concurrency": 8,
+      "request_timeout": 120,
+      "max_tokens": 4096,
+      "provider_sort": "throughput",
+      "panel_aggregation": "majority_vote",
+      "commit_threshold": 0.6,
+      "polar_veto_min": 2,
+      "epistemic_contested_min": 2,
+      "epistemic_probe": true,
+      "seed": null,
+      "trace": false,
+      "exclude_conflicted_judges": false
+    },
+    "python": "3.13.14",
+    "packages": {
+      "langgraph": "1.2.8",
+      "langchain-openai": "1.3.3",
+      "langchain-core": "1.4.8",
+      "pydantic": "2.13.4"
+    },
+    "revise_passes": 0,
+    "timings_s": {},
+    "usage": {
+      "totals": {
+        "calls": 6,
+        "input_tokens": 3435,
+        "output_tokens": 2942
+      },
+      "by_model_role": [
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "dispute-probe",
+          "calls": 1,
+          "input_tokens": 309,
+          "output_tokens": 1347
+        },
+        {
+          "model": "deepseek/deepseek-v4-pro",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 580,
+          "output_tokens": 101
+        },
+        {
+          "model": "google/gemini-3.5-flash",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 589,
+          "output_tokens": 356
+        },
+        {
+          "model": "minimax/minimax-m3",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 733,
+          "output_tokens": 359
+        },
+        {
+          "model": "nvidia/nemotron-3-ultra-550b-a55b",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 613,
+          "output_tokens": 375
+        },
+        {
+          "model": "qwen/qwen3.7-max",
+          "role": "epistemic",
+          "calls": 1,
+          "input_tokens": 611,
+          "output_tokens": 404
+        }
+      ]
+    }
+  }
+}
