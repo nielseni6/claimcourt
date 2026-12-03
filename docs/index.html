@@ -190,6 +190,27 @@
   .sw.abstain{background:var(--faint); opacity:.4}
   figcaption{color:var(--muted); font-size:12.5px; margin-top:6px; line-height:1.5}
 
+  /* task-pipeline flow diagram (inline SVG, follows the theme variables) */
+  figure.chart svg.flow{max-width:610px; margin:0 auto}
+  svg.flow text{text-anchor:middle}
+  .f-node{fill:var(--bg); stroke:var(--border-strong); stroke-width:1.2}
+  .f-ttl{fill:var(--accent-ink); font-size:15px; font-weight:600}
+  .f-dsc{fill:var(--muted); font-size:12.5px}
+  .f-tag{fill:var(--faint); font-size:11.5px; font-family:var(--mono)}
+  .f-mono{font-family:var(--mono); font-size:12px}
+  .f-dec{fill:var(--warn-soft); stroke:var(--warn); stroke-width:1.2}
+  .f-dtx{fill:var(--fg); font-size:12.5px}
+  .f-io{fill:var(--bg); stroke:var(--faint); stroke-width:1.2}
+  .f-iot{fill:var(--fg); font-size:13px; font-weight:600}
+  .f-out{fill:var(--accent)}
+  .f-outt{fill:var(--bg); font-size:13px; font-weight:600}
+  .f-e{fill:none; stroke:var(--faint); stroke-width:1.5}
+  .f-eh{fill:var(--faint)}
+  .f-l{fill:none; stroke:var(--warn); stroke-width:1.5}
+  .f-lh{fill:var(--warn)}
+  .f-lbl{fill:var(--warn); font-size:12px; font-weight:600}
+  .f-lbn{fill:var(--muted); font-size:12px; font-weight:600}
+
   pre{background:var(--code-bg); border:1px solid var(--border); border-radius:10px;
     padding:16px 18px; overflow-x:auto; font-family:var(--mono); font-size:13px;
     line-height:1.6; margin:16px 0}
@@ -339,6 +360,69 @@
       overclaim assessment, retrieval adds a controversy-seeking query so that
       disagreement, and not only confirmation, is surfaced.</li>
   </ul>
+  <h3>Open-ended tasks</h3>
+  <p>
+    The same cross-family machinery also runs as a general pipeline for
+    open-ended tasks (<code>run.py</code>). Proposers from different families
+    each draft an answer, and a critic from a different family than the
+    author reviews each draft. Authors revise in a capped critique→revise
+    loop, and a jury of judges from different families then scores every
+    draft from 0 to 10 and votes. The majority winner is the final answer.
+  </p>
+  </div>
+
+  <figure class="chart">
+    <svg class="flow" viewBox="20 4 610 572" role="img" aria-labelledby="flow-t flow-d">
+      <title id="flow-t">ClaimCourt task pipeline</title>
+      <desc id="flow-d">A task goes to N diverse proposers, which produce N candidate drafts. Each draft is reviewed by a critic from a different model family, which returns issues and a verdict (accept, revise or reject). While any reject or revise verdict remains and fewer than max_revisions passes have run, each author revises its draft and the drafts are critiqued again. Otherwise a jury of different-family judges scores every draft from 0 to 10 and votes; the majority winner is the final answer.</desc>
+      <defs>
+        <marker id="flow-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="f-eh"/></marker>
+        <marker id="flow-lh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="f-lh"/></marker>
+      </defs>
+
+      <rect class="f-io" x="390" y="12" width="100" height="32" rx="16"/>
+      <text class="f-iot" x="440" y="33">task</text>
+      <line class="f-e" x1="440" y1="44" x2="440" y2="75" marker-end="url(#flow-ah)"/>
+
+      <rect class="f-node" x="260" y="76" width="360" height="74" rx="10"/>
+      <text class="f-ttl" x="440" y="102">Propose</text>
+      <text class="f-dsc" x="440" y="122">N diverse proposers → N candidate drafts</text>
+      <text class="f-tag" x="440" y="139">glm · anthropic · google</text>
+      <line class="f-e" x1="440" y1="150" x2="440" y2="183" marker-end="url(#flow-ah)"/>
+
+      <rect class="f-node" x="260" y="184" width="360" height="74" rx="10"/>
+      <text class="f-ttl" x="440" y="210">Critique</text>
+      <text class="f-dsc" x="440" y="230">each draft reviewed by a different-family critic</text>
+      <text class="f-dsc" x="440" y="247">→ issues + verdict: accept · revise · reject</text>
+      <line class="f-e" x1="440" y1="258" x2="440" y2="291" marker-end="url(#flow-ah)"/>
+
+      <polygon class="f-dec" points="440,292 620,344 440,396 260,344"/>
+      <text class="f-dtx" x="440" y="339">any reject / revise verdicts left</text>
+      <text class="f-dtx" x="440" y="357">and passes &lt; <tspan class="f-mono">max_revisions</tspan>?</text>
+
+      <line class="f-l" x1="260" y1="344" x2="211" y2="344" marker-end="url(#flow-lh)"/>
+      <text class="f-lbl" x="236" y="336">yes</text>
+      <rect class="f-node" x="30" y="310" width="180" height="68" rx="10"/>
+      <text class="f-ttl" x="120" y="338">Revise</text>
+      <text class="f-dsc" x="120" y="358">each author fixes its draft</text>
+      <path class="f-l" d="M120,310 V221 H259" marker-end="url(#flow-lh)"/>
+      <text class="f-lbl" x="128" y="266" style="text-anchor:start">next pass</text>
+
+      <line class="f-e" x1="440" y1="396" x2="440" y2="429" marker-end="url(#flow-ah)"/>
+      <text class="f-lbn" x="450" y="417" style="text-anchor:start">no</text>
+      <rect class="f-node" x="260" y="430" width="360" height="74" rx="10"/>
+      <text class="f-ttl" x="440" y="456">Jury</text>
+      <text class="f-dsc" x="440" y="476">different-family judges score every draft 0–10</text>
+      <text class="f-dsc" x="440" y="493">and vote for a winner; majority wins</text>
+      <line class="f-e" x1="440" y1="504" x2="440" y2="535" marker-end="url(#flow-ah)"/>
+
+      <rect class="f-out" x="375" y="536" width="130" height="32" rx="16"/>
+      <text class="f-outt" x="440" y="557">final answer</text>
+    </svg>
+    <figcaption>The open-ended task pipeline. The critique→revise loop (amber) repeats while any critic still returns reject or revise, up to <code>max_revisions</code> passes; the jury then picks the winner among the revised drafts.</figcaption>
+  </figure>
+
+  <div class="read">
   <h3>Metrics</h3>
   <ul>
     <li><strong>Strict accuracy</strong> — the fraction of all labeled claims judged correctly, with abstentions counted as wrong.</li>

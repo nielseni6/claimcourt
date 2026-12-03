@@ -73,26 +73,12 @@ properties at 60 % of the cost of five. The write-up lists its caveats
 
 ## Flow
 
-```
-                 ┌─────────────┐
-   task ───────► │  propose    │  N diverse proposers → N candidate drafts
-                 └──────┬──────┘  (glm, anthropic, google)
-                        ▼
-                 ┌─────────────┐
-        ┌──────► │  critique   │  each draft reviewed by a DIFFERENT-family critic
-        │        └──────┬──────┘  → issues + verdict (accept/revise/reject)
-        │               ▼
-        │      reject/revise left AND passes < max_revisions?
-        │          │ yes                        │ no
-        │   ┌──────▼──────┐                     │
-        └───┤  revise     │  author fixes       │
-            └─────────────┘  its draft          ▼
-                                        ┌─────────────┐
-                                        │  jury       │  different-family judges
-                                        └──────┬──────┘  score + vote; majority wins
-                                               ▼
-                                          final answer
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/flow-dark.svg">
+    <img src="docs/img/flow-light.svg" width="610" alt="ClaimCourt flow: a task goes to N diverse proposers (glm, anthropic, google), producing N candidate drafts. Each draft is reviewed by a critic from a different model family, returning issues and a verdict (accept, revise or reject). While any reject or revise verdict remains and passes are below max_revisions, each author revises its draft and the drafts are critiqued again. Otherwise a jury of different-family judges scores every draft 0 to 10 and votes; the majority winner is the final answer.">
+  </picture>
+</p>
 
 The jury replaces a single judge because a **panel of diverse judges shows less
 shared bias than one big judge** (LLM-as-a-jury). Each judge scores every

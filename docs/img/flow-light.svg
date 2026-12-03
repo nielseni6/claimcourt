@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 4 610 572" width="610" height="572" role="img" aria-labelledby="t d">
+<title id="t">ClaimCourt pipeline</title>
+<desc id="d">A task goes to N diverse proposers, which produce N candidate drafts. Each draft is reviewed by a critic from a different model family, which returns issues and a verdict (accept, revise or reject). While any reject or revise verdict remains and fewer than max_revisions passes have run, each author revises its draft and the drafts are critiqued again. Otherwise a jury of different-family judges scores every draft from 0 to 10 and votes; the majority winner is the final answer.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;text-anchor:middle}
+  .node{fill:#f4f5f2;stroke:#c9cdc5;stroke-width:1.2}
+  .ttl{fill:#0b5c73;font-size:15px;font-weight:600}
+  .dsc{fill:#5c6472;font-size:12.5px}
+  .tag{fill:#8b93a1;font-size:11.5px;font-family:ui-monospace,"Cascadia Mono",SFMono-Regular,Menlo,Consolas,monospace}
+  .mono{font-family:ui-monospace,"Cascadia Mono",SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+  .dec{fill:#f8f1e2;stroke:#a16207;stroke-width:1.2}
+  .dtx{fill:#20242e;font-size:12.5px}
+  .io{fill:none;stroke:#7d8591;stroke-width:1.2}
+  .iot{fill:#20242e;font-size:13px;font-weight:600}
+  .out{fill:#0e7490}
+  .outt{fill:#ffffff;font-size:13px;font-weight:600}
+  .e{fill:none;stroke:#7d8591;stroke-width:1.5}
+  .eh{fill:#7d8591}
+  .l{fill:none;stroke:#a16207;stroke-width:1.5}
+  .lh{fill:#a16207}
+  .lbl{fill:#a16207;font-size:12px;font-weight:600}
+  .lbn{fill:#5c6472;font-size:12px;font-weight:600}
+</style>
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="eh"/></marker>
+  <marker id="lh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="lh"/></marker>
+</defs>
+
+<!-- input -->
+<rect class="io" x="390" y="12" width="100" height="32" rx="16"/>
+<text class="iot" x="440" y="33">task</text>
+<line class="e" x1="440" y1="44" x2="440" y2="75" marker-end="url(#ah)"/>
+
+<!-- propose -->
+<rect class="node" x="260" y="76" width="360" height="74" rx="10"/>
+<text class="ttl" x="440" y="102">Propose</text>
+<text class="dsc" x="440" y="122">N diverse proposers → N candidate drafts</text>
+<text class="tag" x="440" y="139">glm · anthropic · google</text>
+<line class="e" x1="440" y1="150" x2="440" y2="183" marker-end="url(#ah)"/>
+
+<!-- critique -->
+<rect class="node" x="260" y="184" width="360" height="74" rx="10"/>
+<text class="ttl" x="440" y="210">Critique</text>
+<text class="dsc" x="440" y="230">each draft reviewed by a different-family critic</text>
+<text class="dsc" x="440" y="247">→ issues + verdict: accept · revise · reject</text>
+<line class="e" x1="440" y1="258" x2="440" y2="291" marker-end="url(#ah)"/>
+
+<!-- decision -->
+<polygon class="dec" points="440,292 620,344 440,396 260,344"/>
+<text class="dtx" x="440" y="339">any reject / revise verdicts left</text>
+<text class="dtx" x="440" y="357">and passes &lt; <tspan class="mono">max_revisions</tspan>?</text>
+
+<!-- yes: revise loop -->
+<line class="l" x1="260" y1="344" x2="211" y2="344" marker-end="url(#lh)"/>
+<text class="lbl" x="236" y="336">yes</text>
+<rect class="node" x="30" y="310" width="180" height="68" rx="10"/>
+<text class="ttl" x="120" y="338">Revise</text>
+<text class="dsc" x="120" y="358">each author fixes its draft</text>
+<path class="l" d="M120,310 V221 H259" marker-end="url(#lh)"/>
+<text class="lbl" x="128" y="266" style="text-anchor:start">next pass</text>
+
+<!-- no: jury -->
+<line class="e" x1="440" y1="396" x2="440" y2="429" marker-end="url(#ah)"/>
+<text class="lbn" x="450" y="417" style="text-anchor:start">no</text>
+<rect class="node" x="260" y="430" width="360" height="74" rx="10"/>
+<text class="ttl" x="440" y="456">Jury</text>
+<text class="dsc" x="440" y="476">different-family judges score every draft 0–10</text>
+<text class="dsc" x="440" y="493">and vote for a winner; majority wins</text>
+<line class="e" x1="440" y1="504" x2="440" y2="535" marker-end="url(#ah)"/>
+
+<!-- output -->
+<rect class="out" x="375" y="536" width="130" height="32" rx="16"/>
+<text class="outt" x="440" y="557">final answer</text>
+</svg>
